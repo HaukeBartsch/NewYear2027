@@ -7,6 +7,7 @@
 //
 
 import Foundation
+import simd
 
 /// SplitMix64 – a tiny deterministic generator so every device can rebuild
 /// the identical map from the shared seed.
@@ -52,10 +53,13 @@ nonisolated struct Terrain: Sendable {
     let riverPoints: [SIMD2<Float>]
     let riverHalfWidth: Float
     let clearings: [Clearing]
-    /// Baseline moisture/light/shelter that the dynamic layers relax towards.
+    /// Baselines that the dynamic layers relax towards.
     let baseMoisture: [Float]
-    let baseLight: [Float]
     let baseShelter: [Float]
+    /// Leaf cover of fully healthy trees.
+    let baseCanopy: [Float]
+    /// Natural groundwater level, highest near the river.
+    let baseWater: [Float]
 
     init(seed: UInt64) {
         self.seed = seed
@@ -104,8 +108,9 @@ nonisolated struct Terrain: Sendable {
 
         var kinds = [CellKind](repeating: .forest, count: Terrain.cellCount)
         var moisture = [Float](repeating: 0, count: Terrain.cellCount)
-        var light = [Float](repeating: 0, count: Terrain.cellCount)
         var shelter = [Float](repeating: 0, count: Terrain.cellCount)
+        var canopy = [Float](repeating: 0, count: Terrain.cellCount)
+        var water = [Float](repeating: 0, count: Terrain.cellCount)
         for cell in 0..<Terrain.cellCount {
             let p = Terrain.center(of: cell)
             let d = distances[cell]
@@ -116,18 +121,20 @@ nonisolated struct Terrain: Sendable {
             } else if found.contains(where: { simd_distance($0.center, p) < $0.radius }) {
                 kinds[cell] = .clearing
             }
-            moisture[cell] = 0.18 + 0.55 * max(0, 1 - d / 0.25)
+            moisture[cell] = 0.18 + 0.5 * max(0, 1 - d / 0.25)
+            water[cell] = 0.12 + 0.6 * max(0, 1 - d / 0.2)
             switch kinds[cell] {
-            case .river: light[cell] = 0.9; shelter[cell] = 0; moisture[cell] = 1
-            case .bank: light[cell] = 0.5; shelter[cell] = 0.15
-            case .clearing: light[cell] = 0.85; shelter[cell] = 0.05
-            case .forest: light[cell] = 0.25; shelter[cell] = 0.28
+            case .river: shelter[cell] = 0; canopy[cell] = 0; moisture[cell] = 1; water[cell] = 1
+            case .bank: shelter[cell] = 0.15; canopy[cell] = 0.4
+            case .clearing: shelter[cell] = 0.05; canopy[cell] = 0.05
+            case .forest: shelter[cell] = 0.3; canopy[cell] = 0.85
             }
         }
         self.kinds = kinds
         baseMoisture = moisture
-        baseLight = light
         baseShelter = shelter
+        baseCanopy = canopy
+        baseWater = water
     }
 
     // MARK: Geometry helpers

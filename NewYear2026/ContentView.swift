@@ -11,10 +11,12 @@ struct ContentView: View {
     @State private var model = GameModel()
     @State private var mode: MapMode = .volume
     @State private var victoryDismissed = false
+    @State private var showSplash = true
+    @State private var diving = false
 
     var body: some View {
         ZStack {
-            Color(red: 0.07, green: 0.10, blue: 0.08)
+            paperColor
                 .ignoresSafeArea()
 
             Group {
@@ -37,25 +39,56 @@ struct ContentView: View {
                 StatusBar(model: model, mode: $mode)
                 HStack(alignment: .top) {
                     Spacer()
-                    StrataElevator(model: model)
+                    VStack(spacing: 8) {
+                        StrataElevator(model: model)
+                        Button {
+                            withAnimation(.easeInOut) { diving = true }
+                        } label: {
+                            Label("Dive as a bacterium", systemImage: "microbe.fill")
+                                .font(.caption.bold())
+                                .frame(width: 150)
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .tint(Color(red: 0.55, green: 0.45, blue: 0.75))
+                    }
                 }
                 Spacer()
                 EcologyPanel(model: model)
             }
             .padding(10)
 
-            if model.terrain == nil {
-                ProgressView("Growing the woods…")
-                    .padding()
-                    .panel()
+            if model.terrain == nil || showSplash {
+                ZStack {
+                    Color(red: 0.07, green: 0.10, blue: 0.08).ignoresSafeArea()
+                    VStack(spacing: 24) {
+                        WoodlandLogo(markSize: 140)
+                        ProgressView("Growing the woods…")
+                    }
+                }
+                .environment(\.colorScheme, .dark)
+                .transition(.opacity)
             }
 
             if model.won && !victoryDismissed {
                 VictoryOverlay { victoryDismissed = true }
             }
+
+            if diving {
+                // Runs locally; the shared woods keep going in the background.
+                MicrobeDiveView { improvement, discoveries in
+                    model.completeMicrobeDive(improvement: improvement, discoveries: discoveries)
+                    withAnimation(.easeInOut) { diving = false }
+                }
+                .transition(.opacity)
+                .zIndex(1)
+            }
         }
-        .preferredColorScheme(.dark)
-        .task { model.start() }
+        .preferredColorScheme(.light)
+        .task {
+            model.start()
+            try? await Task.sleep(for: .seconds(2))
+            withAnimation(.easeOut(duration: 0.6)) { showSplash = false }
+        }
     }
 }
 

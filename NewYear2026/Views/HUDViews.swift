@@ -147,6 +147,7 @@ struct StrataElevator: View {
                 .accessibilityLabel("\(stratum.title)\(stratum == model.stratum ? ", selected" : "")")
                 if stratum == .ground {
                     Divider().overlay(.brown)
+                        .frame(width: 150)
                 }
             }
         }

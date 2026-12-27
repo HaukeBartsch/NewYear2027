@@ -36,20 +36,19 @@ nonisolated struct RangingReport: Codable, Sendable {
 }
 
 nonisolated enum GameMessage: Codable, Sendable {
-    case hello(name: String, manual: Bool, echoReady: Bool, position: SIMD2<Float>?)
+    /// First message on a new connection; identifies the sender.
+    case ping
+    case hello(name: String, stratum: Stratum, manual: Bool, echoReady: Bool, position: SIMD2<Float>?)
     case requestAspect(Aspect)
     case requestNewWoodland
+    /// A player surfaced from a Microbe Dive (played locally on their device).
+    case microbeDive(strength: Float, extraSites: Int)
     case rangingRound(RangingRound)
     case rangingReport(RangingReport)
     case world(WorldSnapshot)
 
-    func encoded() -> Data? {
-        let encoder = PropertyListEncoder()
-        encoder.outputFormat = .binary
-        return try? encoder.encode(self)
-    }
-
-    static func decode(_ data: Data) -> GameMessage? {
-        try? PropertyListDecoder().decode(GameMessage.self, from: data)
+    var isPing: Bool {
+        if case .ping = self { return true }
+        return false
     }
 }

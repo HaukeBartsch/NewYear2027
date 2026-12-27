@@ -81,21 +81,39 @@ nonisolated enum StratumPalette {
         }
     }
 
-    /// A columns × rows RGBA image of one stratum.
+    /// Watercolour paper tone that the washes are thinned towards.
+    static let paper = RGB(0.96, 0.93, 0.86)
+
+    /// How much of the layers below shine through: the airy strata are thin
+    /// washes, canopy gaps let you look down, soil is opaque.
+    static func opacity(for stratum: Stratum, cell: Int, field: EcoField) -> Float {
+        switch stratum {
+        case .air: 0.18 + 0.35 * field[.moisture, cell] * 0.6 + 0.3 * field[.moths, cell]
+        case .treetops: 0.15 + 0.8 * field[.canopy, cell]
+        case .branches: 0.25 + 0.55 * field[.shelter, cell]
+        case .stems: 0.3 + 0.5 * field[.canopy, cell]
+        default: 1
+        }
+    }
+
+    /// A columns × rows RGBA image of one stratum (premultiplied alpha).
     static func image(for stratum: Stratum, field: EcoField, terrain: Terrain) -> CGImage? {
         let width = Terrain.columns, height = Terrain.rows
         var pixels = [UInt8](repeating: 255, count: width * height * 4)
         for cell in 0..<Terrain.cellCount {
-            let c = color(for: stratum, cell: cell, field: field, terrain: terrain)
+            // Thin the pigment a little towards the paper, like a transparent wash.
+            let c = mix(color(for: stratum, cell: cell, field: field, terrain: terrain), paper, 0.18)
+            let a = clamp(opacity(for: stratum, cell: cell, field: field))
             let i = cell * 4
-            pixels[i] = UInt8(clamp(c.x) * 255)
-            pixels[i + 1] = UInt8(clamp(c.y) * 255)
-            pixels[i + 2] = UInt8(clamp(c.z) * 255)
+            pixels[i] = UInt8(clamp(c.x) * a * 255)
+            pixels[i + 1] = UInt8(clamp(c.y) * a * 255)
+            pixels[i + 2] = UInt8(clamp(c.z) * a * 255)
+            pixels[i + 3] = UInt8(a * 255)
         }
         guard let provider = CGDataProvider(data: Data(pixels) as CFData) else { return nil }
         return CGImage(width: width, height: height, bitsPerComponent: 8, bitsPerPixel: 32, bytesPerRow: width * 4,
                        space: CGColorSpaceCreateDeviceRGB(),
-                       bitmapInfo: CGBitmapInfo(rawValue: CGImageAlphaInfo.noneSkipLast.rawValue),
+                       bitmapInfo: CGBitmapInfo(rawValue: CGImageAlphaInfo.premultipliedLast.rawValue),
                        provider: provider, decode: nil, shouldInterpolate: true, intent: .defaultIntent)
     }
 }

@@ -152,7 +152,9 @@ nonisolated struct Ecosystem: Sendable {
 
             // --- Deep soil & roots ------------------------------------------
             let wtTarget = clamp(terrain.baseWater[cell] + B(.waterTable, cell) + 0.1 * (m - 0.4))
-            let waterForRoots = smoothstep(0.1, 0.5, 0.6 * wt + 0.4 * m)
+            // Drought-stressed roots need groundwater; away from the river
+            // that only comes from players' rain reaching the deep layers.
+            let waterForRoots = smoothstep(0.3, 0.7, 0.7 * wt + 0.3 * m)
             let rhTarget = clamp((0.2 + 0.4 * fun + 0.3 * so + 0.2 * mole) * waterForRoots * (1 - 0.7 * waterlog) * 1.25
                                  + B(.rootHealth, cell))
             field[.waterTable, cell] = relax(wt, wtTarget, 0.05, dt)
@@ -176,10 +178,10 @@ nonisolated struct Ecosystem: Sendable {
                                  + 0.25 * moth * l)
             field[.flowers, cell] = relax(fl, flTarget, 0.08, dt)
             // Ailing trees shed branches; bacteria and fungi break wood down.
-            field[.deadwood, cell] = clamp(dw + dt * (0.08 * B(.deadwood, cell) + 0.006 * (1 - rh) * can
+            field[.deadwood, cell] = clamp(dw + dt * (0.08 * B(.deadwood, cell) + 0.003 * (1 - rh) * can
                                                       - 0.035 * (bac + 0.7 * fun) * dw - 0.001 * dw))
-            field[.soil, cell] = clamp(so + dt * (0.045 * B(.soil, cell) + 0.03 * (bac + 0.5 * fun) * dw + 0.006 * mole
-                                                  + 0.004 * moss - 0.002 * so - 0.012 * waterlog * so))
+            field[.soil, cell] = clamp(so + dt * (0.045 * B(.soil, cell) + 0.012 * (bac + 0.5 * fun) * dw + 0.003 * mole
+                                                  + 0.002 * moss - 0.004 * so - 0.012 * waterlog * so))
 
             // --- Organisms: habitat suitability (0...1) ----------------------
             let hBacteria = clamp((0.1 + 0.6 * dw + 0.4 * so) * wet + B(.bacteria, cell))
@@ -214,6 +216,24 @@ nonisolated struct Ecosystem: Sendable {
         }
 
         updateAnimals(dt: dt)
+    }
+
+    /// Result of a Microbe Dive: cleaner, nutrient-rich water lets bacteria and
+    /// fungi flourish around each point, which also feeds the soil and roots.
+    mutating func applyMicrobeBoost(at points: [SIMD2<Float>], strength: Float, by player: String) {
+        let radius: Float = 0.12
+        for point in points {
+            for cell in 0..<Terrain.cellCount where terrain.kinds[cell] != .river {
+                let d = simd_distance(Terrain.center(of: cell), point)
+                guard d < radius else { continue }
+                let falloff = (1 - d / radius) * strength
+                field[.bacteria, cell] = clamp(field[.bacteria, cell] + 0.4 * falloff)
+                field[.fungi, cell] = clamp(field[.fungi, cell] + 0.3 * falloff)
+                field[.soil, cell] = clamp(field[.soil, cell] + 0.15 * falloff)
+                field[.rootHealth, cell] = clamp(field[.rootHealth, cell] + 0.1 * falloff)
+            }
+        }
+        appendLog("🦠 \(player)'s microbe dive enriched the soil in \(points.count) places.")
     }
 
     /// Sum of all aspect effects per layer and cell, weighted by distance falloff.
@@ -268,7 +288,7 @@ nonisolated struct Ecosystem: Sendable {
         let values = species.needs.map { field[$0, cell] }
         let mean = values.reduce(0, +) / Float(values.count)
         let minimum = values.min() ?? 0
-        return (0.5 * mean + 0.5 * minimum) * (0.55 + 0.45 * diversity(at: cell)) * 1.4
+        return (0.4 * mean + 0.6 * minimum) * (0.5 + 0.5 * diversity(at: cell))
     }
 
     private mutating func updateAnimals(dt: Float) {
@@ -276,14 +296,14 @@ nonisolated struct Ecosystem: Sendable {
             var animal = animals[index]
             let previousStatus = animal.status
 
-            // Home range: the best 10 % of cells.
+            // Home range: the best 6 % of cells.
             var scored: [(cell: Int, value: Float)] = []
             scored.reserveCapacity(Terrain.cellCount)
             for cell in 0..<Terrain.cellCount where terrain.kinds[cell] != .river {
                 scored.append((cell, suitability(of: animal.species, at: cell)))
             }
             scored.sort { $0.value > $1.value }
-            let top = scored.prefix(max(1, scored.count / 10))
+            let top = scored.prefix(max(1, scored.count * 6 / 100))
             animal.score = top.reduce(0) { $0 + $1.value } / Float(top.count)
             var centroid = SIMD2<Float>(0, 0)
             var weight: Float = 0
@@ -296,7 +316,7 @@ nonisolated struct Ecosystem: Sendable {
 
             let threshold = animal.species.attractionThreshold
             if animal.score >= threshold {
-                animal.progress = min(1, animal.progress + dt * 0.015 * (1 + (animal.score - threshold) * 5))
+                animal.progress = min(1, animal.progress + dt * 0.008 * (1 + (animal.score - threshold) * 5))
             } else if animal.score < threshold * 0.75 {
                 // Residents are loyal and leave much more slowly.
                 animal.progress = max(0, animal.progress - dt * (animal.resident ? 0.003 : 0.01))

@@ -100,14 +100,25 @@ nonisolated final class AcousticRanger: @unchecked Sendable {
         let inputFormat = input.outputFormat(forBus: 0)
         guard inputFormat.sampleRate > 0, inputFormat.channelCount > 0 else { throw RangingError.noMicrophone }
         lock.withLock { _inputSampleRate = inputFormat.sampleRate }
-        input.installTap(onBus: 0, bufferSize: 1024, format: inputFormat, block: AcousticRanger.makeTap(ring))
+        // Tap buffers must be 100–400 ms. Sample indices are counted, so the
+        // tap's latency doesn't affect the measured arrival times.
+        let tapSize = AVAudioFrameCount(inputFormat.sampleRate * 0.1)
+        if #available(iOS 27.0, macOS 27.0, visionOS 27.0, *) {
+            try input.installAudioTap(onBus: 0, bufferSize: tapSize, format: inputFormat, tapProvider: AcousticRanger.makeSendableTap(ring))
+        } else {
+            input.installTap(onBus: 0, bufferSize: tapSize, format: inputFormat, block: AcousticRanger.makeTap(ring))
+        }
 
         let outputRate = engine.outputNode.outputFormat(forBus: 0).sampleRate
         guard let outputFormat = AVAudioFormat(standardFormatWithSampleRate: outputRate > 0 ? outputRate : 48_000, channels: 1) else {
             throw RangingError.unsupported
         }
         engine.attach(player)
-        engine.connect(player, to: engine.mainMixerNode, format: outputFormat)
+        if #available(iOS 27.0, macOS 27.0, visionOS 27.0, *) {
+            try engine.connectNode(player, to: engine.mainMixerNode, format: outputFormat)
+        } else {
+            engine.connect(player, to: engine.mainMixerNode, format: outputFormat)
+        }
 
         var buffers: [Bool: AVAudioPCMBuffer] = [:]
         for descending in [false, true] {
@@ -162,6 +173,17 @@ nonisolated final class AcousticRanger: @unchecked Sendable {
         { buffer, _ in
             guard let channel = buffer.floatChannelData?[0] else { return }
             ring.append(channel, count: Int(buffer.frameLength))
+        }
+    }
+
+    @available(iOS 27.0, macOS 27.0, visionOS 27.0, *)
+    private static func makeSendableTap(_ ring: AudioRing) -> @Sendable (AVReadOnlyAudioPCMBuffer, AVAudioTime) -> Void {
+        { buffer, _ in
+            guard case .float(let samples) = buffer.channelData(0) else { return }
+            samples.withUnsafeBufferPointer { pointer in
+                guard let base = pointer.baseAddress else { return }
+                ring.append(base, count: pointer.count)
+            }
         }
     }
 }

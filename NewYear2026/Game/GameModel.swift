@@ -185,6 +185,33 @@ final class GameModel {
         }
     }
 
+    /// The Microbe Dive runs only on this device; its result is sent to the host,
+    /// which applies it here and at several other places in the woods.
+    func completeMicrobeDive(improvement: Double, discoveries: Int) {
+        let strength = Float(min(1, max(0.2, 0.3 + improvement * 2 + Double(discoveries) * 0.05)))
+        let extraSites = min(5, 2 + discoveries / 2)
+        if isHost {
+            applyMicrobeDive(from: localID, strength: strength, extraSites: extraSites)
+            publishHostState()
+        } else {
+            network.send(.microbeDive(strength: strength, extraSites: extraSites), to: [hostID])
+        }
+    }
+
+    private func applyMicrobeDive(from peer: String, strength: Float, extraSites: Int) {
+        guard var ecosystem else { return }
+        let origin = roster[peer]?.position ?? Terrain.mapCenter
+        // Duplicate the effect at additional forest locations, spread across the map.
+        let forestCells = (0..<Terrain.cellCount).filter { ecosystem.terrain.kinds[$0] == .forest }
+        var sites = [origin]
+        for _ in 0..<extraSites {
+            guard let cell = forestCells.randomElement() else { break }
+            sites.append(Terrain.center(of: cell))
+        }
+        ecosystem.applyMicrobeBoost(at: sites, strength: strength, by: roster[peer]?.name ?? "A player")
+        self.ecosystem = ecosystem
+    }
+
     /// Tells the host about this device's settings (or applies them directly when hosting).
     private func announce() {
         let hello = GameMessage.hello(name: playerName, stratum: stratum, manual: manualPositioning,
@@ -232,6 +259,8 @@ final class GameModel {
             if isHost { grant(aspect, to: peer) }
         case .requestNewWoodland:
             if isHost { newWoodland() }
+        case .microbeDive(let strength, let extraSites):
+            if isHost { applyMicrobeDive(from: peer, strength: strength, extraSites: extraSites) }
         case .rangingRound(let round):
             if peer == hostID { participate(in: round) }
         case .rangingReport(let report):
@@ -244,7 +273,6 @@ final class GameModel {
     // MARK: Tick
 
     private func runTick() {
-        guard isOnline || ecosystem != nil || lastSnapshot == nil else { return }
         tick += 1
         if tick % 12 == 0 { network.maintainHostConnection() }
         if isHost {

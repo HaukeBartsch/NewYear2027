@@ -86,15 +86,6 @@ extension View {
     }
 }
 
-/// Plain watercolour paper, used behind the maps.
-struct PaperBackground: View {
-    var body: some View {
-        Rectangle()
-            .fill(paperColor)
-            .watercolorWash(time: 0, strength: 1)
-    }
-}
-
 /// Decorative sprites for one stratum: moths, crowns, webs, trunks, logs,
 /// flowers, mice, mole tunnels, roots and fungal threads, groundwater ripples.
 private func drawSprites(for stratum: Stratum, in context: GraphicsContext, field: EcoField, terrain: Terrain,
@@ -264,13 +255,16 @@ struct LayerCanvas: View {
         let focus: SIMD2<Float>
         let scale: CGFloat
         let shift: CGSize
+        /// Ambient sway that only moves the strata above and below, so the
+        /// active one stays put under the player's finger.
+        var sway: CGSize = .zero
 
         func scale(at depth: Int) -> CGFloat { scale * (1 - 0.08 * CGFloat(depth)) }
 
         func point(_ p: SIMD2<Float>, depth: Int = 0) -> CGPoint {
             let s = scale(at: depth), parallax = 1 - 0.25 * CGFloat(depth)
-            return CGPoint(x: center.x + CGFloat(p.x - focus.x) * s + shift.width * parallax,
-                           y: center.y + CGFloat(p.y - focus.y) * s + shift.height * parallax)
+            return CGPoint(x: center.x + CGFloat(p.x - focus.x) * s + shift.width * parallax + sway.width * (parallax - 1),
+                           y: center.y + CGFloat(p.y - focus.y) * s + shift.height * parallax + sway.height * (parallax - 1))
         }
 
         func mapRect(depth: Int) -> CGRect {
@@ -325,9 +319,11 @@ struct LayerCanvas: View {
     private func camera(in size: CGSize, time: Double?) -> Camera {
         let fit = min(size.width, size.height / CGFloat(Terrain.mapHeight))
         let center = CGPoint(x: size.width / 2, y: size.height / 2)
+        let sway = time.map { CGSize(width: sin($0 * 0.37) * 60, height: cos($0 * 0.29) * 40) } ?? .zero
         if model.manualPositioning {
-            // Show the whole map without drift, so a finger maps steadily onto it.
-            return Camera(center: center, focus: Terrain.mapCenter, scale: fit, shift: .zero)
+            // Show the whole map with a still active layer, so a finger maps
+            // steadily onto it; only the neighbouring strata sway.
+            return Camera(center: center, focus: Terrain.mapCenter, scale: fit, shift: .zero, sway: sway)
         }
         // Follow the local device, with a slow ambient drift of the camera.
         let device = model.me?.position ?? Terrain.mapCenter
@@ -337,7 +333,7 @@ struct LayerCanvas: View {
             shift.width += CGFloat(sin(time * 0.13)) * 14
             shift.height += CGFloat(cos(time * 0.10)) * 9
         }
-        return Camera(center: center, focus: focus, scale: fit * Self.zoom, shift: shift)
+        return Camera(center: center, focus: focus, scale: fit * Self.zoom, shift: shift, sway: sway)
     }
 
     private func drawStrata(in context: GraphicsContext, size: CGSize, camera: Camera, time: Double) {
@@ -352,7 +348,10 @@ struct LayerCanvas: View {
             context.drawLayer { layer in
                 layer.addFilter(.blur(radius: CGFloat(depth) * 3.5))
                 layer.opacity = depth == 1 ? 0.95 : 0.8
-                drawStratum(below, depth: depth, in: layer, terrain: terrain, camera: camera, time: time)
+                // Filters and opacity apply per drawing operation, so composite the stratum first.
+                layer.drawLayer { content in
+                    drawStratum(below, depth: depth, in: content, terrain: terrain, camera: camera, time: time)
+                }
             }
         }
 
@@ -369,7 +368,9 @@ struct LayerCanvas: View {
             context.drawLayer { layer in
                 layer.addFilter(.blur(radius: CGFloat(-depth) * 4))
                 layer.opacity = depth == -1 ? 0.28 : 0.13
-                drawStratum(above, depth: depth, in: layer, terrain: terrain, camera: camera, time: time)
+                layer.drawLayer { content in
+                    drawStratum(above, depth: depth, in: content, terrain: terrain, camera: camera, time: time)
+                }
             }
         }
     }
@@ -536,43 +537,50 @@ struct VolumeCanvas: View {
         for stratum in Stratum.allCases.reversed() {
             let transform = layout.transform(for: stratum)
             let distance = abs(stratum.rawValue - selected.rawValue)
-            context.drawLayer { slice in
+            context.drawLayer { layer in
                 if distance > 0 {
-                    slice.addFilter(.blur(radius: min(CGFloat(distance) * 1.2, 5)))
+                    layer.addFilter(.blur(radius: min(CGFloat(distance) * 1.2, 5)))
                 }
-                slice.opacity = stratum == selected ? 1 : 0.9
+                layer.opacity = stratum == selected ? 1 : 0.9
+                // Filters and opacity apply per drawing operation, so composite the slice first.
+                layer.drawLayer { slice in
+                    drawSlice(stratum, in: slice, transform: transform, mapRect: mapRect, layout: layout,
+                              selected: stratum == selected, time: time)
+                }
+            }
+        }
+    }
 
-                // A soft shadow on the paper beneath each slice.
-                let outline = Path(mapRect).applying(transform)
-                slice.fill(outline.applying(CGAffineTransform(translationX: 4, y: 5)), with: .color(graphite.opacity(0.08)))
-                if let image = model.stratumImages[stratum] {
-                    var inner = slice
-                    inner.concatenate(transform)
-                    inner.draw(Image(decorative: image, scale: 1).interpolation(.high), in: mapRect)
-                }
-                slice.sketch(outline, seed: Double(stratum.rawValue) / 8,
-                             width: stratum == selected ? 2 : 0.9, opacity: stratum == selected ? 0.9 : 0.5)
-                if stratum == selected {
-                    slice.stroke(outline, with: .color(highlightInk), lineWidth: 2)
-                }
+    private func drawSlice(_ stratum: Stratum, in slice: GraphicsContext, transform: CGAffineTransform, mapRect: CGRect,
+                           layout: Layout, selected: Bool, time: Double) {
+        // A soft shadow on the paper beneath each slice.
+        let outline = Path(mapRect).applying(transform)
+        slice.fill(outline.applying(CGAffineTransform(translationX: 4, y: 5)), with: .color(graphite.opacity(0.08)))
+        if let image = model.stratumImages[stratum] {
+            var inner = slice
+            inner.concatenate(transform)
+            inner.draw(Image(decorative: image, scale: 1).interpolation(.high), in: mapRect)
+        }
+        slice.sketch(outline, seed: Double(stratum.rawValue) / 8, width: selected ? 2 : 0.9, opacity: selected ? 0.9 : 0.5)
+        if selected {
+            slice.stroke(outline, with: .color(highlightInk), lineWidth: 2)
+        }
 
-                // Devices working on this stratum.
-                for player in model.players where player.stratum == stratum {
-                    guard let position = player.position, let aspect = player.aspect else { continue }
-                    let r = Ecosystem.influenceRadius * stratum.radiusFactor
-                    let disc = Path(ellipseIn: CGRect(x: CGFloat(position.x - r), y: CGFloat(position.y - r),
-                                                      width: CGFloat(r * 2), height: CGFloat(r * 2))).applying(transform)
-                    slice.fill(disc, with: .color(aspect.color.opacity(0.3)))
-                    slice.stroke(disc, with: .color(aspect.color), lineWidth: player.id == model.localID ? 2.5 : 1.2)
-                }
+        // Devices working on this stratum.
+        for player in model.players where player.stratum == stratum {
+            guard let position = player.position, let aspect = player.aspect else { continue }
+            let r = Ecosystem.influenceRadius * stratum.radiusFactor
+            let disc = Path(ellipseIn: CGRect(x: CGFloat(position.x - r), y: CGFloat(position.y - r),
+                                              width: CGFloat(r * 2), height: CGFloat(r * 2))).applying(transform)
+            slice.fill(disc, with: .color(aspect.color.opacity(0.3)))
+            slice.stroke(disc, with: .color(aspect.color), lineWidth: player.id == model.localID ? 2.5 : 1.2)
+        }
 
-                if stratum == .ground {
-                    for animal in model.animals where animal.status != .absent {
-                        let p = layout.point(animalPosition(animal, time: time), in: .ground)
-                        slice.drawEmoji(animal.species.emoji, at: CGPoint(x: p.x, y: p.y - 8), size: animal.resident ? 20 : 15,
-                                        opacity: animal.resident ? 1 : 0.7)
-                    }
-                }
+        if stratum == .ground {
+            for animal in model.animals where animal.status != .absent {
+                let p = layout.point(animalPosition(animal, time: time), in: .ground)
+                slice.drawEmoji(animal.species.emoji, at: CGPoint(x: p.x, y: p.y - 8), size: animal.resident ? 20 : 15,
+                                opacity: animal.resident ? 1 : 0.7)
             }
         }
     }
@@ -668,7 +676,10 @@ struct SectionCanvas: View {
                 if distance > 0 {
                     layer.addFilter(.blur(radius: CGFloat(min(distance, 3)) * 1.4))
                 }
-                drawSection(in: layer, size: size, bands: bands, time: time)
+                // Filters apply per drawing operation, so composite the band first.
+                layer.drawLayer { band in
+                    drawSection(in: band, size: size, bands: bands, time: time)
+                }
             }
         }
     }
@@ -685,9 +696,12 @@ struct SectionCanvas: View {
             guard let band = bands[stratum] else { continue }
             for column in 0..<Terrain.columns {
                 let cell = row * Terrain.columns + column
-                let rgb = StratumPalette.mix(StratumPalette.color(for: stratum, cell: cell, field: field, terrain: terrain),
+                // Seen from the side, the space above the river is open sky.
+                let shown = terrain.kinds[cell] == .river && stratum.rawValue < Stratum.ground.rawValue ? .air : stratum
+                let rgb = StratumPalette.mix(StratumPalette.color(for: shown, cell: cell, field: field, terrain: terrain),
                                              StratumPalette.paper, 0.2)
-                context.fill(Path(CGRect(x: left + CGFloat(column) * colW, y: band.y, width: colW + 0.5, height: band.h)),
+                // Overlap neighbouring columns so no paper seams show through.
+                context.fill(Path(CGRect(x: left + CGFloat(column) * colW - 1, y: band.y, width: colW + 2, height: band.h)),
                              with: .color(swiftUIColor(rgb)))
             }
             var divider = Path()
@@ -707,18 +721,20 @@ struct SectionCanvas: View {
         context.drawLayer { back in
             back.addFilter(.blur(radius: 2.5))
             back.opacity = 0.35
-            for column in 0..<Terrain.columns {
-                let cell = backRow * Terrain.columns + column
-                let canopy = CGFloat(field[.canopy, cell])
-                guard terrain.kinds[cell] != .river, canopy > 0.15, cellHash(cell, 9) < 0.6 else { continue }
-                let x = left + (CGFloat(column) + 0.5) * colW + drift
-                let health = Float(field[.rootHealth, cell])
-                let crown = StratumPalette.mix(SIMD3(0.72, 0.62, 0.24), SIMD3(0.18, 0.42, 0.24), health * 1.3)
-                back.fill(Path(CGRect(x: x - colW * 0.12, y: tops.y + tops.h * 0.6, width: colW * 0.24, height: ground.y - tops.y - tops.h * 0.6)),
-                          with: .color(Color(red: 0.45, green: 0.36, blue: 0.28)))
-                let crownW = colW * (1.0 + canopy * 1.4), crownH = tops.h * (0.5 + canopy * 0.7)
-                back.fill(Path(ellipseIn: CGRect(x: x - crownW / 2, y: tops.y + tops.h * 0.9 - crownH, width: crownW, height: crownH)),
-                          with: .color(swiftUIColor(crown)))
+            back.drawLayer { trees in
+                for column in 0..<Terrain.columns {
+                    let cell = backRow * Terrain.columns + column
+                    let canopy = CGFloat(field[.canopy, cell])
+                    guard terrain.kinds[cell] != .river, canopy > 0.15, cellHash(cell, 9) < 0.6 else { continue }
+                    let x = left + (CGFloat(column) + 0.5) * colW + drift
+                    let health = Float(field[.rootHealth, cell])
+                    let crown = StratumPalette.mix(SIMD3(0.72, 0.62, 0.24), SIMD3(0.18, 0.42, 0.24), health * 1.3)
+                    trees.fill(Path(CGRect(x: x - colW * 0.12, y: tops.y + tops.h * 0.6, width: colW * 0.24, height: ground.y - tops.y - tops.h * 0.6)),
+                               with: .color(Color(red: 0.45, green: 0.36, blue: 0.28)))
+                    let crownW = colW * (1.0 + canopy * 1.4), crownH = tops.h * (0.5 + canopy * 0.7)
+                    trees.fill(Path(ellipseIn: CGRect(x: x - crownW / 2, y: tops.y + tops.h * 0.9 - crownH, width: crownW, height: crownH)),
+                               with: .color(swiftUIColor(crown)))
+                }
             }
         }
 

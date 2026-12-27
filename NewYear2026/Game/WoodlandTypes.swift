@@ -78,10 +78,10 @@ nonisolated enum Stratum: Int, Codable, CaseIterable, Identifiable, Sendable {
         case .air: "wind"
         case .treetops: "cloud.sun.fill"
         case .branches: "point.3.connected.trianglepath.dotted"
-        case .stems: "line.3.horizontal"
+        case .stems: "cylinder.fill"
         case .ground: "leaf.fill"
         case .topsoil: "square.3.layers.3d.down.right"
-        case .roots: "point.topleft.down.to.point.bottomright.curvepath"
+        case .roots: "arrow.triangle.branch"
         case .deepSoil: "drop.fill"
         }
     }
@@ -279,8 +279,11 @@ nonisolated enum Omnivore: Int, Codable, CaseIterable, Identifiable, Sendable {
     /// How rich the habitat must be before the animal starts to come.
     var attractionThreshold: Float {
         switch self {
-        case .bear: 0.36
-        default: 0.40
+        case .badger: 0.45
+        case .boar: 0.55
+        case .fox: 0.32
+        case .raccoon: 0.48
+        case .bear: 0.31
         }
     }
 }
