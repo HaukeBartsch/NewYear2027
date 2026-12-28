@@ -22,9 +22,9 @@ struct ContentView: View {
             Group {
                 switch mode {
                 case .volume:
-                    VolumeCanvas(model: model) { stratum in
-                        model.selectStratum(stratum)
-                    }
+                    // Top-down focal plane of the active stratum, with the
+                    // strata directly above and below faint and out of focus.
+                    LayerCanvas(model: model, stratum: model.stratum, depthRange: 1, faintNeighbours: true)
                 case .layer:
                     LayerCanvas(model: model, stratum: model.stratum)
                 case .section:

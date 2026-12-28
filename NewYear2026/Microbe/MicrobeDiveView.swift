@@ -70,6 +70,7 @@ struct MicrobeDiveView: View {
                     Meter(label: "Nutrients", value: world.nutrients, color: .cyan)
                     Text("Filtered: \(world.poisonsFiltered) · Journal: \(world.discovered.count)/\(MicrobeDiscovery.allCases.count)")
                         .font(.caption2)
+                    MilestoneTrack(quality: world.waterQuality, reached: world.milestonesReached, next: world.nextMilestone)
                 }
                 .frame(width: 210)
                 .padding(10)
@@ -82,6 +83,10 @@ struct MicrobeDiveView: View {
                     .padding(.vertical, 8)
                     .panel(cornerRadius: 20)
                     .transition(.opacity)
+            }
+            if let milestone = world.latestMilestone {
+                MilestoneBanner(milestone: milestone)
+                    .transition(.scale.combined(with: .opacity))
             }
             Spacer()
             if let discovery = world.latestDiscovery {
@@ -108,6 +113,7 @@ struct MicrobeDiveView: View {
         }
         .padding()
         .foregroundStyle(.white)
+        .animation(.spring(duration: 0.4), value: world.latestMilestone)
     }
 
     private var journal: some View {
@@ -160,6 +166,60 @@ private struct Meter: View {
     }
 }
 
+/// Water quality bar with a tick for each cleaning milestone.
+private struct MilestoneTrack: View {
+    let quality: Double
+    let reached: Set<WaterMilestone>
+    let next: WaterMilestone?
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 3) {
+            GeometryReader { proxy in
+                let w = proxy.size.width
+                ZStack(alignment: .leading) {
+                    Capsule().fill(.white.opacity(0.2)).frame(height: 5)
+                    Capsule().fill(.mint).frame(width: w * CGFloat(min(max(quality, 0), 1)), height: 5)
+                    ForEach(WaterMilestone.allCases) { milestone in
+                        let done = reached.contains(milestone)
+                        Image(systemName: milestone.symbol)
+                            .font(.system(size: 8, weight: .bold))
+                            .frame(width: 14, height: 14)
+                            .background(done ? Color.mint : Color.black.opacity(0.6), in: .circle)
+                            .overlay(Circle().stroke(.white.opacity(done ? 0.9 : 0.4), lineWidth: 1))
+                            .position(x: w * CGFloat(milestone.threshold), y: 7)
+                    }
+                }
+            }
+            .frame(height: 14)
+            Text(next.map { "Next: \($0.title) at \(Int($0.threshold * 100))%" } ?? "All milestones reached!")
+                .font(.caption2)
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Water milestones: \(reached.count) of \(WaterMilestone.allCases.count) reached")
+    }
+}
+
+/// Celebration shown when a cleaning milestone is reached.
+private struct MilestoneBanner: View {
+    let milestone: WaterMilestone
+
+    var body: some View {
+        HStack(alignment: .top, spacing: 12) {
+            Image(systemName: milestone.symbol)
+                .font(.title)
+                .foregroundStyle(.mint)
+            VStack(alignment: .leading, spacing: 4) {
+                Text("Milestone \(milestone.rawValue + 1)/\(WaterMilestone.allCases.count): \(milestone.title)")
+                    .font(.headline)
+                Text(milestone.detail).font(.callout)
+            }
+        }
+        .padding(14)
+        .frame(maxWidth: 480)
+        .panel(cornerRadius: 18)
+    }
+}
+
 private struct DiscoveryCard: View {
     let discovery: MicrobeDiscovery
     let onClose: () -> Void
@@ -188,15 +248,22 @@ private struct MicroscopeRenderer {
     let world: MicrobeWorld
     let size: CGSize
 
-    /// Top-left of the visible window in world coordinates (camera follows the cell).
-    private var origin: CGPoint {
-        CGPoint(x: world.cellPosition.x - size.width / 2, y: world.cellPosition.y - size.height / 2)
+    /// Screen position of a world point, using its nearest image on the torus
+    /// (the camera follows the cell).
+    private func screen(_ p: CGPoint) -> CGPoint {
+        let d = MicrobeWorld.delta(from: world.cellPosition, to: p)
+        return CGPoint(x: d.dx + size.width / 2, y: d.dy + size.height / 2)
     }
 
-    private func screen(_ p: CGPoint, parallax: CGFloat = 1) -> CGPoint {
-        CGPoint(x: (p.x - world.cellPosition.x) * parallax + size.width / 2,
-                y: (p.y - world.cellPosition.y) * parallax + size.height / 2)
+    /// Lattice for an out-of-focus plane that repeats exactly once per world
+    /// period (scaled by parallax), so wrapping around the torus is seamless.
+    private func periodicLattice(parallax: CGFloat, spacing: CGFloat) -> (spacing: CGFloat, period: Int) {
+        let periodLength = MicrobeWorld.size.width * parallax
+        let period = max(1, Int((periodLength / spacing).rounded()))
+        return (periodLength / CGFloat(period), period)
     }
+
+    private func mod(_ a: Int, _ n: Int) -> Int { ((a % n) + n) % n }
 
     private func visible(_ p: CGPoint, margin: CGFloat = 60) -> Bool {
         p.x > -margin && p.y > -margin && p.x < size.width + margin && p.y < size.height + margin
@@ -261,16 +328,18 @@ private struct MicroscopeRenderer {
 
     private func drawGrains(in context: GraphicsContext, parallax: CGFloat, salt: Int, color: Color, scale: CGFloat) {
         // A fixed lattice of grains in world space, jittered deterministically.
-        let spacing: CGFloat = 260
+        let (spacing, period) = periodicLattice(parallax: parallax, spacing: 260)
         let o = CGPoint(x: world.cellPosition.x * parallax, y: world.cellPosition.y * parallax)
-        let startX = Int((o.x - size.width) / spacing) - 1, endX = Int((o.x + size.width) / spacing) + 1
-        let startY = Int((o.y - size.height) / spacing) - 1, endY = Int((o.y + size.height) / spacing) + 1
+        let startX = Int(floor((o.x - size.width) / spacing)) - 1, endX = Int(floor((o.x + size.width) / spacing)) + 1
+        let startY = Int(floor((o.y - size.height) / spacing)) - 1, endY = Int(floor((o.y + size.height) / spacing)) + 1
         for gx in startX...endX {
             for gy in startY...endY {
-                let h = cellHash(gx * 977 + gy, salt)
+                // Hash the lattice index modulo the period so the plane tiles the torus.
+                let hx = mod(gx, period), hy = mod(gy, period)
+                let h = cellHash(hx * 977 + hy, salt)
                 guard h < 0.55 else { continue }
-                let wx = CGFloat(gx) * spacing + CGFloat(cellHash(gx, gy + salt)) * spacing
-                let wy = CGFloat(gy) * spacing + CGFloat(cellHash(gy, gx + salt * 7)) * spacing
+                let wx = CGFloat(gx) * spacing + CGFloat(cellHash(hx, hy + salt)) * spacing
+                let wy = CGFloat(gy) * spacing + CGFloat(cellHash(hy, hx + salt * 7)) * spacing
                 let p = CGPoint(x: wx - o.x + size.width / 2, y: wy - o.y + size.height / 2)
                 let r = CGFloat(40 + 60 * h) * scale
                 context.fill(Path(ellipseIn: CGRect(x: p.x - r, y: p.y - r * 0.8, width: r * 2, height: r * 1.6)), with: .color(color))
@@ -283,7 +352,7 @@ private struct MicroscopeRenderer {
     /// fixed, jittered lattice in plane space and drift gently.
     private func drawPlaneCreatures(in context: GraphicsContext, parallax: CGFloat, salt: Int, scale: CGFloat,
                                     blur: CGFloat, opacity: Double, time: Double) {
-        let spacing: CGFloat = 340 * max(scale * 0.8, 1)
+        let (spacing, period) = periodicLattice(parallax: parallax, spacing: 340 * max(scale * 0.8, 1))
         let baseRadius: [ParticleKind: CGFloat] = [.diatom: 42, .desmid: 48, .heliozoan: 30, .testateAmoeba: 36]
         let o = CGPoint(x: world.cellPosition.x * parallax, y: world.cellPosition.y * parallax)
         let startX = Int(floor((o.x - size.width) / spacing)) - 1, endX = Int(floor((o.x + size.width) / spacing)) + 1
@@ -295,13 +364,14 @@ private struct MicroscopeRenderer {
             layer.drawLayer { plane in
                 for gx in startX...endX {
                     for gy in startY...endY {
-                        let h = cellHash(gx * 613 + gy, salt)
+                        let hx = mod(gx, period), hy = mod(gy, period)
+                        let h = cellHash(hx * 613 + hy, salt)
                         guard h < 0.6 else { continue }
                         let kinds = ParticleKind.haeckelKinds
-                        let kind = kinds[Int(cellHash(gy * 389 + gx, salt + 9) * Double(kinds.count)) % kinds.count]
+                        let kind = kinds[Int(cellHash(hy * 389 + hx, salt + 9) * Double(kinds.count)) % kinds.count]
                         let drift = CGPoint(x: sin(time * 0.08 + h * 40) * 30, y: cos(time * 0.07 + h * 23) * 30)
-                        let wx = (CGFloat(gx) + CGFloat(cellHash(gx, gy + salt))) * spacing + drift.x
-                        let wy = (CGFloat(gy) + CGFloat(cellHash(gy, gx + salt * 7))) * spacing + drift.y
+                        let wx = (CGFloat(gx) + CGFloat(cellHash(hx, hy + salt))) * spacing + drift.x
+                        let wy = (CGFloat(gy) + CGFloat(cellHash(hy, hx + salt * 7))) * spacing + drift.y
                         let p = CGPoint(x: wx - o.x + size.width / 2, y: wy - o.y + size.height / 2)
                         let r = (baseRadius[kind] ?? 36) * scale
                         guard visible(p, margin: r * 2.5) else { continue }
@@ -315,17 +385,23 @@ private struct MicroscopeRenderer {
 
     private func drawHyphae(in context: GraphicsContext) {
         for hypha in world.hyphae where hypha.points.count > 1 {
+            // Points are stored unwrapped, so draw the whole thread relative
+            // to the nearest image of its base.
+            let base = hypha.points[0], baseOnScreen = screen(base)
+            func place(_ point: CGPoint) -> CGPoint {
+                CGPoint(x: baseOnScreen.x + point.x - base.x, y: baseOnScreen.y + point.y - base.y)
+            }
             var path = Path()
-            path.move(to: screen(hypha.points[0]))
-            for point in hypha.points.dropFirst() { path.addLine(to: screen(point)) }
-            guard visible(path.boundingRect.origin, margin: path.boundingRect.width + path.boundingRect.height + 60) else { continue }
+            path.move(to: baseOnScreen)
+            for point in hypha.points.dropFirst() { path.addLine(to: place(point)) }
+            guard path.boundingRect.insetBy(dx: -60, dy: -60).intersects(CGRect(origin: .zero, size: size)) else { continue }
             context.stroke(path, with: .color(Color(red: 0.30, green: 0.32, blue: 0.36).opacity(0.45)),
                            style: StrokeStyle(lineWidth: 7, lineCap: .round, lineJoin: .round))
             context.stroke(path, with: .color(Color(red: 0.95, green: 0.96, blue: 0.92).opacity(0.75)),
                            style: StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round))
             // Septa: cross-walls every few segments.
             for (index, point) in hypha.points.enumerated() where index % 4 == 2 {
-                let p = screen(point)
+                let p = place(point)
                 context.fill(Path(ellipseIn: CGRect(x: p.x - 1.5, y: p.y - 1.5, width: 3, height: 3)), with: .color(.black.opacity(0.35)))
             }
         }
