@@ -25,6 +25,8 @@ enum MicrobeDiscovery: String, CaseIterable, Identifiable {
     case difflugia, euglypha, pinnularia, keratella, tardigrade, nematode, vorticella
     // Colourful soil-water life: rusty spirals, red cysts, glass chains and needles, pollen, crustaceans.
     case ironBacteria, haematococcus, melosira, synedra, pollen, copepod, waterMite
+    // Soil mesofauna (0.1–2 mm): litter and fungus eaters that open channels in the soil.
+    case oribatidMite, springtail, proturan, pauropod
 
     var id: String { rawValue }
 
@@ -55,6 +57,10 @@ enum MicrobeDiscovery: String, CaseIterable, Identifiable {
         case .pollen: "Pollen grain"
         case .copepod: "Moss copepod"
         case .waterMite: "Water mite"
+        case .oribatidMite: "Box mite"
+        case .springtail: "Springtail"
+        case .proturan: "Proturan"
+        case .pauropod: "Pauropod"
         }
     }
 
@@ -77,6 +83,9 @@ enum MicrobeDiscovery: String, CaseIterable, Identifiable {
         case .pollen: "Hard wall · sporopollenin, nature's toughest polymer"
         case .copepod: "Hard · jointed exoskeleton"
         case .waterMite: "Hard · armoured exoskeleton"
+        case .oribatidMite: "Hard · armour hardened with calcium"
+        case .springtail: "Soft · water-repellent cuticle"
+        case .proturan, .pauropod: "Soft · thin, pale cuticle"
         default: nil
         }
     }
@@ -108,6 +117,10 @@ enum MicrobeDiscovery: String, CaseIterable, Identifiable {
         case .copepod: "Tiny crustaceans called harpacticoid copepods live in wet moss and soil. They hop along on their legs and store food as a bright orange oil droplet."
         case .waterMite: "Water mites are bright red relatives of spiders, with eight hairy legs for rowing. Their red colour warns fish that they taste bad."
         case .vorticella: "A bell-shaped ciliate on a stalk. When something disturbs it, a fibre in the stalk coils it up like a spring in a few thousandths of a second."
+        case .oribatidMite: "Beetle mites are the most common arthropods in forest soil – tens of thousands live under one square metre. They chew dead leaves and fungi. This box mite folds its head shield down like a lid when threatened."
+        case .springtail: "Springtails graze on fungi and rotting leaves. A spring (the furcula) folded under the belly snaps down and flings them many body lengths away from danger."
+        case .proturan: "Proturans have no eyes and no antennae. They walk on four legs and hold their front legs up like feelers, sucking the juice out of fungal threads."
+        case .pauropod: "Pauropods are tiny, pale relatives of millipedes, with nine pairs of legs and branched antennae. They dash through soil pores, eating fungi and mould."
         }
     }
 }
@@ -182,6 +195,12 @@ enum ParticleKind: Hashable {
     case diatom, desmid, heliozoan, testateAmoeba
     case difflugia, euglypha, pinnularia, keratella, tardigrade, nematode, vorticella
     case ironBacteria, haematococcus, melosira, synedra, copepod, waterMite, pollen
+    /// Soil mesofauna: they chew litter and graze fungi, open channels and leave droppings.
+    case oribatidMite, springtail, proturan, pauropod
+    /// A fragment of decaying leaf (or, if `germinated`, of a dead root).
+    case litter
+    /// A faecal pellet of chewed-up litter, broken down further by bacteria.
+    case pellet
     /// Food for the Haeckel creatures, from small and slow to large and fast.
     case coccus, flagellate, ciliate
 
@@ -189,6 +208,50 @@ enum ParticleKind: Hashable {
                                                .difflugia, .euglypha, .pinnularia, .keratella,
                                                .tardigrade, .nematode, .vorticella,
                                                .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite]
+                                               + mesofauna
+    static let mesofauna: [ParticleKind] = [.oribatidMite, .springtail, .proturan, .pauropod]
+    var isMesofauna: Bool { Self.mesofauna.contains(self) }
+
+    /// How many live in a 2400 × 2400 patch of water film in `stratum`. Mites and
+    /// springtails crowd the litter and topsoil (and climb bark and moss on trees);
+    /// proturans and pauropods keep to the deeper soil.
+    func abundance(in stratum: Stratum) -> Int {
+        switch self {
+        case .oribatidMite:
+            switch stratum {
+            case .ground, .topsoil: 4
+            case .roots, .stems, .branches: 2
+            case .treetops, .deepSoil: 1
+            case .air: 0
+            }
+        case .springtail:
+            switch stratum {
+            case .ground, .topsoil: 4
+            case .roots: 2
+            case .stems, .branches, .treetops: 1
+            case .air, .deepSoil: 0
+            }
+        case .proturan, .pauropod:
+            switch stratum {
+            case .topsoil, .roots: 3
+            case .ground, .deepSoil: 1
+            default: 0
+            }
+        default:
+            abundance
+        }
+    }
+
+    /// Fragments of decaying leaves and roots in a 2400 × 2400 patch of `stratum`.
+    static func litterAmount(in stratum: Stratum) -> Int {
+        switch stratum {
+        case .ground: 6
+        case .topsoil: 5
+        case .roots: 4
+        case .stems, .branches, .treetops: 2
+        case .air, .deepSoil: 1
+        }
+    }
 
     /// Size of the larger organisms (half their length for elongated ones).
     var baseRadius: CGFloat {
@@ -210,6 +273,10 @@ enum ParticleKind: Hashable {
         case .synedra: 85
         case .copepod: 60
         case .waterMite: 45
+        case .oribatidMite: 62
+        case .springtail: 80
+        case .proturan: 80
+        case .pauropod: 58
         default: 10
         }
     }
@@ -226,7 +293,7 @@ enum ParticleKind: Hashable {
     }
 
     /// Animals that roam and graze rather than drift.
-    var isGrazer: Bool { [.keratella, .tardigrade, .nematode, .copepod, .waterMite].contains(self) }
+    var isGrazer: Bool { [.keratella, .tardigrade, .nematode, .copepod, .waterMite].contains(self) || isMesofauna }
     static let preyKinds: [ParticleKind] = [.coccus, .flagellate, .ciliate]
 
     /// Boid parameters for prey: how far an individual sees its own kind and
@@ -270,7 +337,8 @@ enum ParticleKind: Hashable {
         switch self {
         case .diatom, .desmid, .heliozoan, .testateAmoeba,
              .difflugia, .euglypha, .pinnularia, .keratella, .tardigrade, .nematode, .vorticella,
-             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite: true
+             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite,
+             .oribatidMite, .springtail, .proturan, .pauropod: true
         default: false
         }
     }
@@ -301,6 +369,10 @@ enum ParticleKind: Hashable {
         case .copepod: .copepod
         case .waterMite: .waterMite
         case .pollen: .pollen
+        case .oribatidMite: .oribatidMite
+        case .springtail: .springtail
+        case .proturan: .proturan
+        case .pauropod: .pauropod
         default: nil
         }
     }
@@ -327,8 +399,22 @@ struct Particle {
     var swarming = false
     var swarmTime = 0.0
     var restless = 0.0
-    /// Vorticella: 1 = stalk fully coiled up, relaxing back to 0.
+    /// Vorticella: 1 = stalk fully coiled up, relaxing back to 0. Water bear: tun.
+    /// Box mite: folded shut. Springtail: spring released. Litter and pellets:
+    /// how much has been eaten or broken down.
     var contraction = 0.0
+    /// Unique number, e.g. to find the channel an animal is digging.
+    var serial = 0
+    /// Mesofauna: time spent chewing the current mouthful; litter: cool-down
+    /// between nibbles by your cell.
+    var chew = 0.0
+    /// Mesofauna: distance walked since the last point of its channel.
+    var trail: CGFloat = 0
+    /// Mesofauna: food it is heading for, whether that is a fungal thread
+    /// (rather than litter), and when to look around again.
+    var foodTarget: CGPoint?
+    var foodIsHypha = false
+    var retarget = 0.0
 
     /// Vorticella: where the bell sits at the end of its stalk (unwrapped).
     var bellPosition: CGPoint {
@@ -412,6 +498,17 @@ struct Hypha {
     var growthCarry: Double = 0
 }
 
+/// A drainage and aeration channel opened by a soil animal as it eats its way
+/// through the soil. Its walls are lined with the animal's droppings.
+struct Burrow {
+    /// `Particle.serial` of the animal digging it.
+    var owner: Int
+    /// Stored unwrapped (continuous across the torus edges), like hypha points.
+    var points: [CGPoint] = []
+    /// World time each point was laid down; old stretches silt up again.
+    var times: [Double] = []
+}
+
 @Observable
 final class MicrobeWorld {
     static let size = CGSize(width: 4800, height: 4800)
@@ -427,6 +524,20 @@ final class MicrobeWorld {
     @ObservationIgnored private(set) var particles: [Particle] = []
     @ObservationIgnored private(set) var hyphae: [Hypha] = []
     @ObservationIgnored private(set) var amoebas: [Amoeba] = []
+    /// Channels opened by the mesofauna.
+    @ObservationIgnored private(set) var burrows: [Burrow] = []
+    @ObservationIgnored private var nextSerial = 1
+    /// Your cell is swimming along an open channel.
+    @ObservationIgnored private(set) var inChannel = false
+    @ObservationIgnored private var announcedChannel = false
+    @ObservationIgnored private var announcedPellet = false
+    @ObservationIgnored private var announcedLitter = false
+    @ObservationIgnored private var announcedLitterGone = false
+    @ObservationIgnored private var announcedJump = false
+    @ObservationIgnored private var announcedBoxMite = false
+    @ObservationIgnored private var announcedDroppings = false
+    /// How long a stretch of channel stays open, and how many points it keeps.
+    static let channelLifetime = 150.0, channelPoints = 80
     /// What is going on inside the player's cell right now.
     @ObservationIgnored private(set) var processes: [CellProcess] = []
     @ObservationIgnored private(set) var cellPosition = CGPoint(x: 2400, y: 2400)
@@ -489,9 +600,10 @@ final class MicrobeWorld {
         for _ in 0..<30 * n { spawn(.poison) }
         for _ in 0..<25 * n { spawn(.detritus) }
         for _ in 0..<15 * n { spawn(.pollen) }
+        for _ in 0..<ParticleKind.litterAmount(in: stratum) * n { spawn(.litter) }
         for _ in 0..<4 * n { spawnAmoeba() }
         for kind in ParticleKind.haeckelKinds {
-            for _ in 0..<kind.abundance * n { spawn(kind) }
+            for _ in 0..<kind.abundance(in: stratum) * n { spawn(kind) }
         }
         for _ in 0..<Self.preyTargets.coccus { spawn(.coccus) }
         for _ in 0..<Self.preyTargets.flagellate { spawn(.flagellate) }
@@ -529,6 +641,7 @@ final class MicrobeWorld {
         updateFoodWeb(dt: dt)
         updateAmoebas(dt: dt)
         growHyphae(dt: dt)
+        updateBurrows(dt: dt)
         updateWater(dt: dt)
         updateProcesses(dt: dt)
         checkMilestones()
@@ -558,6 +671,19 @@ final class MicrobeWorld {
             discover(.mycelium, sketch: sketch)
         }
 
+        // Open channels left by the mesofauna: water drains through them and
+        // they are free of grains, so swimming is easier.
+        inChannel = burrows.contains { burrow in
+            guard let base = burrow.points.first else { return false }
+            let d = Self.delta(from: base, to: cellPosition)
+            let cell = CGPoint(x: base.x + d.dx, y: base.y + d.dy)
+            return zip(burrow.points, burrow.points.dropFirst()).contains { distance(cell, toSegment: $0, $1) < 20 }
+        }
+        if inChannel && !announcedChannel {
+            announcedChannel = true
+            say("You're in a channel opened by soil animals. Water drains and air flows through it – swimming is easier here.")
+        }
+
         var targetSpeed: CGFloat = 15
         if let steering, hypot(steering.dx, steering.dy) > 8 {
             let desired = atan2(steering.dy, steering.dx)
@@ -568,7 +694,11 @@ final class MicrobeWorld {
             targetSpeed = energy > 0.02 ? 120 : 35
             energy = max(0, energy - 0.012 * dt)
         }
-        if onHighway { targetSpeed *= 1.8 }
+        if onHighway {
+            targetSpeed *= 1.8
+        } else if inChannel {
+            targetSpeed *= 1.35
+        }
         // At this scale water is as thick as honey (Reynolds number ≈ 0.0001):
         // there is no momentum, so speed follows the flagellar thrust almost
         // instantly – stop pushing and the cell stops dead.
@@ -592,6 +722,7 @@ final class MicrobeWorld {
 
     private func updateParticles(dt: Double) {
         var removed = IndexSet()
+        var crumbs: [Particle] = []
         for i in particles.indices {
             var p = particles[i]
             p.age += dt
@@ -619,7 +750,7 @@ final class MicrobeWorld {
             p.position.y += p.velocity.dy * dt
             // Your swimming cell drags the thick water along with it; drifting
             // particles nearby are carried too (Stokes flow, falling off as 1/distance).
-            if !p.kind.isPrey && !p.kind.isHaeckel && d > Self.cellLength / 2 && d < 260 {
+            if !p.kind.isPrey && !p.kind.isHaeckel && p.kind != .litter && d > Self.cellLength / 2 && d < 260 {
                 let carry = min(0.45, 28 / d)
                 p.position.x += cos(heading) * speed * carry * dt
                 p.position.y += sin(heading) * speed * carry * dt
@@ -627,6 +758,19 @@ final class MicrobeWorld {
             p.position = Self.wrap(p.position)
 
             if p.kind == .nutrient && p.age > 3 { removed.insert(i) }
+            if p.chew > 0 && !p.kind.isMesofauna { p.chew -= dt }
+            // Droppings slowly crumble (faster where bacteria crowd onto them),
+            // releasing nutrients into the water.
+            if p.kind == .pellet {
+                p.contraction += dt / 90
+                nutrients = min(1, nutrients + 0.00003 * dt)
+                if p.contraction >= 1 {
+                    removed.insert(i)
+                    var burst = Particle(kind: .nutrient, position: p.position, radius: 3, phase: 0)
+                    burst.velocity = CGVector(dx: .random(in: -25...25), dy: .random(in: -25...25))
+                    crumbs.append(burst)
+                }
+            }
 
             if d < p.radius + MicrobeWorld.cellLength / 2 {
                 switch p.kind {
@@ -637,7 +781,8 @@ final class MicrobeWorld {
                     removed.insert(i)
                 case .roundSpore, .ovalSpore, .diatom, .desmid, .heliozoan, .testateAmoeba,
                      .difflugia, .euglypha, .pinnularia, .keratella, .tardigrade, .nematode, .vorticella,
-             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite:
+             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite,
+             .oribatidMite, .springtail, .proturan, .pauropod:
                     if let discovery = p.kind.discovery, !discovered.contains(discovery) {
                         discover(discovery, sketch: makeSketch(discovery, from: p))
                     }
@@ -663,6 +808,27 @@ final class MicrobeWorld {
                     if !discovered.contains(.pollen) { discover(.pollen, sketch: makeSketch(.pollen, from: p)) }
                     absorb(.food, at: toCell)
                     removed.insert(i)
+                case .litter:
+                    // Far too big to swallow: your enzymes nibble at its surface.
+                    if p.chew <= 0 {
+                        p.chew = 2.5
+                        p.contraction = min(1, p.contraction + 0.02)
+                        absorb(.food, at: toCell)
+                        if !announcedLitter {
+                            announcedLitter = true
+                            say(p.germinated
+                                ? "A piece of dead root. Your enzymes nibble at it – but soil animals do most of the chewing."
+                                : "A piece of rotting leaf. Your enzymes nibble at it – but soil animals do most of the chewing.")
+                        }
+                    }
+                case .pellet:
+                    // Droppings are chewed-up litter: easy food for a bacterium.
+                    absorb(.food, at: toCell)
+                    removed.insert(i)
+                    if !announcedPellet {
+                        announcedPellet = true
+                        say("A soil animal's dropping – chewed-up leaf, easy for bacteria like you to break down!")
+                    }
                 case .nutrient, .coccus, .flagellate, .ciliate:
                     break
                 }
@@ -677,6 +843,7 @@ final class MicrobeWorld {
             particles[i] = p
         }
         particles.remove(atOffsets: removed)
+        particles.append(contentsOf: crumbs)
     }
 
     /// Prey swim and, where they are dense enough, gather into short-lived
@@ -782,10 +949,17 @@ final class MicrobeWorld {
             kinds.contains(particles[i].kind) && !particles[i].caught && !removed.contains(i)
         }
 
+        // Litter fragments, for the mesofauna to find; their droppings.
+        let litter = particles.indices.filter { particles[$0].kind == .litter }
+        var droppings: [Particle] = []
+        var pelletCount = count(.pellet)
+
         // Predators, grazers and algae.
         for j in particles.indices where particles[j].kind.isHaeckel {
             var h = particles[j]
             switch h.kind {
+            case .oribatidMite, .springtail, .proturan, .pauropod:
+                updateMesofauna(&h, litter: litter, removed: &removed, dt: dt)
             case .heliozoan:
                 // Ambush: anything swimming into the axopods sticks and is reeled in.
                 near.forEach(near: h.position, radius: h.radius * 2.2) { i, _, _ in
@@ -937,11 +1111,26 @@ final class MicrobeWorld {
             // Digest slowly.
             if h.meals > 0 {
                 h.digest += dt
-                if h.digest > 15 {
+                if h.digest > (h.kind.isMesofauna ? 10 : 15) {
                     h.digest = 0
                     h.meals -= 1
                     // Nematodes excrete the extra nitrogen from the bacteria they eat.
                     if h.kind == .nematode { nutrients = min(1, nutrients + 0.004) }
+                    // Mesofauna leave a dropping of chewed litter behind them in their channel.
+                    if h.kind.isMesofauna && pelletCount < 15 * Self.areaScale && Double.random(in: 0...1) < 0.5 {
+                        let tail = CGPoint(x: h.position.x - cos(h.heading) * h.radius * 1.05,
+                                           y: h.position.y - sin(h.heading) * h.radius * 1.05)
+                        var pellet = Particle(kind: .pellet, position: Self.wrap(tail),
+                                              radius: h.radius * .random(in: 0.09...0.13), phase: .random(in: 0...(2 * .pi)))
+                        pellet.serial = nextSerial
+                        nextSerial += 1
+                        droppings.append(pellet)
+                        pelletCount += 1
+                        if !announcedDroppings && Self.distance(h.position, cellPosition) < 600 {
+                            announcedDroppings = true
+                            say("A soil animal left a dropping in its channel. Bacteria will break it down into nutrients.")
+                        }
+                    }
                 }
             }
             h.meals = min(h.meals, 6)
@@ -949,6 +1138,206 @@ final class MicrobeWorld {
             particles[j] = h
         }
         particles.remove(atOffsets: removed)
+        particles.append(contentsOf: droppings)
+    }
+
+    /// Mites, springtails, proturans and pauropods: they look for decaying litter
+    /// or fungal threads, walk to it and chew. Wherever they go they open a
+    /// channel through the soil. Box mites fold shut and springtails jump away
+    /// when your cell comes too close.
+    private func updateMesofauna(_ h: inout Particle, litter: [Int], removed: inout IndexSet, dt: Double) {
+        let toCell = Self.delta(from: h.position, to: cellPosition)
+        let dCell = hypot(toCell.dx, toCell.dy)
+        let near = dCell < 700
+        var pace: Double = switch h.kind {
+        case .oribatidMite: 9
+        case .springtail: 20
+        case .proturan: 11
+        default: 30
+        }
+
+        // Defences. `contraction` is 1 when folded shut (box mite) or the spring
+        // has just fired (springtail).
+        switch h.kind {
+        case .oribatidMite:
+            // Box mites fold their head shield down like a lid and tuck their legs in.
+            if dCell < h.radius * 1.9 {
+                h.contraction = min(1, h.contraction + 3 * dt)
+                h.restless = 3
+            } else if h.restless > 0 {
+                h.restless -= dt
+            } else {
+                h.contraction = max(0, h.contraction - 0.4 * dt)
+            }
+            if h.contraction > 0.9 && near && !announcedBoxMite {
+                announcedBoxMite = true
+                say("The box mite folded shut – its armoured lid closes over mouth and legs. Give it a moment.")
+            }
+            if h.contraction > 0.3 { pace = 0 }
+        case .springtail:
+            h.contraction = max(0, h.contraction - 1.5 * dt)
+            let startled = dCell < h.radius * 2.4
+            if h.contraction == 0 && (startled || Double.random(in: 0...1) < dt / 40) {
+                // The furcula snaps down and flings it away.
+                let away = startled ? atan2(-toCell.dy, -toCell.dx) : h.heading + .random(in: -1...1)
+                h.velocity = CGVector(dx: cos(away) * 1500, dy: sin(away) * 1500)
+                h.heading = away + .random(in: -0.8...0.8)
+                h.contraction = 1
+                h.foodTarget = nil
+                if near && !announcedJump {
+                    announcedJump = true
+                    say("Boing! The springtail snapped its spring (furcula) and jumped away.")
+                }
+            }
+            if h.contraction > 0.4 { pace = 0 }
+        case .pauropod:
+            // Quick dashes with sudden changes of direction.
+            pace *= 0.3 + 1.3 * max(0, sin(h.age * 3 + h.phase))
+            if Double.random(in: 0...1) < 0.35 * dt { h.heading += .random(in: -1.2...1.2) }
+        default:
+            break
+        }
+
+        // Look around for food now and then.
+        h.retarget -= dt
+        if h.retarget <= 0 {
+            h.retarget = 1.5 + Double(h.serial % 7) * 0.1
+            if h.meals < 6, let food = findFood(for: h, litter: litter) {
+                h.foodTarget = food.point
+                h.foodIsHypha = food.isHypha
+            } else {
+                h.foodTarget = nil
+            }
+        }
+
+        // Head for the food, or wander.
+        var turn = sin(h.age * 0.23 + h.phase) * 0.35 + sin(h.age * 0.071 + h.phase * 2.3) * 0.25
+        if let target = h.foodTarget {
+            let offset = Self.delta(from: h.position, to: target)
+            var delta = atan2(offset.dy, offset.dx) - h.heading
+            while delta > .pi { delta -= 2 * .pi }
+            while delta < -.pi { delta += 2 * .pi }
+            turn = max(-1.5, min(1.5, delta * 2))
+        }
+        if pace > 0 { h.heading += turn * dt }
+
+        // Chew whatever is at the mouth.
+        let mouth = CGPoint(x: h.position.x + cos(h.heading) * h.radius * 0.9,
+                            y: h.position.y + sin(h.heading) * h.radius * 0.9)
+        var eating = false
+        if pace > 0, h.meals < 6 {
+            if h.kind != .proturan, let i = litter.first(where: {
+                !removed.contains($0) && Self.distance(mouth, particles[$0].position) < particles[$0].radius * 0.8
+            }) {
+                eating = true
+                // Mites shred litter fastest; the others mostly graze the fungi growing on it.
+                particles[i].contraction += dt * (h.kind == .oribatidMite ? 0.012 : 0.005)
+                if particles[i].contraction >= 1 {
+                    removed.insert(i)
+                    nutrients = min(1, nutrients + 0.01)
+                    h.foodTarget = nil
+                    if Self.distance(particles[i].position, cellPosition) < 800 && !announcedLitterGone {
+                        announcedLitterGone = true
+                        say("The leaf fragment has been eaten up – turned into droppings, channels and nutrients.")
+                    }
+                }
+            } else if h.foodIsHypha, let target = h.foodTarget, Self.distance(mouth, target) < 22 {
+                eating = true
+            }
+        }
+        if eating {
+            pace *= 0.1
+            h.chew += dt
+            if h.chew > 4 {
+                h.chew = 0
+                h.meals += 1
+                if h.meals >= 6 { h.foodTarget = nil }
+            }
+        }
+
+        h.position.x += cos(h.heading) * pace * dt
+        h.position.y += sin(h.heading) * pace * dt
+
+        // Moving opens a channel behind it.
+        h.trail += CGFloat(pace * dt)
+        if h.trail > 30 {
+            h.trail = 0
+            extendBurrow(of: h.serial, to: h.position)
+        }
+    }
+
+    /// The nearest food a mesofauna animal can find: a litter fragment, or a
+    /// point on a fungal thread. Each prefers its own diet.
+    private func findFood(for h: Particle, litter: [Int]) -> (point: CGPoint, isHypha: Bool)? {
+        let range: CGFloat = 650
+        let prefersLitter = h.kind == .oribatidMite
+        var best: (point: CGPoint, isHypha: Bool, score: CGFloat)?
+        if h.kind != .proturan {
+            for i in litter {
+                let d = Self.distance(h.position, particles[i].position)
+                let score = d * (prefersLitter ? 1 : 1.5)
+                if d < range, score < (best?.score ?? .infinity) { best = (particles[i].position, false, score) }
+            }
+        }
+        for hypha in hyphae where hypha.points.count > 1 {
+            let base = hypha.points[0]
+            let toBase = Self.delta(from: h.position, to: base)
+            // Threads are at most ~60 × 12 points long.
+            guard abs(toBase.dx) < range + 760, abs(toBase.dy) < range + 760 else { continue }
+            for k in stride(from: 0, to: hypha.points.count, by: 3) {
+                let q = hypha.points[k]
+                let offset = CGVector(dx: toBase.dx + q.x - base.x, dy: toBase.dy + q.y - base.y)
+                let d = hypot(offset.dx, offset.dy)
+                let score = d * (prefersLitter ? 1.5 : 1)
+                if d < range, score < (best?.score ?? .infinity) {
+                    best = (Self.wrap(CGPoint(x: h.position.x + offset.dx, y: h.position.y + offset.dy)), true, score)
+                }
+            }
+        }
+        return best.map { ($0.point, $0.isHypha) }
+    }
+
+    /// Adds a point to the channel dug by animal `owner`.
+    private func extendBurrow(of owner: Int, to position: CGPoint) {
+        let index: Int
+        if let existing = burrows.firstIndex(where: { $0.owner == owner }) {
+            index = existing
+        } else {
+            burrows.append(Burrow(owner: owner))
+            index = burrows.count - 1
+        }
+        var point = position
+        if let last = burrows[index].points.last {
+            // Keep the channel continuous across the edges of the torus.
+            let step = Self.delta(from: Self.wrap(last), to: position)
+            // A long gap (a springtail's jump) starts a fresh stretch.
+            if hypot(step.dx, step.dy) > 120 {
+                burrows[index].points.removeAll()
+                burrows[index].times.removeAll()
+            } else {
+                point = CGPoint(x: last.x + step.dx, y: last.y + step.dy)
+            }
+        }
+        burrows[index].points.append(point)
+        burrows[index].times.append(time)
+        if burrows[index].points.count > Self.channelPoints {
+            burrows[index].points.removeFirst()
+            burrows[index].times.removeFirst()
+        }
+    }
+
+    /// Old stretches of channel silt up; open channels let air in and water drain,
+    /// which slowly helps break down the poison.
+    private func updateBurrows(dt: Double) {
+        for i in burrows.indices {
+            while let first = burrows[i].times.first, time - first > Self.channelLifetime {
+                burrows[i].points.removeFirst()
+                burrows[i].times.removeFirst()
+            }
+        }
+        burrows.removeAll { $0.points.isEmpty }
+        let open = min(1, Double(burrows.reduce(0) { $0 + $1.points.count }) / 1500)
+        toxicity = max(0, toxicity - 0.0012 * open * dt)
     }
 
     /// Boid rules plus reactions to other organisms for one free-swimming prey.
@@ -1003,6 +1392,13 @@ final class MicrobeWorld {
                     ate += 1
                 } else {
                     push(&attract, offset, d, range: 160, sign: 1)
+                }
+            case (.coccus, .pellet) where d < 220:
+                // Bacteria swarm onto droppings and break them down.
+                if d < radius + other.radius + 2 {
+                    particles[j].contraction += 0.004
+                } else {
+                    push(&attract, offset, d, range: 220, sign: 1)
                 }
             case (.flagellate, .nutrient) where d < 200:
                 // Chemotaxis: follow nutrient trails and take them up.
@@ -1274,6 +1670,8 @@ final class MicrobeWorld {
         if count(.poison) < poisonTarget { spawn(.poison) }
         if count(.detritus) < 20 * n { spawn(.detritus) }
         if count(.pollen) < 12 * n { spawn(.pollen) }
+        // Fresh litter keeps falling or dying back.
+        if count(.litter) < ParticleKind.litterAmount(in: stratum) * n { spawn(.litter) }
         if count(.coccus) < Self.preyTargets.coccus { spawn(.coccus) }
         if count(.flagellate) < Self.preyTargets.flagellate { spawn(.flagellate) }
         if count(.ciliate) < Self.preyTargets.ciliate { spawn(.ciliate) }
@@ -1370,8 +1768,11 @@ final class MicrobeWorld {
         case .nutrient: 4
         case .diatom, .desmid, .heliozoan, .testateAmoeba,
              .difflugia, .euglypha, .pinnularia, .keratella, .tardigrade, .nematode, .vorticella,
-             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite:
+             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite,
+             .oribatidMite, .springtail, .proturan, .pauropod:
             kind.baseRadius * .random(in: 0.85...1.15)
+        case .litter: .random(in: 50...95)
+        case .pellet: 7
         // Prey come in a range of sizes; the plankton is drawn large enough to see inside.
         case .pollen: .random(in: 14...18)
         case .coccus: .random(in: 6...9)
@@ -1380,6 +1781,20 @@ final class MicrobeWorld {
         }
         var particle = Particle(kind: kind, position: randomPoint(awayFromCell: true), radius: radius, phase: .random(in: 0...(2 * .pi)))
         particle.heading = .random(in: 0...(2 * .pi))
+        particle.serial = nextSerial
+        nextSerial += 1
+        // Litter in the root zone is mostly dead roots; on the surface, fallen leaves.
+        if kind == .litter {
+            let rootShare: Double = switch stratum {
+            case .roots, .deepSoil: 0.7
+            case .topsoil: 0.4
+            case .ground: 0.1
+            default: 0
+            }
+            particle.germinated = Double.random(in: 0...1) < rootShare
+        }
+        // Stagger when the animals first look for food.
+        particle.retarget = .random(in: 0...1.5)
         particles.append(particle)
     }
 

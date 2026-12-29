@@ -210,6 +210,10 @@ struct MicrobeDiveView: View {
         case .pollen: "🌼"
         case .copepod: "🦐"
         case .waterMite: "🕷️"
+        case .oribatidMite: "🪲"
+        case .springtail: "🦗"
+        case .proturan: "🐜"
+        case .pauropod: "🐛"
         }
     }
 }
@@ -368,7 +372,7 @@ struct MicroscopeRenderer {
 
     /// Screen position of a world point, using its nearest image on the torus
     /// (the camera follows the cell).
-    private func screen(_ p: CGPoint) -> CGPoint {
+    func screen(_ p: CGPoint) -> CGPoint {
         let d = MicrobeWorld.delta(from: world.cellPosition, to: p)
         return CGPoint(x: d.dx + size.width / 2, y: d.dy + size.height / 2)
     }
@@ -383,7 +387,7 @@ struct MicroscopeRenderer {
 
     private func mod(_ a: Int, _ n: Int) -> Int { ((a % n) + n) % n }
 
-    private func visible(_ p: CGPoint, margin: CGFloat = 60) -> Bool {
+    func visible(_ p: CGPoint, margin: CGFloat = 60) -> Bool {
         p.x > -margin && p.y > -margin && p.x < size.width + margin && p.y < size.height + margin
     }
 
@@ -496,13 +500,20 @@ struct MicroscopeRenderer {
         drawPlaneCreatures(in: context, parallax: 0.55, salt: 3, scale: 0.5, blur: 2.2, opacity: 0.75, time: t)
 
         drawFocalDebris(in: context, time: t)
+        drawBurrows(in: context)
+        // Litter and droppings lie underneath everything that lives on them.
+        for particle in world.particles where particle.kind == .litter || particle.kind == .pellet {
+            let p = screen(particle.position)
+            guard visible(p, margin: particle.radius * 1.3 + 20) else { continue }
+            drawParticle(particle, at: p, in: context, time: t)
+        }
         drawHyphae(in: context)
         for amoeba in world.amoebas {
             let p = screen(amoeba.position)
             guard visible(p, margin: amoeba.radius * 1.6) else { continue }
             drawAmoeba(amoeba, at: p, in: context, time: t)
         }
-        for particle in world.particles {
+        for particle in world.particles where particle.kind != .litter && particle.kind != .pellet {
             let p = screen(particle.position)
             // Large organisms (and Vorticella's bell on its stalk) reach far from their centre.
             guard visible(p, margin: particle.kind.isHaeckel ? particle.radius * 5 + 60 : 60) else { continue }
@@ -567,6 +578,8 @@ struct MicroscopeRenderer {
         let o = CGPoint(x: world.cellPosition.x * parallax, y: world.cellPosition.y * parallax)
         let startX = Int(floor((o.x - size.width) / spacing)) - 1, endX = Int(floor((o.x + size.width) / spacing)) + 1
         let startY = Int(floor((o.y - size.height) / spacing)) - 1, endY = Int(floor((o.y + size.height) / spacing)) + 1
+        // Only creatures that live in this layer of the woods.
+        let planeKinds = ParticleKind.haeckelKinds.filter { $0.abundance(in: world.stratum) > 0 }
         context.drawLayer { layer in
             layer.addFilter(.blur(radius: blur))
             layer.opacity = opacity
@@ -577,7 +590,7 @@ struct MicroscopeRenderer {
                         let hx = mod(gx, period), hy = mod(gy, period)
                         let h = cellHash(hx * 613 + hy, salt)
                         guard h < 0.6 else { continue }
-                        let kinds = ParticleKind.haeckelKinds
+                        let kinds = planeKinds
                         let kind = kinds[Int(cellHash(hy * 389 + hx, salt + 9) * Double(kinds.count)) % kinds.count]
                         let drift = CGPoint(x: sin(time * 0.08 + h * 40) * 30, y: cos(time * 0.07 + h * 23) * 30)
                         let wx = (CGFloat(gx) + CGFloat(cellHash(hx, hy + salt))) * spacing + drift.x
@@ -796,10 +809,15 @@ struct MicroscopeRenderer {
                          with: .color(Color(red: 0.3, green: 0.85, blue: 0.95).opacity(0.8 * fade)))
         case .diatom, .desmid, .heliozoan, .testateAmoeba,
              .difflugia, .euglypha, .pinnularia, .keratella, .tardigrade, .nematode, .vorticella,
-             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite:
+             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite,
+             .oribatidMite, .springtail, .proturan, .pauropod:
             drawHaeckel(particle, at: p, in: context, time: time)
         case .pollen:
             drawPollen(particle, at: p, in: context)
+        case .litter:
+            drawLitter(particle, at: p, in: context)
+        case .pellet:
+            drawPellet(particle, at: p, in: context)
         case .coccus, .flagellate, .ciliate:
             drawPrey(particle, at: p, in: context, time: time)
         }
@@ -955,7 +973,7 @@ struct MicroscopeRenderer {
     // MARK: Haeckel-style creatures
 
     /// Sepia engraving ink.
-    private var ink: Color { Color(red: 0.24, green: 0.16, blue: 0.10) }
+    var ink: Color { Color(red: 0.24, green: 0.16, blue: 0.10) }
 
     private func rotated(_ path: Path, around p: CGPoint, by angle: Double) -> Path {
         path.applying(CGAffineTransform(translationX: -p.x, y: -p.y)
@@ -982,7 +1000,7 @@ struct MicroscopeRenderer {
         defer {
             // Elongated or stalked organisms show their meals in their own drawing.
             if ![.pinnularia, .nematode, .vorticella, .keratella, .ironBacteria, .haematococcus,
-                 .melosira, .synedra, .copepod, .waterMite, .tardigrade].contains(particle.kind) {
+                 .melosira, .synedra, .copepod, .waterMite, .tardigrade].contains(particle.kind) && !particle.kind.isMesofauna {
                 drawMeals(particle, at: p, radius: r, in: context)
             }
         }
@@ -1145,6 +1163,14 @@ struct MicroscopeRenderer {
             drawCopepod(particle, at: p, radius: r, in: context, time: time)
         case .waterMite:
             drawWaterMite(particle, at: p, radius: r, in: context, time: time)
+        case .oribatidMite:
+            drawOribatidMite(particle, at: p, radius: r, in: context, time: time)
+        case .springtail:
+            drawSpringtail(particle, at: p, radius: r, in: context, time: time)
+        case .proturan:
+            drawProturan(particle, at: p, radius: r, in: context, time: time)
+        case .pauropod:
+            drawPauropod(particle, at: p, radius: r, in: context, time: time)
 
         default:
             break
@@ -1519,7 +1545,7 @@ struct MicroscopeRenderer {
 
     // MARK: More soil-water specimens
 
-    private func localTransform(_ p: CGPoint, angle: Double) -> CGAffineTransform {
+    func localTransform(_ p: CGPoint, angle: Double) -> CGAffineTransform {
         CGAffineTransform(rotationAngle: angle).concatenating(CGAffineTransform(translationX: p.x, y: p.y))
     }
 

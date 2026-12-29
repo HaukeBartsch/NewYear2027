@@ -123,6 +123,10 @@ extension MicrobeDiscovery {
         case .pollen: .pollen
         case .copepod: .copepod
         case .waterMite: .waterMite
+        case .oribatidMite: .oribatidMite
+        case .springtail: .springtail
+        case .proturan: .proturan
+        case .pauropod: .pauropod
         }
     }
 }
@@ -189,6 +193,14 @@ struct PlateTitle {
             self = .init("Bryocamptus sp.", "Canthocamptidae", "Crustacea · harpacticoid copepod", "0.4–0.7 mm")
         case .waterMite:
             self = .init("Hydrachna geographica", "Hydrachnidae", "Arachnida · water mite", "2–8 mm")
+        case .oribatidMite:
+            self = .init("Steganacarus magnus", "Phthiracaridae", "Acari · Oribatida", "0.6–1 mm")
+        case .springtail:
+            self = .init("Folsomia candida", "Isotomidae", "Collembola", "1.5–3 mm")
+        case .proturan:
+            self = .init("Acerentomon sp.", "Acerentomidae", "Protura · coneheads", "1–1.5 mm")
+        case .pauropod:
+            self = .init("Pauropus silvaticus", "Pauropodidae", "Myriapoda · Pauropoda", "0.5–1.5 mm")
         }
     }
 

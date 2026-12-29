@@ -171,6 +171,19 @@ struct PlateLayout {
                 return pose
             }
             return ("Startled – the stalk coils up like a spring in milliseconds", poses)
+        case .oribatidMite, .springtail:
+            let poses = [0.0, 0.5, 1.0].map { c -> SpecimenSketch in
+                var pose = sketch
+                pose.contraction = c
+                return pose
+            }
+            return (discovery == .oribatidMite
+                    ? "Defence – it folds its head shield down and tucks in its legs, like a box"
+                    : "Jumping – the spring (furcula) snaps down and flings it away", poses)
+        case .proturan:
+            return ("Feeling its way – the front legs wave like antennae", [later(0), later(0.8), later(1.6)])
+        case .pauropod:
+            return ("Running – a quick wave passes down its nine pairs of legs", [later(0), later(0.15), later(0.3)])
         default:
             return nil
         }
@@ -217,6 +230,10 @@ struct PlateLayout {
         case .nematode: (stir, swell) = (0.25, 0.008)
         case .copepod: (stir, swell) = (0.15, 0.012)
         case .waterMite: (stir, swell) = (0.12, 0.012)
+        case .oribatidMite: (stir, swell) = (0.25, 0.006)
+        case .springtail: (stir, swell) = (0.25, 0.01)
+        case .proturan: (stir, swell) = (0.45, 0.01)
+        case .pauropod: (stir, swell) = (0.1, 0.01)
         case .keratella, .vorticella: (stir, swell) = (0.4, 0.012)
         case .amoeba, .heliozoan, .testateAmoeba, .difflugia, .euglypha: (stir, swell) = (0.6, 0.014)
         case .haematococcus: (stir, swell) = (0.4, 0.006)
@@ -288,6 +305,13 @@ struct PlateLayout {
         case .nematode: return Shape(bounds: CGRect(x: -1.05, y: -0.25, width: 2.1, height: 0.5), pageAngle: -0.5, turnsWithPhase: false)
         case .copepod: return Shape(bounds: CGRect(x: -1.5, y: -1.15, width: 2.8, height: 2.3), pageAngle: -0.2, turnsWithPhase: false)
         case .waterMite: return Shape(bounds: CGRect(x: -1.0, y: -1.9, width: 3.0, height: 3.8), pageAngle: -0.3, turnsWithPhase: false)
+        case .oribatidMite: return Shape(bounds: CGRect(x: -0.9, y: -0.98, width: 2.0, height: 1.96), pageAngle: -0.2, turnsWithPhase: false)
+        case .springtail:
+            // Leave room behind the tail only once the spring has fired.
+            let tail = sketch.contraction > 0.25 ? -1.42 : -1.0
+            return Shape(bounds: CGRect(x: tail, y: -0.48, width: 1.5 - tail, height: 0.96), pageAngle: -0.15, turnsWithPhase: false)
+        case .proturan: return Shape(bounds: CGRect(x: -1.0, y: -0.44, width: 2.4, height: 0.88), pageAngle: -0.15, turnsWithPhase: false)
+        case .pauropod: return Shape(bounds: CGRect(x: -0.9, y: -0.82, width: 2.4, height: 1.64), pageAngle: -0.12, turnsWithPhase: false)
         case .vorticella:
             // Drawn upright from its holdfast; bounds already on the page.
             let c = sketch.contraction
@@ -486,6 +510,53 @@ struct PlateLayout {
                 m("Hairy legs for rowing", hair.x, hair.y),
                 m("Gut showing through the back", gut.x, gut.y),
                 m("Red warning colour – fish spit them out", -0.45, 0.3)])
+        case .oribatidMite:
+            let fold = p.contraction
+            let leg = MicroscopeRenderer.oribatidLeg(2, side: 1, time: time, phase: p.phase, fold: fold)
+            let backX = -0.45 + 0.1 * fold
+            if fold > 0.5 {
+                return (p.heading, [
+                    m("Folded shut – the shield closes over mouth and legs", 0.38, 0.02),
+                    m("Notogaster – back armour hardened with calcium", backX, -0.3),
+                    m("Legs tucked into grooves under the armour", Double(leg.foot.x), Double(leg.foot.y)),
+                    m("Glossy, pitted cuticle", backX + 0.1, 0.32)])
+            }
+            return (p.heading, [
+                m("Chelicerae – pincers that shred leaves and fungi", 1.0, 0.02),
+                m("Prodorsum – a head shield that folds down like a lid", 0.66, 0.12),
+                m("Sensillus – a club-shaped hair that feels the air", 0.58, -0.42),
+                m("Notogaster – back armour hardened with calcium", backX, -0.3),
+                m("Four pairs of legs – mites are arachnids", Double(leg.knee.x), Double(leg.knee.y)),
+                m("Glossy, pitted cuticle with bristles", backX + 0.1, 0.32)])
+        case .springtail:
+            let furcula = MicroscopeRenderer.springtailFurcula(jump: p.contraction)
+            let springMid = (Double(furcula.base.x + furcula.tip.x) / 2, 0.06)
+            return (p.heading, [
+                m("Antennae – four segments, for smelling and touch", 1.22, -0.19),
+                m("No eyes – it lives in the dark", 0.84, 0.02),
+                m("Six legs – a cousin of the insects", 0.5, 0.36),
+                m("Collophore – a ventral tube that takes up water", 0.28, 0.02),
+                m("Gut full of grazed fungi", -0.08, -0.05),
+                m(p.contraction > 0.5 ? "Furcula – the spring snapped down: it's off!" : "Furcula – a spring folded under the belly",
+                  springMid.0, springMid.1)])
+        case .proturan:
+            let feeler = MicroscopeRenderer.proturanFeeler(side: -1, time: time, phase: p.phase)
+            return (p.heading + 0.03 * sin(time * 0.9 + p.phase), [
+                m("Front legs held up as feelers – it has no antennae", Double(feeler.tip.x) - 0.08, Double(feeler.tip.y) + 0.02),
+                m("Pseudoculus – a sense organ instead of eyes", 0.75, 0.075),
+                m("Piercing mouthparts suck out fungal threads", 0.98, 0),
+                m("Walks on just four legs", 0.36, 0.36),
+                m("Twelve abdominal segments", -0.5, -0.11)])
+        case .pauropod:
+            let antenna = MicroscopeRenderer.pauropodAntenna(side: 1, time: time, phase: p.phase)
+            let upper = MicroscopeRenderer.pauropodAntenna(side: -1, time: time, phase: p.phase)
+            return (p.heading, [
+                m("Branched antennae with long flagella", Double(upper.flagellum.x) - 0.12, Double(upper.flagellum.y) - 0.01),
+                m("Globulus – a round sense organ", Double(antenna.lower.x), Double(antenna.lower.y)),
+                m("Trichobothria – long hairs that feel air currents", -0.2, -0.62),
+                m("Nine pairs of legs", 0.06, 0.37),
+                m("Six back plates (tergites)", -0.5, 0.1),
+                m("Small head without eyes", 0.74, 0)])
         default:
             return (0, [])
         }

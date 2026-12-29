@@ -388,5 +388,5 @@ extension FieldAlbum {
             }
         }
     }
-    .frame(width: 1850, height: 2600)
+    .frame(width: 1850, height: 3060)
 }
