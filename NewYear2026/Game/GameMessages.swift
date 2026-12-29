@@ -43,6 +43,8 @@ nonisolated enum GameMessage: Codable, Sendable {
     case requestNewWoodland
     /// A player surfaced from a Microbe Dive (played locally on their device).
     case microbeDive(strength: Float, extraSites: Int)
+    /// Field-album pages: sent to the host, which merges and shares them with everyone.
+    case albumPages([SpecimenSketch])
     case rangingRound(RangingRound)
     case rangingReport(RangingReport)
     case world(WorldSnapshot)

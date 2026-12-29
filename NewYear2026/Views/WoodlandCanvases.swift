@@ -714,6 +714,8 @@ struct LayerCanvas: View {
     /// Like a microscope's focal plane: the neighbouring strata are only
     /// faint, strongly blurred veils around the sharp active stratum.
     var faintNeighbours = false
+    /// Zoom the view starts at, so the first look already shows some detail.
+    var initialZoom: CGFloat = 1
 
     /// Pan offset from dragging (when not positioning by touch).
     @State private var pan: CGSize = .zero
@@ -804,6 +806,7 @@ struct LayerCanvas: View {
                     zoomControls(in: proxy.size)
                 }
             }
+            .onAppear { setZoom(initialZoom, in: proxy.size) }
         }
         .clipped()
     }

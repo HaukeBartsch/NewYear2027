@@ -24,6 +24,8 @@ final class GameModel {
     static let slotDuration = 0.55
 
     let playerName: String
+    /// Pencil plates of every microscopic specimen the team has found.
+    let album = FieldAlbum()
     @ObservationIgnored private let network: PeerNetwork
     @ObservationIgnored private let ranger = AcousticRanger()
     var localID: String { network.localID }
@@ -198,6 +200,19 @@ final class GameModel {
         }
     }
 
+    /// A specimen was touched during a Microbe Dive: add its page and share it.
+    func recordSpecimen(_ sketch: SpecimenSketch) {
+        var sketch = sketch
+        sketch.finder = playerName
+        if album.merge([sketch]) { shareAlbum() }
+    }
+
+    /// Clients send their pages to the host; the host shares the merged album with everyone.
+    private func shareAlbum(to peers: Set<String>? = nil) {
+        guard !album.pages.isEmpty else { return }
+        network.send(.albumPages(album.pages), to: isHost ? peers : [hostID])
+    }
+
     private func applyMicrobeDive(from peer: String, strength: Float, extraSites: Int) {
         guard var ecosystem else { return }
         let origin = roster[peer]?.position ?? Terrain.mapCenter
@@ -235,8 +250,12 @@ final class GameModel {
             }
         case .connected(let peer):
             connectedPeers.insert(peer)
-            if peer == hostID { announce() }
+            if peer == hostID {
+                announce()
+                shareAlbum()
+            }
             if isHost, let ecosystem { network.send(.world(snapshot(of: ecosystem)), to: [peer]) }
+            if isHost { shareAlbum(to: [peer]) }
         case .disconnected(let peer):
             connectedPeers.remove(peer)
             if isHost {
@@ -261,6 +280,9 @@ final class GameModel {
             if isHost { newWoodland() }
         case .microbeDive(let strength, let extraSites):
             if isHost { applyMicrobeDive(from: peer, strength: strength, extraSites: extraSites) }
+        case .albumPages(let pages):
+            // The host passes anything new on to the whole team.
+            if album.merge(pages) && isHost { shareAlbum() }
         case .rangingRound(let round):
             if peer == hostID { participate(in: round) }
         case .rangingReport(let report):

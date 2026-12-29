@@ -21,6 +21,10 @@ enum MicrobeDiscovery: String, CaseIterable, Identifiable {
     case tailedPhage, filamentousPhage, envelopedVirus, roundSpore, ovalSpore, mycelium, amoeba
     // Creatures in the style of Ernst Haeckel's "Kunstformen der Natur" (1904).
     case diatom, desmid, heliozoan, testateAmoeba
+    // More real soil-water specimens, with hard shells and soft bodies.
+    case difflugia, euglypha, pinnularia, keratella, tardigrade, nematode, vorticella
+    // Colourful soil-water life: rusty spirals, red cysts, glass chains and needles, pollen, crustaceans.
+    case ironBacteria, haematococcus, melosira, synedra, pollen, copepod, waterMite
 
     var id: String { rawValue }
 
@@ -37,6 +41,43 @@ enum MicrobeDiscovery: String, CaseIterable, Identifiable {
         case .desmid: "Desmid"
         case .heliozoan: "Sun animalcule"
         case .testateAmoeba: "Shelled amoeba"
+        case .difflugia: "Sand-grain amoeba"
+        case .euglypha: "Glass-scale amoeba"
+        case .pinnularia: "Boat diatom"
+        case .keratella: "Armoured rotifer"
+        case .tardigrade: "Water bear"
+        case .nematode: "Roundworm"
+        case .vorticella: "Bell animalcule"
+        case .ironBacteria: "Iron bacteria"
+        case .haematococcus: "Blood-rain alga"
+        case .melosira: "Chain diatom"
+        case .synedra: "Needle diatom"
+        case .pollen: "Pollen grain"
+        case .copepod: "Moss copepod"
+        case .waterMite: "Water mite"
+        }
+    }
+
+    /// Hard shell or soft body, and what it is made of.
+    var shell: String? {
+        switch self {
+        case .diatom, .pinnularia: "Hard shell · glass (silica)"
+        case .desmid: "Soft · cellulose cell wall"
+        case .heliozoan: "Soft · stiff needle-like arms"
+        case .testateAmoeba: "Hard shell · self-made protein shell"
+        case .difflugia: "Hard shell · glued sand grains"
+        case .euglypha: "Hard shell · overlapping glass scales"
+        case .keratella: "Hard shell · armoured lorica"
+        case .tardigrade, .nematode: "Soft · flexible cuticle"
+        case .vorticella: "Soft · naked cell on a spring stalk"
+        case .amoeba: "Soft · no shell at all"
+        case .ironBacteria: "Soft cells · rusty iron-oxide stalks"
+        case .haematococcus: "Hard · thick-walled resting cyst"
+        case .melosira, .synedra: "Hard shell · glass (silica)"
+        case .pollen: "Hard wall · sporopollenin, nature's toughest polymer"
+        case .copepod: "Hard · jointed exoskeleton"
+        case .waterMite: "Hard · armoured exoskeleton"
+        default: nil
         }
     }
 
@@ -53,6 +94,20 @@ enum MicrobeDiscovery: String, CaseIterable, Identifiable {
         case .desmid: "Desmids are green algae made of two mirror-image halves joined at a narrow waist. They only thrive in clean water – a sign of a healthy wetland."
         case .heliozoan: "'Sun animalcules' radiate stiff, needle-like arms that catch passing food. Haeckel loved their star-like symmetry."
         case .testateAmoeba: "This amoeba lives in a shell it builds itself. Soil scientists count shelled amoebae to judge how moist and healthy a soil is."
+        case .difflugia: "Difflugia picks up sand grains and bits of old diatom shells and glues them into an urn-shaped house, with an opening at the neck for its pseudopods."
+        case .euglypha: "Euglypha makes oval glass scales inside its cell and lays them out like roof tiles to build its shell. Before it divides, it makes a spare set for its daughter."
+        case .pinnularia: "A boat-shaped diatom. It glides by pushing out mucus through a slit along its glass shell, called the raphe. You can see the rows of ribs across the shell."
+        case .keratella: "A tiny animal in armour. Its hard lorica has six spines at the front. A crown of beating cilia, the 'wheel organ', whirls bacteria and algae into its jaws."
+        case .tardigrade: "Water bears walk on eight stubby, clawed legs. When the soil dries out, they curl into a 'tun' and can survive like that for years."
+        case .nematode: "Roundworms are the most common animals in soil. Bacteria-eating nematodes release extra nitrogen that plants take up – and they will happily eat you!"
+        case .ironBacteria: "Iron bacteria such as Gallionella get their energy from dissolved iron. They leave behind twisted ribbons of rust – and the rust binds poisons such as arsenic and heavy metals."
+        case .haematococcus: "A green alga that makes a red pigment (astaxanthin) as a sunscreen when life gets hard. In clean water rich in nutrients it turns green again."
+        case .melosira: "Melosira diatoms stay stuck together after they divide, forming long chains of glass cylinders packed with golden-brown chloroplasts."
+        case .synedra: "A needle-shaped diatom, up to half a millimetre long – a giant among algae. Diatoms make about a fifth of the oxygen on Earth."
+        case .pollen: "Pollen from the trees above rains down into the soil. Its tough wall resists decay, but bacteria and fungi slowly feast on it. It makes a good meal!"
+        case .copepod: "Tiny crustaceans called harpacticoid copepods live in wet moss and soil. They hop along on their legs and store food as a bright orange oil droplet."
+        case .waterMite: "Water mites are bright red relatives of spiders, with eight hairy legs for rowing. Their red colour warns fish that they taste bad."
+        case .vorticella: "A bell-shaped ciliate on a stalk. When something disturbs it, a fibre in the stalk coils it up like a spring in a few thousandths of a second."
         }
     }
 }
@@ -125,10 +180,53 @@ enum ParticleKind: Hashable {
     case roundSpore, ovalSpore
     case poison, detritus, nutrient
     case diatom, desmid, heliozoan, testateAmoeba
+    case difflugia, euglypha, pinnularia, keratella, tardigrade, nematode, vorticella
+    case ironBacteria, haematococcus, melosira, synedra, copepod, waterMite, pollen
     /// Food for the Haeckel creatures, from small and slow to large and fast.
     case coccus, flagellate, ciliate
 
-    static let haeckelKinds: [ParticleKind] = [.diatom, .desmid, .heliozoan, .testateAmoeba]
+    static let haeckelKinds: [ParticleKind] = [.diatom, .desmid, .heliozoan, .testateAmoeba,
+                                               .difflugia, .euglypha, .pinnularia, .keratella,
+                                               .tardigrade, .nematode, .vorticella,
+                                               .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite]
+
+    /// Size of the larger organisms (half their length for elongated ones).
+    var baseRadius: CGFloat {
+        switch self {
+        case .diatom: 55
+        case .desmid: 60
+        case .heliozoan: 40
+        case .testateAmoeba: 48
+        case .difflugia: 46
+        case .euglypha: 40
+        case .pinnularia: 60
+        case .keratella: 50
+        case .tardigrade: 75
+        case .nematode: 95
+        case .vorticella: 32
+        case .ironBacteria: 70
+        case .haematococcus: 26
+        case .melosira: 70
+        case .synedra: 85
+        case .copepod: 60
+        case .waterMite: 45
+        default: 10
+        }
+    }
+
+    /// How many live in a 2400 × 2400 patch of water film.
+    var abundance: Int {
+        switch self {
+        case .tardigrade, .waterMite: 2
+        case .keratella, .nematode, .copepod: 3
+        case .haematococcus: 6
+        case .difflugia, .euglypha, .pinnularia, .vorticella, .ironBacteria, .melosira, .synedra: 4
+        default: 5
+        }
+    }
+
+    /// Animals that roam and graze rather than drift.
+    var isGrazer: Bool { [.keratella, .tardigrade, .nematode, .copepod, .waterMite].contains(self) }
     static let preyKinds: [ParticleKind] = [.coccus, .flagellate, .ciliate]
 
     /// Boid parameters for prey: how far an individual sees its own kind and
@@ -170,7 +268,9 @@ enum ParticleKind: Hashable {
     /// Harmless drifters, drawn in Ernst Haeckel's ornamental style.
     var isHaeckel: Bool {
         switch self {
-        case .diatom, .desmid, .heliozoan, .testateAmoeba: true
+        case .diatom, .desmid, .heliozoan, .testateAmoeba,
+             .difflugia, .euglypha, .pinnularia, .keratella, .tardigrade, .nematode, .vorticella,
+             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite: true
         default: false
         }
     }
@@ -187,6 +287,20 @@ enum ParticleKind: Hashable {
         case .desmid: .desmid
         case .heliozoan: .heliozoan
         case .testateAmoeba: .testateAmoeba
+        case .difflugia: .difflugia
+        case .euglypha: .euglypha
+        case .pinnularia: .pinnularia
+        case .keratella: .keratella
+        case .tardigrade: .tardigrade
+        case .nematode: .nematode
+        case .vorticella: .vorticella
+        case .ironBacteria: .ironBacteria
+        case .haematococcus: .haematococcus
+        case .melosira: .melosira
+        case .synedra: .synedra
+        case .copepod: .copepod
+        case .waterMite: .waterMite
+        case .pollen: .pollen
         default: nil
         }
     }
@@ -213,6 +327,40 @@ struct Particle {
     var swarming = false
     var swarmTime = 0.0
     var restless = 0.0
+    /// Vorticella: 1 = stalk fully coiled up, relaxing back to 0.
+    var contraction = 0.0
+
+    /// Vorticella: where the bell sits at the end of its stalk (unwrapped).
+    var bellPosition: CGPoint {
+        let length = radius * 3 * CGFloat(1 - 0.75 * contraction)
+        return CGPoint(x: position.x + cos(phase) * length, y: position.y + sin(phase) * length)
+    }
+}
+
+/// Something your bacterium is working on, illustrated inside the cell.
+struct CellProcess: Identifiable {
+    enum Kind {
+        /// Detritus: digested outside by enzymes, sugar taken in, glycolysis,
+        /// then respiration in the membrane makes ATP.
+        case food
+        /// Poison: pulled in, broken into harmless pieces (costs ATP), pushed out.
+        case toxin
+        /// Nitrogen-rich compounds pumped out into the water.
+        case export
+    }
+
+    let id = UUID()
+    let kind: Kind
+    /// Where it touched the cell, as an angle in the cell's own frame (0 = front).
+    let angle: Double
+    var progress = 0.0
+
+    var duration: Double {
+        switch kind {
+        case .food, .toxin: 4
+        case .export: 1.4
+        }
+    }
 }
 
 /// Buckets particle indices on a coarse grid over the torus, so neighbours
@@ -269,8 +417,8 @@ final class MicrobeWorld {
     static let size = CGSize(width: 4800, height: 4800)
     /// Populations scale with the area of the water film (relative to a 2400 × 2400 film).
     static let areaScale = 4
-    static let cellLength: CGFloat = 36
-    static let cellWidth: CGFloat = 14
+    static let cellLength: CGFloat = 80
+    static let cellWidth: CGFloat = 32
     /// How many of each prey species the water film holds.
     static let preyTargets = (coccus: 70 * areaScale, flagellate: 35 * areaScale, ciliate: 12 * areaScale)
     static let maxHyphae = 60 * areaScale
@@ -279,6 +427,8 @@ final class MicrobeWorld {
     @ObservationIgnored private(set) var particles: [Particle] = []
     @ObservationIgnored private(set) var hyphae: [Hypha] = []
     @ObservationIgnored private(set) var amoebas: [Amoeba] = []
+    /// What is going on inside the player's cell right now.
+    @ObservationIgnored private(set) var processes: [CellProcess] = []
     @ObservationIgnored private(set) var cellPosition = CGPoint(x: 2400, y: 2400)
     @ObservationIgnored private(set) var heading = 0.0
     @ObservationIgnored private(set) var speed: CGFloat = 0
@@ -290,6 +440,11 @@ final class MicrobeWorld {
     /// Kinds whose swarming the player has already been told about.
     @ObservationIgnored private var announcedSwarms: Set<ParticleKind> = []
     @ObservationIgnored private var announcedLysis = false
+    @ObservationIgnored private var announcedIron = false
+    @ObservationIgnored private var announcedTun = false
+    @ObservationIgnored private var announcedWaking = false
+    /// Water quality below which water bears curl up into a tun, and above which they wake.
+    static let tunQuality = 0.32, wakeQuality = 0.40
     /// Multiplier on how fast pollution seeps in; halved in a pristine wetland.
     @ObservationIgnored private var seepage = 1.0
 
@@ -300,8 +455,12 @@ final class MicrobeWorld {
     private(set) var nutrients = 0.15
     private(set) var discovered: Set<MicrobeDiscovery> = []
     private(set) var latestDiscovery: MicrobeDiscovery?
+    /// Field-album sketches: each specimen as it looked the moment you touched it.
+    private(set) var sketches: [SpecimenSketch] = []
     private(set) var message: String?
     private(set) var poisonsFiltered = 0
+    /// One line describing the main process inside your cell.
+    private(set) var cellActivity = "Swimming through the soil water."
     private(set) var milestonesReached: Set<WaterMilestone> = []
     /// Shown as a banner for a few seconds after it is reached.
     private(set) var latestMilestone: WaterMilestone?
@@ -313,7 +472,11 @@ final class MicrobeWorld {
     /// The next milestone still to reach, if any.
     var nextMilestone: WaterMilestone? { WaterMilestone.allCases.first { !milestonesReached.contains($0) } }
 
-    init() {
+    /// The woodland layer this dive takes place in; it sets the colour of clean water.
+    let stratum: Stratum
+
+    init(stratum: Stratum = .ground) {
+        self.stratum = stratum
         startQuality = (1 - 0.65) * 0.6 + 0.15 * 0.4
         let n = Self.areaScale
         for _ in 0..<6 * n { spawnHypha(at: randomPoint(), length: Int.random(in: 30...60), grown: true) }
@@ -325,9 +488,10 @@ final class MicrobeWorld {
         }
         for _ in 0..<30 * n { spawn(.poison) }
         for _ in 0..<25 * n { spawn(.detritus) }
+        for _ in 0..<15 * n { spawn(.pollen) }
         for _ in 0..<4 * n { spawnAmoeba() }
         for kind in ParticleKind.haeckelKinds {
-            for _ in 0..<5 * n { spawn(kind) }
+            for _ in 0..<kind.abundance * n { spawn(kind) }
         }
         for _ in 0..<Self.preyTargets.coccus { spawn(.coccus) }
         for _ in 0..<Self.preyTargets.flagellate { spawn(.flagellate) }
@@ -344,10 +508,12 @@ final class MicrobeWorld {
         }
         energy -= 0.15
         nutrients = min(1, nutrients + 0.07)
+        for k in 0..<6 { startProcess(.export, angle: Double(k) / 6 * 2 * .pi) }
         for k in 0..<12 {
             let angle = Double(k) / 12 * 2 * .pi
             var bubble = Particle(kind: .nutrient, position: cellPosition, radius: 4, phase: angle)
-            bubble.velocity = CGVector(dx: cos(angle) * 60, dy: sin(angle) * 60)
+            // A quick push out of the cell; viscosity stops it within a few body lengths.
+            bubble.velocity = CGVector(dx: cos(angle) * 180, dy: sin(angle) * 180)
             particles.append(bubble)
         }
         say("Nutrients released – the water gets richer.")
@@ -364,6 +530,7 @@ final class MicrobeWorld {
         updateAmoebas(dt: dt)
         growHyphae(dt: dt)
         updateWater(dt: dt)
+        updateProcesses(dt: dt)
         checkMilestones()
         replenish()
     }
@@ -377,7 +544,19 @@ final class MicrobeWorld {
             let cell = CGPoint(x: base.x + d.dx, y: base.y + d.dy)
             return zip(hypha.points, hypha.points.dropFirst()).contains { distance(cell, toSegment: $0, $1) < 16 }
         }
-        if onHighway && !discovered.contains(.mycelium) { discover(.mycelium) }
+        if onHighway && !discovered.contains(.mycelium) {
+            // Sketch the threads around you, relative to your cell.
+            var sketch = makeSketch(.mycelium)
+            sketch.threads = hyphae.compactMap { hypha -> [CGPoint]? in
+                let points = hypha.points.map { point -> CGPoint in
+                    let d = Self.delta(from: cellPosition, to: point)
+                    return CGPoint(x: d.dx, y: d.dy)
+                }
+                return points.contains { hypot($0.x, $0.y) < 500 } ? points : nil
+            }
+            .prefix(6).map { $0 }
+            discover(.mycelium, sketch: sketch)
+        }
 
         var targetSpeed: CGFloat = 15
         if let steering, hypot(steering.dx, steering.dy) > 8 {
@@ -390,9 +569,16 @@ final class MicrobeWorld {
             energy = max(0, energy - 0.012 * dt)
         }
         if onHighway { targetSpeed *= 1.8 }
-        speed += (targetSpeed - speed) * min(1, 3 * dt)
-        cellPosition.x += cos(heading) * speed * dt
-        cellPosition.y += sin(heading) * speed * dt
+        // At this scale water is as thick as honey (Reynolds number ≈ 0.0001):
+        // there is no momentum, so speed follows the flagellar thrust almost
+        // instantly – stop pushing and the cell stops dead.
+        speed += (targetSpeed - speed) * min(1, 25 * dt)
+        // Brownian motion knocks the cell off course unless you keep steering,
+        // and jostles it sideways a little.
+        if steering == nil { heading += Self.gaussian() * sqrt(dt) * 0.12 }
+        let jostle = Self.brownianStep(radius: Self.cellLength / 2, dt: dt)
+        cellPosition.x += cos(heading) * speed * dt + jostle.dx
+        cellPosition.y += sin(heading) * speed * dt + jostle.dy
         cellPosition = Self.wrap(cellPosition)
 
         // Healthy, well-fed cells repair themselves.
@@ -409,11 +595,19 @@ final class MicrobeWorld {
         for i in particles.indices {
             var p = particles[i]
             p.age += dt
-            // Brownian motion of everything in the water film.
-            // Prey swim on their own (see updateFoodWeb).
-            let jitter = p.kind == .nutrient || p.kind.isPrey ? 0 : 14.0
-            p.velocity.dx += (Double.random(in: -1...1) * jitter - p.velocity.dx * 0.8) * dt * 3
-            p.velocity.dy += (Double.random(in: -1...1) * jitter - p.velocity.dy * 0.8) * dt * 3
+            // Viscosity: any velocity (e.g. a burst of released nutrients) dies
+            // away within a fraction of a second – nothing coasts.
+            let decay = exp(-8 * dt)
+            p.velocity.dx *= decay
+            p.velocity.dy *= decay
+            // Brownian motion shakes small things far more than large ones.
+            // Vorticella is anchored by its stalk; caught prey is held fast.
+            // Multicellular animals are far too big to be noticeably jostled.
+            if p.kind != .vorticella && !p.caught && p.radius < 30 {
+                let jostle = Self.brownianStep(radius: p.radius, dt: dt)
+                p.position.x += jostle.dx
+                p.position.y += jostle.dy
+            }
             let toCell = Self.delta(from: p.position, to: cellPosition)
             let d = hypot(toCell.dx, toCell.dy)
             // Phages drift towards a host they sense nearby.
@@ -423,6 +617,13 @@ final class MicrobeWorld {
             }
             p.position.x += p.velocity.dx * dt
             p.position.y += p.velocity.dy * dt
+            // Your swimming cell drags the thick water along with it; drifting
+            // particles nearby are carried too (Stokes flow, falling off as 1/distance).
+            if !p.kind.isPrey && !p.kind.isHaeckel && d > Self.cellLength / 2 && d < 260 {
+                let carry = min(0.45, 28 / d)
+                p.position.x += cos(heading) * speed * carry * dt
+                p.position.y += sin(heading) * speed * carry * dt
+            }
             p.position = Self.wrap(p.position)
 
             if p.kind == .nutrient && p.age > 3 { removed.insert(i) }
@@ -430,27 +631,37 @@ final class MicrobeWorld {
             if d < p.radius + MicrobeWorld.cellLength / 2 {
                 switch p.kind {
                 case .tailedPhage, .filamentousPhage, .envelopedVirus:
-                    if let discovery = p.kind.discovery { discover(discovery) }
+                    if let discovery = p.kind.discovery { discover(discovery, sketch: makeSketch(discovery, from: p)) }
                     health -= 0.22
                     say("A virus latched on! Swim away and eat to recover.")
                     removed.insert(i)
-                case .roundSpore, .ovalSpore, .diatom, .desmid, .heliozoan, .testateAmoeba:
-                    if let discovery = p.kind.discovery, !discovered.contains(discovery) { discover(discovery) }
-                    // Gently nudge it aside.
-                    if d > 0 {
+                case .roundSpore, .ovalSpore, .diatom, .desmid, .heliozoan, .testateAmoeba,
+                     .difflugia, .euglypha, .pinnularia, .keratella, .tardigrade, .nematode, .vorticella,
+             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite:
+                    if let discovery = p.kind.discovery, !discovered.contains(discovery) {
+                        discover(discovery, sketch: makeSketch(discovery, from: p))
+                    }
+                    // Gently nudge it aside (Vorticella is anchored).
+                    if d > 0 && p.kind != .vorticella {
                         p.position.x -= toCell.dx / d * 2
                         p.position.y -= toCell.dy / d * 2
                     }
                 case .poison:
                     toxicity = max(0, toxicity - 0.022)
-                    energy = max(0, energy - 0.035)
+                    // Breaking it down costs ATP; see updateProcesses.
+                    absorb(.toxin, at: toCell)
                     poisonsFiltered += 1
                     if poisonsFiltered == 1 || poisonsFiltered % 10 == 0 {
                         say("Poison broken down (\(poisonsFiltered) so far) – the water is cleaner.")
                     }
                     removed.insert(i)
                 case .detritus:
-                    energy = min(1, energy + 0.12)
+                    // The energy arrives as it is digested; see updateProcesses.
+                    absorb(.food, at: toCell)
+                    removed.insert(i)
+                case .pollen:
+                    if !discovered.contains(.pollen) { discover(.pollen, sketch: makeSketch(.pollen, from: p)) }
+                    absorb(.food, at: toCell)
                     removed.insert(i)
                 case .nutrient, .coccus, .flagellate, .ciliate:
                     break
@@ -535,13 +746,22 @@ final class MicrobeWorld {
                 switch p.kind {
                 case .coccus:
                     // Run and tumble: straight runs, then a random new direction.
-                    if !p.swarming && steer.fleeing == false && Double.random(in: 0...1) < 1.2 * dt {
+                    if !p.swarming && steer.fleeing == false && Double.random(in: 0...1) < 0.35 * dt {
                         p.heading = .random(in: 0...(2 * .pi))
                     }
                 case .flagellate:
-                    p.heading += (Double.random(in: -3...3) * dt + sin(p.age * 5 + p.phase) * 1.5 * dt) * wander
+                    // Flagellates swim in gentle helical arcs rather than jittering.
+                    p.heading += (sin(p.age * 0.7 + p.phase) * 0.6 + sin(p.age * 2.1 + p.phase * 1.7) * 0.4) * dt * wander
                 default:
                     p.heading += sin(p.age * 0.4 + p.phase) * 0.5 * dt * wander
+                }
+                // Ciliates digest the bacteria in their food vacuoles.
+                if p.meals > 0 {
+                    p.digest += dt
+                    if p.digest > 8 {
+                        p.digest = 0
+                        p.meals -= 1
+                    }
                 }
                 let boost = steer.fleeing ? 1.6 : (p.swarming ? 1.15 : 1)
                 let speed = p.kind.swimSpeed * individual * boost
@@ -556,63 +776,161 @@ final class MicrobeWorld {
         removed = IndexSet()
         particles.append(contentsOf: newborn)
 
-        // Collect who can be eaten once, so each predator scans only its food.
-        var preyIndices: [Int] = [], smallPreyIndices: [Int] = [], nutrientIndices: [Int] = []
-        for i in particles.indices {
-            switch particles[i].kind {
-            case .coccus, .flagellate:
-                preyIndices.append(i)
-                smallPreyIndices.append(i)
-            case .ciliate: preyIndices.append(i)
-            case .nutrient: nutrientIndices.append(i)
-            default: break
-            }
+        // Neighbour lookups for the larger organisms (reach up to 300 points).
+        let near = SpatialGrid(particles: particles, minimumCellSize: 300)
+        func edible(_ i: Int, _ kinds: Set<ParticleKind>) -> Bool {
+            kinds.contains(particles[i].kind) && !particles[i].caught && !removed.contains(i)
         }
 
-        // Predators and algae.
+        // Predators, grazers and algae.
         for j in particles.indices where particles[j].kind.isHaeckel {
             var h = particles[j]
             switch h.kind {
             case .heliozoan:
                 // Ambush: anything swimming into the axopods sticks and is reeled in.
-                let reach = h.radius * 2.2
-                for i in preyIndices where !particles[i].caught && !removed.contains(i) {
-                    let offset = Self.delta(from: h.position, to: particles[i].position)
-                    if abs(offset.dx) < reach, abs(offset.dy) < reach, hypot(offset.dx, offset.dy) < reach {
-                        particles[i].caught = true
-                        particles[i].target = h.position
-                    }
+                near.forEach(near: h.position, radius: h.radius * 2.2) { i, _, _ in
+                    guard particles[i].kind.isPrey, !particles[i].caught, !removed.contains(i) else { return }
+                    particles[i].caught = true
+                    particles[i].target = h.position
                 }
-            case .testateAmoeba:
-                // Slowly creeps after the nearest small prey and engulfs it.
-                var best: (index: Int, distance: CGFloat)?
-                for i in smallPreyIndices where !particles[i].caught && !removed.contains(i) {
-                    let offset = Self.delta(from: h.position, to: particles[i].position)
-                    guard abs(offset.dx) < 280, abs(offset.dy) < 280 else { continue }
-                    let d = hypot(offset.dx, offset.dy)
-                    if d < 280 && d < (best?.distance ?? .infinity) { best = (i, d) }
+            case .testateAmoeba, .difflugia, .euglypha:
+                // Shelled amoebae creep after the nearest small prey and engulf it.
+                var best: (index: Int, offset: CGVector, distance: CGFloat)?
+                near.forEach(near: h.position, radius: 280) { i, offset, d in
+                    guard edible(i, [.coccus, .flagellate]), d < (best?.distance ?? .infinity) else { return }
+                    best = (i, offset, d)
                 }
                 if let best {
-                    let toPrey = Self.delta(from: h.position, to: particles[best.index].position)
                     if best.distance < h.radius {
                         removed.insert(best.index)
                         h.meals += 1
                     } else {
-                        h.position.x += toPrey.dx / best.distance * 18 * dt
-                        h.position.y += toPrey.dy / best.distance * 18 * dt
+                        let pace = h.kind == .difflugia ? 12.0 : 18.0
+                        h.position.x += best.offset.dx / best.distance * pace * dt
+                        h.position.y += best.offset.dy / best.distance * pace * dt
+                    }
+                }
+            case .keratella, .tardigrade, .nematode, .copepod, .waterMite:
+                // Grazers roam and eat small prey that ends up at their mouth.
+                let toCell = Self.delta(from: h.position, to: cellPosition)
+                let dCell = hypot(toCell.dx, toCell.dy)
+                // Smooth, purposeful wandering: slow drifts of heading made from
+                // incommensurate waves, no per-frame dice rolls.
+                var turn = sin(h.age * 0.23 + h.phase) * 0.35 + sin(h.age * 0.071 + h.phase * 2.3) * 0.25
+                // Water bears plod: they turn even more slowly.
+                if h.kind == .tardigrade { turn *= 0.5 }
+                if h.kind == .nematode && dCell < 380 {
+                    // Bacteria-eating nematodes follow the scent of bacteria – including you.
+                    var delta = atan2(toCell.dy, toCell.dx) - h.heading
+                    while delta > .pi { delta -= 2 * .pi }
+                    while delta < -.pi { delta += 2 * .pi }
+                    turn = delta * 1.2
+                }
+                // Water bears shut down into a 'tun' when the water is poor: they pull
+                // in head and legs, lose most of their water and stop moving and
+                // eating. They wake again once the water is cleaner. `contraction`
+                // is the tun state (0 = active, 1 = tun).
+                var dormant = false
+                if h.kind == .tardigrade {
+                    let wasTun = h.contraction > 0.9
+                    if waterQuality < Self.tunQuality {
+                        h.contraction = min(1, h.contraction + 0.25 * dt)
+                    } else if waterQuality > Self.wakeQuality {
+                        h.contraction = max(0, h.contraction - 0.12 * dt)
+                    }
+                    dormant = h.contraction > 0.3
+                    if dCell < 700 {
+                        if h.contraction > 0.9 && !announcedTun {
+                            announcedTun = true
+                            say("This water bear has curled into a 'tun' – the water is too poor. Clean it and it will wake up.")
+                        } else if wasTun && h.contraction <= 0.9 && !announcedWaking {
+                            announcedWaking = true
+                            say("A water bear is waking from its tun – the water is good enough again!")
+                        }
+                    }
+                }
+                if dormant { turn = 0 }
+                h.heading += turn * dt
+                var pace: Double = switch h.kind {
+                case .keratella: 22
+                case .tardigrade: 8
+                case .copepod: 30
+                case .waterMite: 26
+                default: 18
+                }
+                // Copepods move in jerky hops.
+                if h.kind == .copepod { pace *= 0.2 + 2.4 * pow(max(0, sin(h.age * 2.5 + h.phase)), 6) }
+                // Water bears walk steadily, pausing now and then to probe with their stylets.
+                if h.kind == .tardigrade { pace *= min(1, max(0, 0.5 + 2 * sin(h.age * 0.13 + h.phase))) * (1 - h.contraction) }
+                h.position.x += cos(h.heading) * pace * dt
+                h.position.y += sin(h.heading) * pace * dt
+                let mouth = Self.wrap(CGPoint(x: h.position.x + cos(h.heading) * h.radius * 0.8,
+                                              y: h.position.y + sin(h.heading) * h.radius * 0.8))
+                let menu: Set<ParticleKind> = switch h.kind {
+                case .keratella: [.coccus, .flagellate]
+                case .tardigrade: [.flagellate, .ciliate]
+                case .copepod: [.coccus, .flagellate]
+                case .waterMite: [.ciliate, .flagellate]
+                default: [.coccus]
+                }
+                near.forEach(near: mouth, radius: h.radius * 0.45) { i, _, _ in
+                    guard !dormant, h.meals < 6, edible(i, menu) else { return }
+                    removed.insert(i)
+                    h.meals += 1
+                }
+                if h.kind == .nematode && dCell < h.radius * 0.5 + Self.cellLength * 0.4 {
+                    health -= 0.22 * dt
+                    if message == nil { say("A nematode is nibbling at you – swim away!") }
+                }
+            case .vorticella:
+                // Coils up when something large comes close, then slowly stretches out
+                // again; while open, its cilia whirl bacteria into the bell.
+                if Self.distance(h.position, cellPosition) < h.radius * 4.5 {
+                    h.contraction = 1
+                } else {
+                    h.contraction = max(0, h.contraction - 0.5 * dt)
+                }
+                if h.contraction < 0.3 {
+                    near.forEach(near: Self.wrap(h.bellPosition), radius: h.radius * 2.5) { i, offset, d in
+                        guard edible(i, [.coccus]) else { return }
+                        if d < h.radius * 0.6 {
+                            removed.insert(i)
+                            h.meals += 1
+                        } else {
+                            particles[i].position.x -= offset.dx / d * 30 * dt
+                            particles[i].position.y -= offset.dy / d * 30 * dt
+                            particles[i].position = Self.wrap(particles[i].position)
+                        }
+                    }
+                }
+            case .ironBacteria:
+                // Rusty iron-oxide stalks bind poison that drifts against them.
+                near.forEach(near: h.position, radius: h.radius) { i, _, _ in
+                    guard particles[i].kind == .poison, !removed.contains(i) else { return }
+                    removed.insert(i)
+                    toxicity = max(0, toxicity - 0.004)
+                    h.meals = min(6, h.meals + 1)
+                    if !announcedIron && Self.distance(h.position, cellPosition) < 700 {
+                        announcedIron = true
+                        say("Iron bacteria trapped poison on their rusty stalks!")
                     }
                 }
             default:
-                // Diatoms glide back and forth; desmids creep slowly. Both soak
-                // up nutrient bubbles and dissolved nutrients.
-                let glide = (h.kind == .diatom ? 10.0 : 3.0) * sin(h.age * 0.25 + h.phase)
+                // Diatoms glide back and forth; desmids creep slowly. All algae
+                // soak up nutrient bubbles and dissolved nutrients.
+                let pace: Double = switch h.kind {
+                case .desmid, .haematococcus: 3
+                case .melosira: 4
+                case .pinnularia, .synedra: 14
+                default: 10
+                }
+                let glide = pace * sin(h.age * 0.25 + h.phase)
                 h.position.x += cos(h.phase) * glide * dt
                 h.position.y += sin(h.phase) * glide * dt
-                for i in nutrientIndices where !removed.contains(i) {
-                    if Self.distance(particles[i].position, h.position) < h.radius * 1.6 {
-                        removed.insert(i)
-                        h.meals += 1
-                    }
+                near.forEach(near: h.position, radius: h.radius * 1.6) { i, _, _ in
+                    guard particles[i].kind == .nutrient, !removed.contains(i) else { return }
+                    removed.insert(i)
+                    h.meals += 1
                 }
                 if Double.random(in: 0...1) < nutrients * 0.25 * dt { h.meals += 1 }
             }
@@ -622,6 +940,8 @@ final class MicrobeWorld {
                 if h.digest > 15 {
                     h.digest = 0
                     h.meals -= 1
+                    // Nematodes excrete the extra nitrogen from the bacteria they eat.
+                    if h.kind == .nematode { nutrients = min(1, nutrients + 0.004) }
                 }
             }
             h.meals = min(h.meals, 6)
@@ -639,6 +959,7 @@ final class MicrobeWorld {
         var align = CGVector.zero, cohesion = CGVector.zero, separation = CGVector.zero
         var avoid = CGVector.zero, attract = CGVector.zero
         var mates = 0
+        var ate = 0
         let personal = p.radius * 4 + 6
         let kind = p.kind, radius = p.radius
 
@@ -662,8 +983,12 @@ final class MicrobeWorld {
                 return
             }
             switch (kind, other.kind) {
-            case (_, .testateAmoeba) where d < 140:
-                push(&avoid, offset, d, range: 140, sign: -1)
+            case (_, .testateAmoeba), (_, .difflugia), (_, .euglypha):
+                if d < 140 { push(&avoid, offset, d, range: 140, sign: -1) }
+            case (.coccus, .nematode), (.coccus, .keratella), (.flagellate, .keratella), (.flagellate, .tardigrade),
+                 (.coccus, .copepod), (.flagellate, .copepod), (.flagellate, .waterMite), (.ciliate, .waterMite):
+                let range = other.radius * 1.2 + 50
+                if d < range { push(&avoid, offset, d, range: range, sign: -1) }
             case (_, .heliozoan) where d < other.radius * 3.4:
                 push(&avoid, offset, d, range: other.radius * 3.4, sign: -1)
             case (_, .poison) where d < 45:
@@ -675,6 +1000,7 @@ final class MicrobeWorld {
                 // Ciliates sweep bacteria into their oral groove.
                 if d < radius + other.radius + 2 {
                     removed.insert(j)
+                    ate += 1
                 } else {
                     push(&attract, offset, d, range: 160, sign: 1)
                 }
@@ -689,6 +1015,7 @@ final class MicrobeWorld {
                 break
             }
         }
+        p.meals = min(4, p.meals + ate)
         // Large amoebae are few; check them directly.
         for a in amoebas {
             let offset = Self.delta(from: p.position, to: a.position)
@@ -780,7 +1107,15 @@ final class MicrobeWorld {
             }
 
             // Engulf the player's bacterium.
-            if d < a.radius + 70 && !discovered.contains(.amoeba) { discover(.amoeba) }
+            if d < a.radius + 70 && !discovered.contains(.amoeba) {
+                var sketch = makeSketch(.amoeba)
+                sketch.radius = Double(a.radius)
+                sketch.phase = a.phase
+                sketch.heading = a.heading
+                sketch.pods = a.pods
+                sketch.vacuoles = a.vacuoles
+                discover(.amoeba, sketch: sketch)
+            }
             if d < a.radius * 0.85 {
                 health -= 0.3 * dt
                 if message == nil { say("An amoeba is engulfing you – swim away fast!") }
@@ -830,6 +1165,70 @@ final class MicrobeWorld {
         if latestMilestone != nil && time - milestoneTime > 6 { latestMilestone = nil }
     }
 
+    // MARK: Inside the cell
+
+    /// Something touched the cell at `offset` (from the cell centre): start
+    /// illustrating how the cell deals with it.
+    private func absorb(_ kind: CellProcess.Kind, at offset: CGVector) {
+        startProcess(kind, angle: atan2(-offset.dy, -offset.dx) - heading)
+    }
+
+    private func startProcess(_ kind: CellProcess.Kind, angle: Double) {
+        guard processes.count < 16 else {
+            // Too busy to show it: settle the energy at once.
+            if kind == .food { energy = min(1, energy + 0.12) }
+            if kind == .toxin { energy = max(0, energy - 0.035) }
+            return
+        }
+        processes.append(CellProcess(kind: kind, angle: angle))
+    }
+
+    /// Advances the digestion pipelines. Food pays out a little ATP in
+    /// glycolysis and most of it in respiration; breaking down poison costs ATP.
+    private func updateProcesses(dt: Double) {
+        for i in processes.indices {
+            processes[i].progress += dt
+            let t = processes[i].progress
+            switch processes[i].kind {
+            case .food:
+                if t >= 1 && t < 2.5 { energy += 0.01 / 1.5 * dt }
+                if t >= 2.5 && t < 4 { energy += 0.11 / 1.5 * dt }
+            case .toxin:
+                if t >= 1 && t < 3 { energy -= 0.035 / 2 * dt }
+            case .export:
+                break
+            }
+        }
+        energy = min(1, max(0, energy))
+        processes.removeAll { $0.progress >= $0.duration }
+
+        // Describe the most interesting thing going on.
+        func any(_ kind: CellProcess.Kind, _ range: Range<Double>) -> Bool {
+            processes.contains { $0.kind == kind && range.contains($0.progress) }
+        }
+        let activity: String
+        if any(.toxin, 1..<3) {
+            activity = "Enzymes break the poison into harmless pieces – this uses up ATP."
+        } else if any(.toxin, 0..<1) {
+            activity = "Transport proteins pull the poison through the cell wall."
+        } else if any(.food, 2.5..<4) {
+            activity = "Respiration in the membrane turns pyruvate into lots of ATP (about 30 per sugar)."
+        } else if any(.food, 1..<2.5) {
+            activity = "Glycolysis: in the cytoplasm, sugar is split into pyruvate (+2 ATP)."
+        } else if any(.food, 0..<1) {
+            activity = "Your cell releases enzymes that digest the detritus outside."
+        } else if any(.export, 0..<1.4) {
+            activity = "Pumps in the membrane push nitrogen-rich compounds out into the water."
+        } else if energy < 0.1 {
+            activity = "Out of energy – find amber detritus to eat."
+        } else if speed > 40 {
+            activity = "The flagellar motor spins, driven by protons flowing back into the cell."
+        } else {
+            activity = "Ribosomes build proteins from the instructions in your DNA."
+        }
+        if activity != cellActivity { cellActivity = activity }
+    }
+
     /// Celebrates each water-quality milestone the first time it is reached
     /// and hands out its reward.
     private func checkMilestones() {
@@ -874,12 +1273,28 @@ final class MicrobeWorld {
         let poisonTarget = Int((8 + 35 * toxicity) * Double(n))
         if count(.poison) < poisonTarget { spawn(.poison) }
         if count(.detritus) < 20 * n { spawn(.detritus) }
+        if count(.pollen) < 12 * n { spawn(.pollen) }
         if count(.coccus) < Self.preyTargets.coccus { spawn(.coccus) }
         if count(.flagellate) < Self.preyTargets.flagellate { spawn(.flagellate) }
         if count(.ciliate) < Self.preyTargets.ciliate { spawn(.ciliate) }
         if particles.filter(\.kind.isVirus).count < 12 * n {
             spawn([ParticleKind.tailedPhage, .filamentousPhage, .envelopedVirus].randomElement() ?? .tailedPhage)
         }
+    }
+
+    // MARK: Viscosity and Brownian motion
+
+    /// Standard normal random number (Box–Muller).
+    static func gaussian() -> Double {
+        let u1 = Double.random(in: Double.ulpOfOne...1), u2 = Double.random(in: 0...1)
+        return sqrt(-2 * log(u1)) * cos(2 * .pi * u2)
+    }
+
+    /// Random Brownian displacement for one time step. Diffusion falls with
+    /// size (Stokes–Einstein: D ∝ 1/radius), so the step scales with 1/√radius.
+    static func brownianStep(radius: CGFloat, dt: Double) -> CGVector {
+        let scale = sqrt(dt) * 8 / sqrt(Double(max(radius, 2)))
+        return CGVector(dx: gaussian() * scale, dy: gaussian() * scale)
     }
 
     // MARK: Torus geometry
@@ -906,10 +1321,28 @@ final class MicrobeWorld {
 
     // MARK: Helpers
 
-    private func discover(_ discovery: MicrobeDiscovery) {
+    private func discover(_ discovery: MicrobeDiscovery, sketch: SpecimenSketch? = nil) {
         guard !discovered.contains(discovery) else { return }
         discovered.insert(discovery)
         latestDiscovery = discovery
+        sketches.append(sketch ?? makeSketch(discovery))
+    }
+
+    /// A record of the moment of discovery, with the pose of `particle` if given.
+    private func makeSketch(_ discovery: MicrobeDiscovery, from particle: Particle? = nil) -> SpecimenSketch {
+        var sketch = SpecimenSketch(discoveryID: discovery.rawValue, finder: "", date: .now,
+                                    stratum: stratum, diveTime: time)
+        if let particle {
+            sketch.radius = Double(particle.radius)
+            sketch.phase = particle.phase
+            sketch.heading = particle.heading
+            sketch.age = particle.age
+            sketch.meals = particle.meals
+            sketch.digest = particle.digest
+            sketch.contraction = particle.contraction
+            sketch.germinated = particle.germinated
+        }
+        return sketch
     }
 
     func dismissDiscovery() { latestDiscovery = nil }
@@ -935,14 +1368,15 @@ final class MicrobeWorld {
         case .poison: 9
         case .detritus: 8
         case .nutrient: 4
-        case .diatom: 42
-        case .desmid: 48
-        case .heliozoan: 30
-        case .testateAmoeba: 36
-        // Prey come in a range of sizes.
-        case .coccus: .random(in: 2.5...4)
-        case .flagellate: .random(in: 5...8)
-        case .ciliate: .random(in: 13...20)
+        case .diatom, .desmid, .heliozoan, .testateAmoeba,
+             .difflugia, .euglypha, .pinnularia, .keratella, .tardigrade, .nematode, .vorticella,
+             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite:
+            kind.baseRadius * .random(in: 0.85...1.15)
+        // Prey come in a range of sizes; the plankton is drawn large enough to see inside.
+        case .pollen: .random(in: 14...18)
+        case .coccus: .random(in: 6...9)
+        case .flagellate: .random(in: 14...20)
+        case .ciliate: .random(in: 32...44)
         }
         var particle = Particle(kind: kind, position: randomPoint(awayFromCell: true), radius: radius, phase: .random(in: 0...(2 * .pi)))
         particle.heading = .random(in: 0...(2 * .pi))
@@ -972,5 +1406,39 @@ final class MicrobeWorld {
         let abx = b.x - a.x, aby = b.y - a.y
         let t = max(0, min(1, ((p.x - a.x) * abx + (p.y - a.y) * aby) / max(abx * abx + aby * aby, 0.001)))
         return hypot(p.x - (a.x + t * abx), p.y - (a.y + t * aby))
+    }
+}
+
+// MARK: - Water in each woodland layer
+
+extension Stratum {
+    /// Where the water film of a dive is, in this layer.
+    var dropName: String {
+        switch self {
+        case .air: "Raindrop"
+        case .treetops: "Dew on a leaf"
+        case .branches: "Water film on bark"
+        case .stems: "Stemflow down the trunk"
+        case .ground: "Water in the moss"
+        case .topsoil: "Soil pore water"
+        case .roots: "Water around the roots"
+        case .deepSoil: "Groundwater"
+        }
+    }
+
+    /// Colour of clean water in this layer, as seen under the microscope:
+    /// sky-blue rain, leaf-green dew, tea-coloured stemflow full of tannins,
+    /// humic brown soil water, cool groundwater.
+    var cleanWaterRGB: SIMD3<Double> {
+        switch self {
+        case .air: SIMD3(0.42, 0.70, 1.00)
+        case .treetops: SIMD3(0.62, 0.90, 0.60)
+        case .branches: SIMD3(0.55, 0.86, 0.80)
+        case .stems: SIMD3(0.98, 0.80, 0.50)
+        case .ground: SIMD3(0.80, 0.90, 0.55)
+        case .topsoil: SIMD3(0.88, 0.72, 0.52)
+        case .roots: SIMD3(0.95, 0.74, 0.70)
+        case .deepSoil: SIMD3(0.60, 0.80, 0.94)
+        }
     }
 }

@@ -13,6 +13,10 @@ struct ContentView: View {
     @State private var victoryDismissed = false
     @State private var showSplash = true
     @State private var diving = false
+    @State private var showGuide = false
+    @State private var showAlbum = false
+    /// The guide opens by itself only on the very first launch.
+    @AppStorage("hasSeenOverviewGuide") private var hasSeenGuide = false
 
     var body: some View {
         ZStack {
@@ -24,12 +28,24 @@ struct ContentView: View {
                 case .volume:
                     // Top-down focal plane of the active stratum, with the
                     // strata directly above and below faint and out of focus.
-                    LayerCanvas(model: model, stratum: model.stratum, depthRange: 1, faintNeighbours: true)
+                    LayerCanvas(model: model, stratum: model.stratum, depthRange: 1, faintNeighbours: true,
+                                initialZoom: 2.5)
                 case .layer:
                     LayerCanvas(model: model, stratum: model.stratum)
                 case .section:
                     SectionCanvas(model: model)
                 }
+            }
+            .overlay(alignment: .topLeading) {
+                Button {
+                    withAnimation(.easeInOut) { showGuide = true }
+                } label: {
+                    Label("How to play", systemImage: "questionmark.circle.fill")
+                        .font(.callout.bold())
+                }
+                .buttonStyle(.bordered)
+                .background(.regularMaterial, in: .capsule)
+                .padding(8)
             }
             .padding(.top, 70)
             .padding(.bottom, 110)
@@ -50,12 +66,37 @@ struct ContentView: View {
                         }
                         .buttonStyle(.borderedProminent)
                         .tint(Color(red: 0.55, green: 0.45, blue: 0.75))
+                        Button {
+                            withAnimation(.easeInOut) { showAlbum = true }
+                        } label: {
+                            Label("Field album (\(model.album.pages.count))", systemImage: "book.closed.fill")
+                                .font(.caption.bold())
+                                .frame(width: 150)
+                        }
+                        .buttonStyle(.bordered)
+                        .background(.regularMaterial, in: .capsule)
                     }
                 }
                 Spacer()
                 EcologyPanel(model: model)
             }
             .padding(10)
+
+            if showGuide {
+                Color.black.opacity(0.25)
+                    .ignoresSafeArea()
+                    .onTapGesture { closeGuide() }
+                OverviewGuide(model: model) { closeGuide() }
+                    .transition(.scale(scale: 0.95).combined(with: .opacity))
+            }
+
+            if showAlbum {
+                FieldAlbumView(album: model.album, me: model.playerName) {
+                    withAnimation(.easeInOut) { showAlbum = false }
+                }
+                .transition(.opacity)
+                .zIndex(2)
+            }
 
             if model.terrain == nil || showSplash {
                 ZStack {
@@ -75,7 +116,7 @@ struct ContentView: View {
 
             if diving {
                 // Runs locally; the shared woods keep going in the background.
-                MicrobeDiveView { improvement, discoveries in
+                MicrobeDiveView(stratum: model.stratum, onDiscover: { model.recordSpecimen($0) }) { improvement, discoveries in
                     model.completeMicrobeDive(improvement: improvement, discoveries: discoveries)
                     withAnimation(.easeInOut) { diving = false }
                 }
@@ -88,7 +129,15 @@ struct ContentView: View {
             model.start()
             try? await Task.sleep(for: .seconds(2))
             withAnimation(.easeOut(duration: 0.6)) { showSplash = false }
+            if !hasSeenGuide {
+                withAnimation(.easeInOut.delay(0.4)) { showGuide = true }
+            }
         }
+    }
+
+    private func closeGuide() {
+        hasSeenGuide = true
+        withAnimation(.easeInOut) { showGuide = false }
     }
 }
 
