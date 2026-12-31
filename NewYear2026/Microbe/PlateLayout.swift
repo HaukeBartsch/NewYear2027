@@ -118,12 +118,7 @@ struct PlateLayout {
             if species.bodyPlan == .pollen { particle.phase = sketch.phase }
 
             let (angle, standard) = anatomy(of: particle, time: sketch.diveTime)
-            // The species may rename the body plan's labels, or drop them ("").
-            let local = standard.compactMap { mark -> AnatomyMark? in
-                guard let renamed = species.anatomyLabels[mark.label] else { return mark }
-                return renamed.isEmpty ? nil : AnatomyMark(label: renamed, point: mark.point)
-            }
-            let marks = local.map { mark in
+            let marks = renamed(standard, for: species).map { mark in
                 let q = rotate(mark.point, by: angle)
                 return AnatomyMark(label: mark.label, point: CGPoint(x: centre.x + q.x * r, y: centre.y + q.y * r))
             }
@@ -383,6 +378,30 @@ struct PlateLayout {
     }
 
     // MARK: Anatomy
+
+    /// The labelled anatomy of `particle` as `MicroscopeRenderer.drawSpecimen`
+    /// draws it at `time`, in points relative to the particle's position.
+    static func marks(of particle: Particle, time: Double) -> [AnatomyMark] {
+        guard let species = particle.kind.species else { return [] }
+        let (angle, standard) = anatomy(of: particle, time: time)
+        return renamed(standard, for: species).map { mark in
+            let q = rotate(mark.point, by: angle)
+            return AnatomyMark(label: mark.label, point: CGPoint(x: q.x * particle.radius, y: q.y * particle.radius))
+        }
+    }
+
+    /// The labelled anatomy of an amoeba, on the page.
+    static func marks(of amoeba: Amoeba) -> [AnatomyMark] {
+        amoebaMarks(amoeba)
+    }
+
+    /// The species may rename the body plan's labels, or drop them ("").
+    private static func renamed(_ marks: [AnatomyMark], for species: Species) -> [AnatomyMark] {
+        marks.compactMap { mark in
+            guard let renamed = species.anatomyLabels[mark.label] else { return mark }
+            return renamed.isEmpty ? nil : AnatomyMark(label: renamed, point: mark.point)
+        }
+    }
 
     /// Labels of a body assembled from parts: each labelled part is marked
     /// where it sits (organelles) or part-way along it (appendages).

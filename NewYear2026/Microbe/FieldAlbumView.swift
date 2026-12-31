@@ -25,6 +25,8 @@ struct FieldAlbumView: View {
     let me: String
     let onClose: () -> Void
     @State private var spread = 0
+    /// Showing the sorting table instead of the pages.
+    @State private var sorting = false
 
     var body: some View {
         GeometryReader { proxy in
@@ -51,6 +53,10 @@ struct FieldAlbumView: View {
                             .opacity(0.8)
                         Spacer()
                         contents(pages: pages, perSpread: perSpread)
+                        Button("Sorting Table", systemImage: "square.grid.3x3") { sorting = true }
+                            .font(.custom(handFont, size: 18))
+                            .buttonStyle(.bordered)
+                            .disabled(pages.isEmpty)
                         Button("Close", systemImage: "xmark.circle.fill", action: onClose)
                             .labelStyle(.iconOnly)
                             .font(.title)
@@ -90,7 +96,13 @@ struct FieldAlbumView: View {
                     .buttonStyle(.bordered)
                     .foregroundStyle(Color(red: 0.95, green: 0.90, blue: 0.80))
                 }
+
+                if sorting {
+                    CreatureSortingView(album: album) { sorting = false }
+                        .transition(.opacity)
+                }
             }
+            .animation(.easeInOut(duration: 0.25), value: sorting)
             .frame(width: proxy.size.width, height: proxy.size.height)
             .contentShape(.rect)
             .gesture(
@@ -303,30 +315,30 @@ struct AlbumPageView: View {
                 context.draw(text, in: rect)
                 let lineWidth = text.measure(in: CGSize(width: columnWidth, height: 400)).width
                 let start = CGPoint(x: onLeft ? rect.minX + lineWidth + 5 : rect.minX - 5, y: rect.minY + 9)
-                drawArrow(from: start, to: mark.point, bend: index % 2 == 0 ? 1 : -1, in: context)
+                drawPencilArrow(from: start, to: mark.point, bend: index % 2 == 0 ? 1 : -1, in: context)
             }
         }
     }
+}
 
-    /// A slightly bowed, double-traced pencil arrow.
-    private func drawArrow(from start: CGPoint, to target: CGPoint, bend: CGFloat, in context: GraphicsContext) {
-        let dx = target.x - start.x, dy = target.y - start.y
-        let length = max(hypot(dx, dy), 1)
-        let end = CGPoint(x: target.x - dx / length * 4, y: target.y - dy / length * 4)
-        let control = CGPoint(x: (start.x + end.x) / 2 - dy / length * length * 0.12 * bend,
-                              y: (start.y + end.y) / 2 + dx / length * length * 0.12 * bend)
-        var path = Path()
-        path.move(to: start)
-        path.addQuadCurve(to: end, control: control)
-        let angle = atan2(end.y - control.y, end.x - control.x)
-        for side in [-0.45, 0.45] {
-            path.move(to: end)
-            path.addLine(to: CGPoint(x: end.x - cos(angle + side) * 9, y: end.y - sin(angle + side) * 9))
-        }
-        context.stroke(path, with: .color(graphite.opacity(0.85)), style: StrokeStyle(lineWidth: 1.1, lineCap: .round))
-        context.stroke(path.applying(CGAffineTransform(translationX: 0.6, y: 0.5)), with: .color(graphite.opacity(0.3)),
-                       style: StrokeStyle(lineWidth: 0.8, lineCap: .round))
+/// A slightly bowed, double-traced pencil arrow, as on the album plates.
+func drawPencilArrow(from start: CGPoint, to target: CGPoint, bend: CGFloat, in context: GraphicsContext) {
+    let dx = target.x - start.x, dy = target.y - start.y
+    let length = max(hypot(dx, dy), 1)
+    let end = CGPoint(x: target.x - dx / length * 4, y: target.y - dy / length * 4)
+    let control = CGPoint(x: (start.x + end.x) / 2 - dy / length * length * 0.12 * bend,
+                          y: (start.y + end.y) / 2 + dx / length * length * 0.12 * bend)
+    var path = Path()
+    path.move(to: start)
+    path.addQuadCurve(to: end, control: control)
+    let angle = atan2(end.y - control.y, end.x - control.x)
+    for side in [-0.45, 0.45] {
+        path.move(to: end)
+        path.addLine(to: CGPoint(x: end.x - cos(angle + side) * 9, y: end.y - sin(angle + side) * 9))
     }
+    context.stroke(path, with: .color(graphite.opacity(0.85)), style: StrokeStyle(lineWidth: 1.1, lineCap: .round))
+    context.stroke(path.applying(CGAffineTransform(translationX: 0.6, y: 0.5)), with: .color(graphite.opacity(0.3)),
+                   style: StrokeStyle(lineWidth: 0.8, lineCap: .round))
 }
 
 /// Title, corner notes, the field note and the red record box of a plate.

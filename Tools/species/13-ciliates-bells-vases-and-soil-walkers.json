@@ -1,0 +1,1780 @@
+[
+ {
+  "id": "amphileptus",
+  "title": "Swan-necked hunter",
+  "icon": "🦢",
+  "latin": "Amphileptus procerus",
+  "family": "Amphileptidae",
+  "group": "Ciliophora · predatory ciliate",
+  "size": "0.2–0.4 mm",
+  "fact": "Amphileptus is a flat, knife-shaped ciliate with a long flexible neck. It glides over bell animalcules, slips its mouth slit over one and swallows it whole, stalk and all.",
+  "radius": 52,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 18,
+   "gait": "tracking",
+   "menu": [
+    "ciliate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.13,
+    0.2,
+    0.28,
+    0.34,
+    0.36,
+    0.34,
+    0.28,
+    0.16
+   ],
+   "ends": [
+    0.6,
+    0.8
+   ],
+   "bend": 0.15,
+   "tint": [
+    0.88,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 10
+   },
+   "label": "Flattened body with a long neck",
+   "motion": {
+    "undulation": 0.08,
+    "waves": 0.7,
+    "frequency": 0.7,
+    "metaboly": 0.06
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 30,
+     "length": 0.07,
+     "beat": 9,
+     "label": "Fine body cilia"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": -0.15,
+     "offset": 0.15,
+     "size": 0.12,
+     "label": "Two macronuclei"
+    },
+    {
+     "kind": "macronucleus",
+     "at": 0.15,
+     "offset": 0.15,
+     "size": 0.12
+    },
+    {
+     "kind": "granules",
+     "at": 0.6,
+     "offset": -0.3,
+     "span": 0.3,
+     "count": 10,
+     "size": 0.02,
+     "label": "Toxicysts along the mouth slit"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.3,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.12,
+     "drift": 0.3
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.6,
+     "offset": -0.2,
+     "size": 0.09
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Amphileptus_procerus_(7003932618).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "caenomorpha",
+  "title": "Medusa ciliate",
+  "icon": "🎐",
+  "latin": "Caenomorpha medusula",
+  "family": "Caenomorphidae",
+  "group": "Ciliophora · anaerobic ciliate",
+  "size": "0.08–0.12 mm",
+  "fact": "Caenomorpha lives in black, oxygen-free mud. Its bell-shaped body ends in a long spine, and it spins as it swims. It has no mitochondria; partner bacteria inside it make its energy instead.",
+  "radius": 34,
+  "abundance": {
+   "deepSoil": 2,
+   "ground": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 20
+  },
+  "anatomy": {
+   "profile": [
+    0.55,
+    0.62,
+    0.6,
+    0.52,
+    0.42,
+    0.3,
+    0.18,
+    0.1,
+    0.06
+   ],
+   "ends": [
+    0.9,
+    0.3
+   ],
+   "tint": [
+    0.78,
+    0.74,
+    0.66
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "ribs",
+    "count": 10,
+    "twist": 0.8
+   },
+   "label": "Spiralled bell",
+   "motion": {
+    "rocking": 30,
+    "frequency": 2.0
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.85,
+     "side": "both",
+     "span": 0.25,
+     "count": 10,
+     "length": 0.2,
+     "beat": 10,
+     "label": "Skirt of long cilia"
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "length": 0.9,
+     "width": 0.7,
+     "label": "Long tail spine"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.4,
+     "size": 0.14
+    },
+    {
+     "kind": "granules",
+     "at": 0.3,
+     "span": 0.6,
+     "count": 24,
+     "size": 0.025,
+     "color": [
+      0.3,
+      0.3,
+      0.28
+     ],
+     "label": "Partner bacteria in place of mitochondria"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Caenomorpha_medusula_-_Ciliat_bizarre_(8122194068).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "cinetochilum",
+  "title": "Pearl ciliate",
+  "icon": "🦪",
+  "latin": "Cinetochilum margaritaceum",
+  "family": "Cinetochilidae",
+  "group": "Ciliophora · scuticociliate",
+  "size": "0.015–0.04 mm",
+  "fact": "Cinetochilum is a tiny, flat, pearly oval that turns up in almost every pond and wet moss sample. It hops about on a few long tail cilia, eating bacteria.",
+  "radius": 18,
+  "abundance": {
+   "ground": 3,
+   "stems": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 18,
+   "gait": "hopping",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.64,
+    0.7,
+    0.72,
+    0.72,
+    0.7,
+    0.66,
+    0.58,
+    0.46
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.4,
+   "texture": {
+    "kind": "ribs",
+    "count": 8
+   },
+   "label": "Flat, shiny oval",
+   "motion": {
+    "rocking": 18,
+    "frequency": 1.6
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 16,
+     "length": 0.08,
+     "beat": 8
+    },
+    {
+     "kind": "cilia",
+     "at": -1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.35,
+     "angle": 25,
+     "beat": 4,
+     "label": "Long tail cilia"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.1,
+     "size": 0.22
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.6,
+     "size": 0.14
+    },
+    {
+     "kind": "mastax",
+     "at": 0.2,
+     "offset": -0.4,
+     "size": 0.12,
+     "label": "Mouth on the right side"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cinetochilium_magaritaceum_-_400x_(13895749243).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "climacostomum",
+  "title": "Green funnel ciliate",
+  "icon": "🥬",
+  "latin": "Climacostomum virens",
+  "family": "Climacostomidae",
+  "group": "Ciliophora · heterotrich",
+  "size": "0.1–0.3 mm",
+  "fact": "Climacostomum is a big sack with a gaping funnel of a mouth. It is bright green from hundreds of Chlorella algae living inside, which share sugar with their host.",
+  "radius": 56,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 12,
+   "gait": "plodding",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.5,
+    0.52,
+    0.52,
+    0.5,
+    0.48,
+    0.44,
+    0.38,
+    0.28
+   ],
+   "ends": [
+    0.7,
+    0.9
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.5
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "striae",
+    "count": 12
+   },
+   "label": "Sack-shaped body",
+   "motion": {
+    "metaboly": 0.05,
+    "frequency": 0.4
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.8,
+     "side": "left",
+     "span": 0.4,
+     "count": 16,
+     "length": 0.15,
+     "beat": 7,
+     "sweep": 25,
+     "width": 1.2,
+     "label": "Membranelles round the funnel mouth"
+    },
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 24,
+     "length": 0.06,
+     "beat": 8
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": -0.05,
+     "span": 0.85,
+     "count": 40,
+     "size": 0.05,
+     "color": [
+      0.3,
+      0.6,
+      0.25
+     ],
+     "label": "Chlorella partners"
+    },
+    {
+     "kind": "mastax",
+     "at": 0.7,
+     "offset": -0.2,
+     "size": 0.25,
+     "label": "Funnel-shaped mouth"
+    },
+    {
+     "kind": "macronucleus",
+     "at": -0.15,
+     "size": 0.18,
+     "label": "Ribbon-like macronucleus"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.75,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Climacostomum_from_Friedrich_Stein.jpg",
+   "license": "Public domain",
+   "artist": "Friedrich Stein"
+  }
+ },
+ {
+  "id": "codonella",
+  "title": "Vase tintinnid",
+  "icon": "🏺",
+  "latin": "Codonella cratera",
+  "family": "Codonellidae",
+  "group": "Ciliophora · tintinnid",
+  "size": "0.05–0.08 mm",
+  "fact": "Codonella builds a little vase from mineral grains glued together and swims mouth-first, its crown of cilia sticking out of the opening. Most tintinnids live in the sea – this one lives in lakes and ponds.",
+  "radius": 30,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 18
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.38,
+    0.32,
+    0.42,
+    0.52,
+    0.56,
+    0.54,
+    0.46,
+    0.28
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.76,
+    0.68,
+    0.52
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.12,
+   "texture": {
+    "kind": "grains",
+    "count": 50
+   },
+   "label": "Lorica of glued grains with a collar",
+   "motion": {
+    "rocking": 14,
+    "frequency": 1.0
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 16,
+     "length": 0.3,
+     "beat": 7,
+     "label": "Crown of membranelles"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": -0.1,
+     "size": 0.16
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.1,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.1,
+     "drift": 0.3
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Codonella_cratera_(Leidy,_1877)_Imhof,_1885_in_Kudo_1939.jpg",
+   "license": "CC0",
+   "artist": "R. R. Kudo"
+  }
+ },
+ {
+  "id": "condylostoma",
+  "title": "Bead-chain ciliate",
+  "icon": "📿",
+  "latin": "Condylostoma vorticella",
+  "family": "Condylostomatidae",
+  "group": "Ciliophora · heterotrich",
+  "size": "0.2–0.4 mm",
+  "fact": "Condylostoma is a large, soft ciliate with a wide mouth field and a macronucleus like a string of beads. It gulps diatoms, flagellates and even other ciliates.",
+  "radius": 58,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 14,
+   "gait": "steady",
+   "menu": [
+    "flagellate",
+    "ciliate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.34,
+    0.42,
+    0.42,
+    0.4,
+    0.38,
+    0.36,
+    0.34,
+    0.3,
+    0.2
+   ],
+   "ends": [
+    0.9,
+    0.7
+   ],
+   "tint": [
+    0.86,
+    0.82,
+    0.74
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 14
+   },
+   "label": "Soft, flexible body",
+   "motion": {
+    "metaboly": 0.1,
+    "frequency": 0.4,
+    "undulation": 0.03
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.7,
+     "side": "left",
+     "span": 0.5,
+     "count": 18,
+     "length": 0.14,
+     "beat": 7,
+     "sweep": 25,
+     "width": 1.2,
+     "label": "Band of membranelles"
+    },
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 28,
+     "length": 0.06,
+     "beat": 8
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "beadedMacronucleus",
+     "at": -0.05,
+     "span": 0.7,
+     "count": 9,
+     "size": 0.08,
+     "label": "Beaded macronucleus"
+    },
+    {
+     "kind": "mastax",
+     "at": 0.7,
+     "offset": 0.1,
+     "size": 0.22,
+     "label": "Wide mouth field"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0,
+     "span": 0.6,
+     "count": 5,
+     "size": 0.1,
+     "drift": 0.4,
+     "color": [
+      0.6,
+      0.55,
+      0.3
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Condylostoma_in_Kahl_1932_%26_1935.png",
+   "license": "CC0",
+   "artist": "Alfred Kahl"
+  }
+ },
+ {
+  "id": "cothurnia",
+  "title": "Boot bell",
+  "icon": "👢",
+  "latin": "Cothurnia crystallina",
+  "family": "Vaginicolidae",
+  "group": "Ciliophora · peritrich",
+  "size": "0.1–0.15 mm",
+  "fact": "Cothurnia is a bell animalcule that lives in a clear, boot-shaped case on a short stalk. When disturbed it snaps back into the case and a lid swings shut.",
+  "radius": 34,
+  "abundance": {
+   "stems": 2,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.18,
+    0.26,
+    0.32,
+    0.36,
+    0.38,
+    0.38,
+    0.38,
+    0.36,
+    0.32
+   ],
+   "ends": [
+    0.5,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.35,
+   "cuticle": 0.1,
+   "label": "Clear lorica (case)",
+   "motion": {
+    "contraction": 0.3,
+    "contractionPeriod": 8
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 6,
+     "label": "Mouth crown"
+    },
+    {
+     "kind": "tentacle",
+     "at": -1,
+     "side": "axial",
+     "length": 0.3,
+     "beat": 0.02,
+     "sweep": 2,
+     "width": 1.2,
+     "label": "Short stalk"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.1,
+     "size": 0.16
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.3,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.08,
+     "drift": 0.3
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.7,
+     "offset": 0.3,
+     "size": 0.08
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_40872_Cothurnia_crystallini.jpeg",
+   "license": "Public domain",
+   "artist": "Gary N. Calkins"
+  }
+ },
+ {
+  "id": "cyclidium",
+  "title": "Sail ciliate",
+  "icon": "⛵",
+  "latin": "Cyclidium glaucoma",
+  "family": "Cyclidiidae",
+  "group": "Ciliophora · scuticociliate",
+  "size": "0.015–0.03 mm",
+  "fact": "Cyclidium hangs motionless with its cilia stiff, then raises a sail-like membrane to filter bacteria – and darts off with a sudden jump when disturbed. It is one of the most common soil and pond ciliates.",
+  "radius": 16,
+  "abundance": {
+   "ground": 3,
+   "topsoil": 2,
+   "roots": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 20,
+   "gait": "hopping",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.34,
+    0.44,
+    0.48,
+    0.5,
+    0.5,
+    0.48,
+    0.44,
+    0.38,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.4,
+   "texture": {
+    "kind": "ribs",
+    "count": 8
+   },
+   "label": "Small oval body",
+   "motion": {
+    "rocking": 10,
+    "frequency": 0.8
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 14,
+     "length": 0.14,
+     "beat": 2,
+     "label": "Stiff cilia"
+    },
+    {
+     "kind": "lobe",
+     "at": 0.2,
+     "side": "right",
+     "length": 0.45,
+     "beat": 3,
+     "sweep": 25,
+     "label": "Sail-like membrane"
+    },
+    {
+     "kind": "cilia",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.5,
+     "beat": 1,
+     "label": "Single tail cilium"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.3,
+     "size": 0.22
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.7,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5215850578",
+   "license": "CC BY 4.0",
+   "artist": "Igor Shelpiakov"
+  }
+ },
+ {
+  "id": "gonostomum",
+  "title": "Soil walker",
+  "icon": "🚶",
+  "latin": "Gonostomum affine",
+  "family": "Gonostomidae",
+  "group": "Ciliophora · hypotrich",
+  "size": "0.06–0.1 mm",
+  "fact": "Gonostomum is one of the most common ciliates in soil all over the world. It runs on bundles of cilia (cirri) through the water film between soil grains and survives drought as a cyst.",
+  "radius": 30,
+  "abundance": {
+   "topsoil": 3,
+   "ground": 2,
+   "roots": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 18,
+   "gait": "hopping",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.26,
+    0.34,
+    0.36,
+    0.36,
+    0.35,
+    0.34,
+    0.32,
+    0.28,
+    0.22
+   ],
+   "ends": [
+    1,
+    0.9
+   ],
+   "tint": [
+    0.86,
+    0.84,
+    0.78
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "dots",
+    "count": 30
+   },
+   "label": "Flat, slipper-like body",
+   "motion": {
+    "metaboly": 0.05,
+    "frequency": 0.6
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.7,
+     "side": "left",
+     "span": 0.3,
+     "count": 10,
+     "length": 0.12,
+     "beat": 6,
+     "sweep": 25,
+     "width": 1.1,
+     "label": "Short row of membranelles"
+    },
+    {
+     "kind": "cirri",
+     "at": 0,
+     "side": "both",
+     "span": 0.8,
+     "count": 7,
+     "length": 0.11,
+     "beat": 3,
+     "sweep": 30,
+     "label": "Cirri to walk on"
+    },
+    {
+     "kind": "cirri",
+     "at": -1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.16,
+     "angle": 20
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.15,
+     "offset": 0.2,
+     "size": 0.1,
+     "label": "Two macronuclei"
+    },
+    {
+     "kind": "macronucleus",
+     "at": -0.2,
+     "offset": 0.2,
+     "size": 0.1
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.05,
+     "offset": -0.5,
+     "size": 0.08
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.4,
+     "span": 0.3,
+     "count": 3,
+     "size": 0.08,
+     "drift": 0.3
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Querteilung.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Dr. Eugen Lehle"
+  }
+ },
+ {
+  "id": "holosticha",
+  "title": "Zigzag walker",
+  "icon": "〰️",
+  "latin": "Holosticha pullaster",
+  "family": "Holostichidae",
+  "group": "Ciliophora · hypotrich",
+  "size": "0.08–0.15 mm",
+  "fact": "Holosticha walks on two rows of cirri set in a zigzag along its belly. Like its cousin Oxytricha it can stop, turn and run backwards in an instant.",
+  "radius": 34,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 17,
+   "gait": "hopping",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.22,
+    0.3,
+    0.32,
+    0.33,
+    0.33,
+    0.32,
+    0.3,
+    0.26,
+    0.2
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "tint": [
+    0.84,
+    0.82,
+    0.74
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "dots",
+    "count": 30
+   },
+   "label": "Elongate, flexible body",
+   "motion": {
+    "metaboly": 0.06,
+    "frequency": 0.6,
+    "undulation": 0.02
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.65,
+     "side": "left",
+     "span": 0.35,
+     "count": 12,
+     "length": 0.12,
+     "beat": 6,
+     "sweep": 25,
+     "width": 1.1
+    },
+    {
+     "kind": "cirri",
+     "at": 0,
+     "side": "both",
+     "span": 0.85,
+     "count": 9,
+     "length": 0.1,
+     "beat": 3,
+     "sweep": 30,
+     "label": "Zigzag rows of cirri"
+    },
+    {
+     "kind": "cirri",
+     "at": -1,
+     "side": "axial",
+     "count": 4,
+     "length": 0.18,
+     "angle": 25
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "beadedMacronucleus",
+     "at": 0,
+     "offset": 0.25,
+     "span": 0.6,
+     "count": 6,
+     "size": 0.06,
+     "label": "Many small macronuclei"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.2,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.08,
+     "drift": 0.3
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.1,
+     "offset": -0.5,
+     "size": 0.08
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Holosticha_in_Kahl_1932.png",
+   "license": "CC0",
+   "artist": "Alfred Kahl"
+  }
+ },
+ {
+  "id": "homalozoon",
+  "title": "Worm ciliate",
+  "icon": "🪱",
+  "latin": "Homalozoon vermiculare",
+  "family": "Spathidiidae",
+  "group": "Ciliophora · predatory ciliate",
+  "size": "0.4–1 mm",
+  "fact": "Homalozoon is a ciliate as long as a small worm, writhing slowly through the mud. A row of toxic darts along its mouth paralyses other ciliates and rotifers, which it then swallows.",
+  "radius": 80,
+  "abundance": {
+   "ground": 1,
+   "deepSoil": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "tracking",
+   "menu": [
+    "ciliate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.11,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.11,
+    0.1,
+    0.07
+   ],
+   "ends": [
+    0.8,
+    0.8
+   ],
+   "bend": 0.25,
+   "tint": [
+    0.86,
+    0.84,
+    0.76
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "ribs",
+    "count": 6
+   },
+   "label": "Long, worm-like cell",
+   "motion": {
+    "undulation": 0.14,
+    "waves": 1.2,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 36,
+     "length": 0.03,
+     "beat": 8
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "beadedMacronucleus",
+     "at": 0,
+     "span": 0.75,
+     "count": 12,
+     "size": 0.05,
+     "label": "Long beaded macronucleus"
+    },
+    {
+     "kind": "granules",
+     "at": 0.85,
+     "span": 0.12,
+     "count": 8,
+     "size": 0.015,
+     "label": "Toxicysts in the mouth"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.4,
+     "size": 0.05
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.3,
+     "size": 0.05
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5908931716",
+   "license": "CC0",
+   "artist": "Collier Sparks"
+  }
+ },
+ {
+  "id": "opercularia",
+  "title": "Lidded bell colony",
+  "icon": "🔔",
+  "latin": "Opercularia",
+  "family": "Operculariidae",
+  "group": "Ciliophora · peritrich colony",
+  "size": "colony up to 1 mm",
+  "fact": "Opercularia forms little trees of bell-shaped cells on stiff stalks. Each mouth is raised on a lid-like disc. It thrives in sewage works, where it helps clean the water by eating bacteria.",
+  "radius": 46,
+  "abundance": {
+   "ground": 2,
+   "roots": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.16,
+    0.22,
+    0.28,
+    0.34,
+    0.38,
+    0.4,
+    0.38,
+    0.32,
+    0.24
+   ],
+   "ends": [
+    0.5,
+    0.6
+   ],
+   "tint": [
+    0.86,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "striae",
+    "count": 10
+   },
+   "label": "Elongate bell",
+   "motion": {
+    "contraction": 0.2,
+    "contractionPeriod": 10
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 8,
+     "length": 0.18,
+     "beat": 5,
+     "label": "Raised lid with cilia"
+    },
+    {
+     "kind": "tentacle",
+     "at": -1,
+     "side": "axial",
+     "length": 1.4,
+     "beat": 0.03,
+     "sweep": 2,
+     "width": 1.4,
+     "label": "Branching, stiff stalk"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0,
+     "size": 0.16
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.25,
+     "span": 0.4,
+     "count": 5,
+     "size": 0.09,
+     "drift": 0.3
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.7,
+     "offset": 0.3,
+     "size": 0.08
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Opercularia_ampluscolonia_close_up.jpg",
+   "license": "Public domain",
+   "artist": "Polypore"
+  }
+ },
+ {
+  "id": "ophrydium",
+  "title": "Jelly-ball ciliate",
+  "icon": "🟢",
+  "latin": "Ophrydium versatile",
+  "family": "Ophrydiidae",
+  "group": "Ciliophora · peritrich colony",
+  "size": "colony up to 10 cm",
+  "fact": "Ophrydium cells live by the thousand in green jelly balls that can grow as big as a fist in clear lakes. Each slender cell carries green algae and can pull back into the jelly.",
+  "radius": 40,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.14,
+    0.17,
+    0.2,
+    0.22,
+    0.24,
+    0.25,
+    0.24,
+    0.2
+   ],
+   "ends": [
+    0.4,
+    0.8
+   ],
+   "tint": [
+    0.6,
+    0.78,
+    0.5
+   ],
+   "fillOpacity": 0.55,
+   "label": "Slender green cell in jelly",
+   "motion": {
+    "contraction": 0.4,
+    "contractionPeriod": 11
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 10,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Mouth crown"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.85,
+     "count": 22,
+     "size": 0.05,
+     "color": [
+      0.3,
+      0.6,
+      0.25
+     ],
+     "label": "Algae partners"
+    },
+    {
+     "kind": "macronucleus",
+     "at": 0.1,
+     "size": 0.12
+    },
+    {
+     "kind": "colonies",
+     "at": -0.6,
+     "span": 0.4,
+     "count": 5,
+     "size": 0.3,
+     "color": [
+      0.55,
+      0.75,
+      0.45
+     ],
+     "label": "Neighbours in the jelly"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:JellyBlobs.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Christian Fischer"
+  }
+ },
+ {
+  "id": "prorodon",
+  "title": "Barrel mouth",
+  "icon": "🛢️",
+  "latin": "Prorodon ellipticus",
+  "family": "Prorodontidae",
+  "group": "Ciliophora · prostomatid",
+  "size": "0.1–0.15 mm",
+  "fact": "Prorodon has its mouth right at the front tip, held open by a basket of stiff rods. It swims steadily, turning slowly, and swallows algae, flagellates and smaller ciliates whole.",
+  "radius": 44,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 16,
+   "gait": "steady",
+   "menu": [
+    "flagellate",
+    "ciliate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.48,
+    0.52,
+    0.54,
+    0.54,
+    0.52,
+    0.5,
+    0.44,
+    0.34
+   ],
+   "ends": [
+    0.8,
+    1
+   ],
+   "tint": [
+    0.86,
+    0.84,
+    0.76
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "ribs",
+    "count": 14
+   },
+   "label": "Barrel-shaped body",
+   "motion": {
+    "rocking": 10,
+    "frequency": 1.0
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 30,
+     "length": 0.07,
+     "beat": 9
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "crystals",
+     "at": 0.82,
+     "span": 0.15,
+     "count": 6,
+     "size": 0.06,
+     "label": "Basket of rods round the mouth"
+    },
+    {
+     "kind": "macronucleus",
+     "at": 0,
+     "size": 0.22
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.25,
+     "span": 0.5,
+     "count": 5,
+     "size": 0.1,
+     "drift": 0.3
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.8,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Prorodon_ellipticus_-_160x_-_138%C2%B5_(10473296694).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "trithigmostoma",
+  "title": "Hooded ciliate",
+  "icon": "🧥",
+  "latin": "Trithigmostoma cucullulus",
+  "family": "Chilodonellidae",
+  "group": "Ciliophora · cyrtophorid",
+  "size": "0.1–0.3 mm",
+  "fact": "Trithigmostoma is a flat, leaf-like ciliate that glides on its belly, its front edge curled like a hood. A strong basket of rods round the mouth lets it suck in whole diatoms and filaments.",
+  "radius": 46,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 12,
+   "gait": "plodding",
+   "menu": [
+    "detritus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.36,
+    0.5,
+    0.56,
+    0.58,
+    0.56,
+    0.52,
+    0.46,
+    0.38,
+    0.28
+   ],
+   "ends": [
+    1,
+    0.9
+   ],
+   "bend": 0.08,
+   "tint": [
+    0.86,
+    0.84,
+    0.76
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "ribs",
+    "count": 12
+   },
+   "label": "Flat body with a curled hood",
+   "motion": {
+    "rocking": 6,
+    "frequency": 0.6
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 24,
+     "length": 0.06,
+     "beat": 8
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "crystals",
+     "at": 0.45,
+     "offset": -0.15,
+     "count": 1,
+     "size": 0.18,
+     "label": "Rod basket (cytopharynx)"
+    },
+    {
+     "kind": "macronucleus",
+     "at": -0.15,
+     "offset": 0.1,
+     "size": 0.2
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.2,
+     "offset": 0.5,
+     "size": 0.08
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.5,
+     "offset": -0.4,
+     "size": 0.08
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.3,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.12,
+     "drift": 0.3,
+     "color": [
+      0.6,
+      0.55,
+      0.3
+     ],
+     "label": "Swallowed diatoms"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_40845_Chilodon_cucullulus--Ventral_and_dorsal_aspects.jpeg",
+   "license": "Public domain",
+   "artist": "Gary N. Calkins"
+  }
+ },
+ {
+  "id": "uroleptus",
+  "title": "Tailed walker",
+  "icon": "🦎",
+  "latin": "Uroleptus limnetis",
+  "family": "Uroleptidae",
+  "group": "Ciliophora · hypotrich",
+  "size": "0.15–0.25 mm",
+  "fact": "Uroleptus is a slender hypotrich that tapers into a long tail. It creeps over plants on rows of cirri and can bend and stretch its supple body around obstacles.",
+  "radius": 44,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 15,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.24,
+    0.24,
+    0.22,
+    0.2,
+    0.17,
+    0.13,
+    0.09,
+    0.05
+   ],
+   "ends": [
+    1,
+    0.4
+   ],
+   "bend": 0.12,
+   "tint": [
+    0.86,
+    0.84,
+    0.76
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "dots",
+    "count": 26
+   },
+   "label": "Body tapering to a tail",
+   "motion": {
+    "undulation": 0.06,
+    "waves": 0.8,
+    "frequency": 0.6,
+    "metaboly": 0.05
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.75,
+     "side": "left",
+     "span": 0.3,
+     "count": 10,
+     "length": 0.12,
+     "beat": 6,
+     "sweep": 25,
+     "width": 1.1
+    },
+    {
+     "kind": "cirri",
+     "at": 0.1,
+     "side": "both",
+     "span": 0.8,
+     "count": 9,
+     "length": 0.08,
+     "beat": 3,
+     "sweep": 30,
+     "label": "Rows of cirri"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "beadedMacronucleus",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 8,
+     "size": 0.05,
+     "label": "Many macronuclear beads"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.1,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.08,
+     "drift": 0.3
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Uroleptus_limnetis.jpg",
+   "license": "Public domain",
+   "artist": "New Jersey Natural History Society"
+  }
+ },
+ {
+  "id": "vaginicola",
+  "title": "Vase bell",
+  "icon": "🥃",
+  "latin": "Vaginicola",
+  "family": "Vaginicolidae",
+  "group": "Ciliophora · peritrich",
+  "size": "0.06–0.1 mm",
+  "fact": "Vaginicola sits in a clear, vase-shaped case glued directly to a plant, without a stalk. It stretches out to feed with its crown of cilia and pulls back deep into the case at the slightest shock.",
+  "radius": 30,
+  "abundance": {
+   "stems": 2,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.34,
+    0.36,
+    0.36,
+    0.35,
+    0.34,
+    0.32,
+    0.3,
+    0.28
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.84,
+    0.82,
+    0.68
+   ],
+   "fillOpacity": 0.4,
+   "cuticle": 0.1,
+   "label": "Vase-shaped case",
+   "motion": {
+    "contraction": 0.4,
+    "contractionPeriod": 7
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.25,
+     "beat": 6,
+     "label": "Feeding crown"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0,
+     "size": 0.16
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.2,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.08,
+     "drift": 0.3
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.6,
+     "offset": 0.3,
+     "size": 0.08
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Vaginicola_ingenita_-_160x_1_(14546196368).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ }
+]

@@ -1,0 +1,1069 @@
+[
+ {
+  "id": "alternaria",
+  "title": "Club spore mould",
+  "icon": "🧱",
+  "latin": "Alternaria alternata",
+  "family": "Pleosporaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "spores 0.02–0.06 mm",
+  "fact": "Alternaria's brown, club-shaped spores are divided by cross walls like little bricks. They are one of the commonest spores in summer air and a major cause of hay-fever-like allergy.",
+  "radius": 14,
+  "abundance": {
+   "air": 4,
+   "treetops": 2,
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.3,
+    0.36,
+    0.38,
+    0.36,
+    0.3,
+    0.22,
+    0.12,
+    0.06
+   ],
+   "ends": [
+    1,
+    0.5
+   ],
+   "segments": 4,
+   "segmentDepth": 0.08,
+   "tint": [
+    0.55,
+    0.38,
+    0.22
+   ],
+   "fillOpacity": 0.85,
+   "texture": {
+    "kind": "striae",
+    "count": 2
+   },
+   "label": "Brick-walled brown spore with a beak",
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": -0.3,
+     "size": 0.12,
+     "color": [
+      0.75,
+      0.6,
+      0.35
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6906832911",
+   "license": "CC BY 4.0",
+   "artist": "Umut Nuri Erdoğan"
+  }
+ },
+ {
+  "id": "botrytis",
+  "title": "Grey mould",
+  "icon": "🍇",
+  "latin": "Botrytis cinerea",
+  "family": "Sclerotiniaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "spores 0.01 mm, stalks 1–2 mm",
+  "fact": "Botrytis is the grey fuzz on mouldy strawberries. Its branched stalks hold bunches of spores like grapes. On ripe wine grapes it can be welcome: as 'noble rot' it makes very sweet dessert wines.",
+  "radius": 40,
+  "abundance": {
+   "stems": 2,
+   "air": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.06,
+    0.22,
+    0.34,
+    0.36,
+    0.3
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.5,
+   "label": "Branched stalk with grape-like spore clusters",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 0.6,
+     "side": "both",
+     "count": 2,
+     "length": 0.5,
+     "joints": 2,
+     "angle": 40,
+     "label": "Branches with spore bunches"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.78,
+     "span": 0.2,
+     "count": 16,
+     "size": 0.07,
+     "color": [
+      0.6,
+      0.6,
+      0.55
+     ],
+     "label": "Spores"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Botrite_conidiofori.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "DocenteAgrario123"
+  }
+ },
+ {
+  "id": "erysiphe",
+  "title": "Powdery mildew",
+  "icon": "🤍",
+  "latin": "Erysiphe",
+  "family": "Erysiphaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "spores 0.03 mm",
+  "fact": "Powdery mildew is the white dust on oak, rose and pea leaves. Its spores grow in short chains, like stacked barrels, and blow away to infect new leaves.",
+  "radius": 24,
+  "abundance": {
+   "treetops": 2,
+   "air": 3,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.2
+   ],
+   "ends": [
+    0.6,
+    0.8
+   ],
+   "segments": 4,
+   "segmentDepth": 0.18,
+   "tint": [
+    0.94,
+    0.93,
+    0.9
+   ],
+   "fillOpacity": 0.6,
+   "label": "Chain of barrel-shaped spores",
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.75,
+     "count": 4,
+     "size": 0.08,
+     "color": [
+      0.88,
+      0.88,
+      0.8
+     ],
+     "label": "Food reserves for germination"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Conidia_and_conidiophores_of_Erysiphe_(powdery_mildew)_%E2%80%93_400x.jpg",
+   "license": "CC0",
+   "artist": "Arpitoon"
+  }
+ },
+ {
+  "id": "rhizopus",
+  "title": "Black bread mould",
+  "icon": "🍞",
+  "latin": "Rhizopus stolonifer",
+  "family": "Rhizopodaceae",
+  "group": "Fungi · Mucoromycota",
+  "size": "sporangia 0.1–0.2 mm",
+  "fact": "Rhizopus is the fluffy mould on old bread, with tiny black pinhead balls full of spores. It spreads by runners and roots like a strawberry plant, but in miniature.",
+  "radius": 44,
+  "abundance": {
+   "ground": 1,
+   "topsoil": 1,
+   "air": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.06,
+    0.3,
+    0.46,
+    0.48,
+    0.4
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.5,
+   "label": "Stalk with a black spore ball",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": -1,
+     "side": "axial",
+     "count": 5,
+     "length": 0.3,
+     "angle": 50,
+     "beat": 0.05,
+     "label": "Root-like rhizoids"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.78,
+     "span": 0.2,
+     "count": 24,
+     "size": 0.07,
+     "color": [
+      0.15,
+      0.15,
+      0.15
+     ],
+     "label": "Spores"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:A_picture_showing_the_true_color_of_black_mold_(rhizopus_sp)_spores,_which_is_green_using_Light_Microscope,_Normal_image_without_any_coloring_or_processing_By_researcher_El_sayed_Al_gayar,_Faculty_of_Agriculture_Damietta_University.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Ramy algayar"
+  }
+ },
+ {
+  "id": "ustilago",
+  "title": "Smut spore",
+  "icon": "⚫",
+  "latin": "Ustilago maydis",
+  "family": "Ustilaginaceae",
+  "group": "Fungi · Basidiomycota",
+  "size": "0.008–0.012 mm",
+  "fact": "Ustilago is the corn smut, which turns maize kernels into grey swollen galls full of black, prickly spores – eaten as a delicacy, huitlacoche, in Mexico.",
+  "radius": 10,
+  "abundance": {
+   "air": 3,
+   "treetops": 1,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.3,
+    0.24,
+    0.18
+   ],
+   "fillOpacity": 0.9,
+   "texture": {
+    "kind": "dots",
+    "count": 20
+   },
+   "label": "Dark, prickly spore",
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 10,
+     "length": 0.08,
+     "width": 0.6,
+     "label": "Tiny spines"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "size": 0.25,
+     "color": [
+      0.45,
+      0.38,
+      0.28
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:03_03_03_basidios_homotalicos_de_carbones,_Basidiomycota_(M._Piepenbring).png",
+   "license": "CC BY-SA 3.0",
+   "artist": "M. Piepenbring"
+  }
+ },
+ {
+  "id": "cunninghamella",
+  "title": "Pinhead knob mould",
+  "icon": "📍",
+  "latin": "Cunninghamella",
+  "family": "Cunninghamellaceae",
+  "group": "Fungi · Mucoromycota",
+  "size": "heads 0.02–0.05 mm",
+  "fact": "Cunninghamella's stalks end in round knobs studded all over with single spores, each on its own tiny peg. Scientists use it to mimic how the human liver breaks down medicines.",
+  "radius": 34,
+  "abundance": {
+   "topsoil": 2,
+   "air": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.06,
+    0.3,
+    0.4,
+    0.42,
+    0.36
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.5,
+   "label": "Stalk with a spore-studded knob",
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0.8,
+     "side": "both",
+     "span": 0.3,
+     "count": 7,
+     "length": 0.18,
+     "width": 1.6,
+     "label": "Single spores on pegs"
+    },
+    {
+     "kind": "bristles",
+     "at": 1,
+     "side": "axial",
+     "count": 5,
+     "length": 0.18,
+     "angle": 60,
+     "width": 1.6
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.78,
+     "span": 0.2,
+     "count": 8,
+     "size": 0.07,
+     "color": [
+      0.85,
+      0.84,
+      0.78
+     ],
+     "label": "Spores"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cunninghamella_homothallica_1.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "zygolife"
+  }
+ },
+ {
+  "id": "mortierella",
+  "title": "Tapering soil mould",
+  "icon": "🌱",
+  "latin": "Mortierella",
+  "family": "Mortierellaceae",
+  "group": "Fungi · Mucoromycota",
+  "size": "stalks 0.1–0.5 mm",
+  "fact": "Mortierella is one of the commonest moulds in soil. Its tall, tapering stalks carry small spore sacs. It is grown industrially to make arachidonic acid, a fatty acid added to baby milk.",
+  "radius": 40,
+  "abundance": {
+   "topsoil": 3,
+   "roots": 2,
+   "deepSoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.1,
+    0.08,
+    0.06,
+    0.05,
+    0.04,
+    0.22,
+    0.24,
+    0.18
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.5,
+   "label": "Tall, tapering stalk",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.78,
+     "span": 0.2,
+     "count": 6,
+     "size": 0.07,
+     "color": [
+      0.9,
+      0.88,
+      0.8
+     ],
+     "label": "Spores"
+    },
+    {
+     "kind": "oil",
+     "at": -0.3,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.04,
+     "color": [
+      0.95,
+      0.9,
+      0.6
+     ],
+     "label": "Oil droplets in the hyphae"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Branched_mito-sporangiosphores_of_Mortierella.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Master of fungi"
+  }
+ },
+ {
+  "id": "syncephalastrum",
+  "title": "Rod-spore mould",
+  "icon": "🎆",
+  "latin": "Syncephalastrum racemosum",
+  "family": "Syncephalastraceae",
+  "group": "Fungi · Mucoromycota",
+  "size": "heads 0.03–0.08 mm",
+  "fact": "Syncephalastrum's heads bristle with finger-shaped pods, each holding a row of spores. It looks like Aspergillus at first glance, but it is a pin mould relative.",
+  "radius": 36,
+  "abundance": {
+   "topsoil": 2,
+   "air": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.06,
+    0.26,
+    0.34,
+    0.36,
+    0.3
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.5,
+   "label": "Stalk with a crown of spore pods",
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0.8,
+     "side": "both",
+     "span": 0.3,
+     "count": 7,
+     "length": 0.45,
+     "width": 1.4,
+     "label": "Finger-like spore pods"
+    },
+    {
+     "kind": "bristles",
+     "at": 1,
+     "side": "axial",
+     "count": 5,
+     "length": 0.45,
+     "angle": 60,
+     "width": 1.4
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.78,
+     "span": 0.2,
+     "count": 8,
+     "size": 0.07,
+     "color": [
+      0.4,
+      0.38,
+      0.32
+     ],
+     "label": "Spores"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:%27Syncephalastrum_racemosum%27_1.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "zygolife"
+  }
+ },
+ {
+  "id": "torula",
+  "title": "Bead-chain mould",
+  "icon": "📿",
+  "latin": "Torula",
+  "family": "Torulaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "spores 0.005–0.01 mm",
+  "fact": "Torula grows chains of dark, round spores like strings of beads on rotting wood and dead stems. The chains break apart and the spores blow away.",
+  "radius": 24,
+  "abundance": {
+   "branches": 2,
+   "air": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.24,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.24
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "segments": 6,
+   "segmentDepth": 0.4,
+   "tint": [
+    0.35,
+    0.28,
+    0.2
+   ],
+   "fillOpacity": 0.85,
+   "texture": {
+    "kind": "dots",
+    "count": 30
+   },
+   "label": "Chain of dark, warty spores",
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.8,
+     "count": 6,
+     "size": 0.06,
+     "color": [
+      0.5,
+      0.42,
+      0.3
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Torula_luguhuensis_(10.3897-BDJ.11.e109477)_Figure_1.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Luan et al. (2023)"
+  }
+ },
+ {
+  "id": "ulocladium",
+  "title": "Zigzag brick mould",
+  "icon": "⚡",
+  "latin": "Ulocladium",
+  "family": "Pleosporaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "spores 0.015–0.03 mm",
+  "fact": "Ulocladium is a cousin of Alternaria with egg-shaped, brick-walled spores borne on zigzag stalks. It grows on damp walls and paper, and its spores trigger allergies.",
+  "radius": 16,
+  "abundance": {
+   "air": 2,
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.24,
+    0.36,
+    0.42,
+    0.44,
+    0.44,
+    0.42,
+    0.36,
+    0.26,
+    0.14
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "segments": 3,
+   "segmentDepth": 0.06,
+   "tint": [
+    0.5,
+    0.36,
+    0.22
+   ],
+   "fillOpacity": 0.85,
+   "texture": {
+    "kind": "striae",
+    "count": 2
+   },
+   "label": "Brown, brick-walled spore",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.6,
+     "joints": 3,
+     "angle": 0,
+     "label": "Zigzag stalk"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "size": 0.1,
+     "color": [
+      0.7,
+      0.55,
+      0.32
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Ulocladium_conidiophores_160X_(1).png",
+   "license": "CC BY-SA 3.0",
+   "artist": "Ninjatacoshell"
+  }
+ },
+ {
+  "id": "pythium",
+  "title": "Damping-off mould",
+  "icon": "🥀",
+  "latin": "Pythium",
+  "family": "Pythiaceae",
+  "group": "Oomycota · fungi-like water mould",
+  "size": "hyphae 0.005 mm, oogonia 0.02 mm",
+  "fact": "Pythium looks like a fungus but is related to brown algae. It kills seedlings at the soil surface ('damping off') and spreads by swimming spores with two flagella.",
+  "radius": 30,
+  "abundance": {
+   "topsoil": 2,
+   "roots": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.4,
+   "cuticle": 0.1,
+   "label": "Round oogonium",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.9,
+     "joints": 2,
+     "angle": 0,
+     "label": "Hypha"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.6,
+     "joints": 2,
+     "angle": 20
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "count": 1,
+     "size": 0.55,
+     "color": [
+      0.88,
+      0.8,
+      0.55
+     ],
+     "label": "Thick-walled oospore"
+    },
+    {
+     "kind": "oil",
+     "at": 0,
+     "size": 0.18,
+     "color": [
+      0.95,
+      0.88,
+      0.5
+     ],
+     "label": "Oil reserve"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4512036052",
+   "license": "CC BY 4.0",
+   "artist": "crseaquist"
+  }
+ },
+ {
+  "id": "chroococcus",
+  "title": "Paired blue-green",
+  "icon": "👯",
+  "latin": "Chroococcus turgidus",
+  "family": "Chroococcaceae",
+  "group": "Cyanobacteria · colony",
+  "size": "cells 0.01–0.03 mm",
+  "fact": "Chroococcus cells sit in pairs or fours inside layered jelly sheaths, each pair the result of the last division. It is common in bogs and on wet rocks.",
+  "radius": 18,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.86,
+    0.9,
+    0.82
+   ],
+   "fillOpacity": 0.25,
+   "cuticle": 0.12,
+   "label": "Layered jelly sheath",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.3,
+     "count": 4,
+     "size": 0.22,
+     "color": [
+      0.4,
+      0.58,
+      0.42
+     ],
+     "label": "Two to four cells"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.5,
+     "count": 12,
+     "size": 0.025,
+     "color": [
+      0.25,
+      0.4,
+      0.28
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6236283410",
+   "license": "CC BY 4.0",
+   "artist": "yelena_antipova"
+  }
+ },
+ {
+  "id": "merismopedia",
+  "title": "Tile colony",
+  "icon": "🔲",
+  "latin": "Merismopedia",
+  "family": "Merismopediaceae",
+  "group": "Cyanobacteria · colony",
+  "size": "plates 0.01–0.5 mm",
+  "fact": "Merismopedia cells divide in two directions only, so they form a flat, square plate like a tiled floor. Big plates can have thousands of cells in neat rows.",
+  "radius": 30,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.8,
+    0.82,
+    0.82,
+    0.82,
+    0.82,
+    0.82,
+    0.82,
+    0.82,
+    0.8
+   ],
+   "ends": [
+    0.15,
+    0.15
+   ],
+   "tint": [
+    0.84,
+    0.9,
+    0.8
+   ],
+   "fillOpacity": 0.25,
+   "texture": {
+    "kind": "plates",
+    "count": 16
+   },
+   "label": "Flat, square plate",
+   "motion": {
+    "rocking": 10,
+    "frequency": 0.2
+   },
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.8,
+     "count": 24,
+     "size": 0.09,
+     "color": [
+      0.4,
+      0.6,
+      0.45
+     ],
+     "label": "Cells in neat rows"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Merismopedia.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Deuterostome"
+  }
+ },
+ {
+  "id": "microcoleus",
+  "title": "Rope cyanobacterium",
+  "icon": "🪢",
+  "latin": "Microcoleus vaginatus",
+  "family": "Microcoleaceae",
+  "group": "Cyanobacteria · filament",
+  "size": "bundles up to several mm",
+  "fact": "Microcoleus filaments glide inside a shared sheath like wires in a cable. In deserts it binds sand grains into living crusts that stop soil blowing away.",
+  "radius": 56,
+  "abundance": {
+   "topsoil": 2,
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.14,
+    0.16,
+    0.16,
+    0.16,
+    0.16,
+    0.16,
+    0.16,
+    0.16,
+    0.12
+   ],
+   "ends": [
+    0.8,
+    0.6
+   ],
+   "tint": [
+    0.82,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.3,
+   "cuticle": 0.12,
+   "texture": {
+    "kind": "ribs",
+    "count": 3,
+    "twist": 1.2
+   },
+   "accent": [
+    0.32,
+    0.5,
+    0.34
+   ],
+   "label": "Filaments twisted together in a sheath",
+   "motion": {
+    "undulation": 0.04,
+    "waves": 1,
+    "frequency": 0.2
+   },
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.9,
+     "count": 14,
+     "size": 0.02,
+     "color": [
+      0.25,
+      0.4,
+      0.28
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:41396_2020_676_Fig4b_btm_r.jpg",
+   "license": "CC BY 4.0",
+   "artist": "H. S. Tee, D. Waite, L. Payne, M. Middleditch, S. Wood, K. M. Handley"
+  }
+ }
+]

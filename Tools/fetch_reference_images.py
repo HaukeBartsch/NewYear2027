@@ -2,7 +2,7 @@
 """Find a freely licensed reference image on Wikimedia Commons for each taxon.
 
 Usage:
-    python3 -I Tools/fetch_reference_images.py [--no-search] OUT_DIR "Euglena" "Lacrymaria=Lacrymaria olor ciliate" ...
+    python3 -I Tools/fetch_reference_images.py [--no-search] [--gbif-first] OUT_DIR "Euglena" "Lacrymaria=Lacrymaria olor ciliate" ...
 
 For every taxon it looks in the Commons category of that name, then at photos
 attached to GBIF occurrence records of the taxon (exact name matches only),
@@ -48,7 +48,13 @@ def get(url, attempts=5):
                 raise
 
 
-def search(taxon, words=None, category=None, categories_only=False):
+def search(taxon, words=None, category=None, categories_only=False, gbif_first=False):
+    # With gbif_first, observation photos are tried before the category (whose
+    # first file is sometimes a chart or a lab photo rather than the organism).
+    if gbif_first:
+        record = from_gbif(taxon)
+        if record:
+            return record
     # The taxon's own Commons category is tried first: it is curated and does
     # not depend on the full-text search service, which is often too busy.
     record = from_category(taxon, category or taxon)
@@ -175,24 +181,31 @@ def main():
     # --no-search: only look in each taxon's Commons category, which answers
     # quickly; the full-text search can stall for minutes when it is busy.
     categories_only = "--no-search" in arguments
-    out_dir, *taxa = [a for a in arguments if a != "--no-search"]
+    # --gbif-first: try GBIF observation photos before the Commons category.
+    gbif_first = "--gbif-first" in arguments
+    out_dir, *taxa = [a for a in arguments if a not in ("--no-search", "--gbif-first")]
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "references.json")
     records = json.load(open(path)) if os.path.exists(path) else []
     for argument in taxa:
         taxon, _, words = argument.partition("=")
-        record = search(taxon, words or None, categories_only=categories_only)
+        record = search(taxon, words or None, categories_only=categories_only, gbif_first=gbif_first)
         if record is None:
             print(f"{taxon}: no freely licensed image found")
             continue
         name = re.sub(r"[^A-Za-z0-9]+", "_", taxon) + ".jpg"
         try:
-            image = get(record["thumbnail"])
-        except (urllib.error.URLError, TimeoutError):
-            # GBIF's thumbnail cache cannot fetch every source; try the original.
-            if "original" not in record:
-                raise
-            image = get(record["original"])
+            try:
+                image = get(record["thumbnail"])
+            except (urllib.error.URLError, TimeoutError):
+                # GBIF's thumbnail cache cannot fetch every source; try the original.
+                if "original" not in record:
+                    raise
+                image = get(record["original"])
+        except (urllib.error.URLError, TimeoutError) as error:
+            # A dead image host should not end the whole run.
+            print(f"{taxon}: image could not be downloaded ({error})")
+            continue
         with open(os.path.join(out_dir, name), "wb") as f:
             f.write(image)
         record["file"] = name

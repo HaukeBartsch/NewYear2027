@@ -1,0 +1,831 @@
+[
+ {
+  "id": "beggiatoa",
+  "title": "Sulfur thread",
+  "icon": "🧵",
+  "latin": "Beggiatoa",
+  "family": "Beggiatoaceae",
+  "group": "Gammaproteobacteria · filamentous bacterium",
+  "size": "filaments to several mm",
+  "fact": "Beggiatoa forms white, gliding threads where oxygen meets hydrogen sulfide in mud. Sergei Winogradsky discovered with it, in 1887, that some life can live on chemicals instead of light or food.",
+  "radius": 60,
+  "abundance": {
+   "deepSoil": 2,
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.08
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "segments": 10,
+   "segmentDepth": 0.04,
+   "tint": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.55,
+   "label": "Long, gliding thread of cells",
+   "motion": {
+    "undulation": 0.06,
+    "waves": 1.2,
+    "frequency": 0.25
+   },
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.9,
+     "count": 24,
+     "size": 0.035,
+     "color": [
+      0.98,
+      0.95,
+      0.72
+     ],
+     "label": "Shining sulfur globules"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6184954830",
+   "license": "CC BY 4.0",
+   "artist": "Thomas Gyselinck"
+  }
+ },
+ {
+  "id": "bradyrhizobium",
+  "title": "Root-nodule bacterium",
+  "icon": "🫘",
+  "latin": "Bradyrhizobium japonicum",
+  "family": "Nitrobacteraceae",
+  "group": "Alphaproteobacteria · bacterium",
+  "size": "0.001–0.002 mm (nodules 2–5 mm)",
+  "fact": "Bradyrhizobium swims to soybean roots, slips in through a root hair and makes the plant build a nodule around it. Inside, it turns nitrogen from the air into fertiliser and is paid with sugar.",
+  "radius": 12,
+  "abundance": {
+   "roots": 4,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 12
+  },
+  "anatomy": {
+   "profile": [
+    0.36,
+    0.44,
+    0.46,
+    0.46,
+    0.46,
+    0.46,
+    0.46,
+    0.44,
+    0.36
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.86,
+    0.72,
+    0.68
+   ],
+   "fillOpacity": 0.7,
+   "label": "Short rod",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "left",
+     "count": 1,
+     "length": 0.9,
+     "beat": 6,
+     "label": "Side flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.6,
+     "count": 3,
+     "size": 0.1,
+     "color": [
+      0.98,
+      0.96,
+      0.9
+     ],
+     "label": "Storage granules (PHB)"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/3067638937",
+   "license": "CC BY 4.0",
+   "artist": "Jared Shorma"
+  }
+ },
+ {
+  "id": "desulfovibrio",
+  "title": "Sulfate breather",
+  "icon": "🥚",
+  "latin": "Desulfovibrio",
+  "family": "Desulfovibrionaceae",
+  "group": "Deltaproteobacteria · bacterium",
+  "size": "0.003–0.005 mm",
+  "fact": "Desulfovibrio 'breathes' sulfate instead of oxygen and gives off hydrogen sulfide – the rotten-egg smell and the black colour of deep, waterlogged soil and mud.",
+  "radius": 12,
+  "abundance": {
+   "deepSoil": 4,
+   "roots": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 16
+  },
+  "anatomy": {
+   "profile": [
+    0.18,
+    0.24,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.24,
+    0.18
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "bend": 0.4,
+   "tint": [
+    0.6,
+    0.58,
+    0.56
+   ],
+   "fillOpacity": 0.75,
+   "label": "Curved, comma-shaped rod",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.1,
+     "beat": 9,
+     "label": "One polar flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.6,
+     "count": 4,
+     "size": 0.06,
+     "color": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "label": "Iron sulfide grains"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:41396_2020_688_Fig1cd.jpg",
+   "license": "CC0",
+   "artist": "Mariko Takeuchi, Hirokazu Kuwahara, Takumi Murakami, Kazuki Takahashi, Rei Kajitani, Atsushi Toyoda, Takehiko Itoh, Moriya Ohkuma, Yuichi Hongoh"
+  }
+ },
+ {
+  "id": "frankia",
+  "title": "Alder nodule actinomycete",
+  "icon": "🌳",
+  "latin": "Frankia alni",
+  "family": "Frankiaceae",
+  "group": "Actinobacteria · filamentous bacterium",
+  "size": "hyphae 0.001 mm (nodules to 5 cm)",
+  "fact": "Frankia grows as fine branching threads inside the root nodules of alder, sea buckthorn and other pioneer trees. In little round vesicles it fixes nitrogen, letting the trees colonise bare ground.",
+  "radius": 30,
+  "abundance": {
+   "roots": 3,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.06,
+    0.18,
+    0.3,
+    0.26
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.86,
+    0.8,
+    0.66
+   ],
+   "fillOpacity": 0.6,
+   "label": "Thread ending in a round vesicle",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": -0.3,
+     "side": "both",
+     "count": 1,
+     "length": 0.6,
+     "joints": 3,
+     "angle": 40,
+     "label": "Branching hyphae"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.8,
+     "span": 0.15,
+     "count": 3,
+     "size": 0.08,
+     "color": [
+      0.75,
+      0.62,
+      0.4
+     ],
+     "label": "Nitrogen-fixing vesicle with septa"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:190914_wortelknolletjes_op_els_Frankia_alni.jpg",
+   "license": "CC BY 4.0",
+   "artist": "HMMuller"
+  }
+ },
+ {
+  "id": "gigaspora",
+  "title": "Giant-spored root fungus",
+  "icon": "🟡",
+  "latin": "Gigaspora",
+  "family": "Gigasporaceae",
+  "group": "Fungi · Glomeromycota",
+  "size": "spores 0.2–0.4 mm",
+  "fact": "Gigaspora forms some of the biggest fungal spores known, visible as yellow grains in soil. Its hyphae grow into plant roots and trade minerals for sugar; little spiny 'auxiliary cells' cluster on its soil threads.",
+  "radius": 40,
+  "abundance": {
+   "roots": 3,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.92,
+    0.82,
+    0.48
+   ],
+   "fillOpacity": 0.65,
+   "cuticle": 0.12,
+   "label": "Big yellow spore with a bulbous base",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.0,
+     "beat": 0.02,
+     "width": 1.8,
+     "label": "Bulbous attachment to its hypha"
+    },
+    {
+     "kind": "lobe",
+     "at": -0.8,
+     "side": "both",
+     "count": 2,
+     "length": 0.25,
+     "beat": 0.02,
+     "width": 1.0,
+     "label": "Spiny auxiliary cells"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.6,
+     "count": 16,
+     "size": 0.09,
+     "color": [
+      0.98,
+      0.85,
+      0.4
+     ],
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Spiny_to_papillate_auxiliary_cells_from_a_species_of_Gigaspora.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Amfitheatre"
+  }
+ },
+ {
+  "id": "methanosarcina",
+  "title": "Methane maker",
+  "icon": "💨",
+  "latin": "Methanosarcina barkeri",
+  "family": "Methanosarcinaceae",
+  "group": "Archaea · methanogen",
+  "size": "cells 0.001–0.003 mm",
+  "fact": "Methanosarcina is an archaeon that makes methane in oxygen-free soil, rice paddies and cow stomachs. Its round cells clump into packets that look like little bundles of grapes.",
+  "radius": 16,
+  "abundance": {
+   "deepSoil": 4
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.82,
+    0.86,
+    0.8
+   ],
+   "fillOpacity": 0.3,
+   "cuticle": 0.08,
+   "label": "Packet of round cells",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.45,
+     "count": 14,
+     "size": 0.12,
+     "color": [
+      0.5,
+      0.6,
+      0.48
+     ],
+     "label": "Cells in a packet"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Life-05-01652-g001.png",
+   "license": "CC BY-SA 4.0",
+   "artist": "Ruth-Sophie Taubner, Christa Schleper, Maria G. Firneis, Simon K.-M. R. Rittmann"
+  }
+ },
+ {
+  "id": "nitrobacter",
+  "title": "Nitrite eater",
+  "icon": "⚗️",
+  "latin": "Nitrobacter winogradskyi",
+  "family": "Nitrobacteraceae",
+  "group": "Alphaproteobacteria · bacterium",
+  "size": "0.001–0.002 mm",
+  "fact": "Nitrobacter finishes the job that ammonia-oxidisers start: it turns nitrite into nitrate, the form of nitrogen most plants take up. Inside, it is packed with stacks of folded membranes.",
+  "radius": 12,
+  "abundance": {
+   "topsoil": 3,
+   "roots": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 4
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.42,
+    0.48,
+    0.5,
+    0.5,
+    0.48,
+    0.44,
+    0.38,
+    0.28
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.82,
+    0.8,
+    0.74
+   ],
+   "fillOpacity": 0.7,
+   "label": "Pear-shaped rod",
+   "texture": {
+    "kind": "striae",
+    "count": 4
+   },
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0.5,
+     "span": 0.3,
+     "size": 0.12,
+     "color": [
+      0.6,
+      0.58,
+      0.5
+     ],
+     "label": "Cap of folded membranes"
+    },
+    {
+     "kind": "granules",
+     "at": -0.3,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.08,
+     "color": [
+      0.98,
+      0.96,
+      0.9
+     ],
+     "label": "Storage granules"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:TEM_Image_of_Nitrobacter_winogradskyi_str._Nb-255.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "Professor William Hickey"
+  }
+ },
+ {
+  "id": "beauveria",
+  "title": "White muscardine fungus",
+  "icon": "🐞",
+  "latin": "Beauveria bassiana",
+  "family": "Cordycipitaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "spores 0.002–0.003 mm",
+  "fact": "Beauveria's sticky spores land on insects, bore through their armour and fill them with fungus, until the dead insect is wrapped in white fuzz. Farmers spray it as a natural insecticide.",
+  "radius": 24,
+  "abundance": {
+   "topsoil": 2,
+   "stems": 1,
+   "air": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.06,
+    0.12,
+    0.2,
+    0.2,
+    0.14
+   ],
+   "ends": [
+    0.4,
+    0.8
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.95,
+    0.94,
+    0.9
+   ],
+   "fillOpacity": 0.6,
+   "label": "Zigzag spore-bearing stalk",
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0.7,
+     "side": "both",
+     "span": 0.4,
+     "count": 6,
+     "length": 0.25,
+     "width": 1.6,
+     "label": "Clusters of round spores on zigzag tips"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.75,
+     "span": 0.25,
+     "count": 6,
+     "size": 0.06,
+     "color": [
+      0.98,
+      0.98,
+      0.95
+     ],
+     "label": "Spores"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5938630953",
+   "license": "CC BY 4.0",
+   "artist": "reagan peschke"
+  }
+ },
+ {
+  "id": "metarhizium",
+  "title": "Green muscardine fungus",
+  "icon": "🟩",
+  "latin": "Metarhizium anisopliae",
+  "family": "Clavicipitaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "spores 0.005–0.008 mm",
+  "fact": "Metarhizium kills soil grubs and locusts, covering them in olive-green spore crusts. It also lives in plant roots, passing nitrogen from the insects it kills to the plant.",
+  "radius": 26,
+  "abundance": {
+   "topsoil": 2,
+   "roots": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.24,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.24
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "segments": 6,
+   "segmentDepth": 0.2,
+   "tint": [
+    0.55,
+    0.65,
+    0.35
+   ],
+   "fillOpacity": 0.8,
+   "label": "Chain of green, cylinder-shaped spores",
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.8,
+     "count": 6,
+     "size": 0.06,
+     "color": [
+      0.75,
+      0.82,
+      0.5
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1253_Greyback_cane_beetle_larva_infected_with_metarhizium.jpg",
+   "license": "CC BY 3.0",
+   "artist": "division, CSIRO"
+  }
+ },
+ {
+  "id": "entomophthora",
+  "title": "Fly-killer fungus",
+  "icon": "🪰",
+  "latin": "Entomophthora muscae",
+  "family": "Entomophthoraceae",
+  "group": "Fungi · Entomophthoromycota",
+  "size": "spores 0.02–0.03 mm",
+  "fact": "Entomophthora infects houseflies and makes them climb high and die with wings raised. Then the fungus bursts out in white bands and shoots its bell-shaped spores at flies below.",
+  "radius": 22,
+  "abundance": {
+   "treetops": 1,
+   "stems": 2,
+   "air": 2
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.46,
+    0.54,
+    0.6,
+    0.62,
+    0.6,
+    0.54,
+    0.42,
+    0.24
+   ],
+   "ends": [
+    1,
+    0.6
+   ],
+   "tint": [
+    0.94,
+    0.92,
+    0.86
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.06,
+   "label": "Bell-shaped, sticky spore",
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "span": 0.5,
+     "count": 6,
+     "size": 0.07,
+     "label": "Many nuclei"
+    },
+    {
+     "kind": "oil",
+     "at": -0.4,
+     "size": 0.12,
+     "color": [
+      0.92,
+      0.88,
+      0.7
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6179205257",
+   "license": "CC BY 4.0",
+   "artist": "David Rankin"
+  }
+ },
+ {
+  "id": "cochliopodium",
+  "title": "Scaled pancake amoeba",
+  "icon": "🥞",
+  "latin": "Cochliopodium",
+  "family": "Cochliopodiidae",
+  "group": "Amoebozoa · naked amoeba",
+  "size": "0.02–0.1 mm",
+  "fact": "Cochliopodium is a flat, pancake-shaped amoeba whose back is covered in a layer of tiny organic scales. It glides along with a wide, clear frill and spiky little pseudopods at the edge.",
+  "radius": 28,
+  "abundance": {
+   "topsoil": 2,
+   "roots": 2,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 5
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "dots",
+    "count": 50
+   },
+   "label": "Domed, scaly centre",
+   "motion": {
+    "metaboly": 0.1,
+    "frequency": 0.25
+   },
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 1,
+     "side": "axial",
+     "count": 6,
+     "length": 0.25,
+     "angle": 50,
+     "beat": 0.2,
+     "label": "Fine pseudopods at the frill"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0.3,
+     "span": 0.4,
+     "count": 1,
+     "size": 0.35,
+     "color": [
+      0.97,
+      0.97,
+      0.94
+     ],
+     "label": "Clear frill"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.1,
+     "size": 0.14
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.3,
+     "span": 0.3,
+     "count": 3,
+     "size": 0.08,
+     "drift": 0.2
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.6,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5104411578",
+   "license": "CC0",
+   "artist": "Luka S. (someplant)"
+  }
+ }
+]

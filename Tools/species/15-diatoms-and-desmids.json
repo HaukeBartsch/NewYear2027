@@ -1,0 +1,2262 @@
+[
+ {
+  "id": "achnanthidium",
+  "title": "Bent stalk diatom",
+  "icon": "🪝",
+  "latin": "Achnanthidium minutissimum",
+  "family": "Achnanthidiaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.005–0.025 mm",
+  "fact": "Achnanthidium is one of the smallest and commonest diatoms in clean streams. Seen from the side it is bent like a knee, and it stands on a short jelly stalk on stones and plants.",
+  "radius": 14,
+  "abundance": {
+   "ground": 3,
+   "stems": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.2,
+    0.26,
+    0.28,
+    0.28,
+    0.28,
+    0.26,
+    0.2,
+    0.1
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 14
+   },
+   "label": "Tiny, slender shell",
+   "bend": 0.15,
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.14,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplast"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Achnanthes_minutissima.jpeg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Kristian Peters http://www.korseby.net/outer/flora/algae/index.html"
+  }
+ },
+ {
+  "id": "asterionella",
+  "title": "Star diatom",
+  "icon": "✴️",
+  "latin": "Asterionella formosa",
+  "family": "Fragilariaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "cells 0.04–0.13 mm",
+  "fact": "Asterionella cells join at their feet to form stars of 8 or more rods. The stars float in lake water and spin slowly as they sink; in spring they can turn a lake brown.",
+  "radius": 44,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.14,
+    0.08,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.07,
+    0.12
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 20
+   },
+   "label": "Long rod with swollen ends",
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.75,
+     "count": 6,
+     "size": 0.1,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Many small golden chloroplasts"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    },
+    {
+     "kind": "colonies",
+     "at": -0.9,
+     "count": 5,
+     "size": 0.9,
+     "color": [
+      0.88,
+      0.84,
+      0.66
+     ],
+     "label": "Neighbours in the star"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Asterionella_formosa_1.jpg",
+   "license": "CC BY 2.0",
+   "artist": "Giuseppe Vago"
+  }
+ },
+ {
+  "id": "caloneis",
+  "title": "Ribbed boat diatom",
+  "icon": "🛶",
+  "latin": "Caloneis",
+  "family": "Naviculaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.03–0.2 mm",
+  "fact": "Caloneis is a boat-shaped diatom with a smooth line running along each edge of its shell. It glides through mud and over stones on a thread of mucus pushed out of the slit in its shell.",
+  "radius": 30,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.18,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.18,
+    0.1
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 30
+   },
+   "label": "Linear shell with a groove along each edge",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.7,
+     "offset": 0.5,
+     "size": 0.05,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplasts"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.7,
+     "offset": -0.5,
+     "size": 0.05,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ]
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Handal_et_al_2022_Figure_65.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Adil Y. Al-Handal, Anders Torstensson and Angela Wulff"
+  }
+ },
+ {
+  "id": "cocconeis",
+  "title": "Limpet diatom",
+  "icon": "🐚",
+  "latin": "Cocconeis placentula",
+  "family": "Cocconeidaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.01–0.08 mm",
+  "fact": "Cocconeis lies flat as a limpet on water plants and larger algae – often dozens on a single strand. Its oval shell is pressed so close that snails have trouble grazing it off.",
+  "radius": 20,
+  "abundance": {
+   "ground": 2,
+   "stems": 3
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0.5
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.52,
+    0.58,
+    0.6,
+    0.6,
+    0.6,
+    0.58,
+    0.52,
+    0.4
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 18
+   },
+   "label": "Flat oval shell",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.14,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplast"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Handal_et_al_2022_Figure_113.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Adil Y. Al-Handal, Anders Torstensson and Angela Wulff"
+  }
+ },
+ {
+  "id": "cymatopleura",
+  "title": "Wavy diatom",
+  "icon": "🌊",
+  "latin": "Cymatopleura elliptica",
+  "family": "Surirellaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.05–0.25 mm",
+  "fact": "Cymatopleura has a broad, oval shell with waves running across it. It glides with keels that run all around its rim, and like its cousin Surirella prefers soft mud.",
+  "radius": 42,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.44,
+    0.52,
+    0.56,
+    0.56,
+    0.56,
+    0.52,
+    0.44,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 10
+   },
+   "label": "Broad oval shell with waves",
+   "cuticle": 0.06,
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.14,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplast"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cymatopleura_elliptica_kramer.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Detlef Kramer"
+  }
+ },
+ {
+  "id": "didymosphenia",
+  "title": "Rock snot",
+  "icon": "🤧",
+  "latin": "Didymosphenia geminata",
+  "family": "Gomphonemataceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.06–0.14 mm",
+  "fact": "Didymosphenia, nicknamed 'didymo' or 'rock snot', grows long stalks of tough mucus that can carpet the stones of a river in thick, woolly mats.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0.3
+  },
+  "anatomy": {
+   "profile": [
+    0.14,
+    0.22,
+    0.24,
+    0.24,
+    0.22,
+    0.24,
+    0.28,
+    0.3,
+    0.24
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 24
+   },
+   "label": "Big club-shaped shell",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.14,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplast"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    },
+    {
+     "kind": "granules",
+     "at": -0.9,
+     "count": 4,
+     "size": 0.05,
+     "label": "Stalk pore"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6451956852",
+   "license": "CC BY 4.0",
+   "artist": "Matteo Martini"
+  }
+ },
+ {
+  "id": "epithemia",
+  "title": "Nitrogen-fixing diatom",
+  "icon": "🌙",
+  "latin": "Epithemia",
+  "family": "Rhopalodiaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.03–0.1 mm",
+  "fact": "Epithemia carries tiny cyanobacteria inside its cell that turn nitrogen from the air into fertiliser – a partnership on its way to becoming a new organelle, much as chloroplasts once did.",
+  "radius": 30,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.18,
+    0.24,
+    0.27,
+    0.28,
+    0.27,
+    0.24,
+    0.18,
+    0.08
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 18
+   },
+   "label": "Arched shell",
+   "bend": 0.3,
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.14,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplast"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.6,
+     "count": 6,
+     "size": 0.05,
+     "color": [
+      0.4,
+      0.55,
+      0.5
+     ],
+     "label": "Nitrogen-fixing partner bodies"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:41467_2022_28065_Fig1a.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Christopher R. Schvarcz, Samuel T. Wilson, Mathieu Caffin, Rosalina Stancheva, Qian Li, Kendra A. Turk-Kubo, Angelicque E. White, David M. Karl, Jonathan P. Zehr &amp; Grieg F. Steward"
+  }
+ },
+ {
+  "id": "fragilaria",
+  "title": "Ribbon diatom",
+  "icon": "🎞️",
+  "latin": "Fragilaria",
+  "family": "Fragilariaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "cells 0.02–0.1 mm",
+  "fact": "Fragilaria cells stick together side by side to make long ribbons that look like a strip of film. The ribbons break easily – hence the name, 'the fragile one'.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.11,
+    0.11,
+    0.11,
+    0.11,
+    0.11,
+    0.11,
+    0.11,
+    0.1
+   ],
+   "ends": [
+    0.8,
+    0.8
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 22
+   },
+   "label": "Long, thin cell",
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.75,
+     "count": 8,
+     "size": 0.1,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Many small golden chloroplasts"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    },
+    {
+     "kind": "colonies",
+     "at": 0,
+     "offset": 0.9,
+     "count": 2,
+     "size": 0.9,
+     "color": [
+      0.88,
+      0.84,
+      0.66
+     ],
+     "label": "Neighbours in the ribbon"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Handal_et_al_2022_Figure_28.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Adil Y. Al-Handal, Anders Torstensson and Angela Wulff"
+  }
+ },
+ {
+  "id": "gyrosigma",
+  "title": "S-shaped diatom",
+  "icon": "〽️",
+  "latin": "Gyrosigma attenuatum",
+  "family": "Pleurosigmataceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.1–0.3 mm",
+  "fact": "Gyrosigma is a long diatom bent like a gentle S. Its fine criss-cross pores were once used to test the sharpness of the best microscope lenses.",
+  "radius": 50,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.04,
+    0.08,
+    0.12,
+    0.14,
+    0.15,
+    0.14,
+    0.12,
+    0.08,
+    0.04
+   ],
+   "ends": [
+    0.4,
+    0.4
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 40
+   },
+   "label": "Long, S-shaped shell",
+   "bend": 0.1,
+   "motion": {
+    "undulation": 0.07,
+    "waves": 1.0,
+    "frequency": 0.05
+   },
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.7,
+     "offset": 0.5,
+     "size": 0.05,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplasts"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.7,
+     "offset": -0.5,
+     "size": 0.05,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ]
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Handal_et_al_2022_Figure_79.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Adil Y. Al-Handal, Anders Torstensson and Angela Wulff"
+  }
+ },
+ {
+  "id": "hannaea",
+  "title": "Bow diatom",
+  "icon": "🏹",
+  "latin": "Hannaea arcus",
+  "family": "Fragilariaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.03–0.15 mm",
+  "fact": "Hannaea is a bow-shaped diatom of cold, clear mountain streams. Its cells form short fans or chains on rocks in fast-flowing water.",
+  "radius": 38,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.1,
+    0.12,
+    0.13,
+    0.16,
+    0.13,
+    0.12,
+    0.1,
+    0.08
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 24
+   },
+   "label": "Bow-shaped shell",
+   "bend": 0.35,
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.75,
+     "count": 6,
+     "size": 0.1,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Many small golden chloroplasts"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/233114303",
+   "license": "CC0",
+   "artist": "W.-H. Kusber"
+  }
+ },
+ {
+  "id": "luticola",
+  "title": "Mud diatom",
+  "icon": "🟫",
+  "latin": "Luticola",
+  "family": "Diadesmidaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.01–0.05 mm",
+  "fact": "Luticola lives in damp soil, moss and on wet rocks, even in Antarctica. It survives drying out for long periods – a true land diatom.",
+  "radius": 18,
+  "abundance": {
+   "topsoil": 3,
+   "ground": 1,
+   "branches": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.16,
+    0.26,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.26,
+    0.16
+   ],
+   "ends": [
+    0.9,
+    0.9
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 16
+   },
+   "label": "Small, blunt shell with a stigma pore",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.7,
+     "offset": 0.5,
+     "size": 0.05,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplasts"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.7,
+     "offset": -0.5,
+     "size": 0.05,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ]
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "offset": 0.4,
+     "count": 1,
+     "size": 0.04,
+     "label": "Isolated pore (stigma)"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Diatoms_(10.3897-BDJ.9.e59898)_Figure_3.png",
+   "license": "CC BY 4.0",
+   "artist": "Gonçalves V, Ritter C, Marques H, Teixeira DN, Raposeiro PM (2021) Diatoms from small ponds and terrestrial habitats in Deserta Grande Island (Madeira Archipelago). Biodiversity Data Journal 9: e59898."
+  }
+ },
+ {
+  "id": "rhoicosphenia",
+  "title": "Bent wedge diatom",
+  "icon": "📐",
+  "latin": "Rhoicosphenia abbreviata",
+  "family": "Rhoicospheniaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.01–0.08 mm",
+  "fact": "Rhoicosphenia is a curved, wedge-shaped diatom that sits on short stalks on green algae and water plants, often together with Cocconeis.",
+  "radius": 20,
+  "abundance": {
+   "stems": 2,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.12,
+    0.16,
+    0.2,
+    0.22,
+    0.24,
+    0.26,
+    0.26,
+    0.22
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 18
+   },
+   "label": "Wedge-shaped, curved shell",
+   "bend": 0.2,
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.14,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplast"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Roicosphenia_abbreviata.jpeg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Kristian Peters http://www.korseby.net/outer/flora/algae/index.html"
+  }
+ },
+ {
+  "id": "rhopalodia",
+  "title": "Kidney diatom",
+  "icon": "🫘",
+  "latin": "Rhopalodia gibba",
+  "family": "Rhopalodiaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.05–0.3 mm",
+  "fact": "Rhopalodia is shaped like a long kidney bean. Like Epithemia, it keeps nitrogen-fixing cyanobacteria inside its cell, so it thrives where fertiliser is scarce.",
+  "radius": 42,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.06,
+    0.12,
+    0.16,
+    0.18,
+    0.18,
+    0.18,
+    0.16,
+    0.12,
+    0.06
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 26
+   },
+   "label": "Kidney-shaped shell",
+   "bend": 0.3,
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.14,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplast"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.7,
+     "count": 6,
+     "size": 0.04,
+     "color": [
+      0.4,
+      0.55,
+      0.5
+     ],
+     "label": "Nitrogen-fixing partner bodies"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Diatomaceae_of_Philadelphia_Plate_31-23.jpg",
+   "license": "Public domain",
+   "artist": "Charles Sumner Boyer (1856-1928)."
+  }
+ },
+ {
+  "id": "stauroneis",
+  "title": "Cross diatom",
+  "icon": "✝️",
+  "latin": "Stauroneis phoenicenteron",
+  "family": "Stauroneidaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "0.05–0.35 mm",
+  "fact": "Stauroneis has a bare band across the middle of its shell that makes a cross with the central line. It is one of the largest boat-shaped diatoms of ponds and bogs.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.06,
+    0.14,
+    0.2,
+    0.24,
+    0.26,
+    0.24,
+    0.2,
+    0.14,
+    0.06
+   ],
+   "ends": [
+    0.5,
+    0.5
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 30
+   },
+   "label": "Lance-shaped shell with a bare cross-band",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.7,
+     "offset": 0.5,
+     "size": 0.05,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplasts"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.7,
+     "offset": -0.5,
+     "size": 0.05,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ]
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "count": 1,
+     "size": 0.14,
+     "color": [
+      0.92,
+      0.9,
+      0.8
+     ],
+     "label": "Bare central band (stauros)"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Stauroneis_Andrew_Pritchard_1861.jpg",
+   "license": "CC0",
+   "artist": "Andrew Pritchard"
+  }
+ },
+ {
+  "id": "tabellaria",
+  "title": "Zigzag diatom",
+  "icon": "⚡",
+  "latin": "Tabellaria flocculosa",
+  "family": "Tabellariaceae",
+  "group": "Bacillariophyta · diatom",
+  "size": "cells 0.01–0.1 mm",
+  "fact": "Tabellaria cells link corner to corner into zigzag chains or stars. It is typical of soft, slightly acid water in bogs and moorland pools.",
+  "radius": 34,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+   ],
+   "ends": [
+    0.2,
+    0.2
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 8
+   },
+   "label": "Box-shaped cell with internal plates",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "left",
+     "count": 1,
+     "length": 0.12,
+     "angle": 60,
+     "label": "Jelly pad to the next cell"
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "right",
+     "count": 1,
+     "length": 0.12,
+     "angle": 60
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.75,
+     "count": 8,
+     "size": 0.1,
+     "color": [
+      0.72,
+      0.55,
+      0.2
+     ],
+     "label": "Many small golden chloroplasts"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.05,
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Peryfiton.jpg",
+   "license": "CC BY 4.0",
+   "artist": "MarekMiś"
+  }
+ },
+ {
+  "id": "actinotaenium",
+  "title": "Gourd desmid",
+  "icon": "🎃",
+  "latin": "Actinotaenium cucurbita",
+  "family": "Desmidiaceae",
+  "group": "Charophyta · desmid",
+  "size": "0.03–0.06 mm",
+  "fact": "Actinotaenium is a plump, barrel-shaped desmid with only a faint waist. It is common in sphagnum bogs, where its star-shaped chloroplasts glow green.",
+  "radius": 22,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.5,
+    0.54,
+    0.52,
+    0.5,
+    0.52,
+    0.54,
+    0.5,
+    0.4
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Barrel with a faint waist",
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.6,
+     "count": 2,
+     "size": 0.24,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "One chloroplast in each half"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.6,
+     "count": 2,
+     "size": 0.06
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.07,
+     "label": "Nucleus in the waist"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Actinotaenium_cucurbita_(BREB.).jpg",
+   "license": "Public domain",
+   "artist": "Oliver s."
+  }
+ },
+ {
+  "id": "desmidium",
+  "title": "Chain desmid",
+  "icon": "⛓️",
+  "latin": "Desmidium swartzii",
+  "family": "Desmidiaceae",
+  "group": "Charophyta · desmid",
+  "size": "filaments to several mm",
+  "fact": "Desmidium cells join face to face into long, twisted chains. Each cell has a notch on its rim, so the chain looks like a stack of tiny coins with gaps.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.32,
+    0.32,
+    0.32,
+    0.32,
+    0.32,
+    0.32,
+    0.32,
+    0.3
+   ],
+   "ends": [
+    0.2,
+    0.2
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Twisted chain of cells",
+   "segments": 6,
+   "segmentDepth": 0.25,
+   "texture": {
+    "kind": "ribs",
+    "count": 2,
+    "twist": 1
+   },
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.9,
+     "count": 6,
+     "size": 0.2,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "Chloroplast in each cell"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.9,
+     "count": 6,
+     "size": 0.05
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Nogueira_et_al_2016_Rodriguesia_Fig_2c.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Ina de Souza Nogueira, Vanessa Araújo Jorge, Lorena Lemes Martins Abrantes &amp; Maria Tereza Morais Pereira Souza Lobo"
+  }
+ },
+ {
+  "id": "docidium",
+  "title": "Rod desmid",
+  "icon": "🦯",
+  "latin": "Docidium baculum",
+  "family": "Desmidiaceae",
+  "group": "Charophyta · desmid",
+  "size": "0.2–0.4 mm",
+  "fact": "Docidium is a long, straight rod split into two halves by a small notch. Its pyrenoids sit in a row like beads along the chloroplast.",
+  "radius": 60,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.06,
+    0.07,
+    0.07,
+    0.07,
+    0.06,
+    0.07,
+    0.07,
+    0.07,
+    0.06
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Long, straight rod",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.85,
+     "size": 0.05,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "Long chloroplast"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.85,
+     "count": 8,
+     "size": 0.035,
+     "label": "Row of pyrenoids"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.05
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5920309448",
+   "license": "CC BY 4.0",
+   "artist": "Matt Berger"
+  }
+ },
+ {
+  "id": "gonatozygon",
+  "title": "Bristly rod desmid",
+  "icon": "🌾",
+  "latin": "Gonatozygon",
+  "family": "Gonatozygaceae",
+  "group": "Charophyta · desmid",
+  "size": "0.1–0.4 mm",
+  "fact": "Gonatozygon is a long, slim cell with flared ends and a wall covered in tiny prickles. Its cells sometimes hang together in short, loose chains.",
+  "radius": 50,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.07,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.07
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Slim cell with flared ends",
+   "texture": {
+    "kind": "dots",
+    "count": 40
+   },
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.85,
+     "size": 0.04,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "Ribbon chloroplast"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.8,
+     "count": 6,
+     "size": 0.03
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.04
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Desmidiaceae_by_G.S._West_Vol1_plate_V.jpg",
+   "license": "Public domain",
+   "artist": "George Stephen West (d.1919)"
+  }
+ },
+ {
+  "id": "hyalotheca",
+  "title": "Jelly-sheath desmid",
+  "icon": "🧪",
+  "latin": "Hyalotheca dissiliens",
+  "family": "Desmidiaceae",
+  "group": "Charophyta · desmid",
+  "size": "filaments to several mm",
+  "fact": "Hyalotheca forms long chains of short cells wrapped in a thick, clear jelly sheath. The filaments fall apart easily into single cells or short pieces.",
+  "radius": 56,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.24,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.26,
+    0.24
+   ],
+   "ends": [
+    0.4,
+    0.4
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Chain of cells in a jelly sheath",
+   "segments": 5,
+   "segmentDepth": 0.15,
+   "cuticle": 0.25,
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.85,
+     "count": 5,
+     "size": 0.18,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "Star-shaped chloroplasts"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.85,
+     "count": 5,
+     "size": 0.05
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:52Messbildb.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "--Oliver s. 10:56, 9. Mai 2010 (CEST)"
+  }
+ },
+ {
+  "id": "mougeotia",
+  "title": "Turning-plate alga",
+  "icon": "🔄",
+  "latin": "Mougeotia",
+  "family": "Zygnemataceae",
+  "group": "Charophyta · filamentous alga",
+  "size": "filaments to many cm",
+  "fact": "Mougeotia has a single flat, plate-like chloroplast in each cell that turns to face the light – broadside in dim light, edge-on in bright sun to avoid damage.",
+  "radius": 64,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.13,
+    0.13,
+    0.13,
+    0.13,
+    0.13,
+    0.13,
+    0.13,
+    0.12
+   ],
+   "ends": [
+    0.1,
+    0.1
+   ],
+   "tint": [
+    0.82,
+    0.9,
+    0.74
+   ],
+   "fillOpacity": 0.35,
+   "label": "Filament of long cells",
+   "segments": 3,
+   "segmentDepth": 0.04,
+   "motion": {
+    "rocking": 6,
+    "frequency": 0.1
+   },
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.9,
+     "size": 0.09,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "Flat plate chloroplast that turns to the light"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.9,
+     "count": 9,
+     "size": 0.04
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.05
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_10-12_Mougeotia_zygospore.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Sándor Bancsó"
+  }
+ },
+ {
+  "id": "penium",
+  "title": "Striped cylinder desmid",
+  "icon": "🥢",
+  "latin": "Penium spirostriolatum",
+  "family": "Peniaceae",
+  "group": "Charophyta · desmid",
+  "size": "0.05–0.25 mm",
+  "fact": "Penium is a straight cylinder with rounded ends and a wall of fine, spirally twisted stripes. It pushes out mucus from pores to slide slowly through bog water.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.14,
+    0.18,
+    0.19,
+    0.19,
+    0.18,
+    0.19,
+    0.19,
+    0.18,
+    0.14
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Cylinder with spiral stripes",
+   "texture": {
+    "kind": "striae",
+    "count": 14,
+    "twist": 0.4
+   },
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": -0.45,
+     "span": 0.4,
+     "size": 0.12,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "Ridged chloroplasts"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0.45,
+     "span": 0.4,
+     "size": 0.12,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ]
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.07
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_10-7_Penium_spirostriolatum.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Sándor Bancsó"
+  }
+ },
+ {
+  "id": "spondylosium",
+  "title": "Bead chain desmid",
+  "icon": "🧿",
+  "latin": "Spondylosium",
+  "family": "Desmidiaceae",
+  "group": "Charophyta · desmid",
+  "size": "filaments to 1 mm",
+  "fact": "Spondylosium cells are deeply pinched in the middle and joined end to end into chains, so the filament looks like a row of tiny beads.",
+  "radius": 54,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.24,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.24
+   ],
+   "ends": [
+    0.4,
+    0.4
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Chain of pinched cells",
+   "segments": 8,
+   "segmentDepth": 0.45,
+   "cuticle": 0.15,
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.9,
+     "count": 8,
+     "size": 0.14,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "Chloroplasts"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Nogueira_et_al_2016_Rodriguesia_Fig_3c.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Ina de Souza Nogueira, Vanessa Araújo Jorge, Lorena Lemes Martins Abrantes &amp; Maria Tereza Morais Pereira Souza Lobo"
+  }
+ },
+ {
+  "id": "tetmemorus",
+  "title": "Notched cylinder desmid",
+  "icon": "🎋",
+  "latin": "Tetmemorus laevis",
+  "family": "Desmidiaceae",
+  "group": "Charophyta · desmid",
+  "size": "0.05–0.15 mm",
+  "fact": "Tetmemorus is a desmid of sphagnum bogs, shaped like a short cylinder with a slight waist and a small notch at each end.",
+  "radius": 34,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.18,
+    0.2,
+    0.2,
+    0.17,
+    0.2,
+    0.2,
+    0.18,
+    0.12
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Cylinder with a notch at each end",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": -0.45,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "One chloroplast in each half"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0.45,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ]
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.6,
+     "count": 2,
+     "size": 0.05
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.06
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Tetmemorus_laevis_380597361.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Petr Knotek"
+  }
+ },
+ {
+  "id": "triploceras",
+  "title": "Knobbly rod desmid",
+  "icon": "🦴",
+  "latin": "Triploceras gracile",
+  "family": "Desmidiaceae",
+  "group": "Charophyta · desmid",
+  "size": "0.2–0.5 mm",
+  "fact": "Triploceras is a long rod ringed by whorls of knobs and tipped with little horns. It is a rare treasure of acid bog pools.",
+  "radius": 60,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.06,
+    0.08,
+    0.08,
+    0.08,
+    0.07,
+    0.08,
+    0.08,
+    0.08,
+    0.06
+   ],
+   "ends": [
+    0.8,
+    0.8
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Rod ringed by knobs",
+   "texture": {
+    "kind": "ribs",
+    "count": 18
+   },
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 16,
+     "length": 0.05,
+     "width": 0.6,
+     "label": "Whorls of knobs"
+    },
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.1,
+     "angle": 40,
+     "label": "Horned tips"
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.1,
+     "angle": 40
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.85,
+     "size": 0.05,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ]
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.85,
+     "count": 8,
+     "size": 0.03
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.05
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Triploceras_gracile_121315544.jpg",
+   "license": "CC0",
+   "artist": "Ken Kneidel"
+  }
+ },
+ {
+  "id": "xanthidium",
+  "title": "Antelope desmid",
+  "icon": "🦌",
+  "latin": "Xanthidium antilopaeum",
+  "family": "Desmidiaceae",
+  "group": "Charophyta · desmid",
+  "size": "0.05–0.1 mm",
+  "fact": "Xanthidium's two halves each carry pairs of long spines, like the horns of an antelope. A raised boss decorates the centre of each half.",
+  "radius": 34,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.42,
+    0.44,
+    0.36,
+    0.18,
+    0.36,
+    0.44,
+    0.42,
+    0.3
+   ],
+   "ends": [
+    0.5,
+    0.5
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Two halves with a deep waist",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0.7,
+     "side": "both",
+     "count": 2,
+     "length": 0.35,
+     "angle": 30,
+     "label": "Pairs of horn-like spines"
+    },
+    {
+     "kind": "spine",
+     "at": -0.7,
+     "side": "both",
+     "count": 2,
+     "length": 0.35,
+     "angle": -30
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.6,
+     "count": 2,
+     "size": 0.24,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "One chloroplast in each half"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.6,
+     "count": 2,
+     "size": 0.06
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.07,
+     "label": "Nucleus in the waist"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_10-3_Xanthidium_antilopaeum_retouched.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Someplant"
+  }
+ }
+]

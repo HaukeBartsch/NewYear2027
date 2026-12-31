@@ -1,0 +1,2140 @@
+[
+ {
+  "id": "asplanchna",
+  "title": "Sack rotifer",
+  "icon": "🎒",
+  "latin": "Asplanchna priodonta",
+  "family": "Asplanchnidae",
+  "group": "Rotifera · rotifer",
+  "size": "0.3–1.5 mm",
+  "fact": "Asplanchna is a big, glass-clear sack with no foot and no anus – leftovers go out the way they came in. It is a fierce predator that swallows other rotifers whole, and its prey grow longer spines when they smell it.",
+  "radius": 80,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 12,
+   "gait": "tracking",
+   "menu": [
+    "ciliate",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.52,
+    0.64,
+    0.7,
+    0.72,
+    0.72,
+    0.7,
+    0.62,
+    0.48
+   ],
+   "ends": [
+    0.7,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.3,
+   "label": "Clear, sack-shaped body",
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Wheel organ"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    },
+    {
+     "kind": "storageCells",
+     "at": -0.3,
+     "offset": 0.5,
+     "count": 1,
+     "size": 0.12,
+     "color": [
+      0.9,
+      0.82,
+      0.6
+     ],
+     "label": "Ovary"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Photo_Asplanchna_1958_Touring_Club_Italiano_2_5989.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "colurella",
+  "title": "Hooded rotifer",
+  "icon": "🪖",
+  "latin": "Colurella",
+  "family": "Lepadellidae",
+  "group": "Rotifera · rotifer",
+  "size": "0.06–0.12 mm",
+  "fact": "Colurella's shell is folded like a pair of clam valves, open at the belly. A little hood shields its head when it pulls in its wheel organ. It is common in moss and among pond weeds.",
+  "radius": 26,
+  "abundance": {
+   "ground": 2,
+   "stems": 2,
+   "branches": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.42,
+    0.56,
+    0.6,
+    0.6,
+    0.58,
+    0.52,
+    0.42,
+    0.28
+   ],
+   "ends": [
+    0.6,
+    0.7
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Shell folded like a clam",
+   "cuticle": 0.15,
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.3,
+     "angle": 10,
+     "beat": 0.8,
+     "sweep": 10,
+     "label": "Toes"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Colurella_dicentra.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Lena Struwe"
+  }
+ },
+ {
+  "id": "filinia",
+  "title": "Three-bristle rotifer",
+  "icon": "🔱",
+  "latin": "Filinia longiseta",
+  "family": "Trochosphaeridae",
+  "group": "Rotifera · rotifer",
+  "size": "0.1–0.25 mm (bristles 0.5 mm)",
+  "fact": "Filinia hangs in lake water on three very long bristles – two at the front and one at the back. It flicks the front ones to jump away from predators like Asplanchna.",
+  "radius": 34,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 14,
+   "gait": "hopping",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.54,
+    0.6,
+    0.62,
+    0.62,
+    0.6,
+    0.54,
+    0.46,
+    0.34
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Oval body",
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "spine",
+     "at": 0.7,
+     "side": "both",
+     "count": 1,
+     "length": 2.2,
+     "angle": -40,
+     "width": 0.4,
+     "label": "Two long jumping bristles"
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.8,
+     "width": 0.4,
+     "label": "Tail bristle"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6579600764",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "hexarthra",
+  "title": "Rowing rotifer",
+  "icon": "🚣",
+  "latin": "Hexarthra",
+  "family": "Hexarthridae",
+  "group": "Rotifera · rotifer",
+  "size": "0.1–0.3 mm",
+  "fact": "Hexarthra has six hollow arms, each tipped with a fan of bristles. It rows them like oars to leap through the water, escaping predators in a sudden burst.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 16,
+   "gait": "hopping",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.36,
+    0.5,
+    0.56,
+    0.58,
+    0.56,
+    0.52,
+    0.46,
+    0.38,
+    0.28
+   ],
+   "ends": [
+    0.6,
+    0.7
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Cone-shaped body",
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "leg",
+     "at": 0.3,
+     "side": "both",
+     "count": 3,
+     "length": 0.8,
+     "joints": 1,
+     "angle": 20,
+     "beat": 2,
+     "sweep": 35,
+     "label": "Six arms with bristle fans"
+    },
+    {
+     "kind": "bristles",
+     "at": 0.3,
+     "side": "both",
+     "span": 0.4,
+     "count": 6,
+     "length": 0.25,
+     "width": 0.4
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6498317229",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "kellicottia",
+  "title": "Long-horned rotifer",
+  "icon": "🦄",
+  "latin": "Kellicottia longispina",
+  "family": "Brachionidae",
+  "group": "Rotifera · rotifer",
+  "size": "0.1 mm (spines to 0.5 mm)",
+  "fact": "Kellicottia is a small shelled rotifer with one very long horn in front and one behind, plus shorter ones. The spines make it too awkward for small predators to swallow.",
+  "radius": 44,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "steady",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.32,
+    0.38,
+    0.4,
+    0.38,
+    0.34,
+    0.28,
+    0.2,
+    0.12
+   ],
+   "ends": [
+    0.4,
+    0.4
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Shell with long horns",
+   "cuticle": 0.1,
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 2.0,
+     "width": 0.5,
+     "label": "Long front horn"
+    },
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.5,
+     "angle": 30,
+     "width": 0.5
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.8,
+     "width": 0.5,
+     "label": "Long rear horn"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6147321236",
+   "license": "CC0",
+   "artist": "David Bird"
+  }
+ },
+ {
+  "id": "monommata",
+  "title": "Long-toed rotifer",
+  "icon": "🦩",
+  "latin": "Monommata",
+  "family": "Notommatidae",
+  "group": "Rotifera · rotifer",
+  "size": "0.1–0.3 mm (toes as long as the body)",
+  "fact": "Monommata has two toes as long as – or longer than – its body. It crawls and swims among water plants, using its piercing jaws to suck out algae cells.",
+  "radius": 42,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.2,
+    0.28,
+    0.34,
+    0.38,
+    0.4,
+    0.4,
+    0.36,
+    0.26
+   ],
+   "ends": [
+    0.6,
+    0.8
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Soft, spindle-shaped body",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.9,
+     "side": "both",
+     "span": 0.15,
+     "count": 8,
+     "length": 0.12,
+     "beat": 8,
+     "label": "Ciliated face"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 1.3,
+     "angle": 10,
+     "beat": 0.8,
+     "sweep": 10,
+     "label": "Toes"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6470054155",
+   "license": "CC0",
+   "artist": "Luka S. (someplant)"
+  }
+ },
+ {
+  "id": "mytilina",
+  "title": "Mussel rotifer",
+  "icon": "🦪",
+  "latin": "Mytilina ventralis",
+  "family": "Mytilinidae",
+  "group": "Rotifera · rotifer",
+  "size": "0.15–0.3 mm",
+  "fact": "Mytilina has a stiff shell shaped like a mussel, with a slit along its belly and a spine at the back. It crawls over plants and debris in ponds.",
+  "radius": 44,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.46,
+    0.52,
+    0.54,
+    0.54,
+    0.52,
+    0.48,
+    0.4,
+    0.28
+   ],
+   "ends": [
+    0.6,
+    0.7
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Mussel-shaped shell with ridges",
+   "cuticle": 0.12,
+   "texture": {
+    "kind": "ribs",
+    "count": 3
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.35,
+     "angle": 10,
+     "beat": 0.8,
+     "sweep": 10,
+     "label": "Toes"
+    },
+    {
+     "kind": "spine",
+     "at": -0.85,
+     "side": "left",
+     "count": 1,
+     "length": 0.35,
+     "angle": -30,
+     "width": 0.6,
+     "label": "Rear spine"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Mytilina_ventralis.jpg",
+   "license": "CC0",
+   "artist": "David Bird"
+  }
+ },
+ {
+  "id": "notommata",
+  "title": "Eared rotifer",
+  "icon": "👂",
+  "latin": "Notommata copeus",
+  "family": "Notommatidae",
+  "group": "Rotifera · rotifer",
+  "size": "0.4–1 mm",
+  "fact": "Notommata copeus has two ear-like flaps of cilia on its head that it spreads out as it swims. It is a large, soft rotifer of weedy ponds.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 12,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.14,
+    0.24,
+    0.32,
+    0.36,
+    0.38,
+    0.4,
+    0.4,
+    0.38,
+    0.3
+   ],
+   "ends": [
+    0.6,
+    0.9
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Soft, sausage-shaped body",
+   "motion": {
+    "metaboly": 0.05,
+    "frequency": 0.4
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.25,
+     "angle": 10,
+     "beat": 0.8,
+     "sweep": 10,
+     "label": "Toes"
+    },
+    {
+     "kind": "lobe",
+     "at": 0.85,
+     "side": "both",
+     "count": 1,
+     "length": 0.35,
+     "beat": 4,
+     "sweep": 20,
+     "label": "Ciliated 'ears'"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Notommata_copeus_174203485.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Lena Struwe"
+  }
+ },
+ {
+  "id": "polyarthra",
+  "title": "Feather-arm rotifer",
+  "icon": "🪶",
+  "latin": "Polyarthra",
+  "family": "Synchaetidae",
+  "group": "Rotifera · rotifer",
+  "size": "0.1–0.15 mm",
+  "fact": "Polyarthra carries four bundles of flat, saw-edged blades. When a predator touches it, it flaps them and jumps up to ten body lengths in a flash.",
+  "radius": 30,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 16,
+   "gait": "hopping",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.58,
+    0.6,
+    0.6,
+    0.58,
+    0.54,
+    0.48,
+    0.4,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Box-shaped body",
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "bristles",
+     "at": 0.4,
+     "side": "both",
+     "span": 0.3,
+     "count": 6,
+     "length": 1.1,
+     "angle": -30,
+     "width": 1.2,
+     "label": "Bundles of saw-edged blades"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Haeckel_Rotatoria.jpg",
+   "license": "Public domain",
+   "artist": "Ernst Haeckel"
+  }
+ },
+ {
+  "id": "ptygura",
+  "title": "Jelly-tube rotifer",
+  "icon": "🥛",
+  "latin": "Ptygura",
+  "family": "Flosculariidae",
+  "group": "Rotifera · rotifer",
+  "size": "0.2–0.5 mm",
+  "fact": "Ptygura sits on a water plant inside a soft jelly tube, its wheel organ spread out to whirl food into its mouth. It ducks into the tube when disturbed.",
+  "radius": 44,
+  "abundance": {
+   "stems": 2,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.14,
+    0.18,
+    0.22,
+    0.26,
+    0.3,
+    0.34,
+    0.38,
+    0.42,
+    0.44
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Body in a jelly tube",
+   "cuticle": 0.2,
+   "motion": {
+    "contraction": 0.35,
+    "contractionPeriod": 9
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 16,
+     "length": 0.3,
+     "beat": 5,
+     "label": "Broad wheel organ"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6470053306",
+   "license": "CC0",
+   "artist": "David Bird"
+  }
+ },
+ {
+  "id": "squatinella",
+  "title": "Glass-hood rotifer",
+  "icon": "🔍",
+  "latin": "Squatinella",
+  "family": "Lepadellidae",
+  "group": "Rotifera · rotifer",
+  "size": "0.08–0.15 mm",
+  "fact": "Squatinella has a clear, semicircular hood over its head and often a single long spine sticking out behind. It creeps among water plants and moss.",
+  "radius": 28,
+  "abundance": {
+   "stems": 2,
+   "ground": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.22,
+    0.38,
+    0.5,
+    0.58,
+    0.62,
+    0.64,
+    0.62,
+    0.56,
+    0.4
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Shell with a clear head shield",
+   "cuticle": 0.12,
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.3,
+     "angle": 10,
+     "beat": 0.8,
+     "sweep": 10,
+     "label": "Toes"
+    },
+    {
+     "kind": "spine",
+     "at": -0.7,
+     "side": "axial",
+     "count": 1,
+     "length": 0.8,
+     "width": 0.5,
+     "label": "Back spine"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Squatinella_-_Therese_Phillips_-_605764797.jpeg",
+   "license": "CC BY 4.0",
+   "artist": "Therese Phillips"
+  }
+ },
+ {
+  "id": "synchaeta",
+  "title": "Bell rotifer",
+  "icon": "🔔",
+  "latin": "Synchaeta",
+  "family": "Synchaetidae",
+  "group": "Rotifera · rotifer",
+  "size": "0.1–0.5 mm",
+  "fact": "Synchaeta is a soft, bell-shaped rotifer with two little 'ears' of strong cilia. It swims fast and is a hunter of flagellates, especially in cold water in spring.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 16,
+   "gait": "steady",
+   "menu": [
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.2,
+    0.28,
+    0.36,
+    0.44,
+    0.52,
+    0.58,
+    0.62,
+    0.6
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Bell-shaped body",
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.15,
+     "angle": 10,
+     "beat": 0.8,
+     "sweep": 10,
+     "label": "Toes"
+    },
+    {
+     "kind": "cilia",
+     "at": 0.95,
+     "side": "both",
+     "span": 0.1,
+     "count": 4,
+     "length": 0.3,
+     "beat": 8,
+     "label": "Ear-like cilia tufts"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Synchaeta_(10.3897-zookeys.871.36435)_Figure_11.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Wilke T, Ahlrichs WH, Bininda-Emonds ORP (2019) A weighted taxonomic matrix key for species of the rotifer genus Synchaeta (Rotifera, Monogononta, Synchaetidae). ZooKeys 871: 1-40. https://doi.org/10.3897/zookeys.871.36435"
+  }
+ },
+ {
+  "id": "trichocerca",
+  "title": "Twisted rotifer",
+  "icon": "🥖",
+  "latin": "Trichocerca elongata",
+  "family": "Trichocercidae",
+  "group": "Rotifera · rotifer",
+  "size": "0.2–0.5 mm",
+  "fact": "Trichocerca has an asymmetric, slightly twisted shell and a single long toe. It pierces algae cells with one big tooth and sucks them dry.",
+  "radius": 46,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 12,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.18,
+    0.24,
+    0.26,
+    0.28,
+    0.28,
+    0.28,
+    0.26,
+    0.2
+   ],
+   "ends": [
+    0.3,
+    0.8
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "label": "Long, twisted shell",
+   "bend": 0.1,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "striae",
+    "count": 3,
+    "twist": 0.4
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.9,
+     "angle": 10,
+     "beat": 0.8,
+     "sweep": 10,
+     "label": "Toes"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "size": 0.12,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.58,
+      0.3
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.78,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.5,
+     "offset": 0.35,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_40444_Mastigocerca_elongata_Gosse_Side_view.jpeg",
+   "license": "Public domain",
+   "artist": "Herbert Spencer Jennings"
+  }
+ },
+ {
+  "id": "heterolepidoderma",
+  "title": "Keeled hairyback",
+  "icon": "🛡️",
+  "latin": "Heterolepidoderma",
+  "family": "Chaetonotidae",
+  "group": "Gastrotricha · hairyback",
+  "size": "0.1–0.25 mm",
+  "fact": "Heterolepidoderma is a gastrotrich covered in keeled scales like tiny shields. It glides over the bottom on bands of cilia on its belly, sweeping up bacteria and detritus.",
+  "radius": 42,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.14,
+    0.18,
+    0.2,
+    0.2,
+    0.18,
+    0.2,
+    0.24,
+    0.2
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.8
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "plates",
+    "count": 50
+   },
+   "label": "Coat of keeled scales",
+   "motion": {
+    "undulation": 0.02,
+    "waves": 0.8,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.9,
+     "side": "both",
+     "span": 0.1,
+     "count": 6,
+     "length": 0.08,
+     "beat": 5
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.25,
+     "angle": 25,
+     "label": "Forked tail"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.7,
+     "size": 0.06,
+     "label": "Straight gut"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.2,
+     "offset": 0.3,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Heterolepidoderma_loricatum_(10.3390-d17010017)_Figure_24.png",
+   "license": "CC BY 4.0",
+   "artist": "Souid et al. (2024)"
+  }
+ },
+ {
+  "id": "ichthydium",
+  "title": "Smooth hairyback",
+  "icon": "🐟",
+  "latin": "Ichthydium",
+  "family": "Chaetonotidae",
+  "group": "Gastrotricha · hairyback",
+  "size": "0.05–0.15 mm",
+  "fact": "Ichthydium is a gastrotrich with almost bare, smooth skin and a forked tail. Its name means 'little fish' for the way it glides through the mud.",
+  "radius": 34,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.14,
+    0.18,
+    0.2,
+    0.2,
+    0.18,
+    0.2,
+    0.22,
+    0.18
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.45,
+   "label": "Smooth, naked skin",
+   "motion": {
+    "undulation": 0.03,
+    "waves": 0.8,
+    "frequency": 0.6
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.9,
+     "side": "both",
+     "span": 0.1,
+     "count": 6,
+     "length": 0.1,
+     "beat": 5,
+     "label": "Head cilia"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.3,
+     "angle": 30,
+     "label": "Forked tail"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.7,
+     "size": 0.06
+    },
+    {
+     "kind": "storageCells",
+     "at": -0.2,
+     "span": 0.4,
+     "count": 8,
+     "size": 0.05,
+     "color": [
+      0.9,
+      0.85,
+      0.65
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Ichthydium_skandicum.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Maria Balsamo"
+  }
+ },
+ {
+  "id": "aspidiophorus",
+  "title": "Stalked-scale hairyback",
+  "icon": "🍄",
+  "latin": "Aspidiophorus",
+  "family": "Chaetonotidae",
+  "group": "Gastrotricha · hairyback",
+  "size": "0.1–0.2 mm",
+  "fact": "Aspidiophorus is covered in tiny scales that each sit on a little stalk like mushrooms. It lives in the film of water around sand grains and moss.",
+  "radius": 38,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.14,
+    0.18,
+    0.2,
+    0.2,
+    0.18,
+    0.2,
+    0.24,
+    0.2
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.8
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.06,
+   "texture": {
+    "kind": "dots",
+    "count": 80
+   },
+   "label": "Coat of stalked scales",
+   "motion": {
+    "undulation": 0.02,
+    "waves": 0.8,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.9,
+     "side": "both",
+     "span": 0.1,
+     "count": 6,
+     "length": 0.08,
+     "beat": 5
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.25,
+     "angle": 25
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.7,
+     "size": 0.06
+    },
+    {
+     "kind": "eggs",
+     "at": -0.25,
+     "offset": 0.3,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Aspidiophorus_mediterraneus_(10.3390-d17010017)_Figure_15.png",
+   "license": "CC BY 4.0",
+   "artist": "Souid et al. (2024)"
+  }
+ },
+ {
+  "id": "polymerurus",
+  "title": "Ringed-tail hairyback",
+  "icon": "🐒",
+  "latin": "Polymerurus",
+  "family": "Chaetonotidae",
+  "group": "Gastrotricha · hairyback",
+  "size": "0.2–0.5 mm",
+  "fact": "Polymerurus is one of the largest freshwater gastrotrichs, with a very long, ringed tail fork that makes up a third of its length.",
+  "radius": 52,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.06,
+    0.08,
+    0.13,
+    0.16,
+    0.17,
+    0.16,
+    0.17,
+    0.2,
+    0.16
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.8
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.06,
+   "texture": {
+    "kind": "dots",
+    "count": 50
+   },
+   "label": "Spiny body with a long tail",
+   "motion": {
+    "undulation": 0.03,
+    "waves": 0.8,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0.1,
+     "side": "both",
+     "span": 0.7,
+     "count": 16,
+     "length": 0.1,
+     "angle": -40,
+     "width": 0.5
+    },
+    {
+     "kind": "cilia",
+     "at": 0.9,
+     "side": "both",
+     "span": 0.1,
+     "count": 6,
+     "length": 0.08,
+     "beat": 5
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.7,
+     "joints": 6,
+     "angle": 12,
+     "label": "Long, ringed tail fork"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0.1,
+     "span": 0.6,
+     "size": 0.06
+    },
+    {
+     "kind": "eggs",
+     "at": -0.1,
+     "offset": 0.3,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4171850403",
+   "license": "CC BY 4.0",
+   "artist": "Zihao Wang"
+  }
+ },
+ {
+  "id": "pristionchus",
+  "title": "Toothed beetle worm",
+  "icon": "🪲",
+  "latin": "Pristionchus pacificus",
+  "family": "Diplogastridae",
+  "group": "Nematoda · roundworm",
+  "size": "0.5–1 mm",
+  "fact": "Pristionchus rides on beetles and waits for them to die, then feeds on the bacteria and fungi that grow on the body. With a movable tooth it can also bite into other nematodes – it is a model animal for studying predation.",
+  "radius": 80,
+  "abundance": {
+   "topsoil": 2,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "plodding",
+   "menu": [
+    "coccus",
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.02,
+    0.06,
+    0.08,
+    0.09,
+    0.09,
+    0.09,
+    0.08,
+    0.05,
+    0.01
+   ],
+   "ends": [
+    0.5,
+    0.3
+   ],
+   "bend": 0.3,
+   "tint": [
+    0.86,
+    0.84,
+    0.74
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.12,
+   "texture": {
+    "kind": "striae",
+    "count": 40
+   },
+   "label": "Smooth, slender body",
+   "motion": {
+    "undulation": 0.1,
+    "waves": 1.2,
+    "frequency": 0.6
+   },
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.92,
+     "size": 0.03,
+     "label": "Movable tooth"
+    },
+    {
+     "kind": "gut",
+     "at": 0.7,
+     "span": 0.18,
+     "size": 0.025,
+     "color": [
+      0.6,
+      0.5,
+      0.35
+     ],
+     "label": "Muscular throat with two bulbs"
+    },
+    {
+     "kind": "gut",
+     "at": -0.15,
+     "span": 0.6,
+     "size": 0.05,
+     "color": [
+      0.45,
+      0.38,
+      0.25
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "eggs",
+     "at": 0,
+     "offset": 0.2,
+     "span": 0.2,
+     "count": 2,
+     "size": 0.05,
+     "label": "Eggs"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Pristionchus_pacificus_g001_(1).jpg",
+   "license": "CC BY 1.0",
+   "artist": "Robbie Rae, Amit Sinha, and Ralf J. Sommer"
+  }
+ },
+ {
+  "id": "xiphinema",
+  "title": "Dagger nematode",
+  "icon": "🗡️",
+  "latin": "Xiphinema",
+  "family": "Longidoridae",
+  "group": "Nematoda · roundworm",
+  "size": "1.5–5 mm",
+  "fact": "Xiphinema is a long soil nematode that stabs plant roots with a hollow spear up to a fifth of a millimetre long. As it feeds it can pass plant viruses, such as grapevine fanleaf virus, from root to root.",
+  "radius": 110,
+  "abundance": {
+   "roots": 2,
+   "deepSoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 4,
+   "gait": "plodding",
+   "menu": [
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.0,
+    0.025,
+    0.04,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.04,
+    0.02
+   ],
+   "ends": [
+    0.4,
+    0.6
+   ],
+   "bend": 0.35,
+   "tint": [
+    0.84,
+    0.8,
+    0.66
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.14,
+   "texture": {
+    "kind": "striae",
+    "count": 50
+   },
+   "label": "Very long, thin body",
+   "motion": {
+    "undulation": 0.08,
+    "waves": 1.4,
+    "frequency": 0.35
+   },
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0.85,
+     "span": 0.14,
+     "size": 0.01,
+     "color": [
+      0.3,
+      0.25,
+      0.18
+     ],
+     "label": "Long hollow spear (odontostyle)"
+    },
+    {
+     "kind": "gut",
+     "at": 0.6,
+     "span": 0.15,
+     "size": 0.02,
+     "color": [
+      0.6,
+      0.5,
+      0.35
+     ],
+     "label": "Throat"
+    },
+    {
+     "kind": "gut",
+     "at": -0.15,
+     "span": 0.6,
+     "size": 0.03,
+     "color": [
+      0.45,
+      0.38,
+      0.25
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Xiphinema_oxycaudatum_(10.3897-zookeys.894.35281)_Figure_1.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Daramola FY, Knoetze R, Swart A, Malan AP (2019) First report and molecular characterization of the dagger nematode, Xiphinema oxycaudatum (Nematoda, Dorylaimidae) from South Africa. ZooKeys 894: 1-17. https://doi.org/10.3897/zookeys.894.35281"
+  }
+ }
+]

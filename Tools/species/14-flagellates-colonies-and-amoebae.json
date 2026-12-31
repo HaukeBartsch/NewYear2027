@@ -1,0 +1,1692 @@
+[
+ {
+  "id": "astasia",
+  "title": "Colourless euglena",
+  "icon": "🫥",
+  "latin": "Astasia",
+  "family": "Astasiaceae",
+  "group": "Euglenozoa · euglenoid",
+  "size": "0.03–0.06 mm",
+  "fact": "Astasia is a Euglena that lost its chloroplasts long ago. It lives on dissolved food instead of sunlight, and squirms through rotting leaves with the same rubbery 'euglenoid' wriggle.",
+  "radius": 26,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 12
+  },
+  "anatomy": {
+   "profile": [
+    0.16,
+    0.26,
+    0.32,
+    0.36,
+    0.36,
+    0.34,
+    0.28,
+    0.2,
+    0.1
+   ],
+   "ends": [
+    0.8,
+    0.4
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.4,
+   "texture": {
+    "kind": "striae",
+    "count": 8,
+    "twist": 0.6
+   },
+   "label": "Spiral-striped pellicle",
+   "motion": {
+    "metaboly": 0.22,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.0,
+     "beat": 6,
+     "label": "One long flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.05,
+     "size": 0.16
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.7,
+     "count": 16,
+     "size": 0.04,
+     "color": [
+      0.95,
+      0.95,
+      0.9
+     ],
+     "label": "Paramylon starch grains"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.7,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Astasia_kathemerios_-_160x_(14546159290).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "chaosCarolinense",
+  "title": "Giant amoeba",
+  "icon": "🫠",
+  "latin": "Chaos carolinense",
+  "family": "Amoebidae",
+  "group": "Amoebozoa · naked amoeba",
+  "size": "1–5 mm",
+  "fact": "Chaos is one of the largest single cells on Earth – big enough to see with the naked eye. It has hundreds of nuclei and flows along on many thick pseudopods, engulfing ciliates, rotifers and algae.",
+  "radius": 110,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 4
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.58,
+    0.66,
+    0.7,
+    0.72,
+    0.7,
+    0.66,
+    0.58,
+    0.44
+   ],
+   "tint": [
+    0.88,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "grains",
+    "count": 70
+   },
+   "label": "Flowing, granular body",
+   "motion": {
+    "metaboly": 0.2,
+    "frequency": 0.18
+   },
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 7,
+     "length": 0.45,
+     "beat": 0.15,
+     "label": "Many blunt pseudopods"
+    },
+    {
+     "kind": "pseudopods",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.5,
+     "beat": 0.15
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "span": 0.7,
+     "count": 18,
+     "size": 0.04,
+     "drift": 0.3,
+     "label": "Hundreds of nuclei"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0,
+     "span": 0.6,
+     "count": 8,
+     "size": 0.1,
+     "drift": 0.3
+    },
+    {
+     "kind": "crystals",
+     "at": 0,
+     "span": 0.7,
+     "count": 14,
+     "size": 0.03,
+     "drift": 0.3
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.6,
+     "size": 0.1
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.4,
+     "offset": 0.4,
+     "size": 0.08
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Chaos_carolinense.jpg",
+   "license": "CC BY-SA 2.5",
+   "artist": "dr.Tsukii Yuuji"
+  }
+ },
+ {
+  "id": "colacium",
+  "title": "Hitchhiking euglena",
+  "icon": "🚌",
+  "latin": "Colacium vesiculosum",
+  "family": "Euglenaceae",
+  "group": "Euglenozoa · euglenoid",
+  "size": "0.02–0.03 mm per cell",
+  "fact": "Colacium cells sit on jelly stalks glued to water fleas, copepods and rotifers. They ride along to well-lit water, and swim off with a flagellum when their host moults.",
+  "radius": 22,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.5,
+    0.54,
+    0.56,
+    0.56,
+    0.54,
+    0.5,
+    0.44,
+    0.34
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "tint": [
+    0.6,
+    0.78,
+    0.48
+   ],
+   "fillOpacity": 0.6,
+   "label": "Green oval cell",
+   "motion": {
+    "rocking": 8,
+    "frequency": 0.4
+   },
+   "appendages": [
+    {
+     "kind": "tentacle",
+     "at": -1,
+     "side": "axial",
+     "length": 0.8,
+     "beat": 0.1,
+     "sweep": 6,
+     "width": 1.0,
+     "label": "Jelly stalk"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.8,
+     "count": 10,
+     "size": 0.12,
+     "color": [
+      0.32,
+      0.6,
+      0.24
+     ]
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.75,
+     "offset": 0.2,
+     "size": 0.08,
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.1,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5908993896",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "cryptodifflugia",
+  "title": "Tiny jar amoeba",
+  "icon": "🫙",
+  "latin": "Cryptodifflugia",
+  "family": "Cryptodifflugiidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.01–0.03 mm",
+  "fact": "Cryptodifflugia is one of the smallest shelled amoebae, common in dry soils and moss. Some species hunt in packs, gathering round a nematode and eating it together.",
+  "radius": 16,
+  "abundance": {
+   "topsoil": 3,
+   "ground": 1,
+   "branches": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.56,
+    0.64,
+    0.68,
+    0.7,
+    0.7,
+    0.66,
+    0.58,
+    0.44
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.74,
+    0.5,
+    0.38
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.12,
+   "label": "Brown, egg-shaped shell",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 1,
+     "side": "axial",
+     "count": 4,
+     "length": 0.6,
+     "angle": 30,
+     "beat": 0.3,
+     "label": "Fine pseudopods"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.1,
+     "size": 0.2
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.7,
+     "count": 20,
+     "size": 0.03,
+     "color": [
+      0.55,
+      0.25,
+      0.2
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cryptodifflugia_leachi_cyst.png",
+   "license": "CC BY-SA 4.0",
+   "artist": "Snoteleks"
+  }
+ },
+ {
+  "id": "eudorina",
+  "title": "Ball of 32",
+  "icon": "🔮",
+  "latin": "Eudorina elegans",
+  "family": "Volvocaceae",
+  "group": "Green alga · colonial flagellate",
+  "size": "colonies 0.05–0.2 mm",
+  "fact": "Eudorina is a jelly ball of 16 or 32 green cells, each with two flagella. It sits halfway between little Gonium and giant Volvox on the road to many-celled life.",
+  "radius": 34,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.84,
+    0.9,
+    0.78
+   ],
+   "fillOpacity": 0.2,
+   "label": "Jelly ball",
+   "motion": {
+    "rocking": 40,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 10,
+     "length": 0.3,
+     "beat": 4,
+     "label": "Two flagella per cell"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.75,
+     "count": 32,
+     "size": 0.12,
+     "color": [
+      0.32,
+      0.6,
+      0.24
+     ],
+     "label": "32 green cells"
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.6,
+     "offset": 0.3,
+     "size": 0.03
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.6,
+     "offset": -0.3,
+     "size": 0.03
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Doi_10.1186-s12862_2016_794_Fig1_HTML.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Yamashita S1, Arakaki Y1, Kawai-Toyooka H1, Noga A1, Hirono M2, Nozaki H3. Author information 1 Department of Biological Sciences, Graduate School of Science, University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo, 113-0033, Japan. 2 Department of Frontier Bioscience, Faculty of Bioscience and Applied Chemistry, Hosei University, 3-7-2 Kajino-cho, Koganei-shi, Tokyo, 184-8584, Japan. 3 Department of Biological Sciences, Graduate School of Science, University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo, 113-0033, Japan. nozaki@bs.s.u-tokyo.ac.jp."
+  }
+ },
+ {
+  "id": "gymnodinium",
+  "title": "Naked dinoflagellate",
+  "icon": "🌀",
+  "latin": "Gymnodinium",
+  "family": "Gymnodiniaceae",
+  "group": "Dinoflagellata · dinoflagellate",
+  "size": "0.02–0.08 mm",
+  "fact": "Gymnodinium has no armour plates, just a soft cell with a groove round its waist. One flagellum beats in the groove, spinning the cell; the other trails behind and pushes.",
+  "radius": 26,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 18
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.56,
+    0.62,
+    0.6,
+    0.48,
+    0.6,
+    0.64,
+    0.56,
+    0.38
+   ],
+   "tint": [
+    0.78,
+    0.7,
+    0.48
+   ],
+   "fillOpacity": 0.55,
+   "label": "Soft cell with a waist groove",
+   "motion": {
+    "rocking": 40,
+    "frequency": 1.8
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "left",
+     "count": 1,
+     "length": 0.6,
+     "beat": 10,
+     "label": "Belt flagellum in the groove"
+    },
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.9,
+     "beat": 5,
+     "label": "Trailing flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.8,
+     "count": 14,
+     "size": 0.08,
+     "color": [
+      0.62,
+      0.5,
+      0.22
+     ]
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.3,
+     "size": 0.16
+    },
+    {
+     "kind": "oil",
+     "at": -0.4,
+     "size": 0.08
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_7-2_Gymnodinium_sp.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Sándor Bancsó"
+  }
+ },
+ {
+  "id": "lepocinclis",
+  "title": "Spindle euglena",
+  "icon": "🪡",
+  "latin": "Lepocinclis fusiformis",
+  "family": "Phacaceae",
+  "group": "Euglenozoa · euglenoid",
+  "size": "0.03–0.05 mm",
+  "fact": "Lepocinclis is a stiff, spindle-shaped relative of Euglena. Unlike Euglena it cannot change shape; it spins like a drill as it swims, its spiral stripes catching the light.",
+  "radius": 24,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 16
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.46,
+    0.54,
+    0.58,
+    0.58,
+    0.56,
+    0.48,
+    0.34,
+    0.14
+   ],
+   "ends": [
+    0.8,
+    0.3
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.5
+   ],
+   "fillOpacity": 0.6,
+   "texture": {
+    "kind": "striae",
+    "count": 12,
+    "twist": 0.8
+   },
+   "label": "Rigid, spiral-striped pellicle",
+   "motion": {
+    "rocking": 30,
+    "frequency": 1.5
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.0,
+     "beat": 6
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "length": 0.25,
+     "width": 0.6,
+     "label": "Short tail point"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.8,
+     "count": 18,
+     "size": 0.07,
+     "color": [
+      0.32,
+      0.6,
+      0.24
+     ]
+    },
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "offset": 0.4,
+     "count": 1,
+     "size": 0.18,
+     "color": [
+      0.95,
+      0.95,
+      0.9
+     ],
+     "label": "Two ring-shaped paramylon grains"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "offset": -0.4,
+     "count": 1,
+     "size": 0.18,
+     "color": [
+      0.95,
+      0.95,
+      0.9
+     ]
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.8,
+     "offset": 0.25,
+     "size": 0.07
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_7-16_Lepocinclis_fusiformis.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Sándor Bancsó"
+  }
+ },
+ {
+  "id": "mallomonas",
+  "title": "Scaly golden flagellate",
+  "icon": "🥇",
+  "latin": "Mallomonas",
+  "family": "Synuraceae",
+  "group": "Golden alga · Chrysophyceae",
+  "size": "0.01–0.1 mm",
+  "fact": "Mallomonas wears a coat of overlapping glass scales and long glass bristles. Each species has its own scale pattern, so lake sediments full of scales tell scientists how a lake changed over centuries.",
+  "radius": 26,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.34,
+    0.46,
+    0.5,
+    0.52,
+    0.52,
+    0.5,
+    0.46,
+    0.38,
+    0.26
+   ],
+   "tint": [
+    0.82,
+    0.74,
+    0.46
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "plates",
+    "count": 30
+   },
+   "label": "Coat of glass scales",
+   "motion": {
+    "rocking": 16,
+    "frequency": 1.0
+   },
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 10,
+     "length": 0.8,
+     "angle": 30,
+     "width": 0.5,
+     "label": "Long glass bristles"
+    },
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.0,
+     "beat": 7
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "offset": 0.35,
+     "count": 1,
+     "size": 0.35,
+     "color": [
+      0.7,
+      0.58,
+      0.22
+     ],
+     "label": "Golden chloroplasts"
+    },
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "offset": -0.35,
+     "count": 1,
+     "size": 0.35,
+     "color": [
+      0.7,
+      0.58,
+      0.22
+     ]
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.2,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Chrysophyceae_003Rem.jpg",
+   "license": "Public domain",
+   "artist": "Gaudalier"
+  }
+ },
+ {
+  "id": "mayorella",
+  "title": "Crystal amoeba",
+  "icon": "💎",
+  "latin": "Mayorella",
+  "family": "Paramoebidae",
+  "group": "Amoebozoa · naked amoeba",
+  "size": "0.05–0.2 mm",
+  "fact": "Mayorella pushes out short, pointed, finger-like pseudopods from a smooth front edge. Its cytoplasm is full of tiny crystals that sparkle under the microscope.",
+  "radius": 36,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 6
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.56,
+    0.64,
+    0.68,
+    0.68,
+    0.66,
+    0.6,
+    0.5,
+    0.36
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.45,
+   "label": "Smooth, fan-shaped front edge",
+   "motion": {
+    "metaboly": 0.15,
+    "frequency": 0.25
+   },
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 1,
+     "side": "axial",
+     "count": 4,
+     "length": 0.3,
+     "beat": 0.25,
+     "label": "Short, conical subpseudopodia"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "crystals",
+     "at": -0.1,
+     "span": 0.6,
+     "count": 24,
+     "size": 0.05,
+     "drift": 0.3,
+     "label": "Sparkling crystals",
+     "color": [
+      0.75,
+      0.78,
+      0.85
+     ]
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.14
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.3,
+     "span": 0.3,
+     "count": 3,
+     "size": 0.1,
+     "drift": 0.2
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.7,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Mayorella_augusta_-_1000x_DIC_-_cytoplasmic_crystals_attached_to_spherical_bodies_(10837363695).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "monosiga",
+  "title": "Free collar cell",
+  "icon": "🥂",
+  "latin": "Monosiga brevicollis",
+  "family": "Salpingoecidae",
+  "group": "Choanoflagellate · flagellate",
+  "size": "0.004–0.01 mm",
+  "fact": "Monosiga is a single collar cell – one of the closest living relatives of animals. Its genome was read in 2008 and showed that many 'animal' genes for sticking cells together are older than animals themselves.",
+  "radius": 14,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.5,
+    0.54,
+    0.56,
+    0.56,
+    0.54,
+    0.5,
+    0.42,
+    0.3
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "tint": [
+    0.88,
+    0.88,
+    0.84
+   ],
+   "fillOpacity": 0.45,
+   "label": "Egg-shaped cell",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 1,
+     "side": "axial",
+     "count": 9,
+     "length": 0.5,
+     "angle": 16,
+     "beat": 0.1,
+     "label": "Collar of microvilli"
+    },
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.2,
+     "beat": 8,
+     "label": "Flagellum inside the collar"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.1,
+     "size": 0.2
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.4,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.12,
+     "drift": 0.2
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Monosiga_live_200msExposure.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Mark J. Dayel"
+  }
+ },
+ {
+  "id": "netzelia",
+  "title": "Pebble pot",
+  "icon": "🪨",
+  "latin": "Netzelia",
+  "family": "Difflugiidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.05–0.15 mm",
+  "fact": "Netzelia builds a round shell studded with grains, with a mouth framed by lobes like a crown. The amoeba sticks its blunt pseudopods out of this lobed mouth to crawl and feed.",
+  "radius": 30,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.74,
+    0.68,
+    0.56
+   ],
+   "fillOpacity": 0.65,
+   "cuticle": 0.12,
+   "texture": {
+    "kind": "radial",
+    "count": 12
+   },
+   "label": "Lobed mouth seen from below",
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 0,
+     "side": "both",
+     "span": 0.5,
+     "count": 3,
+     "length": 0.35,
+     "beat": 0.3,
+     "label": "Blunt pseudopods"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.3,
+     "offset": 0.3,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5760834728",
+   "license": "CC BY 4.0",
+   "artist": "Bruce Taylor"
+  }
+ },
+ {
+  "id": "nuclearia",
+  "title": "Thread amoeba",
+  "icon": "🕸️",
+  "latin": "Nuclearia",
+  "family": "Nucleariidae",
+  "group": "Opisthokonta · nucleariid amoeba",
+  "size": "0.02–0.06 mm",
+  "fact": "Nuclearia is a round amoeba with fine, straight threads. It pierces algae filaments and sucks out their contents. Surprisingly, it is a close relative of the fungi.",
+  "radius": 22,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 4
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.4,
+   "label": "Round cell",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 12,
+     "length": 0.9,
+     "beat": 0.2,
+     "label": "Fine, straight threads"
+    },
+    {
+     "kind": "filopodia",
+     "at": 1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.9,
+     "angle": 40,
+     "beat": 0.2
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.2,
+     "label": "Large nucleus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.2,
+     "span": 0.5,
+     "count": 4,
+     "size": 0.1,
+     "drift": 0.2,
+     "color": [
+      0.45,
+      0.62,
+      0.3
+     ],
+     "label": "Sucked-out algae"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.5,
+     "offset": 0.4,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Journal.pbio.3002794.g001A20_Nuclearia_thermophila.png",
+   "license": "CC BY 4.0",
+   "artist": "Hongyue Liu, Jacob L. Steenwyk, Xiaofan Zhou, Darrin T. Schultz, Kevin M. Kocot, Xing-Xing Shen, Antonis Rokas , Yuanning Li"
+  }
+ },
+ {
+  "id": "pandorina",
+  "title": "Mulberry colony",
+  "icon": "🫐",
+  "latin": "Pandorina morum",
+  "family": "Volvocaceae",
+  "group": "Green alga · colonial flagellate",
+  "size": "colonies 0.02–0.05 mm",
+  "fact": "Pandorina is a tight cluster of 16 green cells packed like a mulberry in a jelly coat. The whole colony rolls through the water, every cell beating its two flagella.",
+  "radius": 26,
+  "abundance": {
+   "ground": 3
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.82,
+    0.9,
+    0.74
+   ],
+   "fillOpacity": 0.25,
+   "label": "Jelly coat",
+   "motion": {
+    "rocking": 40,
+    "frequency": 0.7
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 8,
+     "length": 0.35,
+     "beat": 4
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 16,
+     "size": 0.2,
+     "color": [
+      0.32,
+      0.6,
+      0.24
+     ],
+     "label": "16 tightly packed cells"
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.55,
+     "offset": 0.2,
+     "size": 0.04
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Collodictyon_with_Pandorina_alive.jpg",
+   "license": "Public domain",
+   "artist": "Robert Clinton Rhodes 1887- (see auther @ Binary fission in Collodictyon triciliatum Carter. Citation: \"Evidence reported by ian white for item binaryfissioninc00rhodrich on March 20, 2007: no visible notice of copyright; stated date is 1919.\")"
+  }
+ },
+ {
+  "id": "pelomyxa",
+  "title": "Mud giant amoeba",
+  "icon": "🥔",
+  "latin": "Pelomyxa palustris",
+  "family": "Pelomyxidae",
+  "group": "Amoebozoa · archamoeba",
+  "size": "0.5–5 mm",
+  "fact": "Pelomyxa is a giant amoeba of oxygen-poor pond mud. It has no mitochondria; instead it is packed with partner bacteria, glycogen bodies and swallowed sand grains, and it rolls along slowly like a sack.",
+  "radius": 100,
+  "abundance": {
+   "deepSoil": 1,
+   "ground": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.64,
+    0.7,
+    0.72,
+    0.72,
+    0.7,
+    0.66,
+    0.58,
+    0.46
+   ],
+   "tint": [
+    0.7,
+    0.68,
+    0.62
+   ],
+   "fillOpacity": 0.6,
+   "texture": {
+    "kind": "grains",
+    "count": 60
+   },
+   "label": "Slow, sack-shaped body",
+   "motion": {
+    "metaboly": 0.08,
+    "frequency": 0.12
+   },
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.3,
+     "beat": 0.1,
+     "label": "One broad front lobe"
+    },
+    {
+     "kind": "filopodia",
+     "at": -1,
+     "side": "axial",
+     "count": 6,
+     "length": 0.15,
+     "angle": 40,
+     "beat": 0.2,
+     "label": "Hairy tail tuft (uroid)"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "span": 0.7,
+     "count": 14,
+     "size": 0.04,
+     "drift": 0.2,
+     "label": "Many nuclei"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.8,
+     "count": 40,
+     "size": 0.02,
+     "color": [
+      0.3,
+      0.3,
+      0.28
+     ],
+     "label": "Partner bacteria"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 8,
+     "size": 0.07,
+     "color": [
+      0.95,
+      0.93,
+      0.85
+     ],
+     "label": "Glycogen bodies"
+    },
+    {
+     "kind": "crystals",
+     "at": -0.2,
+     "span": 0.5,
+     "count": 8,
+     "size": 0.05,
+     "color": [
+      0.6,
+      0.55,
+      0.45
+     ],
+     "label": "Swallowed sand grains"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:RG-373427877-Fig1.png",
+   "license": "CC BY 4.0",
+   "artist": "Sebastian C. Treitli, Pavla Hanousková, Vladimír Beneš, Andreas Brune, Ivan Čepička, Vladimír Hampl"
+  }
+ },
+ {
+  "id": "pinaciophora",
+  "title": "Scaled sun",
+  "icon": "🌞",
+  "latin": "Pinaciophora",
+  "family": "Pinaciophoridae",
+  "group": "Rotosphaerida · amoeba",
+  "size": "0.02–0.05 mm",
+  "fact": "Pinaciophora is a little sun-like amoeba covered in round, sieve-like scales of silica. From under the scales it shoots fine threads to catch bacteria and small algae.",
+  "radius": 22,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.82,
+    0.78,
+    0.66
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "plates",
+    "count": 24
+   },
+   "label": "Coat of round scales",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 10,
+     "length": 0.7,
+     "beat": 0.2,
+     "label": "Fine threads"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.18
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6400816733",
+   "license": "CC BY-SA 4.0",
+   "artist": "Michael Brondino"
+  }
+ },
+ {
+  "id": "polytoma",
+  "title": "Colourless Chlamydomonas",
+  "icon": "🤍",
+  "latin": "Polytoma uvella",
+  "family": "Chlamydomonadaceae",
+  "group": "Green alga · flagellate",
+  "size": "0.01–0.03 mm",
+  "fact": "Polytoma is a Chlamydomonas that has given up photosynthesis. Its chloroplast is still there but colourless, filled with starch grains, and it lives in water rich in rotting matter.",
+  "radius": 16,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 16
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.54,
+    0.6,
+    0.62,
+    0.62,
+    0.6,
+    0.54,
+    0.46,
+    0.34
+   ],
+   "ends": [
+    1,
+    0.9
+   ],
+   "tint": [
+    0.92,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.4,
+   "label": "Pale oval cell",
+   "motion": {
+    "rocking": 20,
+    "frequency": 1.2
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 1.0,
+     "angle": 30,
+     "beat": 6,
+     "label": "Two flagella"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": -0.15,
+     "span": 0.6,
+     "count": 18,
+     "size": 0.05,
+     "color": [
+      0.97,
+      0.96,
+      0.9
+     ],
+     "label": "Starch grains"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.25,
+     "size": 0.16
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.7,
+     "offset": 0.3,
+     "size": 0.08
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.7,
+     "offset": -0.3,
+     "size": 0.08
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.5,
+     "offset": 0.4,
+     "size": 0.05
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Polytoma-path2383-292.png",
+   "license": "CC BY-SA 3.0",
+   "artist": "Cieliosi"
+  }
+ },
+ {
+  "id": "rhodomonas",
+  "title": "Red cryptomonad",
+  "icon": "🍒",
+  "latin": "Rhodomonas",
+  "family": "Pyrenomonadaceae",
+  "group": "Cryptophyta · flagellate",
+  "size": "0.008–0.02 mm",
+  "fact": "Rhodomonas is a small, rusty-red flagellate coloured by phycoerythrin, a pigment borrowed from red algae. It is a favourite food of water fleas and is grown by the tonne to feed baby shellfish.",
+  "radius": 14,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 18
+  },
+  "anatomy": {
+   "profile": [
+    0.36,
+    0.5,
+    0.56,
+    0.56,
+    0.54,
+    0.5,
+    0.42,
+    0.32,
+    0.18
+   ],
+   "ends": [
+    0.9,
+    0.5
+   ],
+   "bend": 0.12,
+   "tint": [
+    0.82,
+    0.5,
+    0.42
+   ],
+   "fillOpacity": 0.55,
+   "label": "Bean-shaped red cell",
+   "motion": {
+    "rocking": 25,
+    "frequency": 1.6
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.9,
+     "angle": 25,
+     "beat": 7
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.6,
+     "count": 2,
+     "size": 0.3,
+     "color": [
+      0.72,
+      0.3,
+      0.28
+     ],
+     "label": "Red chloroplast"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "size": 0.1
+    },
+    {
+     "kind": "granules",
+     "at": 0.7,
+     "offset": 0.3,
+     "span": 0.2,
+     "count": 6,
+     "size": 0.025,
+     "label": "Ejectosomes"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.4,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Fmars-05-00205-g006.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "George B. McManus, Weiwei Liu, Rachel A. Cole, Daniel Biemesderfer and Jennifer L. Mydosh"
+  }
+ },
+ {
+  "id": "salpingoeca",
+  "title": "Goblet collar cell",
+  "icon": "🍷",
+  "latin": "Salpingoeca",
+  "family": "Salpingoecidae",
+  "group": "Choanoflagellate · flagellate",
+  "size": "0.005–0.02 mm",
+  "fact": "Salpingoeca lives in a tiny goblet-shaped case on a stalk. Some species form rosette colonies when they sense a molecule made by certain bacteria – a clue to how animals first became many-celled.",
+  "radius": 16,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.16,
+    0.26,
+    0.34,
+    0.4,
+    0.44,
+    0.46,
+    0.46,
+    0.46,
+    0.44
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.35,
+   "cuticle": 0.08,
+   "label": "Goblet-shaped case (theca)",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 1,
+     "side": "axial",
+     "count": 9,
+     "length": 0.45,
+     "angle": 16,
+     "beat": 0.1,
+     "label": "Collar"
+    },
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.1,
+     "beat": 8
+    },
+    {
+     "kind": "tentacle",
+     "at": -1,
+     "side": "axial",
+     "length": 0.9,
+     "beat": 0.05,
+     "sweep": 3,
+     "width": 0.7,
+     "label": "Stalk"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.3,
+     "size": 0.18
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.1,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.1,
+     "drift": 0.2
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:1-s2.0-S1055790316302743-gr1G_lrg_S._calixa.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Martin Carr, Daniel J. Richter, Parinaz Fozouni, Timothy J. Smith, Alexandra Jeuck, Barry S. C. Leadbeater, Frank Nitsche"
+  }
+ }
+]

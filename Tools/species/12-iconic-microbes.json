@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "parameciumCaudatum",
+  "title": "Slipper animalcule",
+  "icon": "🩴",
+  "latin": "Paramecium caudatum",
+  "family": "Parameciidae",
+  "group": "Ciliophora · ciliate",
+  "size": "0.18–0.3 mm",
+  "fact": "Paramecium caudatum is the classic 'slipper animalcule' of every school microscope. It swims spiralling on thousands of cilia, sweeps bacteria down an oral groove, and fires tiny harpoons (trichocysts) when attacked.",
+  "radius": 50,
+  "abundance": {
+   "ground": 3,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 22,
+   "gait": "steady",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.34,
+    0.42,
+    0.46,
+    0.46,
+    0.44,
+    0.42,
+    0.38,
+    0.28
+   ],
+   "ends": [
+    1,
+    0.7
+   ],
+   "bend": 0.08,
+   "tint": [
+    0.88,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "ribs",
+    "count": 16,
+    "twist": 0.3
+   },
+   "label": "Rows of cilia, slightly twisted",
+   "motion": {
+    "rocking": 12,
+    "frequency": 1.4
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 34,
+     "length": 0.08,
+     "beat": 10,
+     "label": "Thousands of cilia"
+    },
+    {
+     "kind": "cilia",
+     "at": -1,
+     "side": "axial",
+     "count": 6,
+     "length": 0.18,
+     "angle": 20,
+     "beat": 3,
+     "label": "Tuft of longer cilia at the tail"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.05,
+     "size": 0.2,
+     "label": "Macronucleus"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.05,
+     "offset": 0.45,
+     "size": 0.06,
+     "label": "Micronucleus"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.55,
+     "offset": 0.3,
+     "size": 0.12,
+     "label": "Star-shaped contractile vacuoles"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.55,
+     "offset": 0.3,
+     "size": 0.12
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0,
+     "span": 0.6,
+     "count": 7,
+     "size": 0.09,
+     "drift": 0.5,
+     "label": "Food vacuoles circling the cell"
+    },
+    {
+     "kind": "mastax",
+     "at": 0.15,
+     "offset": -0.5,
+     "size": 0.1,
+     "label": "Oral groove"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.9,
+     "count": 30,
+     "size": 0.012,
+     "label": "Trichocysts – tiny harpoons"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6334662814",
+   "license": "CC0",
+   "artist": "Luka S. (someplant)"
+  }
+ },
+ {
+  "id": "hydra",
+  "title": "Green hydra",
+  "icon": "🌿",
+  "latin": "Hydra viridissima",
+  "family": "Hydridae",
+  "group": "Cnidaria · freshwater polyp",
+  "size": "up to 15 mm",
+  "fact": "Hydra is a tiny freshwater cousin of jellyfish: a tube with a crown of stinging tentacles. The green hydra is coloured by algae living in its cells, and hydras hardly age – they keep renewing their bodies from stem cells.",
+  "radius": 150,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.16,
+    0.19,
+    0.2,
+    0.21,
+    0.21,
+    0.22,
+    0.24,
+    0.27,
+    0.24
+   ],
+   "ends": [
+    0.5,
+    0.8
+   ],
+   "tint": [
+    0.52,
+    0.72,
+    0.38
+   ],
+   "fillOpacity": 0.65,
+   "label": "Body tube, green with algae",
+   "motion": {
+    "contraction": 0.35,
+    "contractionPeriod": 12,
+    "undulation": 0.03,
+    "waves": 0.6,
+    "frequency": 0.3
+   },
+   "appendages": [
+    {
+     "kind": "tentacle",
+     "at": 1,
+     "side": "axial",
+     "count": 7,
+     "length": 2.0,
+     "beat": 0.5,
+     "sweep": 25,
+     "width": 1.1,
+     "label": "Tentacles armed with stinging cells"
+    },
+    {
+     "kind": "pseudopods",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.12,
+     "beat": 0.05,
+     "label": "Sticky foot"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.9,
+     "count": 40,
+     "size": 0.05,
+     "color": [
+      0.3,
+      0.55,
+      0.2
+     ],
+     "label": "Algae living in its cells"
+    },
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.08,
+     "color": [
+      0.75,
+      0.82,
+      0.6
+     ],
+     "label": "Gut cavity"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.4,
+     "offset": 0.8,
+     "size": 0.12,
+     "label": "Budding young hydra"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:%22Hidra%22.png",
+   "license": "CC BY-SA 4.0",
+   "artist": "Nisi Enis"
+  }
+ },
+ {
+  "id": "daphnia",
+  "title": "Water flea",
+  "icon": "🫧",
+  "latin": "Daphnia pulex",
+  "family": "Daphniidae",
+  "group": "Crustacea · Cladocera",
+  "size": "1–3.5 mm",
+  "fact": "Daphnia is the classic water flea: a see-through crustacean that rows in jerky hops with its big branched antennae. You can watch its heart beat and its legs filter algae inside the shell – and in summer the females clone themselves.",
+  "radius": 140,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 14,
+   "gait": "hopping",
+   "menu": [
+    "flagellate",
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.36,
+    0.5,
+    0.58,
+    0.62,
+    0.62,
+    0.6,
+    0.54,
+    0.4,
+    0.14
+   ],
+   "ends": [
+    1,
+    0.3
+   ],
+   "bend": 0.12,
+   "tint": [
+    0.88,
+    0.84,
+    0.7
+   ],
+   "fillOpacity": 0.4,
+   "cuticle": 0.05,
+   "texture": {
+    "kind": "dots",
+    "count": 50
+   },
+   "label": "Clear shell (carapace)",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 0.75,
+     "side": "both",
+     "count": 1,
+     "length": 0.75,
+     "joints": 3,
+     "angle": 60,
+     "beat": 3,
+     "sweep": 45,
+     "width": 1.4,
+     "label": "Branched rowing antennae"
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.45,
+     "label": "Tail spine"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.82,
+     "size": 0.09,
+     "color": [
+      0.08,
+      0.06,
+      0.08
+     ],
+     "label": "Compound eye"
+    },
+    {
+     "kind": "gut",
+     "at": 0.1,
+     "span": 0.6,
+     "size": 0.07,
+     "color": [
+      0.4,
+      0.55,
+      0.25
+     ],
+     "label": "Gut full of green algae"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.45,
+     "offset": 0.5,
+     "size": 0.08,
+     "label": "Beating heart"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.25,
+     "offset": 0.4,
+     "span": 0.15,
+     "count": 4,
+     "size": 0.11,
+     "label": "Eggs in the brood pouch"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0.1,
+     "span": 0.5,
+     "count": 10,
+     "size": 0.05,
+     "color": [
+      0.95,
+      0.75,
+      0.4
+     ],
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:120145_web_de.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "after K. Tapdıqova"
+  }
+ },
+ {
+  "id": "cyclops",
+  "title": "One-eyed copepod",
+  "icon": "👁️",
+  "latin": "Cyclops strenuus",
+  "family": "Cyclopidae",
+  "group": "Crustacea · cyclopoid copepod",
+  "size": "1–2.5 mm",
+  "fact": "Cyclops is named after the one-eyed giant: it has a single red eye in the middle of its head. It zips through the water in jumps, hunting ciliates and small worms, and the females carry two egg sacs like saddlebags.",
+  "radius": 110,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 18,
+   "gait": "hopping",
+   "menu": [
+    "ciliate",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.36,
+    0.44,
+    0.44,
+    0.42,
+    0.36,
+    0.28,
+    0.16,
+    0.12,
+    0.1
+   ],
+   "ends": [
+    1,
+    0.6
+   ],
+   "segments": 9,
+   "segmentDepth": 0.05,
+   "tint": [
+    0.86,
+    0.8,
+    0.66
+   ],
+   "fillOpacity": 0.6,
+   "label": "Pear-shaped front, slim tail",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 0.95,
+     "side": "both",
+     "count": 1,
+     "length": 0.8,
+     "joints": 5,
+     "angle": 70,
+     "beat": 2.5,
+     "sweep": 30,
+     "label": "Long first antennae"
+    },
+    {
+     "kind": "leg",
+     "at": 0.4,
+     "side": "both",
+     "span": 0.25,
+     "count": 4,
+     "length": 0.25,
+     "joints": 2,
+     "beat": 5,
+     "sweep": 35,
+     "label": "Swimming legs"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.4,
+     "angle": 18,
+     "label": "Tail fork with bristles"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.85,
+     "size": 0.07,
+     "color": [
+      0.8,
+      0.12,
+      0.1
+     ],
+     "label": "Single red eye"
+    },
+    {
+     "kind": "gut",
+     "at": 0.3,
+     "span": 0.5,
+     "size": 0.08,
+     "color": [
+      0.5,
+      0.42,
+      0.25
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.35,
+     "offset": 1.15,
+     "span": 0.15,
+     "count": 4,
+     "size": 0.12,
+     "label": "Egg sacs like saddlebags"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.35,
+     "offset": -1.15,
+     "span": 0.15,
+     "count": 4,
+     "size": 0.12
+    },
+    {
+     "kind": "oil",
+     "at": 0.5,
+     "offset": 0.4,
+     "size": 0.07,
+     "color": [
+      0.95,
+      0.55,
+      0.3
+     ],
+     "label": "Orange oil droplet"
+    }
+   ]
+  },
+  "source": "a plate in G. S. Brady, British Copepoda (1878)",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:A_monograph_of_the_free_and_semi-parasitic_Copepoda_of_the_British_islands_(Plate_XXII)_(7636960098).jpg",
+   "license": "Public domain",
+   "artist": "George Stewardson Brady"
+  }
+ },
+ {
+  "id": "dugesia",
+  "title": "Planarian",
+  "icon": "🎭",
+  "latin": "Dugesia sp.",
+  "family": "Dugesiidae",
+  "group": "Platyhelminthes · flatworm",
+  "size": "3–25 mm",
+  "fact": "Planarians are flatworms with a triangular head and two cross-eyed eyespots. Cut one into pieces and each piece regrows a whole new worm. They glide on cilia over a carpet of slime and push out a tube-like throat from the middle of the belly to feed.",
+  "radius": 170,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "tracking",
+   "menu": [
+    "ciliate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.2,
+    0.24,
+    0.26,
+    0.26,
+    0.25,
+    0.26,
+    0.3,
+    0.22
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.55,
+    0.45,
+    0.38
+   ],
+   "fillOpacity": 0.8,
+   "texture": {
+    "kind": "dots",
+    "count": 70
+   },
+   "label": "Flat, soft body",
+   "motion": {
+    "undulation": 0.04,
+    "waves": 0.8,
+    "frequency": 0.4,
+    "metaboly": 0.05
+   },
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.92,
+     "side": "both",
+     "length": 0.1,
+     "beat": 0.3,
+     "sweep": 8,
+     "width": 1.4,
+     "label": "Ear-like flaps (auricles) that taste the water"
+    },
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 30,
+     "length": 0.03,
+     "beat": 8,
+     "label": "Gliding cilia"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.8,
+     "offset": 0.3,
+     "size": 0.06,
+     "color": [
+      0.1,
+      0.08,
+      0.08
+     ],
+     "label": "Cross-eyed eyespots"
+    },
+    {
+     "kind": "mastax",
+     "at": 0,
+     "size": 0.12,
+     "label": "Tube-like throat (pharynx)"
+    },
+    {
+     "kind": "gut",
+     "at": 0.35,
+     "span": 0.4,
+     "size": 0.05,
+     "color": [
+      0.4,
+      0.3,
+      0.25
+     ],
+     "label": "Branching gut"
+    },
+    {
+     "kind": "gut",
+     "at": -0.4,
+     "span": 0.4,
+     "offset": 0.45,
+     "size": 0.05,
+     "color": [
+      0.4,
+      0.3,
+      0.25
+     ]
+    },
+    {
+     "kind": "gut",
+     "at": -0.4,
+     "span": 0.4,
+     "offset": -0.45,
+     "size": 0.05,
+     "color": [
+      0.4,
+      0.3,
+      0.25
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Dugesia_Turbellaria_Wm_with_anterior_pharynx_and_branching_of_rami.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "The Other 95%"
+  }
+ },
+ {
+  "id": "physarum",
+  "title": "Many-headed slime mould",
+  "icon": "🟡",
+  "latin": "Physarum polycephalum",
+  "family": "Physaraceae",
+  "group": "Amoebozoa · plasmodial slime mould",
+  "size": "up to a metre",
+  "fact": "Physarum is one giant, bright yellow cell with millions of nuclei, spreading over rotting wood as a network of pulsing veins. It finds the shortest paths between pieces of food – it has even redrawn the Tokyo rail network.",
+  "radius": 140,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.55,
+    0.7,
+    0.78,
+    0.8,
+    0.78,
+    0.72,
+    0.6,
+    0.4
+   ],
+   "tint": [
+    0.98,
+    0.84,
+    0.22
+   ],
+   "fillOpacity": 0.6,
+   "texture": {
+    "kind": "radial",
+    "count": 22,
+    "size": 0.95
+   },
+   "label": "Network of pulsing veins",
+   "motion": {
+    "metaboly": 0.12,
+    "frequency": 0.25,
+    "peristalsis": 0.05
+   },
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 6,
+     "length": 0.35,
+     "beat": 0.15,
+     "label": "Fan-shaped advancing front"
+    },
+    {
+     "kind": "pseudopods",
+     "at": 1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.35,
+     "beat": 0.15
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.85,
+     "count": 60,
+     "size": 0.015,
+     "drift": 1.0,
+     "color": [
+      0.7,
+      0.55,
+      0.1
+     ],
+     "label": "Cytoplasm streaming back and forth"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.3,
+     "offset": 0.3,
+     "size": 0.04,
+     "label": "Millions of nuclei in one cell"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.3,
+     "offset": -0.2,
+     "size": 0.04
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.1,
+     "offset": -0.5,
+     "size": 0.04
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:American_physarum_polycephalum_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Tim Tim (VD fr)"
+  }
+ },
+ {
+  "id": "saccharomyces",
+  "title": "Budding yeast",
+  "icon": "🍞",
+  "latin": "Saccharomyces cerevisiae",
+  "family": "Saccharomycetaceae",
+  "group": "Fungi · yeast",
+  "size": "5–10 µm",
+  "fact": "Baker's and brewer's yeast is a single-celled fungus that multiplies by budding: a little daughter cell swells out of its mother and pinches off, leaving a scar. Wild yeasts live on fruit, flowers and in the soil beneath them.",
+  "radius": 10,
+  "abundance": {
+   "ground": 2,
+   "treetops": 1,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.42,
+    0.42,
+    0.3,
+    0.5,
+    0.68,
+    0.74,
+    0.72,
+    0.56
+   ],
+   "ends": [
+    0.9,
+    1
+   ],
+   "tint": [
+    0.92,
+    0.84,
+    0.62
+   ],
+   "fillOpacity": 0.6,
+   "label": "Mother cell with a budding daughter",
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0.45,
+     "size": 0.28,
+     "color": [
+      0.96,
+      0.94,
+      0.86
+     ],
+     "label": "Big vacuole"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.05,
+     "size": 0.12,
+     "label": "Nucleus moving into the bud"
+    },
+    {
+     "kind": "granules",
+     "at": 0.5,
+     "span": 0.4,
+     "count": 8,
+     "size": 0.03
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:201108_budding_yeast.png",
+   "license": "CC BY 4.0",
+   "artist": "DataBase Center for Life Science (DBCLS)"
+  }
+ },
+ {
+  "id": "anabaena",
+  "title": "Bead-chain cyanobacterium",
+  "icon": "📿",
+  "latin": "Anabaena sp.",
+  "family": "Nostocaceae",
+  "group": "Cyanobacteria · filament",
+  "size": "cells 4–10 µm",
+  "fact": "Anabaena grows as chains of round cells like a string of beads. Every so often a cell turns into a larger, pale heterocyst with thick walls that keep oxygen out – a workshop for fixing nitrogen from the air, which it shares with its neighbours.",
+  "radius": 50,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.1
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "segments": 12,
+   "segmentDepth": 0.45,
+   "tint": [
+    0.42,
+    0.62,
+    0.42
+   ],
+   "fillOpacity": 0.75,
+   "label": "Chain of bead-like cells",
+   "motion": {
+    "undulation": 0.06,
+    "waves": 1,
+    "frequency": 0.3
+   },
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0.1,
+     "size": 0.16,
+     "color": [
+      0.88,
+      0.9,
+      0.7
+     ],
+     "label": "Heterocyst – fixes nitrogen from the air"
+    },
+    {
+     "kind": "oil",
+     "at": -0.7,
+     "size": 0.18,
+     "color": [
+      0.55,
+      0.45,
+      0.25
+     ],
+     "label": "Akinete – a thick-walled resting cell"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.9,
+     "count": 18,
+     "size": 0.02,
+     "color": [
+      0.25,
+      0.4,
+      0.25
+     ]
+    }
+   ]
+  },
+  "source": "a figure in L. H. Pammel, A Manual of Poisonous Plants (1911)",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:A_manual_of_poisonous_plants_(Page_185,_Fig._31)_BHL11346758.jpg",
+   "license": "Public domain",
+   "artist": "L. H. Pammel"
+  }
+ },
+ {
+  "id": "microcystis",
+  "title": "Bloom cyanobacterium",
+  "icon": "🟢",
+  "latin": "Microcystis aeruginosa",
+  "family": "Microcystaceae",
+  "group": "Cyanobacteria · colony",
+  "size": "cells 3–7 µm, colonies to 1 mm",
+  "fact": "Microcystis lives in jelly-wrapped colonies of hundreds of tiny cells, each buoyed up by gas vesicles. In warm, nutrient-rich water it rises to the surface as a green scum – and some strains make toxins.",
+  "radius": 34,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.62,
+    0.74,
+    0.8,
+    0.82,
+    0.78,
+    0.7,
+    0.56,
+    0.36
+   ],
+   "tint": [
+    0.82,
+    0.88,
+    0.76
+   ],
+   "fillOpacity": 0.25,
+   "texture": {
+    "kind": "dots",
+    "count": 140
+   },
+   "label": "Jelly full of tiny cells",
+   "motion": {
+    "metaboly": 0.05,
+    "frequency": 0.2
+   },
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.75,
+     "count": 50,
+     "size": 0.05,
+     "color": [
+      0.32,
+      0.5,
+      0.3
+     ],
+     "label": "Cells with dark gas vesicles"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Microcystis_aeruginosa_299022557.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Zihao Wang"
+  }
+ },
+ {
+  "id": "chlorella",
+  "title": "Chlorella",
+  "icon": "🟩",
+  "latin": "Chlorella vulgaris",
+  "family": "Chlorellaceae",
+  "group": "Green alga",
+  "size": "2–10 µm",
+  "fact": "Chlorella is a tiny green ball of an alga, found in puddles, soil and inside other organisms like Paramecium bursaria. It was the alga Melvin Calvin used to work out how plants turn carbon dioxide into sugar.",
+  "radius": 10,
+  "abundance": {
+   "ground": 3,
+   "topsoil": 2,
+   "stems": 1,
+   "branches": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.6,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.55,
+   "label": "Round cell",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0.1,
+     "offset": 0.3,
+     "span": 0.6,
+     "size": 0.45,
+     "color": [
+      0.32,
+      0.6,
+      0.22
+     ],
+     "label": "Cup-shaped chloroplast"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0.15,
+     "offset": 0.3,
+     "size": 0.14,
+     "label": "Pyrenoid"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.2,
+     "offset": -0.35,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Chlorella_cat.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Shipelin"
+  }
+ },
+ {
+  "id": "aspergillus",
+  "title": "Watering-can mould",
+  "icon": "🚿",
+  "latin": "Aspergillus sp.",
+  "family": "Aspergillaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "heads 20–100 µm",
+  "fact": "Aspergillus raises its spores on a stalk ending in a swollen ball, studded with rows of spore chains like the rose of a watering can (aspergillum). It rots leaves and fruit, and some kinds give us citric acid and soy sauce.",
+  "radius": 40,
+  "abundance": {
+   "ground": 1,
+   "topsoil": 1,
+   "air": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.05,
+    0.05,
+    0.06,
+    0.08,
+    0.2,
+    0.36,
+    0.4,
+    0.32
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.76
+   ],
+   "fillOpacity": 0.5,
+   "label": "Stalk swelling into a vesicle",
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0.85,
+     "side": "both",
+     "span": 0.3,
+     "count": 7,
+     "length": 0.4,
+     "width": 1.6,
+     "label": "Chains of spores"
+    },
+    {
+     "kind": "bristles",
+     "at": 1,
+     "side": "axial",
+     "count": 5,
+     "length": 0.4,
+     "angle": 60,
+     "width": 1.6
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.8,
+     "span": 0.15,
+     "count": 10,
+     "size": 0.07,
+     "color": [
+      0.25,
+      0.25,
+      0.2
+     ],
+     "label": "Dark spores"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Aspergillus_giganteus_morphology.jpg",
+   "license": "CC BY 3.0",
+   "artist": "J. Varga"
+  }
+ },
+ {
+  "id": "rhizophagus",
+  "title": "Mycorrhizal fungus spore",
+  "icon": "🔗",
+  "latin": "Rhizophagus irregularis",
+  "family": "Glomeraceae",
+  "group": "Fungi · Glomeromycota · spore",
+  "size": "spores 40–140 µm",
+  "fact": "Most plants live hand in hand with arbuscular mycorrhizal fungi: the fungus grows little tree-shaped arbuscules inside root cells, trading water and phosphate for sugar. In the soil it survives as big, oily spores on a thread.",
+  "radius": 30,
+  "abundance": {
+   "roots": 3,
+   "topsoil": 1,
+   "deepSoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.9,
+    0.78,
+    0.5
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.12,
+   "label": "Thick, layered spore wall",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.2,
+     "beat": 0.02,
+     "width": 1.8,
+     "label": "Hypha it grew on"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.6,
+     "count": 14,
+     "size": 0.1,
+     "color": [
+      0.98,
+      0.85,
+      0.45
+     ],
+     "label": "Oil droplets – food for the next root"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.3,
+     "offset": 0.3,
+     "size": 0.05,
+     "label": "Hundreds of nuclei"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.3,
+     "offset": -0.4,
+     "size": 0.05
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Micorriza_Betalaina.png",
+   "license": "CC BY 4.0",
+   "artist": "A. Timoneda et al."
+  }
+ }
+]

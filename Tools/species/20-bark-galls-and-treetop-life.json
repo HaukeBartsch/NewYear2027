@@ -1,0 +1,1079 @@
+[
+ {
+  "id": "hypsibius",
+  "title": "Clear water bear",
+  "icon": "🐻‍❄️",
+  "latin": "Hypsibius exemplaris",
+  "family": "Hypsibiidae",
+  "group": "Tardigrada · water bear",
+  "size": "0.2–0.3 mm",
+  "fact": "Hypsibius is a see-through water bear grown in labs around the world. Its genome showed that tardigrades share their body plan with just a few of the head genes of insects – they are walking heads.",
+  "radius": 44,
+  "abundance": {
+   "branches": 2,
+   "ground": 1,
+   "treetops": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 4,
+   "gait": "plodding",
+   "menu": [
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.36,
+    0.46,
+    0.5,
+    0.52,
+    0.52,
+    0.52,
+    0.5,
+    0.45,
+    0.36
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "segments": 5,
+   "segmentDepth": 0.06,
+   "tint": [
+    0.9,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "label": "Clear, soft body",
+   "motion": {
+    "peristalsis": 0.04,
+    "frequency": 0.45,
+    "rocking": 4
+   },
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.05,
+     "side": "both",
+     "span": 0.55,
+     "count": 3,
+     "length": 0.15,
+     "beat": 0.6,
+     "sweep": 25,
+     "width": 1.6,
+     "claws": 4,
+     "label": "Stubby legs with claws"
+    },
+    {
+     "kind": "lobe",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.14,
+     "angle": 55,
+     "beat": 0.6,
+     "sweep": 15,
+     "width": 1.6,
+     "claws": 4
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": -0.1,
+     "span": 0.6,
+     "count": 40,
+     "size": 0.045,
+     "color": [
+      0.92,
+      0.88,
+      0.78
+     ],
+     "label": "Storage cells"
+    },
+    {
+     "kind": "gut",
+     "at": -0.15,
+     "span": 0.4,
+     "size": 0.12,
+     "color": [
+      0.4,
+      0.58,
+      0.28
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "mastax",
+     "at": 0.65,
+     "size": 0.1,
+     "label": "Sucking pharynx with stylets"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.84,
+     "offset": 0.5,
+     "size": 0.03,
+     "color": [
+      0.15,
+      0.08,
+      0.08
+     ],
+     "label": "Eyespots"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6133249117",
+   "license": "CC BY 4.0",
+   "artist": "Jane V Thomas"
+  }
+ },
+ {
+  "id": "bryodelphax",
+  "title": "Tiny armoured water bear",
+  "icon": "🛡️",
+  "latin": "Bryodelphax",
+  "family": "Echiniscidae",
+  "group": "Tardigrada · water bear",
+  "size": "0.1–0.2 mm",
+  "fact": "Bryodelphax is a tiny armoured water bear of lichens and moss on bark and rocks. Like other echiniscids it can dry out completely and revive years later when wetted.",
+  "radius": 30,
+  "abundance": {
+   "branches": 2,
+   "treetops": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 3,
+   "gait": "plodding",
+   "menu": [
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.36,
+    0.46,
+    0.5,
+    0.52,
+    0.52,
+    0.52,
+    0.5,
+    0.45,
+    0.36
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "segments": 5,
+   "segmentDepth": 0.06,
+   "tint": [
+    0.82,
+    0.58,
+    0.4
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "label": "Armour plates",
+   "motion": {
+    "peristalsis": 0.04,
+    "frequency": 0.45,
+    "rocking": 4
+   },
+   "texture": {
+    "kind": "plates",
+    "count": 5
+   },
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.05,
+     "side": "both",
+     "span": 0.55,
+     "count": 3,
+     "length": 0.15,
+     "beat": 0.6,
+     "sweep": 25,
+     "width": 1.6,
+     "claws": 4,
+     "label": "Stubby legs with claws"
+    },
+    {
+     "kind": "lobe",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.14,
+     "angle": 55,
+     "beat": 0.6,
+     "sweep": 15,
+     "width": 1.6,
+     "claws": 4
+    },
+    {
+     "kind": "bristles",
+     "at": 0.85,
+     "side": "both",
+     "count": 1,
+     "length": 0.3,
+     "angle": 30,
+     "width": 0.6,
+     "label": "Head filaments"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": -0.1,
+     "span": 0.6,
+     "count": 40,
+     "size": 0.045,
+     "color": [
+      0.9,
+      0.6,
+      0.4
+     ],
+     "label": "Storage cells"
+    },
+    {
+     "kind": "gut",
+     "at": -0.15,
+     "span": 0.4,
+     "size": 0.12,
+     "color": [
+      0.45,
+      0.5,
+      0.25
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "mastax",
+     "at": 0.65,
+     "size": 0.1,
+     "label": "Sucking pharynx with stylets"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.84,
+     "offset": 0.5,
+     "size": 0.03,
+     "color": [
+      0.15,
+      0.08,
+      0.08
+     ],
+     "label": "Eyespots"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bryodelphax_(10.3897-zookeys.703.12537)_Figure_3.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Lisi O, Daza A, Londoño R, Quiroga S (2017) Echiniscidae from the Sierra Nevada de Santa Marta, Colombia, new records and a new species of Bryodelphax Thulin, 1928 (Tardigrada). ZooKeys 703: 1-14. https://doi.org/10.3897/zookeys.703.12537"
+  }
+ },
+ {
+  "id": "dissotrocha",
+  "title": "Ring-wheel rotifer",
+  "icon": "💍",
+  "latin": "Dissotrocha",
+  "family": "Philodinidae",
+  "group": "Rotifera · bdelloid",
+  "size": "0.2–0.4 mm",
+  "fact": "Dissotrocha is a stocky bdelloid rotifer with a ringed, often spiny skin. Like all bdelloids it has no males and can dry up into a tough 'tun' that blows about on the wind.",
+  "radius": 44,
+  "abundance": {
+   "branches": 2,
+   "ground": 1,
+   "treetops": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "plodding",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.2,
+    0.34,
+    0.44,
+    0.48,
+    0.48,
+    0.44,
+    0.34,
+    0.24
+   ],
+   "ends": [
+    0.5,
+    0.8
+   ],
+   "segments": 6,
+   "segmentDepth": 0.08,
+   "tint": [
+    0.86,
+    0.82,
+    0.72
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.08,
+   "label": "Stocky, ringed body",
+   "motion": {
+    "contraction": 0.25,
+    "contractionPeriod": 8
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 14,
+     "length": 0.22,
+     "beat": 5,
+     "label": "Two wheels of cilia"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.18,
+     "angle": 20,
+     "label": "Three toes"
+    },
+    {
+     "kind": "spine",
+     "at": 0,
+     "side": "both",
+     "span": 0.5,
+     "count": 3,
+     "length": 0.12,
+     "angle": -40,
+     "width": 0.6,
+     "label": "Small spines"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.55,
+     "size": 0.12,
+     "label": "Grinding jaws"
+    },
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.6,
+      0.55,
+      0.3
+     ],
+     "label": "Stomach"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6430917761",
+   "license": "CC0",
+   "artist": "Jim Bennett"
+  }
+ },
+ {
+  "id": "phryganella",
+  "title": "Sun shell amoeba",
+  "icon": "🌞",
+  "latin": "Phryganella",
+  "family": "Phryganellidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.03–0.1 mm",
+  "fact": "Phryganella builds a round shell from tiny mineral grains and pokes out long, pointed pseudopods all around its mouth like rays of the sun. It is common in moss and litter.",
+  "radius": 26,
+  "abundance": {
+   "branches": 1,
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.72,
+    0.64,
+    0.5
+   ],
+   "fillOpacity": 0.65,
+   "cuticle": 0.12,
+   "texture": {
+    "kind": "grains",
+    "count": 50
+   },
+   "label": "Round shell of grains",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 8,
+     "length": 0.8,
+     "beat": 0.2,
+     "label": "Pointed, ray-like pseudopods"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.2,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Trois_esp%C3%A8ces_du_genre_Phryganella_Penard_1902.jpg",
+   "license": "Public domain",
+   "artist": "E. Penard"
+  }
+ },
+ {
+  "id": "apatococcus",
+  "title": "Green bark dust",
+  "icon": "🟢",
+  "latin": "Apatococcus lobatus",
+  "family": "Trebouxiophyceae",
+  "group": "Chlorophyta · green alga",
+  "size": "cells 0.005–0.015 mm",
+  "fact": "Apatococcus is the green powder on the shady side of tree trunks, walls and fences. Its tiny cells sit in packets of two to four and survive weeks of drought.",
+  "radius": 12,
+  "abundance": {
+   "branches": 3,
+   "treetops": 2,
+   "air": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0.5
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.66,
+    0.8,
+    0.5
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.08,
+   "label": "Packet of cells",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.3,
+     "count": 4,
+     "size": 0.17,
+     "color": [
+      0.36,
+      0.6,
+      0.26
+     ],
+     "label": "Four green cells in a packet"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.04
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5894025401",
+   "license": "CC BY 4.0",
+   "artist": "Birgitte Marcussen"
+  }
+ },
+ {
+  "id": "lepraria",
+  "title": "Dust lichen",
+  "icon": "🧂",
+  "latin": "Lepraria",
+  "family": "Stereocaulaceae",
+  "group": "Fungi · lichen",
+  "size": "granules 0.02–0.1 mm",
+  "fact": "Lepraria never makes fruiting bodies: it is just a powdery crust of tiny balls, each a tangle of fungal threads wrapped around a few green algae cells. Every grain can blow away and start a new lichen.",
+  "radius": 22,
+  "abundance": {
+   "branches": 3,
+   "treetops": 1,
+   "air": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.82,
+    0.86,
+    0.76
+   ],
+   "fillOpacity": 0.6,
+   "texture": {
+    "kind": "grains",
+    "count": 40
+   },
+   "label": "Ball of fungal threads",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 10,
+     "length": 0.2,
+     "beat": 0.02,
+     "label": "Loose hyphae"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.5,
+     "count": 6,
+     "size": 0.16,
+     "color": [
+      0.4,
+      0.62,
+      0.3
+     ],
+     "label": "Green algae partners"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6116443919",
+   "license": "CC BY 4.0",
+   "artist": "Birgitte N"
+  }
+ },
+ {
+  "id": "aceria",
+  "title": "Gall mite",
+  "icon": "🫛",
+  "latin": "Aceria",
+  "family": "Eriophyidae",
+  "group": "Acari · Eriophyidae",
+  "size": "0.1–0.25 mm",
+  "fact": "Gall mites are tiny worm-shaped mites with only four legs, all at the front. Their saliva makes leaves grow felt patches and pouch-like galls, in which whole mite families live.",
+  "radius": 26,
+  "abundance": {
+   "treetops": 3,
+   "branches": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 4,
+   "defence": "none"
+  },
+  "anatomy": {
+   "profile": [
+    0.04,
+    0.1,
+    0.14,
+    0.17,
+    0.19,
+    0.2,
+    0.21,
+    0.2,
+    0.16
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "segments": 14,
+   "segmentDepth": 0.05,
+   "tint": [
+    0.92,
+    0.86,
+    0.66
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.06,
+   "label": "Worm-shaped, ringed body",
+   "motion": {
+    "undulation": 0.04,
+    "waves": 0.8,
+    "frequency": 0.4
+   },
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.75,
+     "side": "both",
+     "span": 0.1,
+     "count": 2,
+     "length": 0.25,
+     "joints": 3,
+     "beat": 2,
+     "sweep": 20,
+     "claws": 1,
+     "label": "Only four legs"
+    },
+    {
+     "kind": "bristles",
+     "at": -0.8,
+     "side": "both",
+     "count": 1,
+     "length": 0.4,
+     "angle": -30,
+     "width": 0.4
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.5,
+     "size": 0.06,
+     "color": [
+      0.55,
+      0.6,
+      0.3
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5938107818",
+   "license": "CC BY 4.0",
+   "artist": "Cricket Raspet"
+  }
+ },
+ {
+  "id": "phytoseiidae",
+  "title": "Predatory leaf mite",
+  "icon": "🏹",
+  "latin": "Phytoseiidae",
+  "family": "Phytoseiidae",
+  "group": "Acari · Mesostigmata",
+  "size": "0.3–0.5 mm",
+  "fact": "Phytoseiid mites are fast, pear-shaped hunters of leaves. They eat spider mites, thrips and pollen, and are sold by the million to protect greenhouse crops.",
+  "radius": 34,
+  "abundance": {
+   "treetops": 2,
+   "stems": 1,
+   "branches": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 22
+  },
+  "anatomy": {
+   "profile": [
+    0.34,
+    0.46,
+    0.52,
+    0.54,
+    0.54,
+    0.52,
+    0.46,
+    0.36,
+    0.22
+   ],
+   "ends": [
+    1,
+    0.5
+   ],
+   "tint": [
+    0.9,
+    0.82,
+    0.62
+   ],
+   "fillOpacity": 0.65,
+   "cuticle": 0.06,
+   "label": "Shiny, pear-shaped body",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.05,
+     "side": "both",
+     "span": 0.35,
+     "count": 3,
+     "length": 0.7,
+     "joints": 4,
+     "beat": 3,
+     "sweep": 28,
+     "claws": 2,
+     "label": "Long running legs"
+    },
+    {
+     "kind": "antenna",
+     "at": 0.8,
+     "side": "both",
+     "count": 1,
+     "length": 0.8,
+     "joints": 4,
+     "angle": 55,
+     "beat": 2.5,
+     "sweep": 25,
+     "label": "Front legs used as feelers"
+    },
+    {
+     "kind": "bristles",
+     "at": -0.2,
+     "side": "both",
+     "span": 0.6,
+     "count": 4,
+     "length": 0.2,
+     "angle": -30,
+     "width": 0.5
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.7,
+      0.3,
+      0.2
+     ],
+     "label": "Gut full of red spider-mite juice"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4507880329",
+   "license": "CC0",
+   "artist": "余世文"
+  }
+ },
+ {
+  "id": "aphis",
+  "title": "Aphid",
+  "icon": "🐛",
+  "latin": "Aphis nerii",
+  "family": "Aphididae",
+  "group": "Insecta · aphid",
+  "size": "1.5–2.5 mm",
+  "fact": "Aphids suck sugary sap from leaves and squirt out honeydew that ants collect. In summer, females give birth to live young that are already pregnant with the next generation.",
+  "radius": 120,
+  "abundance": {
+   "treetops": 2,
+   "stems": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 3,
+   "defence": "none"
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.46,
+    0.52,
+    0.52,
+    0.48,
+    0.42,
+    0.32,
+    0.26,
+    0.22
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "segments": 7,
+   "segmentDepth": 0.03,
+   "tint": [
+    0.95,
+    0.74,
+    0.18
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.05,
+   "label": "Soft, pear-shaped body",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.4,
+     "side": "both",
+     "span": 0.3,
+     "count": 3,
+     "length": 0.55,
+     "joints": 3,
+     "beat": 1.5,
+     "sweep": 15,
+     "claws": 1,
+     "label": "Six legs"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.9,
+     "joints": 5,
+     "angle": 30,
+     "beat": 1,
+     "sweep": 10,
+     "label": "Long antennae"
+    },
+    {
+     "kind": "spine",
+     "at": -0.6,
+     "side": "both",
+     "count": 1,
+     "length": 0.3,
+     "angle": -40,
+     "width": 0.8,
+     "label": "Siphunculi – two tail pipes"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.85,
+     "offset": 0.6,
+     "size": 0.05,
+     "color": [
+      0.15,
+      0.1,
+      0.08
+     ],
+     "label": "Eyes"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.2,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.1,
+     "color": [
+      0.85,
+      0.6,
+      0.15
+     ],
+     "label": "Unborn young"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5938146135",
+   "license": "CC0",
+   "artist": "Liam Clayton Media"
+  }
+ },
+ {
+  "id": "diaspididae",
+  "title": "Armoured scale insect",
+  "icon": "🛡️",
+  "latin": "Diaspididae",
+  "family": "Diaspididae",
+  "group": "Insecta · scale insect",
+  "size": "1–3 mm",
+  "fact": "Armoured scale females lose their legs and live their whole life under a waxy shield, glued to bark or leaves, sucking sap. Only the tiny newborn 'crawlers' walk, to find a spot of their own.",
+  "radius": 60,
+  "abundance": {
+   "branches": 2,
+   "treetops": 1,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.6,
+    0.7,
+    0.74,
+    0.74,
+    0.72,
+    0.64,
+    0.5,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.92,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.8,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "spiral",
+    "count": 1,
+    "twist": 2
+   },
+   "label": "Waxy shield",
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0.5,
+     "size": 0.14,
+     "color": [
+      0.75,
+      0.55,
+      0.35
+     ],
+     "label": "Old larval skins at the tip"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.3,
+     "span": 0.4,
+     "count": 5,
+     "size": 0.08,
+     "color": [
+      0.92,
+      0.78,
+      0.5
+     ],
+     "label": "Eggs under the shield"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5938078880",
+   "license": "CC BY 4.0",
+   "artist": "Grey Smith"
+  }
+ },
+ {
+  "id": "prasiola",
+  "title": "Bird-perch alga",
+  "icon": "🪶",
+  "latin": "Prasiola",
+  "family": "Prasiolaceae",
+  "group": "Chlorophyta · green alga",
+  "size": "sheets to several mm",
+  "fact": "Prasiola forms tiny green sheets and threads on soil, rocks and branches where birds perch. It loves the nitrogen in their droppings and grows even on Antarctic penguin colonies.",
+  "radius": 50,
+  "abundance": {
+   "branches": 2,
+   "treetops": 1,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0.5
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.5,
+    0.56,
+    0.6,
+    0.62,
+    0.62,
+    0.6,
+    0.54,
+    0.44
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.46
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "plates",
+    "count": 30
+   },
+   "label": "Sheet of cells in packets of four",
+   "motion": {
+    "undulation": 0.03,
+    "waves": 0.6,
+    "frequency": 0.1
+   },
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.85,
+     "count": 30,
+     "size": 0.06,
+     "color": [
+      0.32,
+      0.58,
+      0.24
+     ],
+     "label": "Star-shaped chloroplasts"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6148235046",
+   "license": "CC BY 4.0",
+   "artist": "Perry Gunnar Larsen"
+  }
+ }
+]

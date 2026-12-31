@@ -329,6 +329,153 @@ ground 140, topsoil 87, roots 29, deep soil 16.
 *Anabaena* (heterocysts), *Myxococcus* (fruiting bodies), *Rhizobium*,
 *Chlorella*, *Aspergillus*, and arbuscular mycorrhizal fungi (*Glomus*).
 
+**Batch 12 – iconic microbes (done, 12):** *Paramecium caudatum*, the green
+*Hydra*, *Daphnia*, *Cyclops*, the planarian *Dugesia*, the slime mould
+*Physarum*, budding yeast, *Anabaena* (heterocysts), *Microcystis*,
+*Chlorella*, *Aspergillus* and the mycorrhizal fungus *Rhizophagus*
+(`Tools/species/12-iconic-microbes.json`). The image tool gained
+`--gbif-first`, for taxa whose Commons category starts with a chart or a lab
+photo. Cnidaria now sort under small animals. Still without a usable image:
+*Myxococcus*, *Rhizobium*, *E. coli*.
+
+**Batch 13 – ciliates (done, 17):** *Amphileptus*, the anaerobic *Caenomorpha*,
+*Cinetochilum*, the green *Climacostomum*, the freshwater tintinnid
+*Codonella*, *Condylostoma*, the loricate bells *Cothurnia* and *Vaginicola*,
+*Cyclidium*, the soil hypotrichs *Gonostomum*, *Holosticha* and *Uroleptus*,
+the worm-like *Homalozoon*, the colonies *Opercularia* and *Ophrydium*,
+*Prorodon* and *Trithigmostoma*
+(`Tools/species/13-ciliates-bells-vases-and-soil-walkers.json`). Rejected:
+*Glaucoma* (the image shows people); *Mesodinium* and *Strombidium* figures are marine.
+
+**Batch 14 – flagellates, colonies and amoebae (done, 18):** the colourless
+euglenoids *Astasia* and *Polytoma*, the hitchhiking *Colacium*, the spindle
+*Lepocinclis*, the naked dinoflagellate *Gymnodinium*, scaly *Mallomonas*, the
+red cryptomonad *Rhodomonas*, the collar cells *Monosiga* and *Salpingoeca*,
+the colonies *Eudorina* and *Pandorina*, the giant amoebae *Chaos* and
+*Pelomyxa*, *Mayorella*, the fungus relative *Nuclearia*, the scaled
+*Pinaciophora* and the shelled *Cryptodifflugia* and *Netzelia*
+(`Tools/species/14-flagellates-colonies-and-amoebae.json`). Rejected:
+*Cercomonas* (busy encyclopaedia plate), *Naegleria* (tissue slide),
+*Vahlkampfia* (unidentified amoeba), and *Pleodorina* (same chart as *Eudorina*).
+
+**Batch 15 – diatoms and desmids (done, 26):**
+- Diatoms: *Achnanthidium*, the star *Asterionella*, *Caloneis*, the limpet
+  *Cocconeis*, *Cymatopleura*, "rock snot" *Didymosphenia*, the
+  nitrogen-fixing *Epithemia* and *Rhopalodia*, the ribbon *Fragilaria*,
+  *Gyrosigma*, *Hannaea*, the soil diatom *Luticola*, *Rhoicosphenia*,
+  *Stauroneis* and the zigzag *Tabellaria*.
+- Desmids and relatives: *Actinotaenium*, the chains *Desmidium*,
+  *Hyalotheca* and *Spondylosium*, the rods *Docidium*, *Gonatozygon* and
+  *Triploceras*, *Penium*, *Tetmemorus*, the antelope *Xanthidium*, and the
+  light-turning filament *Mougeotia*.
+
+The sheet (`Tools/species/15-diatoms-and-desmids.json`) is generated from
+helper templates. Rejected: *Bambusina* (dark, cluttered image); *Closterium
+lunula* and *Cyclotella meneghiniana* duplicate existing species.
+
+**Batch 16 – rotifers, hairybacks and nematodes (done, 19):**
+- Rotifers: *Asplanchna*, *Colurella*, *Filinia*, *Hexarthra*,
+  *Kellicottia*, *Monommata*, *Mytilina*, *Notommata*, *Polyarthra*,
+  *Ptygura*, *Squatinella*, *Synchaeta* and *Trichocerca*.
+- Gastrotrichs: *Heterolepidoderma*, *Ichthydium*, *Aspidiophorus* and
+  *Polymerurus*.
+- Nematodes: *Pristionchus* and the dagger nematode *Xiphinema*.
+
+Sheet: `Tools/species/16-rotifers-hairybacks-and-nematodes.json`. Reminder:
+`profile[0]` is the tail end. Nematode images are scarce on Commons and GBIF;
+the candidates were embryos, plant symptoms or cuticle patterns
+(*Aphelenchoides*, *Meloidogyne*, *Plectus*, *Pratylenchus*, *Ditylenchus*).
+
+**Batch 17 – mites (done, 18):**
+- Beetle mites: *Achipteria*, *Belba*, *Ceratozetes*, *Eremaeus*, the box
+  mite *Euphthiracarus*, the aquatic *Hydrozetes*, *Hypochthonius*,
+  *Liacarus*, *Oribatula*, the all-female *Platynothrus* and the mud-coated
+  *Xenillus*.
+- Other mites: the flour mite *Acarus siro*, the velvet mite
+  *Allothrombium*, the clover mite *Bryobia*, the jumping *Nanorchestes*,
+  the mammal-riding *Pygmephorus*, the deep-soil hunter *Rhodacarus* and
+  *Tarsonemus*.
+
+Sheet: `Tools/species/17-beetle-mites-hunters-and-hitchhikers.json`.
+Rejected images: map, mythology and park photos for *Cunaxa*, *Tydeus* and
+*Tetranychus*; a plant of the same name for *Hermannia*; setae close-ups for
+*Damaeus* and *Macrocheles*; a wrong genus for *Erythraeus*; a leg-detail
+plate for *Tyrophagus*.
+
+**Batch 18 – springtails and tiny insects (done, 15):**
+- Springtails: *Allacma*, *Anurida*, the snow flea *Ceratophysella*,
+  *Dicyrtoma*, the predatory *Friesea*, *Isotoma viridis*, *Megalothorax*,
+  *Mesaphorura*, *Podura aquatica*, the long-horned *Pogonognathellus*,
+  *Pseudosinella* and *Sminthurides*.
+- Tiny insects: the featherwing beetle *Acrotrichis*, fairyflies
+  (Mymaridae) and egg wasps (Trichogrammatidae).
+
+Sheet: `Tools/species/18-springtails-and-tiny-insects.json`. Rejected:
+- Diagrams: *Heteromurus*, *Xenylla*, Pselaphinae.
+- Mislabelled files: *Isotomurus* (shows *Isotoma anglicana*), *Orchesella*
+  (shows *Onychiurus* on birch).
+- A head close-up: *Tomocerus*.
+
+**Batch 19 – moulds, spores and blue-greens (done, 14):**
+- Air-borne spores: *Alternaria*, *Ulocladium*, *Torula*, powdery mildew
+  (*Erysiphe*) and corn smut (*Ustilago*).
+- Stalked moulds: grey mould (*Botrytis*), *Rhizopus*, *Cunninghamella*,
+  *Mortierella* and *Syncephalastrum*.
+- The water mould *Pythium*.
+- Cyanobacteria: *Chroococcus*, *Merismopedia* and *Microcoleus*.
+
+Sheet: `Tools/species/19-moulds-spores-and-blue-greens.json`. Still without
+a usable free image: pollen of pine, hazel, alder, oak, grass, ragweed and
+mugwort, and *Lycopodium* and *Equisetum* spores. Also unusable:
+*Sporobolomyces*, *Micrococcus*, *Staphylococcus* and *Deinococcus* (only
+charts and culture plates), *Epicoccum*, *Fusarium*, *Puccinia*, *Tilletia*,
+*Plasmopara* and *Peronospora* (only plant symptoms), and *Candida* and
+*Rhodotorula* (only lab equipment).
+
+**Batch 20 – bark, galls and treetop life (done, 11):**
+- Water bears: *Hypsibius* and *Bryodelphax*.
+- The bdelloid rotifer *Dissotrocha* and the moss amoeba *Phryganella*.
+- Bark algae and lichens: the bark alga *Apatococcus*, the dust lichen
+  *Lepraria* and the bird-perch alga *Prasiola*.
+- Leaf and bark animals: gall mites (*Aceria*), predatory phytoseiid mites,
+  aphids and armoured scale insects.
+
+Sheet: `Tools/species/20-bark-galls-and-treetop-life.json`. The image tool
+now skips a taxon whose image host cannot be reached, instead of aborting
+the whole run.
+
+Rejected:
+- Photos showing the plant rather than the organism: *Psylla*, *Coccomyxa*
+  (a lichen photo).
+- A culture dish: *Aureobasidium*.
+- Already in the catalogue: *Paramecium bursaria*.
+
+No usable image for *Paramacrobiotus*, *Minibiotus*, *Pseudechiniscus*,
+*Diphascon*, *Mniobia*, *Assulina*, *Corythion*, *Plagiopyxis*,
+*Leptopharynx* or *Grossglockneria*.
+
+**Batch 21 – roots, nodules and deep soil (done, 11):**
+- Bacteria: the sulfur thread *Beggiatoa*, the soybean-nodule
+  *Bradyrhizobium*, the sulfate breather *Desulfovibrio*, the alder-nodule
+  *Frankia* and the nitrite oxidiser *Nitrobacter*.
+- Archaea: the methane maker *Methanosarcina*.
+- Fungi: the giant-spored mycorrhizal *Gigaspora*, and the insect-killing
+  *Beauveria*, *Metarhizium* and *Entomophthora*.
+- Amoebae: the scaled pancake amoeba *Cochliopodium*.
+
+Sheet: `Tools/species/21-roots-nodules-and-deep-soil.json`.
+
+Left out:
+- Centimetre-sized soil animals, too big for the microscope view:
+  earthworm, *Geophilus*, *Lithobius*, *Glomeris*, *Polydesmus*.
+- Near-duplicates of hand-drawn plates: *Allopauropus*, Protura,
+  *Campodea staphylinus*.
+- Only culture plates, protein structures, diagrams or symptoms:
+  *Azotobacter*, *Clostridium*, *Glomus*, *Leptothrix* (a human PAP smear),
+  *Plasmodiophora*, *Spongospora*, *Rhizoctonia*, *Tuber*.
+- Only mushroom photos, no microscopic view: *Hebeloma*, *Laccaria*,
+  *Pisolithus*.
+
 **Next steps to ~3000:**
 * Batches by group, each a sheet of 50–200 entries: testate amoebae, ciliates,
   flagellates, diatoms, desmids, rotifers, nematodes, mites, springtails.
