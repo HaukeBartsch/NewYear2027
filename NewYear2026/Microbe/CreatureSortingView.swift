@@ -294,8 +294,8 @@ final class SortingSwarm {
 
     var arrivedCount: Int { creatures.count { $0.arrived } }
 
-    /// The creature zoomed in on (index into `creatures`): it stops and faces
-    /// up, and is labelled like an album plate. Set by the view every frame.
+    /// The creature zoomed in on (index into `creatures`): it stops without
+    /// turning, and is labelled like an album plate. Set by the view every frame.
     var focused: Int?
 
     init(pages: [SpecimenSketch], aspect: CGFloat) {
@@ -403,12 +403,11 @@ final class SortingSwarm {
         for k in creatures.indices {
             var c = creatures[k]
             if k == focused, c.target == nil || c.arrived {
-                // Looked at closely: hold still and face up.
+                // Looked at closely: hold still, keeping the angle it has, so
+                // the labels appear straight away.
                 c.speed *= 1 - min(1, dt * 4)
                 c.position.x += cos(c.angle) * c.speed * dt
                 c.position.y += sin(c.angle) * c.speed * dt
-                let diff = Self.difference(up, c.angle)
-                c.angle += max(-3 * dt, min(3 * dt, diff))
             } else if let target = c.target {
                 if c.arrived {
                     // In place: turn to face up.
@@ -424,8 +423,11 @@ final class SortingSwarm {
         }
 
         // When the last creature stands upright in its place, they all turn round and back.
+        // The one being looked at keeps its angle and catches up afterwards.
         if layout != nil, celebrationStart == nil,
-           creatures.allSatisfy({ $0.arrived && abs(Self.difference(up, $0.angle)) < 0.01 }) {
+           creatures.indices.allSatisfy({ k in
+               creatures[k].arrived && (k == focused || abs(Self.difference(up, creatures[k].angle)) < 0.01)
+           }) {
             celebrationStart = now
         }
         if let start = celebrationStart {
@@ -780,13 +782,20 @@ struct CreatureSortingView: View {
         let factText = context.resolve(Text(species.fact).font(.custom(handFont, size: 15)).foregroundStyle(graphite))
         let factSize = factText.measure(in: CGSize(width: factWidth, height: 400))
 
-        // A patch of paper that quiets the neighbours.
+        // A soft wash of paper, without any edge, that quiets the neighbours.
         let card = CGRect(x: centre.x - reach - gap - columnWidth - 20, y: centre.y - above - headingSize.height - 40,
                           width: (reach + gap + columnWidth + 20) * 2, height: above + below + headingSize.height + factSize.height + 80)
         var faded = context
         faded.opacity = fade
-        faded.fill(Path(roundedRect: card, cornerRadius: 18), with: .color(paper.opacity(0.94)))
-        faded.stroke(Path(roundedRect: card, cornerRadius: 18), with: .color(ink.opacity(0.25)), lineWidth: 1.5)
+        let rx = card.width * 0.62, ry = card.height * 0.62
+        var wash = faded
+        wash.translateBy(x: card.midX, y: card.midY)
+        wash.scaleBy(x: rx / ry, y: 1)
+        wash.fill(Path(ellipseIn: CGRect(x: -ry, y: -ry, width: ry * 2, height: ry * 2)),
+                  with: .radialGradient(Gradient(stops: [.init(color: paper.opacity(0.92), location: 0),
+                                                         .init(color: paper.opacity(0.85), location: 0.7),
+                                                         .init(color: paper.opacity(0), location: 1)]),
+                                        center: .zero, startRadius: 0, endRadius: ry))
 
         // The creature itself, on top.
         var local = world
