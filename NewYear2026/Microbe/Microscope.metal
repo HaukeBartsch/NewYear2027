@@ -39,16 +39,17 @@ static float periodicNoise(float2 p, float period) {
 }
 
 /// Fractal noise over a periodic domain: `p` is in lattice units, `period` the repeat.
-static float periodicFbm(float2 p, float period) {
+static float periodicFbm(float2 p, float period, int octaves = 4) {
     float value = 0.0;
     float amplitude = 0.5;
-    for (int i = 0; i < 4; i++) {
+    for (int i = 0; i < octaves; i++) {
         value += amplitude * periodicNoise(p, period);
         p *= 2.0;
         period *= 2.0;
         amplitude *= 0.5;
     }
-    return value;
+    // Scale fewer octaves to the same range as four (0…0.9375).
+    return value * (0.9375 / (1.0 - amplitude * 2.0));
 }
 
 static float3 unpremultiply(half4 c) {
@@ -82,12 +83,12 @@ static float3 unpremultiply(half4 c) {
     c.b = unpremultiply(layer.sample(position - dir * ca)).b;
 
     // Phase halos: a gentle unsharp mask leaves bright rims around dark edges.
-    float3 blur = float3(0.0);
-    for (int k = 0; k < 8; k++) {
-        float a = float(k) * 0.785398;
-        blur += unpremultiply(layer.sample(position + float2(cos(a), sin(a)) * 4.0));
-    }
-    blur /= 8.0;
+    // Four diagonal samples (each 4 points away) are enough for the soft halo.
+    float3 blur = unpremultiply(layer.sample(position + float2(2.83, 2.83)))
+                + unpremultiply(layer.sample(position + float2(-2.83, 2.83)))
+                + unpremultiply(layer.sample(position + float2(2.83, -2.83)))
+                + unpremultiply(layer.sample(position + float2(-2.83, -2.83)));
+    blur /= 4.0;
     c += (c - blur) * 0.55;
 
     // Slide coordinates, wrapped into one period.
@@ -102,8 +103,9 @@ static float3 unpremultiply(half4 c) {
 
     // The water itself is not perfectly even: slow variations in thickness and
     // tint that move with the slide.
-    float thickness = periodicFbm(world * (12.0 / worldSize), 12.0);
-    float tint = periodicFbm(world * (6.0 / worldSize) + 5.0, 6.0);
+    // Two octaves: finer detail would be invisible in such slow variations.
+    float thickness = periodicFbm(world * (12.0 / worldSize), 12.0, 2);
+    float tint = periodicFbm(world * (6.0 / worldSize) + 5.0, 6.0, 2);
     c *= 0.92 + 0.14 * thickness;
     c = mix(c, c * float3(1.03, 1.0, 0.95), (tint - 0.5) * (1.0 - organism));
 

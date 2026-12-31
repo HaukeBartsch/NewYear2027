@@ -593,12 +593,15 @@ extension MicroscopeRenderer {
     Canvas { context, size in
         context.fill(Path(CGRect(origin: .zero, size: size)), with: .color(Color(red: 0.88, green: 0.80, blue: 0.66)))
         let renderer = MicroscopeRenderer(world: world, size: size)
-        let kinds: [ParticleKind] = [.oribatidMite, .springtail, .proturan, .pauropod]
+        let animals = Species.creatures.filter(\.isLitterFeeder)
         for (row, state) in [0.0, 1.0].enumerated() {
-            for (k, kind) in kinds.enumerated() {
-                var p = Particle(kind: kind, position: CGPoint(x: 150 + CGFloat(k) * 290, y: 140 + CGFloat(row) * 260), radius: 105, phase: 0.4)
+            for (k, species) in animals.enumerated() {
+                var p = Particle(kind: .organism(species), position: CGPoint(x: 150 + CGFloat(k) * 290, y: 140 + CGFloat(row) * 260),
+                                 radius: 105, phase: 0.4)
                 p.heading = -0.15
-                p.contraction = kind == .proturan || kind == .pauropod ? 0 : state
+                // Only the box mite (folds shut) and springtail (jumps) have a defence pose.
+                let defends = species.litterFeeder.map { $0.defence == .foldShut || $0.defence == .jump } ?? false
+                p.contraction = defends ? state : 0
                 p.meals = 3
                 renderer.drawSpecimen(p, in: context, time: 1.1 + Double(row))
             }

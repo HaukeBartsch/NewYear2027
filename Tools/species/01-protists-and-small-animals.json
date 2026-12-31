@@ -1,0 +1,328 @@
+[
+ {
+  "id": "euglena", "title": "Eyespot flagellate", "icon": "🌱",
+  "latin": "Euglena sp.", "family": "Euglenaceae", "group": "Euglenozoa · euglenoid", "size": "30–100 µm (most species)",
+  "fact": "Euglena makes its food from light like a plant but swims like an animal. A red eyespot shades a light sensor at the base of its flagellum, so it can steer towards the light. In the dark it can take up food from the water instead.",
+  "radius": 34, "abundance": {"ground": 3, "topsoil": 2, "roots": 1}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 16},
+  "anatomy": {
+   "profile": [0.0, 0.06, 0.13, 0.2, 0.25, 0.27, 0.25, 0.19, 0.1],
+   "tint": [0.80, 0.90, 0.70], "fillOpacity": 0.55,
+   "texture": {"kind": "ribs", "count": 10, "twist": 0.6},
+   "label": "Pellicle – flexible protein strips that let it change shape",
+   "motion": {"metaboly": 0.25, "frequency": 0.8, "rocking": 6},
+   "appendages": [
+    {"kind": "flagellum", "at": 1, "side": "axial", "length": 1.1, "beat": 3, "label": "Flagellum – it pulls the cell along"}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": -0.05, "span": 0.6, "count": 12, "size": 0.07, "drift": 0.6, "label": "Chloroplasts – it makes its own food from light"},
+    {"kind": "nucleus", "at": -0.15, "size": 0.1},
+    {"kind": "oil", "at": 0.2, "span": 0.3, "count": 2, "size": 0.06, "color": [0.96, 0.96, 0.90], "label": "Paramylon – its starch-like food store"},
+    {"kind": "eyespot", "at": 0.82, "offset": 0.3, "size": 0.04, "label": "Eyespot – shades a light sensor so it can steer towards light"},
+    {"kind": "contractileVacuole", "at": 0.85, "offset": -0.2, "size": 0.05}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_7-12_Euglena_limnophila.jpg", "license": "CC BY 4.0", "artist": "Sándor Bancsó"}
+ },
+ {
+  "id": "phacus", "title": "Leaf flagellate", "icon": "🍃",
+  "latin": "Phacus sp.", "family": "Phacaceae", "group": "Euglenozoa · euglenoid", "size": "30–150 µm with the tail",
+  "fact": "Phacus is a flat, stiff relative of Euglena with a pointed tail. It cannot change its shape, and it turns slowly round its long axis as it swims, like a falling leaf.",
+  "radius": 32, "abundance": {"ground": 2, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 14},
+  "anatomy": {
+   "profile": [0.04, 0.3, 0.52, 0.62, 0.66, 0.65, 0.6, 0.48, 0.26],
+   "tint": [0.78, 0.88, 0.66], "fillOpacity": 0.55,
+   "texture": {"kind": "ribs", "count": 14},
+   "motion": {"rocking": 18, "frequency": 0.6},
+   "appendages": [
+    {"kind": "spine", "at": -1, "side": "axial", "length": 0.35, "label": "Tail spine"},
+    {"kind": "flagellum", "at": 1, "side": "axial", "length": 1.0, "beat": 3}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.55, "count": 16, "size": 0.07, "label": "Chloroplasts"},
+    {"kind": "oil", "at": 0, "size": 0.16, "color": [0.96, 0.96, 0.90], "label": "Paramylon – its food store"},
+    {"kind": "nucleus", "at": -0.3, "offset": 0.2, "size": 0.12},
+    {"kind": "eyespot", "at": 0.75, "offset": 0.35, "size": 0.04, "label": "Eyespot"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_7-19_Phacus_hispidula.jpg", "license": "CC BY-SA 4.0", "artist": "Sándor Bancsó"}
+ },
+ {
+  "id": "peranema", "title": "Gliding flagellate", "icon": "🪡",
+  "latin": "Peranema sp.", "family": "Peranemataceae", "group": "Euglenozoa · colourless euglenoid", "size": "20–70 µm",
+  "fact": "Peranema has no chloroplasts and hunts instead. It glides along with its thick flagellum held stiffly ahead – only the tip beats – and swallows other cells whole through a mouth stiffened by two rods.",
+  "radius": 36, "abundance": {"ground": 2, "topsoil": 2}, "rarity": "uncommon",
+  "behaviour": {"kind": "creeper", "pace": 12},
+  "anatomy": {
+   "profile": [0.06, 0.2, 0.27, 0.28, 0.26, 0.22, 0.16, 0.09, 0.03],
+   "tint": [0.88, 0.86, 0.80], "fillOpacity": 0.6,
+   "texture": {"kind": "ribs", "count": 12, "twist": 0.5},
+   "label": "Pellicle – flexible strips under the membrane",
+   "motion": {"metaboly": 0.2, "frequency": 0.6},
+   "appendages": [
+    {"kind": "flagellum", "at": 1, "side": "axial", "length": 1.3, "beat": 1.5, "width": 1.4, "label": "Thick flagellum – held stiffly ahead, only the tip beats"}
+   ],
+   "organelles": [
+    {"kind": "granules", "at": 0, "span": 0.6, "count": 20, "size": 0.012, "drift": 0.8},
+    {"kind": "foodVacuoles", "at": -0.2, "span": 0.3, "count": 2, "size": 0.08, "drift": 0.4, "label": "Food vacuoles with swallowed cells"},
+    {"kind": "nucleus", "at": 0.05, "size": 0.1},
+    {"kind": "contractileVacuole", "at": 0.75, "offset": 0.2, "size": 0.05}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Peranema.jpg", "license": "CC BY-SA 3.0", "artist": "Deuterostome"}
+ },
+ {
+  "id": "closterium", "title": "Spindle desmid", "icon": "🌙",
+  "latin": "Closterium sp.", "family": "Closteriaceae", "group": "Green alga · desmid", "size": "50–500 µm",
+  "fact": "Closterium is a single cell made of two mirror-image halves. In a small vacuole at each tip, crystals of barium and calcium sulphate dance in Brownian motion; they may help the cell sense which way is down.",
+  "radius": 60, "abundance": {"ground": 2, "topsoil": 1}, "rarity": "common", "thrivesInCleanWater": true,
+  "behaviour": {"kind": "glider", "pace": 3},
+  "anatomy": {
+   "profile": [0.03, 0.1, 0.16, 0.2, 0.21, 0.2, 0.16, 0.1, 0.03], "bend": 0.12,
+   "tint": [0.55, 0.75, 0.35], "fillOpacity": 0.5,
+   "texture": {"kind": "striae", "count": 1},
+   "label": "Cell wall – two halves joined in the middle",
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": -0.5, "span": 0.4, "size": 0.12, "label": "Chloroplast – one in each half"},
+    {"kind": "ribbonChloroplast", "at": 0.5, "span": 0.4, "size": 0.12},
+    {"kind": "pyrenoids", "at": -0.5, "size": 0.05},
+    {"kind": "pyrenoids", "at": 0.5, "size": 0.05, "label": "Pyrenoid – makes starch"},
+    {"kind": "nucleus", "at": 0, "size": 0.09, "label": "Nucleus – in the bridge between the halves"},
+    {"kind": "crystals", "at": 0.88, "count": 2, "size": 0.05, "label": "Crystals dancing in the end vacuoles"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_9-1_Closterium_navicula.jpg", "license": "CC BY 4.0", "artist": "Sándor Bancsó"}
+ },
+ {
+  "id": "cosmarium", "title": "Twin-cell desmid", "icon": "🫛",
+  "latin": "Cosmarium sp.", "family": "Desmidiaceae", "group": "Green alga · desmid", "size": "10–100 µm",
+  "fact": "Cosmarium is one cell pinched in the middle into two halves. When it divides, each half grows a new mirror-image partner, so for a while one half is small and young.",
+  "radius": 34, "abundance": {"ground": 3, "topsoil": 1}, "rarity": "common", "thrivesInCleanWater": true,
+  "behaviour": {"kind": "glider", "pace": 2},
+  "anatomy": {
+   "profile": [0.5, 0.75, 0.8, 0.72, 0.25, 0.72, 0.8, 0.75, 0.5],
+   "tint": [0.55, 0.75, 0.35], "fillOpacity": 0.5,
+   "texture": {"kind": "dots", "count": 70},
+   "label": "Pitted cell wall",
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.5, "count": 2, "size": 0.3, "label": "Chloroplasts – one in each half"},
+    {"kind": "pyrenoids", "at": 0, "span": 0.5, "count": 2, "size": 0.08, "label": "Pyrenoids"},
+    {"kind": "nucleus", "at": 0, "size": 0.1, "label": "Nucleus – in the narrow waist"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_9-5_Cosmarium_pachydermum.jpg", "license": "CC BY 4.0", "artist": "Sándor Bancsó"}
+ },
+ {
+  "id": "stentor", "title": "Trumpet animalcule", "icon": "🎺",
+  "latin": "Stentor sp.", "family": "Stentoridae", "group": "Ciliophora · heterotrich", "size": "0.5–2 mm stretched out",
+  "fact": "Stentor is a single cell big enough to see with the naked eye. It anchors its foot, stretches into a trumpet and sweeps food into its mouth with a spiral of fused cilia; touched, it snaps into a ball. Its nucleus is a chain of beads.",
+  "radius": 80, "abundance": {"ground": 1, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 6, "gait": "steady", "menu": ["coccus", "flagellate"]},
+  "anatomy": {
+   "profile": [0.07, 0.08, 0.11, 0.16, 0.23, 0.32, 0.42, 0.52, 0.58], "ends": [1, 0.3],
+   "tint": [0.55, 0.72, 0.75], "fillOpacity": 0.55,
+   "texture": {"kind": "ribs", "count": 16, "twist": 0.15},
+   "label": "Rows of cilia (and pigment stripes)",
+   "motion": {"contraction": 0.5, "contractionPeriod": 9},
+   "appendages": [
+    {"kind": "cilia", "at": 0, "span": 0.9, "count": 22, "length": 0.05, "beat": 6, "sweep": 25, "width": 0.5},
+    {"kind": "cilia", "at": 1, "side": "axial", "count": 12, "length": 0.12, "angle": 60, "beat": 4, "sweep": 30, "width": 0.8, "label": "Membranelles – a spiral of fused cilia that sweeps food in"}
+   ],
+   "organelles": [
+    {"kind": "granules", "at": 0, "span": 0.7, "count": 30, "size": 0.01, "drift": 0.3, "color": [0.30, 0.40, 0.60]},
+    {"kind": "beadedMacronucleus", "at": 0, "span": 0.55, "offset": 0.35, "count": 7, "size": 0.06, "label": "Macronucleus – a chain of beads"},
+    {"kind": "foodVacuoles", "at": 0.3, "span": 0.3, "count": 3, "size": 0.06, "drift": 0.5, "label": "Food vacuoles"},
+    {"kind": "contractileVacuole", "at": 0.65, "offset": -0.6, "size": 0.07, "label": "Contractile vacuole – pumps out water"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Stentor_(Light_Microscope).jpg", "license": "CC BY-SA 4.0", "artist": "Fritzmann2002"}
+ },
+ {
+  "id": "spirostomum", "title": "Giant worm ciliate", "icon": "🥢",
+  "latin": "Spirostomum sp.", "family": "Spirostomidae", "group": "Ciliophora · heterotrich", "size": "up to 4 mm",
+  "fact": "Spirostomum is one of the longest single cells, up to 4 mm. When disturbed it shortens to less than half its length within a few thousandths of a second – one of the fastest movements in any living thing.",
+  "radius": 95, "abundance": {"ground": 1, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 14, "gait": "steady", "menu": ["coccus"]},
+  "anatomy": {
+   "profile": [0.08, 0.08, 0.085, 0.085, 0.085, 0.085, 0.085, 0.08, 0.08], "bend": 0.05,
+   "tint": [0.88, 0.84, 0.74], "fillOpacity": 0.6,
+   "texture": {"kind": "ribs", "count": 8, "twist": 1.5},
+   "label": "Spiral rows of cilia",
+   "motion": {"contraction": 0.55, "contractionPeriod": 7},
+   "appendages": [
+    {"kind": "cilia", "at": 0, "span": 0.95, "count": 40, "length": 0.025, "beat": 6, "width": 0.4},
+    {"kind": "cilia", "at": 0.55, "span": 0.4, "side": "left", "count": 14, "length": 0.05, "beat": 5, "label": "Peristome – a groove of strong cilia leading to the mouth"}
+   ],
+   "organelles": [
+    {"kind": "beadedMacronucleus", "at": 0, "span": 0.75, "count": 12, "size": 0.03, "label": "Macronucleus – a long chain of beads"},
+    {"kind": "foodVacuoles", "at": 0, "span": 0.4, "count": 3, "size": 0.03, "drift": 0.4},
+    {"kind": "contractileVacuole", "at": -0.92, "size": 0.05, "label": "Contractile vacuole"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Spirostomum_(Light_Microscope).jpg", "license": "CC BY-SA 4.0", "artist": "Fritzmann2002"}
+ },
+ {
+  "id": "euplotes", "title": "Walking ciliate", "icon": "🥟",
+  "latin": "Euplotes sp.", "family": "Euplotidae", "group": "Ciliophora · hypotrich", "size": "50–200 µm",
+  "fact": "Euplotes walks: many of its cilia are fused into thick tufts called cirri on its underside, and it steps on them like little legs. A long C-shaped macronucleus curves through the cell.",
+  "radius": 42, "abundance": {"ground": 2, "topsoil": 2}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 22, "gait": "steady", "menu": ["coccus", "flagellate"]},
+  "anatomy": {
+   "profile": [0.35, 0.6, 0.72, 0.76, 0.76, 0.74, 0.68, 0.56, 0.38],
+   "tint": [0.86, 0.86, 0.82], "fillOpacity": 0.6,
+   "texture": {"kind": "ribs", "count": 6},
+   "appendages": [
+    {"kind": "cirri", "at": -0.1, "span": 0.5, "count": 3, "length": 0.35, "beat": 2, "sweep": 30, "width": 1.2, "label": "Cirri – fused cilia it walks on"},
+    {"kind": "cirri", "at": -1, "side": "axial", "count": 4, "length": 0.4, "angle": 25, "beat": 1, "width": 1.2},
+    {"kind": "cilia", "at": 0.45, "span": 0.5, "side": "left", "count": 16, "length": 0.12, "beat": 5, "label": "Membranelles – sweep food to the mouth"}
+   ],
+   "organelles": [
+    {"kind": "beadedMacronucleus", "at": 0, "span": 0.6, "offset": 0.45, "count": 9, "size": 0.06, "label": "Macronucleus – a long C-shaped band"},
+    {"kind": "foodVacuoles", "at": 0.1, "span": 0.3, "count": 2, "size": 0.08, "drift": 0.3},
+    {"kind": "contractileVacuole", "at": -0.75, "offset": 0.4, "size": 0.07}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:NDG2_Euplotes_woodruffi.jpg", "license": "CC BY-SA 4.0", "artist": "ValeSer23"}
+ },
+ {
+  "id": "coleps", "title": "Armoured barrel ciliate", "icon": "🛢️",
+  "latin": "Coleps sp.", "family": "Colepidae", "group": "Ciliophora · prostomatid", "size": "40–110 µm",
+  "fact": "Coleps wears armour: rows of plates stiffened with calcium carbonate, like a tiny barrel, with spines at the back. It swims fast, turning as it goes, and gathers in crowds around injured or dead creatures to feed on them.",
+  "radius": 28, "abundance": {"ground": 3, "topsoil": 2}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 30, "gait": "steady", "menu": ["flagellate", "ciliate"]},
+  "anatomy": {
+   "profile": [0.45, 0.6, 0.66, 0.68, 0.68, 0.67, 0.63, 0.55, 0.4],
+   "tint": [0.88, 0.85, 0.72], "fillOpacity": 0.6,
+   "texture": {"kind": "plates", "count": 7},
+   "label": "Armour plates",
+   "motion": {"rocking": 10, "frequency": 1.2},
+   "appendages": [
+    {"kind": "spine", "at": -1, "side": "axial", "count": 3, "length": 0.25, "angle": 20, "label": "Spines at the back"},
+    {"kind": "cilia", "at": 0, "span": 0.9, "count": 12, "length": 0.12, "beat": 6},
+    {"kind": "cilia", "at": 1, "side": "axial", "count": 5, "length": 0.15, "angle": 40, "beat": 6}
+   ],
+   "organelles": [
+    {"kind": "macronucleus", "at": -0.05, "size": 0.18, "label": "Macronucleus"},
+    {"kind": "foodVacuoles", "at": 0.25, "size": 0.1},
+    {"kind": "contractileVacuole", "at": -0.7, "size": 0.08}
+   ]
+  },
+  "source": "a plate in W. T. Innes, The Complete Aquarium Book (1936)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:The_complete_aquarium_book;_the_care_and_breeding_of_goldfish_and_tropical_fishes_(1936)_(20662360022).jpg", "license": "Public domain", "artist": "Internet Archive Book Images"}
+ },
+ {
+  "id": "colpoda", "title": "Kidney ciliate", "icon": "🫘",
+  "latin": "Colpoda sp.", "family": "Colpodidae", "group": "Ciliophora · colpodid", "size": "15–110 µm",
+  "fact": "Colpoda is a soil specialist. When the soil dries out it rounds up into a tough resting cyst and can wait for years; within hours of rain it hatches and feeds on bacteria again.",
+  "radius": 30, "abundance": {"ground": 4, "topsoil": 4, "roots": 2, "stems": 1, "branches": 1}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 22, "gait": "steady", "menu": ["coccus"]},
+  "anatomy": {
+   "profile": [0.35, 0.55, 0.62, 0.6, 0.55, 0.5, 0.5, 0.45, 0.3], "bend": 0.25,
+   "tint": [0.86, 0.84, 0.76], "fillOpacity": 0.6,
+   "texture": {"kind": "ribs", "count": 10, "twist": 0.3},
+   "appendages": [
+    {"kind": "cilia", "at": 0, "span": 0.95, "count": 18, "length": 0.09, "beat": 6, "label": "Cilia"}
+   ],
+   "organelles": [
+    {"kind": "granules", "at": 0, "span": 0.6, "count": 15, "size": 0.012, "drift": 0.6},
+    {"kind": "macronucleus", "at": -0.1, "size": 0.16, "label": "Macronucleus"},
+    {"kind": "foodVacuoles", "at": 0.1, "span": 0.4, "count": 3, "size": 0.07, "drift": 0.5, "label": "Food vacuoles with bacteria"},
+    {"kind": "contractileVacuole", "at": -0.8, "size": 0.08}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Colpodaspiralis100x1.jpg", "license": "CC BY-SA 4.0", "artist": "John Alan Elson"}
+ },
+ {
+  "id": "philodina", "title": "Looping rotifer", "icon": "🎡",
+  "latin": "Philodina sp.", "family": "Philodinidae", "group": "Rotifera · bdelloid", "size": "0.2–0.5 mm",
+  "fact": "Bdelloid rotifers like Philodina have lived for millions of years without males: every one is a female. They loop along like leeches and, like water bears, survive drying out completely.",
+  "radius": 70, "abundance": {"ground": 2, "topsoil": 2, "stems": 2, "branches": 2, "treetops": 1}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 12, "gait": "steady", "menu": ["coccus", "flagellate"]},
+  "anatomy": {
+   "profile": [0.04, 0.16, 0.3, 0.38, 0.42, 0.4, 0.33, 0.27, 0.28], "segments": 9, "segmentDepth": 0.08,
+   "tint": [0.88, 0.80, 0.62], "fillOpacity": 0.6, "cuticle": 0.12,
+   "label": "Body rings – it telescopes in and out",
+   "motion": {"peristalsis": 0.06, "contraction": 0.4, "contractionPeriod": 6, "undulation": 0.04, "waves": 0.6, "frequency": 0.4},
+   "appendages": [
+    {"kind": "corona", "at": 1, "count": 16, "length": 0.45, "beat": 3, "width": 0.6, "label": "Wheel organ – two crowns of cilia that seem to spin"},
+    {"kind": "toes", "at": -1, "side": "axial", "count": 2, "length": 0.15, "angle": 20, "label": "Toes – glue glands anchor it while it feeds"},
+    {"kind": "spine", "at": -0.72, "length": 0.08, "angle": -40}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": -0.1, "span": 0.45, "size": 0.08, "label": "Gut"},
+    {"kind": "mastax", "at": 0.55, "size": 0.09, "label": "Mastax – jaws that grind its food"},
+    {"kind": "eyes", "at": 0.72, "offset": 0.25, "size": 0.03, "color": [0.70, 0.15, 0.10], "label": "Red eyespots"},
+    {"kind": "eggs", "at": -0.35, "offset": 0.3, "size": 0.1, "label": "Egg"},
+    {"kind": "contractileVacuole", "at": -0.6, "offset": -0.3, "size": 0.05}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Philodina_rugosa_756859.jpg", "license": "CC BY 4.0", "artist": "Don Loarie"}
+ },
+ {
+  "id": "ostracod", "title": "Seed shrimp", "icon": "🥜",
+  "latin": "Ostracoda", "family": "various (e.g. Cyprididae)", "group": "Crustacea · ostracod", "size": "0.3–3 mm",
+  "fact": "An ostracod lives inside a hinged shell of two valves, like a tiny mussel with legs. It pokes its bristly antennae out of the gap to swim and walk, and shuts the shell when disturbed. Their fossil shells go back about 450 million years.",
+  "radius": 52, "abundance": {"ground": 2, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 26, "gait": "steady", "menu": ["flagellate", "detritus"]},
+  "anatomy": {
+   "profile": [0.3, 0.52, 0.62, 0.66, 0.66, 0.64, 0.58, 0.46, 0.28], "bend": 0.18,
+   "tint": [0.55, 0.68, 0.55], "fillOpacity": 0.65,
+   "texture": {"kind": "dots", "count": 90},
+   "label": "Shell – two hinged valves",
+   "appendages": [
+    {"kind": "bristles", "at": 0, "span": 0.95, "count": 14, "length": 0.06, "width": 0.5},
+    {"kind": "antenna", "at": 0.75, "side": "right", "count": 2, "span": 0.06, "length": 0.55, "joints": 3, "angle": 40, "beat": 3, "sweep": 25, "label": "Antennae – bristly, for swimming"},
+    {"kind": "leg", "at": 0.05, "side": "right", "span": 0.25, "count": 2, "length": 0.35, "joints": 3, "beat": 2.5, "sweep": 25, "label": "Legs"}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": 0, "span": 0.5, "offset": -0.1, "size": 0.07, "color": [0.75, 0.45, 0.25], "label": "Gut"},
+    {"kind": "granules", "at": 0.1, "offset": 0.15, "span": 0.1, "count": 6, "size": 0.035, "color": [0.95, 0.92, 0.80], "label": "Muscle scars – where the shell-closing muscle attaches"},
+    {"kind": "eyes", "at": 0.6, "offset": -0.4, "size": 0.04, "label": "Eye"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Magevee_karpv%C3%A4hiline_(Ostracoda).jpg", "license": "CC BY 4.0", "artist": "Janek Lass"}
+ },
+ {
+  "id": "potworm", "title": "Potworm", "icon": "🧶",
+  "latin": "Enchytraeus sp.", "family": "Enchytraeidae", "group": "Annelida · Clitellata", "size": "2–40 mm",
+  "fact": "Potworms are small, pale relatives of earthworms and often the most numerous worms in acid woodland soil. They swallow decaying leaves together with the fungi and bacteria on them and leave crumbly droppings that build the soil.",
+  "radius": 100, "abundance": {"ground": 2, "topsoil": 3, "roots": 2}, "rarity": "common",
+  "behaviour": {"kind": "litterFeeder", "pace": 8, "defence": "none"},
+  "anatomy": {
+   "profile": [0.03, 0.05, 0.06, 0.065, 0.065, 0.065, 0.065, 0.06, 0.04], "segments": 30, "segmentDepth": 0.1,
+   "tint": [0.95, 0.92, 0.85], "fillOpacity": 0.75, "cuticle": 0.1,
+   "label": "Segments",
+   "motion": {"peristalsis": 0.1, "undulation": 0.12, "waves": 1.5, "frequency": 0.5},
+   "appendages": [
+    {"kind": "bristles", "at": 0, "span": 0.9, "count": 22, "length": 0.04, "angle": -30, "width": 0.6, "label": "Setae – bristles that grip the soil"}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": -0.1, "span": 0.7, "count": 42, "size": 0.034, "color": [0.85, 0.7, 0.4], "label": "Chloragogen cells – around the gut, they store fat and clear waste"},
+    {"kind": "gut", "at": -0.05, "span": 0.85, "size": 0.03, "color": [0.55, 0.45, 0.30], "label": "Gut full of leaf litter"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Enchytraeus_colony.jpg", "license": "CC BY-SA 3.0", "artist": "Cherus"}
+ },
+ {
+  "id": "volvox", "title": "Rolling colony", "icon": "🟢",
+  "latin": "Volvox sp.", "family": "Volvocaceae", "group": "Green alga · colony", "size": "0.3–1 mm across",
+  "fact": "A Volvox ball is a colony of hundreds to tens of thousands of tiny cells, each with two flagella, beating together so the colony rolls through the water. New daughter colonies grow inside and hatch when the parent breaks open.",
+  "radius": 50, "abundance": {"ground": 1}, "rarity": "uncommon", "thrivesInCleanWater": true,
+  "behaviour": {"kind": "glider", "pace": 12},
+  "anatomy": {
+   "profile": [1, 1, 1, 1, 1],
+   "tint": [0.55, 0.80, 0.45], "fillOpacity": 0.25,
+   "texture": {"kind": "dots", "count": 160},
+   "label": "A ball of cells in a jelly sphere",
+   "motion": {"rocking": 30, "frequency": 0.3},
+   "appendages": [
+    {"kind": "cilia", "at": 0, "span": 0.9, "count": 30, "length": 0.05, "beat": 8, "width": 0.4, "label": "Flagella of the surface cells beat together"}
+   ],
+   "organelles": [
+    {"kind": "colonies", "at": 0, "span": 0.5, "count": 5, "size": 0.22, "drift": 0.15, "label": "Daughter colonies – growing inside the parent"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Mikrofoto.de-volvox-4.jpg", "license": "CC BY-SA 3.0 de", "artist": "Frank Fox"}
+ }
+]

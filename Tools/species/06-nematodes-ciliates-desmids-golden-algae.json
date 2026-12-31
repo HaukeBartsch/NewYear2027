@@ -1,0 +1,429 @@
+[
+ {
+  "id": "laimydorus", "title": "Spear nematode", "icon": "🗡️",
+  "latin": "Laimydorus sp.", "family": "Dorylaimidae", "group": "Nematoda · dorylaim", "size": "1.5–4 mm",
+  "fact": "Dorylaims are among the largest roundworms in moist soil. A hollow spear at the mouth pierces algae, fungal threads or small animals, and a long, flask-shaped throat pumps the contents in.",
+  "radius": 95, "abundance": {"ground": 2, "topsoil": 3, "roots": 2, "deepSoil": 1}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 5, "gait": "plodding", "menu": ["detritus", "flagellate"]},
+  "anatomy": {
+   "profile": [0.0, 0.03, 0.06, 0.08, 0.09, 0.09, 0.085, 0.07, 0.04], "ends": [0.3, 1], "bend": 0.35,
+   "tint": [0.86, 0.82, 0.68], "fillOpacity": 0.6, "cuticle": 0.14,
+   "texture": {"kind": "striae", "count": 40},
+   "label": "Smooth, slender body",
+   "motion": {"undulation": 0.08, "waves": 1.2, "frequency": 0.45},
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": 0.9, "span": 0.08, "size": 0.012, "color": [0.3, 0.25, 0.18], "label": "Hollow spear for piercing food"},
+    {"kind": "gut", "at": 0.6, "span": 0.25, "size": 0.025, "color": [0.6, 0.5, 0.35], "label": "Long throat – widens into a muscular flask"},
+    {"kind": "gut", "at": -0.2, "span": 0.55, "size": 0.05, "color": [0.45, 0.38, 0.25], "label": "Gut"},
+    {"kind": "eggs", "at": 0.05, "offset": 0.2, "size": 0.05, "label": "Egg"}
+   ]
+  },
+  "source": "a figure in H. B. Ward & G. C. Whipple, Fresh-Water Biology (1918)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Laimydorus_fecundus.jpg", "license": "Public domain", "artist": "Henry Baldwin Ward and George Chandler Whipple"}
+ },
+ {
+  "id": "lacrymaria", "title": "Swan animalcule", "icon": "🦢",
+  "latin": "Lacrymaria olor", "family": "Lacrymariidae", "group": "Ciliophora · ciliate", "size": "0.1–1.2 mm with the neck stretched",
+  "fact": "Lacrymaria has a teardrop body and a neck it can stretch to many times its own length. It darts its tiny head about to snatch other protists, then pulls the neck back in a flash.",
+  "radius": 70, "abundance": {"ground": 1, "topsoil": 1, "stems": 1}, "rarity": "rare",
+  "behaviour": {"kind": "grazer", "pace": 10, "gait": "tracking", "menu": ["ciliate", "flagellate"]},
+  "anatomy": {
+   "profile": [0.06, 0.3, 0.38, 0.32, 0.16, 0.05, 0.035, 0.035, 0.06], "ends": [1, 1],
+   "tint": [0.86, 0.88, 0.84], "fillOpacity": 0.5,
+   "texture": {"kind": "ribs", "count": 8, "twist": 0.5},
+   "label": "Spiral rows of cilia",
+   "motion": {"undulation": 0.12, "waves": 0.9, "frequency": 0.6, "contraction": 0.45, "contractionPeriod": 4},
+   "appendages": [
+    {"kind": "cilia", "at": 1, "side": "axial", "count": 10, "length": 0.08, "angle": 70, "beat": 8, "label": "Head with a crown of cilia"},
+    {"kind": "cilia", "at": -0.5, "side": "both", "span": 0.45, "count": 14, "length": 0.05, "beat": 5}
+   ],
+   "organelles": [
+    {"kind": "macronucleus", "at": -0.5, "size": 0.12, "label": "Macronucleus"},
+    {"kind": "foodVacuoles", "at": -0.4, "span": 0.3, "count": 3, "size": 0.07, "drift": 0.3, "label": "Swallowed prey"},
+    {"kind": "contractileVacuole", "at": -0.88, "size": 0.07}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Ciliate_collage.jpg", "license": "CC BY-SA 4.0", "artist": "Picturepest, Anatoly Mikhaltsov, Bernd Laber, Deuterostome and Flupke59"}
+ },
+ {
+  "id": "dileptus", "title": "Trunk ciliate", "icon": "🐘",
+  "latin": "Dileptus sp.", "family": "Dileptidae", "group": "Ciliophora · ciliate", "size": "0.2–0.6 mm",
+  "fact": "Dileptus carries a long, flexible trunk lined with poison darts. It sweeps it about until it touches a smaller ciliate, which is stunned and swallowed through a mouth at the base of the trunk.",
+  "radius": 75, "abundance": {"ground": 2, "topsoil": 1, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 12, "gait": "tracking", "menu": ["ciliate", "flagellate"]},
+  "anatomy": {
+   "profile": [0.02, 0.17, 0.25, 0.26, 0.22, 0.12, 0.07, 0.05, 0.03], "ends": [0.4, 0.6], "bend": 0.15,
+   "tint": [0.85, 0.76, 0.5], "fillOpacity": 0.55,
+   "texture": {"kind": "ribs", "count": 7},
+   "label": "Body full of food",
+   "motion": {"undulation": 0.1, "waves": 0.7, "frequency": 0.4},
+   "appendages": [
+    {"kind": "cilia", "at": -0.1, "side": "both", "span": 0.85, "count": 28, "length": 0.05, "beat": 5, "label": "Cilia"}
+   ],
+   "organelles": [
+    {"kind": "granules", "at": 0.65, "offset": 0.5, "span": 0.3, "count": 12, "size": 0.012, "color": [0.4, 0.42, 0.5], "label": "Poison darts along the trunk"},
+    {"kind": "beadedMacronucleus", "at": -0.3, "span": 0.45, "count": 8, "size": 0.05, "label": "Macronucleus – many small beads"},
+    {"kind": "foodVacuoles", "at": -0.35, "span": 0.4, "count": 5, "size": 0.07, "drift": 0.3, "color": [0.7, 0.55, 0.25], "label": "Swallowed ciliates"},
+    {"kind": "contractileVacuole", "at": -0.1, "offset": -0.55, "span": 0.5, "count": 3, "size": 0.05, "label": "A row of contractile vacuoles"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Ciliate_collage.jpg", "license": "CC BY-SA 4.0", "artist": "Picturepest, Anatoly Mikhaltsov, Bernd Laber, Deuterostome and Flupke59"}
+ },
+ {
+  "id": "loxodes", "title": "Gravity ciliate", "icon": "🧭",
+  "latin": "Loxodes striatus", "family": "Loxodidae", "group": "Ciliophora · karyorelictid", "size": "0.1–0.3 mm",
+  "fact": "Loxodes is a flat, blade-shaped ciliate of oxygen-poor mud. Small mineral grains in sacs along its back tell it which way is down, and when oxygen runs out it can breathe nitrate instead.",
+  "radius": 60, "abundance": {"topsoil": 1, "roots": 2, "deepSoil": 2}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 8, "gait": "steady", "menu": ["coccus", "flagellate"]},
+  "anatomy": {
+   "profile": [0.04, 0.13, 0.19, 0.22, 0.22, 0.21, 0.18, 0.13, 0.06], "ends": [0.5, 0.4], "bend": 0.18,
+   "tint": [0.86, 0.8, 0.66], "fillOpacity": 0.5,
+   "texture": {"kind": "ribs", "count": 6},
+   "label": "Flat blade with a hooked front",
+   "motion": {"undulation": 0.05, "waves": 0.6, "frequency": 0.3},
+   "appendages": [
+    {"kind": "cilia", "at": 0, "side": "both", "span": 0.9, "count": 22, "length": 0.05, "beat": 4, "label": "Cilia"}
+   ],
+   "organelles": [
+    {"kind": "crystals", "at": 0, "offset": 0.55, "span": 0.7, "count": 7, "size": 0.035, "label": "Gravity sensors – mineral grains in sacs"},
+    {"kind": "nucleus", "at": 0.1, "size": 0.07, "label": "Nuclei – small and paired"},
+    {"kind": "nucleus", "at": -0.15, "size": 0.07},
+    {"kind": "foodVacuoles", "at": -0.3, "span": 0.4, "count": 4, "size": 0.06, "drift": 0.3},
+    {"kind": "granules", "at": 0, "span": 0.8, "count": 18, "size": 0.012, "drift": 0.4}
+   ]
+  },
+  "source": "a drawing by E. Penard",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Drawing_of_Loxodes_striatus_by_E_Penard.png", "license": "Public domain", "artist": "Eugène Penard"}
+ },
+ {
+  "id": "colpidium", "title": "Bean ciliate", "icon": "🫘",
+  "latin": "Colpidium colpoda", "family": "Tetrahymenidae", "group": "Ciliophora · ciliate", "size": "50–150 µm",
+  "fact": "Colpidium is a bean-shaped ciliate that appears in huge numbers wherever leaves rot in water. It swims on even rows of cilia and gulps bacteria through a small mouth on its indented side.",
+  "radius": 30, "abundance": {"ground": 3, "topsoil": 2, "stems": 1}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 18, "gait": "steady", "menu": ["coccus"]},
+  "anatomy": {
+   "profile": [0.28, 0.4, 0.45, 0.46, 0.44, 0.4, 0.36, 0.32, 0.24], "ends": [1, 0.8], "bend": 0.15,
+   "tint": [0.82, 0.8, 0.72], "fillOpacity": 0.5,
+   "texture": {"kind": "ribs", "count": 9, "twist": 0.2},
+   "label": "Rows of cilia",
+   "motion": {"rocking": 8, "frequency": 1},
+   "appendages": [
+    {"kind": "cilia", "at": 0, "side": "both", "span": 0.95, "count": 30, "length": 0.07, "beat": 7, "label": "Cilia"}
+   ],
+   "organelles": [
+    {"kind": "macronucleus", "at": 0, "size": 0.16, "label": "Macronucleus"},
+    {"kind": "foodVacuoles", "at": -0.2, "span": 0.5, "count": 6, "size": 0.07, "drift": 0.5, "label": "Food vacuoles full of bacteria"},
+    {"kind": "contractileVacuole", "at": -0.7, "offset": 0.3, "size": 0.08}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Ciliated_Protozoa_Colpidium_colpoda_(33627323753).jpg", "license": "CC0", "artist": "Berkshire Community College Bioscience Image Library"}
+ },
+ {
+  "id": "oxytricha", "title": "Running ciliate", "icon": "🏃",
+  "latin": "Oxytricha sp.", "family": "Oxytrichidae", "group": "Ciliophora · ciliate", "size": "50–150 µm",
+  "fact": "Oxytricha runs over surfaces on tufts of fused cilia, like Stylonychia but soft and bendy. When its film of water dries it rounds up into a tough cyst. It is also famous for cutting up and rebuilding its own genes after mating.",
+  "radius": 45, "abundance": {"ground": 2, "topsoil": 2, "stems": 1, "branches": 1}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 16, "gait": "hopping", "menu": ["coccus", "flagellate"]},
+  "anatomy": {
+   "profile": [0.28, 0.38, 0.42, 0.44, 0.44, 0.43, 0.4, 0.36, 0.28], "ends": [1, 1],
+   "tint": [0.84, 0.82, 0.76], "fillOpacity": 0.5,
+   "texture": {"kind": "dots", "count": 40},
+   "label": "Soft, flexible body",
+   "motion": {"metaboly": 0.08, "frequency": 0.5},
+   "appendages": [
+    {"kind": "cilia", "at": 0.6, "side": "left", "span": 0.38, "count": 14, "length": 0.12, "beat": 6, "sweep": 25, "width": 1.1, "label": "Membranelles – sweep food to the mouth"},
+    {"kind": "cirri", "at": 0.05, "side": "both", "span": 0.7, "count": 7, "length": 0.12, "beat": 3, "sweep": 30, "label": "Cirri – it runs on them"},
+    {"kind": "cirri", "at": -1, "side": "axial", "count": 3, "length": 0.18, "angle": 20}
+   ],
+   "organelles": [
+    {"kind": "macronucleus", "at": 0.2, "offset": 0.2, "size": 0.11, "label": "Macronucleus – in two parts"},
+    {"kind": "macronucleus", "at": -0.3, "offset": 0.2, "size": 0.11},
+    {"kind": "foodVacuoles", "at": -0.05, "span": 0.5, "count": 4, "size": 0.08, "drift": 0.4},
+    {"kind": "contractileVacuole", "at": 0.05, "offset": -0.55, "size": 0.08}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Ciliate_Oxytricha_cyst_encystment_excystment.png", "license": "CC BY 4.0", "artist": "Sina Adl"}
+ },
+ {
+  "id": "parameciumBursaria", "title": "Green slipper animalcule", "icon": "🥿",
+  "latin": "Paramecium bursaria", "family": "Parameciidae", "group": "Ciliophora · ciliate", "size": "80–150 µm",
+  "fact": "This Paramecium is green because hundreds of Chlorella algae live inside it. The algae get shelter and a ride to the light; the ciliate gets sugar and can last for weeks without hunting.",
+  "radius": 45, "abundance": {"ground": 2, "stems": 1, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 16, "gait": "steady", "menu": ["coccus"]},
+  "anatomy": {
+   "profile": [0.22, 0.34, 0.4, 0.42, 0.42, 0.4, 0.36, 0.32, 0.24], "ends": [1, 1], "bend": 0.06,
+   "tint": [0.78, 0.86, 0.68], "fillOpacity": 0.5,
+   "texture": {"kind": "ribs", "count": 10, "twist": 0.3},
+   "label": "Slipper-shaped cell",
+   "motion": {"rocking": 10, "frequency": 0.9},
+   "appendages": [
+    {"kind": "cilia", "at": 0, "side": "both", "span": 0.95, "count": 34, "length": 0.06, "beat": 7, "label": "Cilia"}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.85, "count": 40, "size": 0.06, "drift": 0.4, "color": [0.4, 0.66, 0.25], "label": "Chlorella algae living inside it"},
+    {"kind": "macronucleus", "at": 0.05, "size": 0.14, "label": "Macronucleus"},
+    {"kind": "contractileVacuole", "at": 0.6, "offset": 0.3, "size": 0.07},
+    {"kind": "contractileVacuole", "at": -0.6, "offset": 0.3, "size": 0.07}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:20090719_062218_ParameciumBursaria.jpg", "license": "CC BY-SA 3.0", "artist": "Bob Blaylock"}
+ },
+ {
+  "id": "staurastrum", "title": "Star desmid", "icon": "✳️",
+  "latin": "Staurastrum sp.", "family": "Desmidiaceae", "group": "Green alga · desmid", "size": "20–60 µm with the arms",
+  "fact": "Staurastrum is a desmid with corners drawn out into arms tipped with tiny spines; seen end-on it looks like a triangle or a star. Like all desmids it is two mirror halves joined at a narrow waist.",
+  "radius": 30, "abundance": {"ground": 2, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 2},
+  "anatomy": {
+   "profile": [0.3, 0.4, 0.4, 0.28, 0.14, 0.28, 0.4, 0.4, 0.3], "ends": [0.4, 0.4],
+   "tint": [0.62, 0.78, 0.42], "fillOpacity": 0.4,
+   "label": "Two halves joined at a waist",
+   "appendages": [
+    {"kind": "spine", "at": 0.6, "side": "both", "count": 1, "length": 0.4, "angle": 20, "label": "Arms with small spines at the tips"},
+    {"kind": "spine", "at": -0.6, "side": "both", "count": 1, "length": 0.4, "angle": -20},
+    {"kind": "bristles", "at": 0.6, "side": "both", "span": 0.2, "count": 3, "length": 0.1, "width": 0.5},
+    {"kind": "bristles", "at": -0.6, "side": "both", "span": 0.2, "count": 3, "length": 0.1, "width": 0.5}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.6, "count": 2, "size": 0.26, "color": [0.35, 0.6, 0.25], "label": "Chloroplasts – one in each half"},
+    {"kind": "pyrenoids", "at": 0, "span": 0.6, "count": 2, "size": 0.07},
+    {"kind": "nucleus", "at": 0, "size": 0.08, "label": "Nucleus – in the waist"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Araujo_et_al_2022_fig._10_Staurastrum_quadrispinatum_var._quadrispinatum.jpg", "license": "CC BY 4.0", "artist": "Camila Barbosa de Araújo, Mayara Fabiana de Melo Furtado, Sérgio de Melo, Luís Roberto Takiyama, Patrick de Castro Cantuária and Carlos Eduardo de Mattos Bicudo"}
+ },
+ {
+  "id": "euastrum", "title": "Notched desmid", "icon": "🍀",
+  "latin": "Euastrum sp.", "family": "Desmidiaceae", "group": "Green alga · desmid", "size": "20–100 µm",
+  "fact": "Euastrum is a small desmid with a wavy, lobed outline and a notch at each end. Its two halves are mirror images; when it divides, each half grows a new partner. Wet bog moss is its favourite home.",
+  "radius": 28, "abundance": {"ground": 2, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 2},
+  "anatomy": {
+   "profile": [0.32, 0.5, 0.42, 0.5, 0.18, 0.5, 0.42, 0.5, 0.32], "ends": [0.5, 0.5],
+   "tint": [0.55, 0.75, 0.35], "fillOpacity": 0.5,
+   "texture": {"kind": "dots", "count": 40},
+   "label": "Lobed wall with a notch at each end",
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.55, "count": 2, "size": 0.3, "color": [0.32, 0.58, 0.22], "label": "Chloroplasts – one in each half"},
+    {"kind": "pyrenoids", "at": 0, "span": 0.55, "count": 2, "size": 0.08, "label": "Pyrenoids"},
+    {"kind": "nucleus", "at": 0, "size": 0.09, "label": "Nucleus"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_9-13_Euastrum_insulare.jpg", "license": "CC BY 4.0", "artist": "Sándor Bancsó"}
+ },
+ {
+  "id": "pleurotaenium", "title": "Rod desmid", "icon": "🥢",
+  "latin": "Pleurotaenium sp.", "family": "Desmidiaceae", "group": "Green alga · desmid", "size": "0.2–0.6 mm long",
+  "fact": "Pleurotaenium is a long, straight rod of a desmid, slightly swollen beside the joint in its middle and flat at both ends. Ribbons of chloroplast run along its length.",
+  "radius": 70, "abundance": {"ground": 2, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 2},
+  "anatomy": {
+   "profile": [0.07, 0.08, 0.08, 0.085, 0.09, 0.07, 0.09, 0.085, 0.08, 0.08, 0.07], "ends": [0.2, 0.2],
+   "tint": [0.62, 0.74, 0.45], "fillOpacity": 0.5,
+   "texture": {"kind": "dots", "count": 50},
+   "label": "Long rod, swollen beside the middle joint",
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": 0.5, "span": 0.4, "size": 0.05, "color": [0.35, 0.58, 0.25], "label": "Chloroplast ribbons"},
+    {"kind": "ribbonChloroplast", "at": -0.5, "span": 0.4, "size": 0.05, "color": [0.35, 0.58, 0.25]},
+    {"kind": "pyrenoids", "at": 0, "span": 0.8, "count": 8, "size": 0.035, "label": "Pyrenoids"},
+    {"kind": "nucleus", "at": 0, "size": 0.06, "label": "Nucleus – at the joint"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Araujo_et_al_2022_fig._5_Pleurotaenium_coronatum_var._luetzelburgii.jpg", "license": "CC BY 4.0", "artist": "Camila Barbosa de Araújo, Mayara Fabiana de Melo Furtado, Sérgio de Melo, Luís Roberto Takiyama, Patrick de Castro Cantuária and Carlos Eduardo de Mattos Bicudo"}
+ },
+ {
+  "id": "cryptomonas", "title": "Olive flagellate", "icon": "🫒",
+  "latin": "Cryptomonas sp.", "family": "Cryptomonadaceae", "group": "Cryptophyta · flagellate", "size": "15–40 µm",
+  "fact": "Cryptomonas is a bean-shaped, olive-brown flagellate with two flagella springing from a furrow near its front. When disturbed it fires tiny coiled ribbons that jerk the cell backwards.",
+  "radius": 22, "abundance": {"ground": 2, "topsoil": 1, "stems": 1}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 18},
+  "anatomy": {
+   "profile": [0.2, 0.32, 0.38, 0.4, 0.4, 0.39, 0.37, 0.34, 0.28], "ends": [0.8, 1], "bend": 0.12,
+   "tint": [0.72, 0.66, 0.42], "fillOpacity": 0.6,
+   "label": "Bean-shaped cell",
+   "motion": {"rocking": 14, "frequency": 1.4},
+   "appendages": [
+    {"kind": "flagellum", "at": 0.85, "side": "axial", "count": 2, "length": 1.1, "angle": 25, "beat": 4, "label": "Two flagella from a furrow"}
+   ],
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": 0, "offset": 0.35, "span": 0.7, "size": 0.14, "color": [0.5, 0.45, 0.2], "label": "Olive-brown chloroplasts"},
+    {"kind": "ribbonChloroplast", "at": 0, "offset": -0.35, "span": 0.7, "size": 0.14, "color": [0.5, 0.45, 0.2]},
+    {"kind": "granules", "at": 0.45, "span": 0.35, "count": 10, "size": 0.025, "color": [0.25, 0.22, 0.15], "label": "Ejectisomes – coiled ribbons it fires to escape"},
+    {"kind": "nucleus", "at": -0.5, "size": 0.12},
+    {"kind": "oil", "at": -0.1, "span": 0.4, "count": 3, "size": 0.06, "color": [0.95, 0.92, 0.82], "label": "Starch grains"},
+    {"kind": "contractileVacuole", "at": 0.8, "offset": 0.2, "size": 0.06}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Cryptomonas_borealis_DOTkamina.png", "license": "CC BY-SA 4.0", "artist": "Dotkamina"}
+ },
+ {
+  "id": "peridinium", "title": "Armoured dinoflagellate", "icon": "🛡️",
+  "latin": "Peridinium sp.", "family": "Peridiniaceae", "group": "Dinoflagellata", "size": "40–70 µm",
+  "fact": "Peridinium wears armour of cellulose plates. A groove around its middle holds a ribbon-like flagellum that spins the cell as it swims, while a second flagellum trails behind and steers.",
+  "radius": 32, "abundance": {"ground": 1}, "rarity": "rare",
+  "behaviour": {"kind": "glider", "pace": 10},
+  "anatomy": {
+   "profile": [0.55, 0.78, 0.86, 0.88, 0.84, 0.88, 0.86, 0.78, 0.55],
+   "tint": [0.78, 0.62, 0.32], "fillOpacity": 0.6,
+   "texture": {"kind": "plates", "count": 12},
+   "label": "Armour of cellulose plates",
+   "motion": {"rocking": 40, "frequency": 0.8},
+   "appendages": [
+    {"kind": "cilia", "at": 0, "side": "both", "span": 0.12, "count": 4, "length": 0.07, "beat": 10, "label": "Girdle flagellum – spins the cell"},
+    {"kind": "flagellum", "at": -1, "side": "axial", "length": 1.1, "beat": 3, "label": "Trailing flagellum – steers"}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.75, "count": 14, "size": 0.08, "drift": 0.2, "color": [0.62, 0.45, 0.15], "label": "Golden-brown chloroplasts"},
+    {"kind": "oil", "at": 0.3, "span": 0.4, "count": 6, "size": 0.05, "color": [0.95, 0.88, 0.6], "label": "Oil and starch stores"},
+    {"kind": "nucleus", "at": -0.2, "size": 0.14}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_7-3_Peridinium_cinctum.jpg", "license": "CC BY 4.0", "artist": "Sándor Bancsó"}
+ },
+ {
+  "id": "dinobryon", "title": "Vase-tree alga", "icon": "🏺",
+  "latin": "Dinobryon sp.", "family": "Dinobryaceae", "group": "Chrysophyceae · golden alga", "size": "cells 10–15 µm, colonies to 0.3 mm",
+  "fact": "Each Dinobryon cell sits in a clear, vase-shaped case, and the vases stack on one another into a little branching tree that swims along. The golden cells make food from light but also swallow bacteria.",
+  "radius": 24, "abundance": {"ground": 1}, "rarity": "rare",
+  "behaviour": {"kind": "glider", "pace": 8},
+  "anatomy": {
+   "profile": [0.02, 0.1, 0.18, 0.24, 0.27, 0.29, 0.31, 0.34, 0.38], "ends": [0.3, 0.1],
+   "tint": [0.9, 0.9, 0.86], "fillOpacity": 0.25,
+   "texture": {"kind": "striae", "count": 6},
+   "label": "Clear, vase-shaped case",
+   "motion": {"rocking": 10, "frequency": 0.6},
+   "appendages": [
+    {"kind": "flagellum", "at": 0.95, "side": "axial", "count": 2, "length": 0.8, "angle": 20, "beat": 4, "label": "Two flagella of unequal length"}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0.5, "span": 0.25, "count": 2, "size": 0.14, "color": [0.75, 0.6, 0.2], "label": "Golden chloroplasts"},
+    {"kind": "eyespot", "at": 0.7, "offset": 0.3, "size": 0.04, "label": "Eyespot"},
+    {"kind": "nucleus", "at": 0.35, "size": 0.08}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Dinobryon_sp.jpg", "license": "CC BY-SA 2.5", "artist": "NEON_ja"}
+ },
+ {
+  "id": "synura", "title": "Cucumber alga", "icon": "🥒",
+  "latin": "Synura sp.", "family": "Synuraceae", "group": "Chrysophyceae · golden alga", "size": "colonies 50–100 µm",
+  "fact": "Synura is a ball of pear-shaped golden cells joined at their narrow ends and clad in silica scales. The colony rolls through the water on its flagella; big blooms make pond water smell of cucumber.",
+  "radius": 30, "abundance": {"ground": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 10},
+  "anatomy": {
+   "profile": [0.8, 0.95, 1, 1, 1, 1, 1, 0.95, 0.8],
+   "tint": [0.78, 0.74, 0.5], "fillOpacity": 0.3,
+   "texture": {"kind": "dots", "count": 60},
+   "label": "Ball of cells clad in silica scales",
+   "motion": {"rocking": 40, "frequency": 0.5},
+   "appendages": [
+    {"kind": "cilia", "at": 0, "side": "both", "span": 0.95, "count": 12, "length": 0.25, "beat": 5, "width": 0.5, "label": "Two flagella on every cell"}
+   ],
+   "organelles": [
+    {"kind": "colonies", "at": 0, "span": 0.55, "count": 7, "size": 0.3, "drift": 0.1, "color": [0.62, 0.55, 0.22], "label": "Pear-shaped golden cells"},
+    {"kind": "chloroplasts", "at": 0, "span": 0.6, "count": 14, "size": 0.08, "drift": 0.1, "color": [0.55, 0.45, 0.15], "label": "Golden-brown chloroplasts"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_7-4_Synura_sp.jpg", "license": "CC BY 4.0", "artist": "Sándor Bancsó"}
+ },
+ {
+  "id": "onychiurus", "title": "Blind white springtail", "icon": "🤍",
+  "latin": "Onychiurus sp.", "family": "Onychiuridae", "group": "Collembola", "size": "1–3 mm",
+  "fact": "Onychiurus is a blind, white springtail with no jumping fork. Instead it defends itself by oozing bitter blood through pores in its skin. It lives deep in the soil, eating fungal threads and fine roots.",
+  "radius": 80, "abundance": {"topsoil": 2, "roots": 2, "deepSoil": 2}, "rarity": "common",
+  "behaviour": {"kind": "litterFeeder", "pace": 8, "defence": "none"},
+  "anatomy": {
+   "profile": [0.2, 0.25, 0.26, 0.26, 0.25, 0.24, 0.22, 0.2, 0.18], "ends": [1, 1], "segments": 9, "segmentDepth": 0.07,
+   "tint": [0.95, 0.94, 0.9], "fillOpacity": 0.85, "cuticle": 0.14,
+   "texture": {"kind": "dots", "count": 50},
+   "label": "White, grainy skin",
+   "appendages": [
+    {"kind": "leg", "at": 0.6, "side": "both", "span": 0.15, "count": 3, "length": 0.22, "joints": 2, "beat": 2.5, "sweep": 20, "claws": 1, "label": "Short legs"},
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 0.22, "joints": 4, "angle": 35, "beat": 1.5, "sweep": 15, "label": "Short antennae"},
+    {"kind": "bristles", "at": -0.2, "side": "both", "span": 0.7, "count": 6, "length": 0.08, "width": 0.4}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": -0.05, "span": 0.7, "count": 35, "size": 0.06, "color": [0.96, 0.9, 0.72], "label": "Fat body – white, bubbly reserves"},
+    {"kind": "granules", "at": 0, "offset": 0.7, "span": 0.85, "count": 8, "size": 0.018, "color": [0.75, 0.7, 0.6], "label": "Pores that ooze bitter blood"},
+    {"kind": "gut", "at": -0.1, "span": 0.55, "size": 0.08, "color": [0.7, 0.62, 0.45], "label": "Gut"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Onychiurus_sp._(8089964293).jpg", "license": "CC BY-SA 2.0", "artist": "Andy Murray"}
+ },
+ {
+  "id": "eupodes", "title": "Long-legged moss mite", "icon": "🖤",
+  "latin": "Eupodes sp.", "family": "Eupodidae", "group": "Acari · Prostigmata", "size": "0.2–0.5 mm",
+  "fact": "Eupodes is a soft, quick little mite with a dark body and long front legs that it holds up like feelers. It grazes algae and fungi in moss and leaf litter and stays busy even in near-freezing weather.",
+  "radius": 50, "abundance": {"ground": 2, "stems": 1, "branches": 1}, "rarity": "common",
+  "behaviour": {"kind": "litterFeeder", "pace": 22, "defence": "dash"},
+  "anatomy": {
+   "profile": [0.3, 0.44, 0.5, 0.52, 0.52, 0.5, 0.45, 0.38, 0.26], "ends": [1, 0.6],
+   "tint": [0.36, 0.34, 0.28], "fillOpacity": 0.8, "cuticle": 0.08,
+   "label": "Soft, dark body",
+   "appendages": [
+    {"kind": "antenna", "at": 0.75, "side": "both", "count": 1, "length": 1, "joints": 5, "angle": 50, "beat": 2.5, "sweep": 25, "label": "Long front legs – held up as feelers"},
+    {"kind": "leg", "at": 0.1, "side": "both", "span": 0.4, "count": 3, "length": 0.65, "joints": 4, "beat": 3, "sweep": 25, "claws": 2, "label": "Walking legs"},
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 0.15, "joints": 2, "angle": 25, "label": "Mouthparts"},
+    {"kind": "bristles", "at": -0.3, "side": "both", "span": 0.6, "count": 5, "length": 0.12, "width": 0.4}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": -0.2, "span": 0.45, "size": 0.16, "color": [0.25, 0.3, 0.18], "label": "Gut full of algae"},
+    {"kind": "eyes", "at": 0.7, "offset": 0.5, "size": 0.04, "color": [0.6, 0.15, 0.1], "label": "Eyes"}
+   ]
+  },
+  "source": "a drawing by A. C. Oudemans",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.1347_-_Eupodes_melanurus_(C._L._Koch)_-_Mites_-_Collection_Anthonie_Cornelis_Oudemans.jpeg", "license": "CC0", "artist": "Anthonie Cornelis Oudemans"}
+ },
+ {
+  "id": "milnesium", "title": "Hunting water bear", "icon": "🐾",
+  "latin": "Milnesium tardigradum", "family": "Milnesiidae", "group": "Tardigrada · water bear", "size": "0.2–1.2 mm",
+  "fact": "Milnesium is the hunter among water bears. With a wide mouth tube and long, thin claws it grabs rotifers, roundworms and even other water bears and sucks them empty. When the moss dries out, it too curls up into a tun and waits for rain.",
+  "radius": 80, "abundance": {"stems": 2, "branches": 1, "ground": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 7, "gait": "plodding", "menu": ["ciliate", "flagellate"]},
+  "anatomy": {
+   "profile": [0.34, 0.46, 0.5, 0.52, 0.52, 0.51, 0.48, 0.42, 0.32], "ends": [1, 0.8], "segments": 5, "segmentDepth": 0.05,
+   "tint": [0.86, 0.7, 0.48], "fillOpacity": 0.6, "cuticle": 0.12,
+   "label": "Soft, glassy cuticle",
+   "motion": {"peristalsis": 0.06, "frequency": 0.5, "rocking": 4},
+   "appendages": [
+    {"kind": "lobe", "at": 0.05, "side": "both", "span": 0.55, "count": 3, "length": 0.17, "beat": 0.7, "sweep": 25, "width": 1.6, "claws": 4, "label": "Stubby legs with long, thin claws"},
+    {"kind": "lobe", "at": -1, "side": "axial", "count": 2, "length": 0.16, "angle": 55, "beat": 0.7, "sweep": 15, "width": 1.6, "claws": 4, "label": "Fourth pair of legs – pointing backwards"}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": -0.15, "span": 0.6, "count": 70, "size": 0.042, "color": [0.92, 0.75, 0.45], "label": "Storage cells – they float in the body cavity"},
+    {"kind": "ribbonChloroplast", "at": 0.82, "span": 0.12, "size": 0.025, "color": [0.35, 0.28, 0.2], "label": "Wide mouth tube"},
+    {"kind": "mastax", "at": 0.62, "size": 0.11, "label": "Pharynx – a muscular pump"},
+    {"kind": "gut", "at": -0.1, "span": 0.45, "size": 0.12, "color": [0.45, 0.32, 0.2], "label": "Gut full of prey"},
+    {"kind": "eggs", "at": -0.5, "offset": 0.25, "span": 0.15, "count": 3, "size": 0.07, "label": "Eggs in the ovary"},
+    {"kind": "eyes", "at": 0.82, "offset": 0.5, "size": 0.03, "color": [0.15, 0.1, 0.08], "label": "Eyespots"}
+   ]
+  },
+  "source": "a figure in the Encyclopædia Britannica (1911)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:EB1911_Tardigrada.jpg", "license": "Public domain", "artist": "Reginald Innes Pocock"}
+ },
+ {
+  "id": "ramazzottius", "title": "Bark water bear", "icon": "🧸",
+  "latin": "Ramazzottius sp.", "family": "Ramazzottiidae", "group": "Tardigrada · water bear", "size": "0.2–0.4 mm",
+  "fact": "Ramazzottius is a small, brown-banded water bear of moss and lichen on bark. It is one of the toughest animals known: dried into a tun, its relatives have survived deep freezing, the vacuum of space and strong radiation.",
+  "radius": 60, "abundance": {"branches": 2, "treetops": 1, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 6, "gait": "plodding", "menu": ["flagellate", "coccus"]},
+  "anatomy": {
+   "profile": [0.3, 0.4, 0.44, 0.45, 0.45, 0.44, 0.42, 0.38, 0.3], "ends": [1, 1], "segments": 6, "segmentDepth": 0.06,
+   "tint": [0.68, 0.48, 0.3], "fillOpacity": 0.6, "cuticle": 0.1,
+   "texture": {"kind": "striae", "count": 6},
+   "label": "Brown bands across the back",
+   "motion": {"peristalsis": 0.07, "frequency": 0.45, "rocking": 4},
+   "appendages": [
+    {"kind": "lobe", "at": 0.05, "side": "both", "span": 0.55, "count": 3, "length": 0.15, "beat": 0.6, "sweep": 25, "width": 1.6, "claws": 2, "label": "Stubby legs with double claws"},
+    {"kind": "lobe", "at": -1, "side": "axial", "count": 2, "length": 0.14, "angle": 55, "beat": 0.6, "sweep": 15, "width": 1.6, "claws": 2}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": -0.1, "span": 0.65, "count": 70, "size": 0.04, "color": [0.85, 0.62, 0.38], "label": "Storage cells"},
+    {"kind": "ribbonChloroplast", "at": 0.82, "span": 0.1, "size": 0.012, "color": [0.3, 0.22, 0.15], "label": "Stylets – needles for piercing algae"},
+    {"kind": "mastax", "at": 0.64, "size": 0.09, "label": "Pharynx"},
+    {"kind": "gut", "at": -0.15, "span": 0.45, "size": 0.12, "color": [0.4, 0.3, 0.18], "label": "Gut"},
+    {"kind": "eyes", "at": 0.84, "offset": 0.5, "size": 0.028, "color": [0.15, 0.1, 0.08], "label": "Eyespots"}
+   ]
+  },
+  "reference": {"page": "https://www.gbif.org/occurrence/6163181141", "license": "CC BY 4.0", "artist": "Jane V Thomas"}
+ }
+]

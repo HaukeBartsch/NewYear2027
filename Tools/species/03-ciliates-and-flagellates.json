@@ -1,0 +1,248 @@
+[
+ {
+  "id": "stylonychia", "title": "Running ciliate", "icon": "🏃",
+  "latin": "Stylonychia sp.", "family": "Oxytrichidae", "group": "Ciliophora · hypotrich", "size": "100–300 µm",
+  "fact": "Stylonychia runs over leaves and grains on tufts of fused cilia on its belly, darts backwards when it bumps into something, and trails three stiff tail bristles. Its working nucleus is chopped into thousands of tiny chromosomes, most carrying a single gene.",
+  "radius": 55, "abundance": {"ground": 2, "topsoil": 1}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 18, "gait": "hopping", "menu": ["coccus", "flagellate"]},
+  "anatomy": {
+   "profile": [0.3, 0.42, 0.46, 0.47, 0.47, 0.47, 0.46, 0.44, 0.36], "ends": [1, 1],
+   "tint": [0.88, 0.86, 0.78], "fillOpacity": 0.5,
+   "texture": {"kind": "dots", "count": 40},
+   "label": "Flat, stiff body",
+   "appendages": [
+    {"kind": "cilia", "at": 0.6, "side": "left", "span": 0.38, "count": 16, "length": 0.14, "beat": 6, "sweep": 25, "width": 1.2, "label": "Zone of membranelles – sweeps food to the mouth"},
+    {"kind": "cirri", "at": 0.1, "side": "both", "span": 0.6, "count": 8, "length": 0.14, "beat": 3, "sweep": 30, "label": "Cirri – tufts of fused cilia it runs on"},
+    {"kind": "spine", "at": -1, "side": "axial", "count": 3, "length": 0.45, "angle": 18, "label": "Three stiff tail bristles"}
+   ],
+   "organelles": [
+    {"kind": "macronucleus", "at": 0.25, "offset": 0.15, "size": 0.12, "label": "Macronucleus – in two parts"},
+    {"kind": "macronucleus", "at": -0.3, "offset": 0.15, "size": 0.12},
+    {"kind": "foodVacuoles", "at": 0, "span": 0.5, "count": 4, "size": 0.08, "drift": 0.4, "label": "Food vacuoles"},
+    {"kind": "contractileVacuole", "at": 0.05, "offset": -0.55, "size": 0.09},
+    {"kind": "granules", "at": 0, "span": 0.7, "count": 16, "size": 0.015, "drift": 0.5}
+   ]
+  },
+  "source": "a figure in T. H. Morgan, A Critique of the Theory of Evolution (1916)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Critique_of_the_Theory_of_Evolution_Fig_090.jpg", "license": "Public domain", "artist": "Thomas Hunt Morgan"}
+ },
+ {
+  "id": "blepharisma", "title": "Pink ciliate", "icon": "🩷",
+  "latin": "Blepharisma sp.", "family": "Blepharismidae", "group": "Ciliophora · heterotrich", "size": "75–300 µm",
+  "fact": "Blepharisma is coloured pink by a pigment that guards it against predators – but the same pigment makes bright light deadly to it, so it shuns the sun. When food runs short, some cells grow into giants that eat their own kind.",
+  "radius": 60, "abundance": {"ground": 1, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 10},
+  "anatomy": {
+   "profile": [0.16, 0.25, 0.3, 0.32, 0.32, 0.3, 0.26, 0.18, 0.06], "ends": [1, 0.5], "bend": 0.06,
+   "tint": [0.93, 0.68, 0.78], "fillOpacity": 0.5,
+   "texture": {"kind": "ribs", "count": 10, "twist": 0.2},
+   "label": "Rows of cilia, with pink pigment between them",
+   "motion": {"metaboly": 0.08, "frequency": 0.5, "rocking": 6},
+   "appendages": [
+    {"kind": "cilia", "at": 0, "side": "both", "span": 0.95, "count": 30, "length": 0.06, "beat": 5, "label": "Cilia"},
+    {"kind": "cilia", "at": 0.55, "side": "left", "span": 0.4, "count": 14, "length": 0.12, "beat": 6, "width": 1.2, "label": "Membranelles along the oral groove"}
+   ],
+   "organelles": [
+    {"kind": "macronucleus", "at": 0, "offset": 0.3, "size": 0.12, "label": "Macronucleus"},
+    {"kind": "foodVacuoles", "at": -0.05, "span": 0.4, "count": 3, "size": 0.08, "drift": 0.4, "label": "Food vacuoles"},
+    {"kind": "contractileVacuole", "at": -0.82, "size": 0.12, "label": "Contractile vacuole at the rear"},
+    {"kind": "granules", "at": 0, "span": 0.7, "count": 18, "size": 0.012, "drift": 0.5}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Blepharisma_diagram.png", "license": "CC BY-SA 4.0", "artist": "Deuterostome"}
+ },
+ {
+  "id": "litonotus", "title": "Swan-neck ciliate", "icon": "🦢",
+  "latin": "Litonotus sp.", "family": "Litonotidae", "group": "Ciliophora · haptorid", "size": "100–300 µm",
+  "fact": "Litonotus is a flat, flexible hunter with a long neck. Along the edge of the neck sit tiny poison darts; it swings the neck against other ciliates, paralyses them and swallows them whole.",
+  "radius": 60, "abundance": {"ground": 1, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 14, "gait": "tracking", "menu": ["ciliate", "flagellate"]},
+  "keepAway": 3,
+  "anatomy": {
+   "profile": [0.03, 0.14, 0.2, 0.2, 0.17, 0.12, 0.09, 0.07, 0.04], "ends": [0.5, 1], "bend": 0.08,
+   "tint": [0.86, 0.88, 0.90], "fillOpacity": 0.5,
+   "texture": {"kind": "ribs", "count": 6},
+   "label": "Rows of cilia on the flat right side",
+   "motion": {"undulation": 0.06, "waves": 0.8, "frequency": 0.35},
+   "appendages": [
+    {"kind": "cilia", "at": -0.1, "side": "both", "span": 0.85, "count": 26, "length": 0.05, "beat": 5, "label": "Cilia"}
+   ],
+   "organelles": [
+    {"kind": "granules", "at": 0.6, "offset": 0.6, "span": 0.3, "count": 10, "size": 0.012, "color": [0.40, 0.42, 0.50], "label": "Toxicysts – poison darts along the neck"},
+    {"kind": "macronucleus", "at": -0.15, "size": 0.1, "label": "Macronucleus – in two parts"},
+    {"kind": "macronucleus", "at": -0.45, "size": 0.1},
+    {"kind": "foodVacuoles", "at": -0.3, "span": 0.25, "count": 2, "size": 0.08, "drift": 0.3, "label": "A swallowed ciliate"},
+    {"kind": "contractileVacuole", "at": -0.78, "size": 0.07}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Mikrofoto.de-Litonotus-10.jpg", "license": "CC BY-SA 3.0 de", "artist": "Frank Fox"}
+ },
+ {
+  "id": "frontonia", "title": "Algae-eating ciliate", "icon": "🥗",
+  "latin": "Frontonia sp.", "family": "Frontoniidae", "group": "Ciliophora · peniculid", "size": "100–600 µm",
+  "fact": "Frontonia is a big, oval ciliate that swallows whole diatoms, green algae and even threads of cyanobacteria, which it coils up inside itself. Its food vacuoles glow green, gold and orange as the meals are digested.",
+  "radius": 62, "abundance": {"ground": 1}, "rarity": "rare",
+  "behaviour": {"kind": "glider", "pace": 12},
+  "anatomy": {
+   "profile": [0.3, 0.46, 0.53, 0.56, 0.57, 0.56, 0.53, 0.46, 0.32],
+   "tint": [0.90, 0.90, 0.84], "fillOpacity": 0.45,
+   "texture": {"kind": "ribs", "count": 14, "twist": 0.15},
+   "label": "Rows of cilia",
+   "motion": {"rocking": 8, "frequency": 0.4},
+   "appendages": [
+    {"kind": "cilia", "at": 0, "side": "both", "span": 0.95, "count": 34, "length": 0.05, "beat": 5, "label": "Cilia"}
+   ],
+   "organelles": [
+    {"kind": "foodVacuoles", "at": -0.1, "span": 0.6, "count": 6, "size": 0.09, "drift": 0.3, "color": [0.80, 0.55, 0.20], "label": "Digesting diatoms and algae"},
+    {"kind": "chloroplasts", "at": 0, "span": 0.7, "count": 24, "size": 0.035, "color": [0.40, 0.62, 0.45], "drift": 0.3, "label": "Swallowed green algae"},
+    {"kind": "macronucleus", "at": 0.15, "offset": -0.25, "size": 0.14, "label": "Macronucleus"},
+    {"kind": "contractileVacuole", "at": -0.4, "offset": 0.5, "size": 0.08}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:41467_2023_40657_Fig1a.jpg", "license": "CC BY 4.0", "artist": "Hannah B. Rappaport & Angela M. Oliverio"}
+ },
+ {
+  "id": "halteria", "title": "Jumping ciliate", "icon": "🦘",
+  "latin": "Halteria sp.", "family": "Halteriidae", "group": "Ciliophora · oligotrich", "size": "20–50 µm",
+  "fact": "Halteria is a tiny ball of a ciliate that hovers, then suddenly leaps several body lengths with a flick of the long bristles round its middle. It feeds on bacteria – and in 2022 it was shown to grow on a diet of viruses alone.",
+  "radius": 18, "abundance": {"ground": 3, "topsoil": 2, "stems": 1}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 20, "gait": "hopping", "menu": ["coccus"]},
+  "anatomy": {
+   "profile": [0.75, 0.88, 0.94, 0.96, 0.96, 0.95, 0.92, 0.86, 0.75],
+   "tint": [0.88, 0.88, 0.76], "fillOpacity": 0.55,
+   "texture": {"kind": "dots", "count": 40},
+   "label": "Round body",
+   "appendages": [
+    {"kind": "bristles", "at": 0, "side": "both", "span": 0.55, "count": 7, "length": 0.9, "width": 0.5, "label": "Jumping bristles – a flick sends it leaping"},
+    {"kind": "cilia", "at": 0.85, "side": "both", "span": 0.14, "count": 6, "length": 0.3, "beat": 5, "sweep": 30, "width": 1.2, "label": "Crown of membranelles round the mouth"}
+   ],
+   "organelles": [
+    {"kind": "macronucleus", "at": -0.1, "size": 0.22, "label": "Macronucleus"},
+    {"kind": "foodVacuoles", "at": 0.1, "span": 0.4, "count": 3, "size": 0.14, "drift": 0.4, "label": "Food vacuoles"},
+    {"kind": "granules", "at": 0, "span": 0.7, "count": 14, "size": 0.03, "drift": 0.4}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Halteria_107300630.jpg", "license": "CC BY 4.0", "artist": "Don Loarie"}
+ },
+ {
+  "id": "chilodonella", "title": "Basket-mouth ciliate", "icon": "🧺",
+  "latin": "Chilodonella sp.", "family": "Chilodonellidae", "group": "Ciliophora · cyrtophorid", "size": "30–150 µm",
+  "fact": "Chilodonella is flat as a leaf and creeps over surfaces grazing bacteria and diatoms. Its mouth is stiffened by a basket of rods that pushes out to grab food and pulls it in.",
+  "radius": 32, "abundance": {"ground": 2, "topsoil": 2}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 9, "gait": "steady", "menu": ["coccus"]},
+  "anatomy": {
+   "profile": [0.3, 0.42, 0.48, 0.5, 0.5, 0.48, 0.44, 0.36, 0.24], "ends": [1, 0.7], "bend": 0.08,
+   "tint": [0.88, 0.90, 0.86], "fillOpacity": 0.45,
+   "texture": {"kind": "ribs", "count": 9},
+   "label": "Rows of cilia on the flat underside",
+   "appendages": [
+    {"kind": "cilia", "at": 0, "side": "both", "span": 0.9, "count": 24, "length": 0.05, "beat": 5, "label": "Cilia"}
+   ],
+   "organelles": [
+    {"kind": "beadedMacronucleus", "at": 0.45, "offset": -0.2, "span": 0.15, "count": 4, "size": 0.035, "color": [0.55, 0.55, 0.60], "label": "Basket of rods round the mouth"},
+    {"kind": "macronucleus", "at": -0.2, "offset": 0.1, "size": 0.14, "label": "Macronucleus"},
+    {"kind": "foodVacuoles", "at": 0, "span": 0.4, "count": 3, "size": 0.08, "drift": 0.3, "label": "Food vacuoles"},
+    {"kind": "contractileVacuole", "at": 0.2, "offset": 0.5, "size": 0.07}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Chilodonella_(8423521538).jpg", "license": "CC BY 2.0", "artist": "Picturepest"}
+ },
+ {
+  "id": "didinium", "title": "Barrel hunter", "icon": "🛢️",
+  "latin": "Didinium nasutum", "family": "Didiniidae", "group": "Ciliophora · haptorid", "size": "80–200 µm",
+  "fact": "Didinium is a barrel-shaped ciliate with two belts of cilia and a snout. It spins through the water until its snout touches a Paramecium, fires poison darts into it and swallows the whole prey – often bigger than itself – in about a minute.",
+  "radius": 40, "abundance": {"ground": 1}, "rarity": "rare",
+  "behaviour": {"kind": "grazer", "pace": 22, "gait": "tracking", "menu": ["ciliate"]},
+  "keepAway": 4,
+  "anatomy": {
+   "profile": [0.4, 0.58, 0.64, 0.66, 0.66, 0.66, 0.64, 0.6, 0.5], "ends": [1, 0.35],
+   "tint": [0.86, 0.84, 0.74], "fillOpacity": 0.5,
+   "texture": {"kind": "dots", "count": 50},
+   "label": "Barrel-shaped body",
+   "motion": {"rocking": 20, "frequency": 1.2},
+   "appendages": [
+    {"kind": "cilia", "at": 0.6, "side": "both", "span": 0.08, "count": 7, "length": 0.24, "beat": 7, "sweep": 35, "width": 1.3, "label": "Front belt of cilia"},
+    {"kind": "cilia", "at": -0.3, "side": "both", "span": 0.08, "count": 7, "length": 0.24, "beat": 7, "sweep": 35, "width": 1.3, "label": "Rear belt of cilia"},
+    {"kind": "spine", "at": 1, "side": "axial", "length": 0.35, "width": 2, "label": "Snout – it fires poison darts from the tip"}
+   ],
+   "organelles": [
+    {"kind": "macronucleus", "at": 0, "offset": -0.3, "size": 0.16, "label": "Horseshoe-shaped macronucleus"},
+    {"kind": "granules", "at": 0, "span": 0.7, "count": 20, "size": 0.03, "drift": 0.3},
+    {"kind": "contractileVacuole", "at": -0.8, "size": 0.08, "label": "Contractile vacuole"}
+   ]
+  },
+  "source": "a figure by W. Schewiakoff (1890s)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:040_Didinium_nasutum.jpg", "license": "Public domain", "artist": "V. Schewiakoff"}
+ },
+ {
+  "id": "trachelomonas", "title": "Urn flagellate", "icon": "🌰",
+  "latin": "Trachelomonas sp.", "family": "Euglenaceae", "group": "Euglenozoa · euglenoid", "size": "15–60 µm",
+  "fact": "Trachelomonas is a Euglena living in a little urn of its own making. The shell is hardened with iron and manganese, which turns it from clear to amber to dark brown with age; the flagellum pokes out through a collar at the front.",
+  "radius": 22, "abundance": {"ground": 2}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 12},
+  "anatomy": {
+   "profile": [0.5, 0.64, 0.7, 0.72, 0.72, 0.71, 0.68, 0.62, 0.48],
+   "tint": [0.78, 0.55, 0.25], "fillOpacity": 0.6,
+   "label": "Shell hardened with iron and manganese",
+   "motion": {"rocking": 10, "frequency": 0.5},
+   "appendages": [
+    {"kind": "bristles", "at": 0, "side": "both", "span": 0.95, "count": 30, "length": 0.07, "width": 0.6, "label": "Spines on the shell"},
+    {"kind": "flagellum", "at": 1, "side": "axial", "length": 1.6, "beat": 3, "label": "Flagellum through a collar in the shell"}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.55, "count": 10, "size": 0.12, "color": [0.45, 0.62, 0.25], "label": "Chloroplasts"},
+    {"kind": "eyespot", "at": 0.7, "offset": 0.3, "size": 0.06, "label": "Eyespot"},
+    {"kind": "nucleus", "at": -0.2, "size": 0.13}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_8-2_Trachelomonas_hispida.jpg", "license": "CC BY 4.0", "artist": "Sándor Bancsó"}
+ },
+ {
+  "id": "chlamydomonas", "title": "Breaststroke alga", "icon": "🏊",
+  "latin": "Chlamydomonas sp.", "family": "Chlamydomonadaceae", "group": "Green alga · flagellate", "size": "5–25 µm",
+  "fact": "Chlamydomonas is a single green cell that swims with two flagella, pulling them back like a swimmer doing breaststroke. A red eyespot on its cup-shaped chloroplast lets it swim towards light. It turns puddles, bird baths and even old snow green.",
+  "radius": 16, "abundance": {"ground": 3, "stems": 1, "topsoil": 1, "treetops": 1}, "rarity": "common", "thrivesInCleanWater": true,
+  "behaviour": {"kind": "glider", "pace": 20},
+  "anatomy": {
+   "profile": [0.5, 0.62, 0.66, 0.67, 0.66, 0.64, 0.6, 0.54, 0.44],
+   "tint": [0.62, 0.80, 0.42], "fillOpacity": 0.55,
+   "label": "Cell wall",
+   "motion": {"rocking": 12, "frequency": 1.2},
+   "appendages": [
+    {"kind": "flagellum", "at": 1, "side": "axial", "count": 2, "length": 1.4, "angle": 35, "beat": 4, "label": "Two flagella – they pull it along like a breaststroke"}
+   ],
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": -0.25, "span": 0.45, "size": 0.38, "color": [0.30, 0.58, 0.22], "label": "Cup-shaped chloroplast"},
+    {"kind": "pyrenoids", "at": -0.45, "size": 0.11, "label": "Pyrenoid – makes starch"},
+    {"kind": "nucleus", "at": 0.25, "size": 0.14},
+    {"kind": "eyespot", "at": 0.45, "offset": 0.45, "size": 0.07, "label": "Red eyespot"},
+    {"kind": "contractileVacuole", "at": 0.8, "span": 0.0, "offset": 0.25, "size": 0.06}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:201410_chlamydomonas.png", "license": "CC BY 4.0", "artist": "DataBase Center for Life Science (DBCLS)"}
+ },
+ {
+  "id": "bodo", "title": "Twin-whip flagellate", "icon": "🎐",
+  "latin": "Bodo sp.", "family": "Bodonidae", "group": "Euglenozoa · kinetoplastid", "size": "5–15 µm",
+  "fact": "Bodo is one of the commonest flagellates in soil and rotting leaves. It swims with one flagellum and trails the other, snapping up bacteria. All its mitochondrial DNA is packed into one dark lump, the kinetoplast – a feature it shares with its relative, the sleeping-sickness parasite.",
+  "radius": 12, "abundance": {"topsoil": 4, "ground": 3, "roots": 3}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 22},
+  "anatomy": {
+   "profile": [0.25, 0.45, 0.55, 0.58, 0.58, 0.55, 0.5, 0.42, 0.3], "bend": 0.15,
+   "tint": [0.88, 0.88, 0.84], "fillOpacity": 0.5,
+   "label": "Colourless cell",
+   "motion": {"rocking": 15, "frequency": 1.5},
+   "appendages": [
+    {"kind": "flagellum", "at": 1, "side": "axial", "length": 1.0, "angle": -30, "beat": 5, "label": "Front flagellum – it swims with this"},
+    {"kind": "flagellum", "at": 0.7, "side": "right", "length": 2.0, "angle": -150, "beat": 2, "label": "Trailing flagellum"}
+   ],
+   "organelles": [
+    {"kind": "mitochondria", "at": 0.6, "offset": -0.2, "size": 0.14, "color": [0.30, 0.25, 0.30], "label": "Kinetoplast – a big package of mitochondrial DNA"},
+    {"kind": "nucleus", "at": -0.1, "size": 0.16},
+    {"kind": "foodVacuoles", "at": -0.5, "size": 0.12, "label": "Swallowed bacteria"}
+   ]
+  },
+  "source": "a figure by M. Murakoshi in a Japanese encyclopedia (before 1948)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Bodo_sp.png", "license": "Public domain", "artist": "Michio Murakoshi"}
+ }
+]

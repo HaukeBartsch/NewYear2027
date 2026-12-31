@@ -13,7 +13,7 @@ import Observation
 /// The moment a specimen was first touched: who, where, when, and the pose
 /// it was in, so the album can redraw it exactly as it looked.
 nonisolated struct SpecimenSketch: Codable, Sendable, Identifiable, Equatable {
-    /// `MicrobeDiscovery.rawValue`; one page per kind of specimen.
+    /// `Species.id`; one page per kind of specimen.
     var discoveryID: String
     var id: String { discoveryID }
     /// Player who found it first.
@@ -95,119 +95,22 @@ final class FieldAlbum {
 
 // MARK: - Plate texts
 
-extension MicrobeDiscovery {
-    /// The animal, plant or particle kind drawn on the plate.
-    var particleKind: ParticleKind? {
-        switch self {
-        case .tailedPhage: .tailedPhage
-        case .filamentousPhage: .filamentousPhage
-        case .envelopedVirus: .envelopedVirus
-        case .roundSpore: .roundSpore
-        case .ovalSpore: .ovalSpore
-        case .mycelium, .amoeba: nil
-        case .diatom: .diatom
-        case .desmid: .desmid
-        case .heliozoan: .heliozoan
-        case .testateAmoeba: .testateAmoeba
-        case .difflugia: .difflugia
-        case .euglypha: .euglypha
-        case .pinnularia: .pinnularia
-        case .keratella: .keratella
-        case .tardigrade: .tardigrade
-        case .nematode: .nematode
-        case .vorticella: .vorticella
-        case .ironBacteria: .ironBacteria
-        case .haematococcus: .haematococcus
-        case .melosira: .melosira
-        case .synedra: .synedra
-        case .pollen: .pollen
-        case .copepod: .copepod
-        case .waterMite: .waterMite
-        case .oribatidMite: .oribatidMite
-        case .springtail: .springtail
-        case .proturan: .proturan
-        case .pauropod: .pauropod
-        }
+extension Species {
+    /// The species on an album page; unknown ids (from a newer version of the
+    /// game, shared by a team mate) fall back to the first creature.
+    static func of(_ sketch: SpecimenSketch) -> Species {
+        named(sketch.discoveryID) ?? creatures[0]
     }
 }
 
-/// Scientific name, family, group and size of a plate's specimen.
-struct PlateTitle {
-    var latin: String
-    var family: String
-    var group: String
-    var size: String
-
+extension PlateTitle {
+    /// Scientific name, family, group and size of a plate's specimen.
     init(_ sketch: SpecimenSketch) {
-        let discovery = MicrobeDiscovery(rawValue: sketch.discoveryID) ?? .diatom
-        switch discovery {
-        case .tailedPhage:
-            self = .init("Tequatrovirus T4", "Straboviridae", "Tailed bacteriophage", "0.2 µm")
-        case .filamentousPhage:
-            self = .init("Inovirus M13", "Inoviridae", "Filamentous bacteriophage", "0.9 µm long, 6 nm wide")
-        case .envelopedVirus:
-            self = .init("Cystovirus phi6", "Cystoviridae", "Enveloped bacteriophage", "85 nm")
-        case .roundSpore:
-            self = .init("Penicillium sp.", "Aspergillaceae", "Fungi · conidium", "3 µm")
-        case .ovalSpore:
-            self = .init("Cladosporium sp.", "Cladosporiaceae", "Fungi · conidium", "4–8 µm")
-        case .mycelium:
-            self = .init("Cenococcum geophilum", "Gloniaceae", "Fungi · mycorrhizal mycelium", "hyphae 2–8 µm wide")
-        case .amoeba:
-            self = .init("Amoeba proteus", "Amoebidae", "Amoebozoa", "0.2–0.7 mm")
-        case .diatom:
-            self = .init("Cyclotella meneghiniana", "Stephanodiscaceae", "Centric diatom", "10–40 µm")
-        case .desmid:
-            self = .init("Micrasterias rotata", "Desmidiaceae", "Green alga · desmid", "0.2–0.3 mm")
-        case .heliozoan:
-            self = .init("Actinophrys sol", "Actinophryidae", "Heliozoa · sun animalcule", "40–50 µm")
-        case .testateAmoeba:
-            self = .init("Arcella vulgaris", "Arcellidae", "Testate amoeba", "0.1–0.15 mm")
-        case .difflugia:
-            self = .init("Difflugia oblonga", "Difflugiidae", "Testate amoeba", "0.1–0.3 mm")
-        case .euglypha:
-            self = .init("Euglypha tuberculata", "Euglyphidae", "Testate amoeba · Cercozoa", "45–100 µm")
-        case .pinnularia:
-            self = .init("Pinnularia viridis", "Pinnulariaceae", "Pennate diatom", "0.1–0.2 mm")
-        case .keratella:
-            self = .init("Keratella cochlearis", "Brachionidae", "Rotifera · wheel animal", "0.1–0.2 mm")
-        case .tardigrade:
-            self = .init("Macrobiotus hufelandi", "Macrobiotidae", "Tardigrada · water bear", "0.3–0.7 mm")
-        case .nematode:
-            self = .init("Caenorhabditis elegans", "Rhabditidae", "Nematoda · roundworm", "1 mm")
-        case .vorticella:
-            self = .init("Vorticella campanula", "Vorticellidae", "Ciliophora · bell animalcule", "bell 50–150 µm")
-        case .ironBacteria:
-            self = .init("Gallionella ferruginea", "Gallionellaceae", "Iron-oxidising bacterium", "cell 1–2 µm, stalk to 0.2 mm")
-        case .haematococcus:
-            self = .init("Haematococcus pluvialis", "Haematococcaceae", "Green alga · resting cyst", "10–50 µm")
-        case .melosira:
-            self = .init("Melosira varians", "Melosiraceae", "Chain-forming diatom", "cells 10–30 µm")
-        case .synedra:
-            self = .init("Ulnaria ulna (Synedra)", "Fragilariaceae", "Needle diatom", "up to 0.5 mm")
-        case .pollen:
-            self = PlateLayout.isPinePollen(sketch)
-                ? .init("Pinus sylvestris", "Pinaceae", "Pollen grain · Scots pine", "50–60 µm")
-                : .init("Betula pendula", "Betulaceae", "Pollen grain · silver birch", "20–25 µm")
-        case .copepod:
-            self = .init("Bryocamptus sp.", "Canthocamptidae", "Crustacea · harpacticoid copepod", "0.4–0.7 mm")
-        case .waterMite:
-            self = .init("Hydrachna geographica", "Hydrachnidae", "Arachnida · water mite", "2–8 mm")
-        case .oribatidMite:
-            self = .init("Steganacarus magnus", "Phthiracaridae", "Acari · Oribatida", "0.6–1 mm")
-        case .springtail:
-            self = .init("Folsomia candida", "Isotomidae", "Collembola", "1.5–3 mm")
-        case .proturan:
-            self = .init("Acerentomon sp.", "Acerentomidae", "Protura · coneheads", "1–1.5 mm")
-        case .pauropod:
-            self = .init("Pauropus silvaticus", "Pauropodidae", "Myriapoda · Pauropoda", "0.5–1.5 mm")
+        let species = Species.of(sketch)
+        if species.bodyPlan == .pollen && PlateLayout.isPinePollen(sketch) {
+            self.init("Pinus sylvestris", "Pinaceae", "Pollen grain · Scots pine", "50–60 µm")
+        } else {
+            self = species.plate
         }
-    }
-
-    private init(_ latin: String, _ family: String, _ group: String, _ size: String) {
-        self.latin = latin
-        self.family = family
-        self.group = group
-        self.size = size
     }
 }

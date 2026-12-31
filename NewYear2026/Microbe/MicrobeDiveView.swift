@@ -17,6 +17,11 @@ struct MicrobeDiveView: View {
 
     @State private var world: MicrobeWorld
     @State private var showCellGuide = false
+    /// Underwater ambience, music and the sounds of nearby organisms.
+    @State private var soundscape = MicrobeSoundscape()
+    @AppStorage("microbeSoundMuted") private var soundMuted = false
+    /// The journal group whose icons are shown, if any.
+    @State private var openJournalGroup: SpeciesGroup?
 
     /// - Parameter stratum: the woodland layer the dive takes place in.
     init(stratum: Stratum, onDiscover: @escaping (SpecimenSketch) -> Void = { _ in },
@@ -30,7 +35,9 @@ struct MicrobeDiveView: View {
         GeometryReader { proxy in
             ZStack {
                 Color.black.ignoresSafeArea()
-                TimelineView(.animation) { timeline in
+                // The world steps about 60 times a second; redrawing faster (ProMotion
+                // displays run at 120 Hz) would only draw the same frame twice.
+                TimelineView(.animation(minimumInterval: 1.0 / 60)) { timeline in
                     // Plain values for the shader closure, which must be Sendable.
                     let time = Float(timeline.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 1000))
                     let cell = world.cellPosition
@@ -70,16 +77,25 @@ struct MicrobeDiveView: View {
         .environment(\.colorScheme, .dark)
         .onChange(of: world.sketches.count) { old, new in
             for sketch in world.sketches[min(old, new)..<new] { onDiscover(sketch) }
+            // Show the new find in its group of the journal.
+            if let id = world.sketches.last?.discoveryID, new > old, let species = Species.named(id) {
+                withAnimation(.snappy) { openJournalGroup = species.group }
+            }
         }
         .task {
+            soundscape.start()
+            soundscape.setMuted(soundMuted)
             var last = Date()
             while !Task.isCancelled {
                 try? await Task.sleep(for: .milliseconds(16))
                 let now = Date()
                 world.step(dt: now.timeIntervalSince(last))
+                soundscape.post(world.takeSoundEvents(), ambience: world.ambience)
                 last = now
             }
+            soundscape.stop()
         }
+        .onChange(of: soundMuted) { _, muted in soundscape.setMuted(muted) }
     }
 
     private var hud: some View {
@@ -120,7 +136,7 @@ struct MicrobeDiveView: View {
                     Text("Water quality \(Int(world.waterQuality * 100))%").font(.headline)
                     Meter(label: "Poison", value: world.toxicity, color: .red)
                     Meter(label: "Nutrients", value: world.nutrients, color: .cyan)
-                    Text("Filtered: \(world.poisonsFiltered) · Journal: \(world.discovered.count)/\(MicrobeDiscovery.allCases.count)")
+                    Text("Filtered: \(world.poisonsFiltered) · Journal: \(world.discovered.count)/\(Species.catalog.count)")
                         .font(.caption2)
                     MilestoneTrack(quality: world.waterQuality, reached: world.milestonesReached, next: world.nextMilestone)
                 }
@@ -148,6 +164,14 @@ struct MicrobeDiveView: View {
                 journal
                 Spacer()
                 Button {
+                    soundMuted.toggle()
+                } label: {
+                    Image(systemName: soundMuted ? "speaker.slash.fill" : "speaker.wave.2.fill")
+                        .frame(width: 24)
+                }
+                .buttonStyle(.bordered)
+                .accessibilityLabel(soundMuted ? "Turn sound on" : "Turn sound off")
+                Button {
                     world.releaseNutrients()
                 } label: {
                     Label("Release nutrients", systemImage: "sparkles")
@@ -168,53 +192,55 @@ struct MicrobeDiveView: View {
         .animation(.spring(duration: 0.4), value: world.latestMilestone)
     }
 
+    /// The journal, by group: one chip per group with how many of its species
+    /// were found; tapping a chip opens the group's icons above the chips.
     private var journal: some View {
-        ScrollView(.horizontal, showsIndicators: false) {
-            HStack(spacing: 6) {
-                ForEach(MicrobeDiscovery.allCases) { discovery in
-                    let found = world.discovered.contains(discovery)
-                    Text(found ? icon(for: discovery) : "?")
-                        .font(.title3)
-                        .frame(width: 34, height: 34)
-                        .background(.white.opacity(found ? 0.25 : 0.08), in: .circle)
-                        .accessibilityLabel(found ? discovery.title : "Undiscovered")
+        VStack(alignment: .leading, spacing: 4) {
+            if let open = Species.byGroup.first(where: { $0.group == openJournalGroup }) {
+                ScrollView(.horizontal, showsIndicators: false) {
+                    LazyHStack(spacing: 6) {
+                        ForEach(open.species) { species in
+                            let found = world.discovered.contains(species)
+                            Text(found ? species.icon : "?")
+                                .font(.title3)
+                                .frame(width: 34, height: 34)
+                                .background(.white.opacity(found ? 0.25 : 0.08), in: .circle)
+                                .accessibilityLabel(found ? species.title : "Undiscovered")
+                        }
+                    }
+                    .padding(.horizontal, 8)
                 }
+                .frame(height: 42)
+                .transition(.opacity.combined(with: .move(edge: .bottom)))
             }
-            .padding(8)
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 6) {
+                    ForEach(Species.byGroup, id: \.group) { entry in
+                        let found = entry.species.count { world.discovered.contains($0) }
+                        let isOpen = entry.group == openJournalGroup
+                        Button {
+                            withAnimation(.snappy) { openJournalGroup = isOpen ? nil : entry.group }
+                        } label: {
+                            HStack(spacing: 4) {
+                                Text(entry.group.icon)
+                                Text("\(found)/\(entry.species.count)")
+                                    .font(.caption.monospacedDigit())
+                            }
+                            .padding(.horizontal, 10)
+                            .frame(height: 34)
+                            .background(.white.opacity(isOpen ? 0.35 : (found > 0 ? 0.2 : 0.08)), in: .capsule)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("\(entry.group.title): \(found) of \(entry.species.count) found")
+                        .accessibilityAddTraits(isOpen ? .isSelected : [])
+                    }
+                }
+                .padding(.horizontal, 8)
+            }
         }
+        .padding(.vertical, 8)
         .frame(maxWidth: 560)
         .panel(cornerRadius: 24)
-    }
-
-    private func icon(for discovery: MicrobeDiscovery) -> String {
-        switch discovery {
-        case .tailedPhage, .filamentousPhage, .envelopedVirus: "🦠"
-        case .roundSpore, .ovalSpore: "🟤"
-        case .mycelium: "🕸️"
-        case .amoeba: "🫧"
-        case .diatom: "💠"
-        case .desmid: "❇️"
-        case .heliozoan: "☀️"
-        case .testateAmoeba: "🐚"
-        case .difflugia: "🏺"
-        case .euglypha: "🥚"
-        case .pinnularia: "🛶"
-        case .keratella: "🛡️"
-        case .tardigrade: "🐻"
-        case .nematode: "🪱"
-        case .vorticella: "🔔"
-        case .ironBacteria: "🌀"
-        case .haematococcus: "🔴"
-        case .melosira: "🎞️"
-        case .synedra: "📏"
-        case .pollen: "🌼"
-        case .copepod: "🦐"
-        case .waterMite: "🕷️"
-        case .oribatidMite: "🪲"
-        case .springtail: "🦗"
-        case .proturan: "🐜"
-        case .pauropod: "🐛"
-        }
     }
 }
 
@@ -340,7 +366,7 @@ private struct CellGuide: View {
 }
 
 private struct DiscoveryCard: View {
-    let discovery: MicrobeDiscovery
+    let discovery: Species
     let onClose: () -> Void
 
     var body: some View {
@@ -460,19 +486,28 @@ struct MicroscopeRenderer {
     /// Every organism side by side, plus your cell enlarged – for previews.
     func drawGallery(in context: GraphicsContext, time: Double) {
         context.fill(Path(CGRect(origin: .zero, size: size)), with: .color(Color(red: 0.90, green: 0.90, blue: 0.84)))
-        let kinds = ParticleKind.haeckelKinds + [.flagellate, .ciliate, .coccus, .pollen]
+        let kinds = Species.creatures.map(ParticleKind.organism) + [.flagellate, .ciliate, .coccus]
+            + MicrobeWorld.foodGrains.map(ParticleKind.organism)
         let columns = 6
-        let cellW = size.width / CGFloat(columns), cellH = size.height / 4.6
+        let rows = (kinds.count + columns - 1) / columns
+        // Leave room at the bottom for the enlarged cell.
+        let cellW = size.width / CGFloat(columns), cellH = size.height / (CGFloat(rows) + 1.6)
         for (i, kind) in kinds.enumerated() {
             let center = CGPoint(x: cellW * (CGFloat(i % columns) + 0.5), y: cellH * (CGFloat(i / columns) + 0.5))
-            var particle = Particle(kind: kind, position: center,
-                                    radius: kind.isPrey || kind == .pollen ? (kind == .ciliate ? 40 : (kind == .coccus ? 8 : 18)) : kind.baseRadius,
-                                    phase: kind == .vorticella ? -.pi / 2 : 0.3)
+            let stalked = kind.isAnchored
+            let radius: CGFloat = switch kind {
+            case .ciliate: 40
+            case .coccus: 8
+            case .organism(let species) where species.isCreature: species.radius
+            default: 18
+            }
+            var particle = Particle(kind: kind, position: center, radius: radius, phase: stalked ? -.pi / 2 : 0.3)
             particle.meals = 2
             particle.digest = 4
-            if kind == .vorticella { particle.position.y += 90 }
+            if stalked { particle.position.y += 90 }
             drawParticle(particle, at: particle.position, in: context, time: time)
-            context.draw(Text("\(kind)").font(.caption), at: CGPoint(x: center.x, y: center.y + cellH * 0.45))
+            let label = kind.species?.id ?? "\(kind)"
+            context.draw(Text(label).font(.caption), at: CGPoint(x: center.x, y: center.y + cellH * 0.45))
         }
         var cellContext = context
         let c = CGPoint(x: size.width / 2, y: size.height - cellH * 0.6)
@@ -492,10 +527,8 @@ struct MicroscopeRenderer {
         context.fill(Path(rect), with: .color(water))
 
         // Out-of-focus soil grains below the focal plane (slower parallax, blurred).
-        context.drawLayer { layer in
-            layer.addFilter(.blur(radius: 10))
-            drawGrains(in: layer, parallax: 0.55, salt: 1, color: Color(red: 0.55, green: 0.48, blue: 0.36).opacity(0.35), scale: 1.6)
-        }
+        drawGrains(in: context, parallax: 0.55, salt: 1, color: Color(red: 0.55, green: 0.48, blue: 0.36).opacity(0.35),
+                   scale: 1.6, blur: 10)
         // Small, out-of-focus creatures deeper in the water film.
         drawPlaneCreatures(in: context, parallax: 0.55, salt: 3, scale: 0.5, blur: 2.2, opacity: 0.75, time: t)
 
@@ -522,10 +555,8 @@ struct MicroscopeRenderer {
         drawCell(in: context, time: t)
 
         // Debris above the focal plane: faster parallax, heavily blurred.
-        context.drawLayer { layer in
-            layer.addFilter(.blur(radius: 16))
-            drawGrains(in: layer, parallax: 1.5, salt: 2, color: Color(red: 0.35, green: 0.30, blue: 0.22).opacity(0.25), scale: 2.2)
-        }
+        drawGrains(in: context, parallax: 1.5, salt: 2, color: Color(red: 0.35, green: 0.30, blue: 0.22).opacity(0.25),
+                   scale: 2.2, blur: 16)
         // Large, strongly blurred creatures drifting just above the focal plane.
         drawPlaneCreatures(in: context, parallax: 1.5, salt: 4, scale: 2.2, blur: 6, opacity: 0.55, time: t)
 
@@ -548,7 +579,11 @@ struct MicroscopeRenderer {
         context.draw(Text("10 µm").font(.caption2).foregroundStyle(.black.opacity(0.7)), at: CGPoint(x: bar.midX, y: bar.minY - 8))
     }
 
-    private func drawGrains(in context: GraphicsContext, parallax: CGFloat, salt: Int, color: Color, scale: CGFloat) {
+    /// Out-of-focus soil grains. Each is drawn with a soft radial-gradient edge
+    /// as wide as a Gaussian blur of radius `blur`, which looks the same as
+    /// blurring the whole plane but needs no full-screen offscreen pass.
+    private func drawGrains(in context: GraphicsContext, parallax: CGFloat, salt: Int, color: Color, scale: CGFloat,
+                            blur: CGFloat) {
         // A fixed lattice of grains in world space, jittered deterministically.
         let (spacing, period) = periodicLattice(parallax: parallax, spacing: 260)
         let o = CGPoint(x: world.cellPosition.x * parallax, y: world.cellPosition.y * parallax)
@@ -564,7 +599,19 @@ struct MicroscopeRenderer {
                 let wy = CGFloat(gy) * spacing + CGFloat(cellHash(hy, hx + salt * 7)) * spacing
                 let p = CGPoint(x: wx - o.x + size.width / 2, y: wy - o.y + size.height / 2)
                 let r = CGFloat(40 + 60 * h) * scale
-                context.fill(Path(ellipseIn: CGRect(x: p.x - r, y: p.y - r * 0.8, width: r * 2, height: r * 1.6)), with: .color(color))
+                // A Gaussian blur softens an edge over about ±1.5 × its radius.
+                let edge = blur * 1.5, outer = r + edge
+                guard visible(p, margin: outer) else { continue }
+                var grain = context
+                grain.translateBy(x: p.x, y: p.y)
+                grain.scaleBy(x: 1, y: 0.8)
+                grain.fill(Path(ellipseIn: CGRect(x: -outer, y: -outer, width: outer * 2, height: outer * 2)),
+                           with: .radialGradient(Gradient(stops: [
+                               .init(color: color, location: 0),
+                               .init(color: color, location: (r - edge) / outer),
+                               .init(color: color.opacity(0.5), location: r / outer),
+                               .init(color: color.opacity(0), location: 1),
+                           ]), center: .zero, startRadius: 0, endRadius: outer))
             }
         }
     }
@@ -579,7 +626,7 @@ struct MicroscopeRenderer {
         let startX = Int(floor((o.x - size.width) / spacing)) - 1, endX = Int(floor((o.x + size.width) / spacing)) + 1
         let startY = Int(floor((o.y - size.height) / spacing)) - 1, endY = Int(floor((o.y + size.height) / spacing)) + 1
         // Only creatures that live in this layer of the woods.
-        let planeKinds = ParticleKind.haeckelKinds.filter { $0.abundance(in: world.stratum) > 0 }
+        let planeKinds = Species.creatures.filter { $0.abundance(world.stratum) > 0 }
         context.drawLayer { layer in
             layer.addFilter(.blur(radius: blur))
             layer.opacity = opacity
@@ -596,10 +643,10 @@ struct MicroscopeRenderer {
                         let wx = (CGFloat(gx) + CGFloat(cellHash(hx, hy + salt))) * spacing + drift.x
                         let wy = (CGFloat(gy) + CGFloat(cellHash(hy, hx + salt * 7))) * spacing + drift.y
                         let p = CGPoint(x: wx - o.x + size.width / 2, y: wy - o.y + size.height / 2)
-                        let r = kind.baseRadius * scale
+                        let r = kind.radius * scale
                         guard visible(p, margin: r * 2.5) else { continue }
-                        let creature = Particle(kind: kind, position: p, radius: r, phase: h * 2 * .pi)
-                        drawHaeckel(creature, at: p, in: plane, time: time)
+                        let creature = Particle(kind: .organism(kind), position: p, radius: r, phase: h * 2 * .pi)
+                        drawHaeckel(creature, plan: kind.bodyPlan, at: p, in: plane, time: time)
                     }
                 }
             }
@@ -611,6 +658,9 @@ struct MicroscopeRenderer {
             // Points are stored unwrapped, so draw the whole thread relative
             // to the nearest image of its base.
             let base = hypha.points[0], baseOnScreen = screen(base)
+            // Threads grow 12 points per segment: skip those that can't reach the screen.
+            let reach = CGFloat(hypha.points.count) * 12
+            guard visible(baseOnScreen, margin: reach + 60) else { continue }
             func place(_ point: CGPoint) -> CGPoint {
                 CGPoint(x: baseOnScreen.x + point.x - base.x, y: baseOnScreen.y + point.y - base.y)
             }
@@ -731,9 +781,32 @@ struct MicroscopeRenderer {
     }
 
     private func drawParticle(_ particle: Particle, at p: CGPoint, in context: GraphicsContext, time: Double) {
-        let outline = Color.black.opacity(0.55)
         let r = particle.radius
         switch particle.kind {
+        case .organism(let species):
+            drawOrganism(particle, plan: species.bodyPlan, at: p, in: context, time: time)
+        case .poison:
+            drawPoison(particle, at: p, in: context)
+        case .detritus:
+            drawDetritus(particle, at: p, in: context, time: time)
+        case .nutrient:
+            let fade = max(0, 1 - particle.age / 3)
+            context.fill(Path(ellipseIn: CGRect(x: p.x - r, y: p.y - r, width: r * 2, height: r * 2)),
+                         with: .color(Color(red: 0.3, green: 0.85, blue: 0.95).opacity(0.8 * fade)))
+        case .litter:
+            drawLitter(particle, at: p, in: context)
+        case .pellet:
+            drawPellet(particle, at: p, in: context)
+        case .coccus, .flagellate, .ciliate:
+            drawPrey(particle, at: p, in: context, time: time)
+        }
+    }
+
+    /// Viruses, spores and pollen are drawn here; everything else in `drawHaeckel`.
+    private func drawOrganism(_ particle: Particle, plan: BodyPlan, at p: CGPoint, in context: GraphicsContext, time: Double) {
+        let outline = Color.black.opacity(0.55)
+        let r = particle.radius
+        switch plan {
         case .tailedPhage:
             // Icosahedral head, tail and splayed tail fibres.
             let angle = particle.phase + sin(time + particle.phase) * 0.3
@@ -776,51 +849,47 @@ struct MicroscopeRenderer {
             context.fill(body, with: .color(Color(red: 0.75, green: 0.50, blue: 0.55).opacity(0.5)))
             context.stroke(body, with: .color(outline), lineWidth: 1)
         case .roundSpore, .ovalSpore:
-            let w = particle.kind == .ovalSpore ? r * 2.4 : r * 2
-            let h = particle.kind == .ovalSpore ? r * 1.4 : r * 2
+            let w = plan == .ovalSpore ? r * 2.4 : r * 2
+            let h = plan == .ovalSpore ? r * 1.4 : r * 2
             let shape = Path(ellipseIn: CGRect(x: p.x - w / 2, y: p.y - h / 2, width: w, height: h))
                 .applying(CGAffineTransform(translationX: -p.x, y: -p.y)
                     .concatenating(CGAffineTransform(rotationAngle: particle.phase))
                     .concatenating(CGAffineTransform(translationX: p.x, y: p.y)))
             context.fill(shape, with: .color(Color(red: 0.62, green: 0.48, blue: 0.28).opacity(particle.germinated ? 0.35 : 0.6)))
             context.stroke(shape, with: .color(Color(red: 0.30, green: 0.20, blue: 0.10).opacity(0.8)), lineWidth: 2.2)
-        case .poison:
-            var crystal = Path()
-            for k in 0..<7 {
-                let a = particle.phase + Double(k) / 7 * 2 * .pi
-                let rr = r * CGFloat(0.7 + 0.5 * cellHash(Int(particle.phase * 1000) + k, 3))
-                let v = CGPoint(x: p.x + cos(a) * rr, y: p.y + sin(a) * rr)
-                if k == 0 { crystal.move(to: v) } else { crystal.addLine(to: v) }
-            }
-            crystal.closeSubpath()
-            context.fill(Path(ellipseIn: CGRect(x: p.x - r * 1.8, y: p.y - r * 1.8, width: r * 3.6, height: r * 3.6)),
-                         with: .color(Color(red: 0.7, green: 0.3, blue: 0.1).opacity(0.12)))
-            context.fill(crystal, with: .color(Color(red: 0.25, green: 0.18, blue: 0.12).opacity(0.85)))
-        case .detritus:
-            let shard = Path(roundedRect: CGRect(x: p.x - r, y: p.y - r * 0.5, width: r * 2, height: r), cornerRadius: 2)
-                .applying(CGAffineTransform(translationX: -p.x, y: -p.y)
-                    .concatenating(CGAffineTransform(rotationAngle: particle.phase + time * 0.2))
-                    .concatenating(CGAffineTransform(translationX: p.x, y: p.y)))
-            context.fill(shard, with: .color(Color(red: 0.90, green: 0.62, blue: 0.20).opacity(0.65)))
-            context.stroke(shard, with: .color(outline), lineWidth: 0.8)
-        case .nutrient:
-            let fade = max(0, 1 - particle.age / 3)
-            context.fill(Path(ellipseIn: CGRect(x: p.x - r, y: p.y - r, width: r * 2, height: r * 2)),
-                         with: .color(Color(red: 0.3, green: 0.85, blue: 0.95).opacity(0.8 * fade)))
-        case .diatom, .desmid, .heliozoan, .testateAmoeba,
-             .difflugia, .euglypha, .pinnularia, .keratella, .tardigrade, .nematode, .vorticella,
-             .ironBacteria, .haematococcus, .melosira, .synedra, .copepod, .waterMite,
-             .oribatidMite, .springtail, .proturan, .pauropod:
-            drawHaeckel(particle, at: p, in: context, time: time)
         case .pollen:
             drawPollen(particle, at: p, in: context)
-        case .litter:
-            drawLitter(particle, at: p, in: context)
-        case .pellet:
-            drawPellet(particle, at: p, in: context)
-        case .coccus, .flagellate, .ciliate:
-            drawPrey(particle, at: p, in: context, time: time)
+        case .mycelium, .amoeba:
+            break
+        default:
+            drawHaeckel(particle, plan: plan, at: p, in: context, time: time)
         }
+    }
+
+    private func drawPoison(_ particle: Particle, at p: CGPoint, in context: GraphicsContext) {
+        let r = particle.radius
+        var crystal = Path()
+        for k in 0..<7 {
+            let a = particle.phase + Double(k) / 7 * 2 * .pi
+            let rr = r * CGFloat(0.7 + 0.5 * cellHash(Int(particle.phase * 1000) + k, 3))
+            let v = CGPoint(x: p.x + cos(a) * rr, y: p.y + sin(a) * rr)
+            if k == 0 { crystal.move(to: v) } else { crystal.addLine(to: v) }
+        }
+        crystal.closeSubpath()
+        context.fill(Path(ellipseIn: CGRect(x: p.x - r * 1.8, y: p.y - r * 1.8, width: r * 3.6, height: r * 3.6)),
+                     with: .color(Color(red: 0.7, green: 0.3, blue: 0.1).opacity(0.12)))
+        context.fill(crystal, with: .color(Color(red: 0.25, green: 0.18, blue: 0.12).opacity(0.85)))
+    }
+
+    private func drawDetritus(_ particle: Particle, at p: CGPoint, in context: GraphicsContext, time: Double) {
+        let outline = Color.black.opacity(0.55)
+        let r = particle.radius
+        let shard = Path(roundedRect: CGRect(x: p.x - r, y: p.y - r * 0.5, width: r * 2, height: r), cornerRadius: 2)
+            .applying(CGAffineTransform(translationX: -p.x, y: -p.y)
+                .concatenating(CGAffineTransform(rotationAngle: particle.phase + time * 0.2))
+                .concatenating(CGAffineTransform(translationX: p.x, y: p.y)))
+        context.fill(shard, with: .color(Color(red: 0.90, green: 0.62, blue: 0.20).opacity(0.65)))
+        context.stroke(shard, with: .color(outline), lineWidth: 0.8)
     }
 
     // MARK: Prey
@@ -943,18 +1012,19 @@ struct MicroscopeRenderer {
 
     /// Visible meals: oil droplets in diatoms, starch grains in desmids, food
     /// vacuoles with green prey in the hunters.
-    private func drawMeals(_ particle: Particle, at p: CGPoint, radius r: CGFloat, in context: GraphicsContext) {
+    private func drawMeals(_ particle: Particle, style: BodyPlan.MealStyle, at p: CGPoint, radius r: CGFloat, in context: GraphicsContext) {
+        guard style != .none else { return }
         for k in 0..<particle.meals {
             let a = particle.phase * 3 + Double(k) * 2.4
             let d = r * (0.32 + 0.14 * CGFloat(k % 3))
             let c = CGPoint(x: p.x + cos(a) * d, y: p.y + sin(a) * d)
-            switch particle.kind {
-            case .diatom:
+            switch style {
+            case .oilDroplets:
                 let s = r * 0.09
                 let drop = Path(ellipseIn: CGRect(x: c.x - s, y: c.y - s, width: s * 2, height: s * 2))
                 context.fill(drop, with: .color(Color(red: 0.98, green: 0.82, blue: 0.30).opacity(0.85)))
                 context.stroke(drop, with: .color(ink.opacity(0.5)), lineWidth: 0.5)
-            case .desmid:
+            case .starchGrains:
                 let s = r * 0.07
                 let grain = Path(ellipseIn: CGRect(x: c.x - s, y: c.y - s, width: s * 2, height: s * 2))
                 context.fill(grain, with: .color(.white.opacity(0.85)))
@@ -994,36 +1064,43 @@ struct MicroscopeRenderer {
         }
     }
 
-    private func drawHaeckel(_ particle: Particle, at p: CGPoint, in context: GraphicsContext, time: Double) {
+    private func drawHaeckel(_ particle: Particle, plan: BodyPlan, at p: CGPoint, in context: GraphicsContext, time: Double) {
         // Well-fed creatures swell a little.
         let r = particle.radius * (1 + 0.03 * CGFloat(particle.meals))
-        defer {
-            // Elongated or stalked organisms show their meals in their own drawing.
-            if ![.pinnularia, .nematode, .vorticella, .keratella, .ironBacteria, .haematococcus,
-                 .melosira, .synedra, .copepod, .waterMite, .tardigrade].contains(particle.kind) && !particle.kind.isMesofauna {
-                drawMeals(particle, at: p, radius: r, in: context)
-            }
-        }
-        switch particle.kind {
-        case .diatom:
+        // Elongated, stalked and many-celled organisms show their meals in their own drawing.
+        defer { drawMeals(particle, style: plan.mealStyle, at: p, radius: r, in: context) }
+        switch plan {
+        case .centricDiatom:
             // Centric diatom (after Arachnoidiscus): a glass disc with radial
             // ribs, concentric rings of pores and a central rosette.
+            let look = particle.look
+            let ribCount = max(6, look.count ?? 24)
             let spin = particle.phase + time * 0.05
             let disc = Path(ellipseIn: CGRect(x: p.x - r, y: p.y - r, width: r * 2, height: r * 2))
-            context.fill(disc, with: .color(Color(red: 0.86, green: 0.76, blue: 0.48).opacity(0.45)))
+            // Marginal spines (as in Stephanodiscus).
+            if let spines = look.spines, spines > 0 {
+                var spikes = Path()
+                for k in 0..<spines {
+                    let a = spin + (Double(k) + 0.5) / Double(spines) * 2 * .pi
+                    spikes.move(to: CGPoint(x: p.x + cos(a) * r, y: p.y + sin(a) * r))
+                    spikes.addLine(to: CGPoint(x: p.x + cos(a) * r * 1.16, y: p.y + sin(a) * r * 1.16))
+                }
+                context.stroke(spikes, with: .color(ink.opacity(0.7)), lineWidth: 0.8)
+            }
+            context.fill(disc, with: .color(look.tintColor(default: Color(red: 0.86, green: 0.76, blue: 0.48)).opacity(0.45)))
             context.stroke(disc, with: .color(ink.opacity(0.85)), lineWidth: 1.4)
             context.stroke(Path(ellipseIn: CGRect(x: p.x - r * 0.9, y: p.y - r * 0.9, width: r * 1.8, height: r * 1.8)),
                            with: .color(ink.opacity(0.5)), lineWidth: 0.6)
             var ribs = Path()
-            for k in 0..<24 {
-                let a = spin + Double(k) / 24 * 2 * .pi
+            for k in 0..<ribCount {
+                let a = spin + Double(k) / Double(ribCount) * 2 * .pi
                 ribs.move(to: CGPoint(x: p.x + cos(a) * r * 0.28, y: p.y + sin(a) * r * 0.28))
                 ribs.addLine(to: CGPoint(x: p.x + cos(a) * r * 0.9, y: p.y + sin(a) * r * 0.9))
             }
             context.stroke(ribs, with: .color(ink.opacity(0.55)), lineWidth: 0.6)
             for ring in [0.45, 0.62, 0.78] {
-                for k in 0..<24 {
-                    let a = spin + (Double(k) + 0.5) / 24 * 2 * .pi
+                for k in 0..<ribCount {
+                    let a = spin + (Double(k) + 0.5) / Double(ribCount) * 2 * .pi
                     let d = r * CGFloat(ring)
                     let q = CGPoint(x: p.x + cos(a) * d, y: p.y + sin(a) * d)
                     let s = r * CGFloat(0.035 + 0.02 * ring)
@@ -1031,19 +1108,26 @@ struct MicroscopeRenderer {
                 }
             }
             let rosette = polarPath(at: p, count: 60) { a in r * 0.26 * CGFloat(0.75 + 0.25 * abs(cos(4 * (a - spin)))) }
-            context.fill(rosette, with: .color(Color(red: 0.72, green: 0.56, blue: 0.30).opacity(0.5)))
+            context.fill(rosette, with: .color(look.accentColor(default: Color(red: 0.72, green: 0.56, blue: 0.30)).opacity(0.5)))
             context.stroke(rosette, with: .color(ink.opacity(0.8)), lineWidth: 0.8)
 
-        case .desmid:
+        case .lobedDesmid:
             // Micrasterias: two mirror-image, deeply lobed halves joined at a
             // narrow waist, with a bright green chloroplast.
+            let look = particle.look
+            let lobeCount = Double(max(1, look.count ?? 5)), teethCount = Double(look.spines ?? 40)
+            let depth = Double(look.depth)
             let tilt = particle.phase + sin(time * 0.3 + particle.phase) * 0.15
+            // Longer cells are stretched across the waist before turning.
+            let stretch = CGAffineTransform(translationX: -p.x, y: -p.y)
+                .concatenating(CGAffineTransform(scaleX: look.elongation, y: 1))
+                .concatenating(CGAffineTransform(translationX: p.x, y: p.y))
             let outline = polarPath(at: p, count: 180) { a in
-                // Five lobes per half, tiny teeth at the lobe tips, notches at the waist.
+                // Lobes per half, tiny teeth at the lobe tips, notches at the waist.
                 // Broad, flat-topped lobes separated by narrow, deep incisions.
-                let lobes = pow(abs(cos(5 * a)), 0.3)
-                let teeth = 0.035 * abs(sin(40 * a))
-                var rr = 0.45 + 0.5 * lobes + teeth
+                let lobes = pow(abs(cos(lobeCount * a)), 0.3)
+                let teeth = teethCount > 0 ? 0.035 * abs(sin(teethCount * a)) : 0
+                var rr = (0.95 - 0.5 * depth) + 0.5 * depth * lobes + teeth
                 for waist in [Double.pi / 2, 3 * Double.pi / 2] {
                     var delta = a - waist
                     while delta > .pi { delta -= 2 * .pi }
@@ -1052,12 +1136,12 @@ struct MicroscopeRenderer {
                 }
                 return r * CGFloat(rr)
             }
-            let body = rotated(outline, around: p, by: tilt)
-            context.fill(body, with: .color(Color(red: 0.45, green: 0.68, blue: 0.32).opacity(0.5)))
+            let body = rotated(outline.applying(stretch), around: p, by: tilt)
+            context.fill(body, with: .color(look.tintColor(default: Color(red: 0.45, green: 0.68, blue: 0.32)).opacity(0.5)))
             let inner = rotated(polarPath(at: p, count: 90) { a in
-                r * 0.5 * CGFloat(0.8 + 0.2 * abs(cos(5 * a))) * CGFloat(1 - 0.7 * exp(-pow(abs(sin(a)) - 1, 2) / 0.01))
-            }, around: p, by: tilt)
-            context.fill(inner, with: .color(Color(red: 0.28, green: 0.55, blue: 0.22).opacity(0.45)))
+                r * 0.5 * CGFloat(0.8 + 0.2 * abs(cos(lobeCount * a))) * CGFloat(1 - 0.7 * exp(-pow(abs(sin(a)) - 1, 2) / 0.01))
+            }.applying(stretch), around: p, by: tilt)
+            context.fill(inner, with: .color(look.accentColor(default: Color(red: 0.28, green: 0.55, blue: 0.22)).opacity(0.45)))
             context.stroke(body, with: .color(ink.opacity(0.85)), lineWidth: 1.1)
             var isthmus = Path()
             isthmus.move(to: CGPoint(x: p.x - r * 0.95, y: p.y))
@@ -1066,21 +1150,23 @@ struct MicroscopeRenderer {
 
         case .heliozoan:
             // Sun animalcule: a foamy sphere with long, beaded axopods.
+            let look = particle.look
+            let armCount = max(6, look.count ?? 36)
             let spin = particle.phase + time * 0.04
             var axopods = Path()
-            for k in 0..<36 {
-                let a = spin + Double(k) / 36 * 2 * .pi
-                let len = r * CGFloat(2.1 + 0.25 * cellHash(Int(particle.phase * 100) + k, 5))
+            for k in 0..<armCount {
+                let a = spin + Double(k) / Double(armCount) * 2 * .pi
+                let len = r * CGFloat(2.1 + 0.25 * cellHash(Int(particle.phase * 100) + k, 5)) * look.depth
                 axopods.move(to: CGPoint(x: p.x + cos(a) * r * 0.9, y: p.y + sin(a) * r * 0.9))
                 axopods.addLine(to: CGPoint(x: p.x + cos(a) * len, y: p.y + sin(a) * len))
                 // Tiny granules travelling along the arms.
-                let bead = r * CGFloat(1.1 + 0.9 * ((time * 0.15 + Double(k) * 0.37).truncatingRemainder(dividingBy: 1)))
+                let bead = r * (1 + (CGFloat(1.1 + 0.9 * ((time * 0.15 + Double(k) * 0.37).truncatingRemainder(dividingBy: 1))) - 1) * look.depth)
                 let q = CGPoint(x: p.x + cos(a) * bead, y: p.y + sin(a) * bead)
                 context.fill(Path(ellipseIn: CGRect(x: q.x - 1.1, y: q.y - 1.1, width: 2.2, height: 2.2)), with: .color(ink.opacity(0.6)))
             }
             context.stroke(axopods, with: .color(ink.opacity(0.5)), lineWidth: 0.6)
             let sphere = Path(ellipseIn: CGRect(x: p.x - r, y: p.y - r, width: r * 2, height: r * 2))
-            context.fill(sphere, with: .color(Color(red: 0.93, green: 0.90, blue: 0.80).opacity(0.7)))
+            context.fill(sphere, with: .color(look.tintColor(default: Color(red: 0.93, green: 0.90, blue: 0.80)).opacity(0.7)))
             // Foamy, vacuolated outer layer.
             for k in 0..<18 {
                 let a = spin + Double(k) / 18 * 2 * .pi
@@ -1096,18 +1182,35 @@ struct MicroscopeRenderer {
                                   angle: a + .pi / 2, activity: particle.meals > 0 ? 0.6 : 0, time: time, in: context)
             }
 
-        case .testateAmoeba:
+        case .honeycombTest:
             // Arcella seen from above: an amber dome with a honeycomb of
             // hexagonal facets and a round aperture where pseudopods peek out.
+            let look = particle.look
             let spin = particle.phase
-            let shell = Path(ellipseIn: CGRect(x: p.x - r, y: p.y - r, width: r * 2, height: r * 2))
-            context.fill(shell, with: .color(Color(red: 0.78, green: 0.55, blue: 0.25).opacity(0.55)))
+            // An oval shell is squashed across its long axis (turned with the shell).
+            let oval = CGAffineTransform(translationX: -p.x, y: -p.y)
+                .concatenating(CGAffineTransform(scaleX: 1, y: 1 / look.elongation))
+                .concatenating(CGAffineTransform(rotationAngle: spin))
+                .concatenating(CGAffineTransform(translationX: p.x, y: p.y))
+            // Spines on the back of the shell (as in Centropyxis).
+            if let spines = look.spines, spines > 0 {
+                var spikes = Path()
+                for k in 0..<spines {
+                    let a = .pi * (0.55 + 0.9 * (Double(k) + 0.5) / Double(spines))
+                    spikes.move(to: CGPoint(x: p.x + cos(a) * r * 0.95, y: p.y + sin(a) * r * 0.95))
+                    spikes.addLine(to: CGPoint(x: p.x + cos(a) * r * 1.3, y: p.y + sin(a) * r * 1.3))
+                }
+                context.stroke(spikes.applying(oval), with: .color(ink.opacity(0.75)), style: StrokeStyle(lineWidth: 1.6, lineCap: .round))
+            }
+            let shell = Path(ellipseIn: CGRect(x: p.x - r, y: p.y - r, width: r * 2, height: r * 2)).applying(oval)
+            context.fill(shell, with: .color(look.tintColor(default: Color(red: 0.78, green: 0.55, blue: 0.25)).opacity(0.55)))
             context.drawLayer { comb in
                 comb.clip(to: shell)
-                let s = r * 0.16
+                let s = r * 0.16 * 16 / CGFloat(max(4, look.count ?? 16))
+                let span = max(7, Int(r / (s * 1.3)) + 2)
                 var hexes = Path()
-                for row in -7...7 {
-                    for col in -7...7 {
+                for row in -span...span {
+                    for col in -span...span {
                         let cx = p.x + CGFloat(col) * s * 1.73 + (row % 2 == 0 ? 0 : s * 0.87)
                         let cy = p.y + CGFloat(row) * s * 1.5
                         guard hypot(cx - p.x, cy - p.y) < r * 0.95 else { continue }
@@ -1121,7 +1224,7 @@ struct MicroscopeRenderer {
                 comb.stroke(rotated(hexes, around: p, by: spin), with: .color(ink.opacity(0.35)), lineWidth: 0.5)
             }
             context.stroke(shell, with: .color(ink.opacity(0.9)), lineWidth: 1.6)
-            context.stroke(Path(ellipseIn: CGRect(x: p.x - r * 0.82, y: p.y - r * 0.82, width: r * 1.64, height: r * 1.64)),
+            context.stroke(Path(ellipseIn: CGRect(x: p.x - r * 0.82, y: p.y - r * 0.82, width: r * 1.64, height: r * 1.64)).applying(oval),
                            with: .color(ink.opacity(0.45)), lineWidth: 0.7)
             let aperture = Path(ellipseIn: CGRect(x: p.x - r * 0.3, y: p.y - r * 0.3, width: r * 0.6, height: r * 0.6))
             context.fill(aperture, with: .color(Color(red: 0.92, green: 0.90, blue: 0.82).opacity(0.85)))
@@ -1137,33 +1240,41 @@ struct MicroscopeRenderer {
             context.stroke(pods, with: .color(Color(red: 0.55, green: 0.58, blue: 0.50).opacity(0.8)),
                            style: StrokeStyle(lineWidth: 3, lineCap: .round))
 
-        case .difflugia:
+        case .sandTest:
             drawDifflugia(particle, at: p, radius: r, in: context, time: time)
-        case .euglypha:
+        case .scaleTest:
             drawEuglypha(particle, at: p, radius: r, in: context, time: time)
-        case .pinnularia:
+        case .pennateDiatom:
             drawPinnularia(particle, at: p, radius: r, in: context)
-        case .keratella:
+        case .loricateRotifer:
             drawKeratella(particle, at: p, radius: r, in: context, time: time)
         case .tardigrade:
             drawTardigrade(particle, at: p, radius: r, in: context, time: time)
         case .nematode:
             drawNematode(particle, at: p, radius: r, in: context, time: time)
-        case .vorticella:
+        case .stalkedBell:
             drawVorticella(particle, at: p, radius: r, in: context, time: time)
-        case .ironBacteria:
+        case .ironStalk:
             drawIronBacteria(particle, at: p, radius: r, in: context, time: time)
-        case .haematococcus:
+        case .redCyst:
             drawHaematococcus(particle, at: p, radius: r, in: context, time: time)
-        case .melosira:
+        case .chainDiatom:
             drawMelosira(particle, at: p, radius: r, in: context)
-        case .synedra:
+        case .needleDiatom:
             drawSynedra(particle, at: p, radius: r, in: context)
+        case .composite(let anatomy):
+            drawComposite(particle, anatomy: anatomy, at: p, radius: r, in: context, time: time)
+        case .trichome:
+            drawTrichome(particle, at: p, radius: r, in: context, time: time)
+        case .beadedFilament:
+            drawBeadedFilament(particle, at: p, radius: r, in: context, time: time)
+        case .branchedFilament:
+            drawBranchedFilament(particle, at: p, radius: r, in: context, time: time)
         case .copepod:
             drawCopepod(particle, at: p, radius: r, in: context, time: time)
         case .waterMite:
             drawWaterMite(particle, at: p, radius: r, in: context, time: time)
-        case .oribatidMite:
+        case .boxMite:
             drawOribatidMite(particle, at: p, radius: r, in: context, time: time)
         case .springtail:
             drawSpringtail(particle, at: p, radius: r, in: context, time: time)
@@ -1270,67 +1381,112 @@ struct MicroscopeRenderer {
     /// Haematococcus: a clear, thick-walled cyst whose cell is red when stressed
     /// by poor water and turns green as the water gets cleaner.
     private func drawHaematococcus(_ particle: Particle, at p: CGPoint, radius r: CGFloat, in context: GraphicsContext, time: Double) {
+        let look = particle.look
         let envelope = Path(ellipseIn: CGRect(x: p.x - r, y: p.y - r, width: r * 2, height: r * 2))
-        context.fill(envelope, with: .color(.white.opacity(0.4)))
+        context.fill(envelope, with: .color(look.tintColor(default: .white).opacity(0.4)))
         context.stroke(envelope, with: .color(Color(red: 0.35, green: 0.35, blue: 0.38).opacity(0.55)), lineWidth: 0.9)
         context.stroke(Path(ellipseIn: CGRect(x: p.x - r * 0.9, y: p.y - r * 0.9, width: r * 1.8, height: r * 1.8)),
                        with: .color(.white.opacity(0.7)), lineWidth: 1)
-        let green = min(1, max(0, (world.waterQuality - 0.4) / 0.35))
-        let inner = r * 0.45
-        let core = Color(red: 0.82 - 0.50 * green, green: 0.18 + 0.45 * green, blue: 0.12 + 0.10 * green)
-        let rim = Color(red: 0.92 - 0.45 * green, green: 0.55 + 0.20 * green, blue: 0.25)
-        let cell = Path(ellipseIn: CGRect(x: p.x - inner, y: p.y - inner, width: inner * 2, height: inner * 2))
-        context.fill(cell, with: .radialGradient(Gradient(colors: [core, rim.opacity(0.8)]), center: p, startRadius: 0, endRadius: inner))
-        context.stroke(cell, with: .color(ink.opacity(0.4)), lineWidth: 0.6)
+        let core: Color, rim: Color
+        if let fixed = look.accent {
+            // Species that keep their colour (green coccal algae, orange cysts…).
+            core = Color(fixed)
+            rim = Color(RGB(min(1, fixed.r + 0.15), min(1, fixed.g + 0.15), min(1, fixed.b + 0.1)))
+        } else {
+            let green = min(1, max(0, (world.waterQuality - 0.4) / 0.35))
+            core = Color(red: 0.82 - 0.50 * green, green: 0.18 + 0.45 * green, blue: 0.12 + 0.10 * green)
+            rim = Color(red: 0.92 - 0.45 * green, green: 0.55 + 0.20 * green, blue: 0.25)
+        }
+        // One cell, or a packet of cells that stayed together after dividing.
+        for (c, inner) in Self.cystCells(look.count ?? 1, radius: r) {
+            let q = CGPoint(x: p.x + c.x, y: p.y + c.y)
+            let cell = Path(ellipseIn: CGRect(x: q.x - inner, y: q.y - inner, width: inner * 2, height: inner * 2))
+            context.fill(cell, with: .radialGradient(Gradient(colors: [core, rim.opacity(0.8)]), center: q, startRadius: 0, endRadius: inner))
+            context.stroke(cell, with: .color(ink.opacity(0.4)), lineWidth: 0.6)
+        }
         // A glint of light on the glassy wall.
         context.fill(Path(ellipseIn: CGRect(x: p.x - r * 0.6, y: p.y - r * 0.65, width: r * 0.28, height: r * 0.16)),
                      with: .color(.white.opacity(0.85)))
     }
 
+    /// Centres and radii of the cells inside a cyst envelope: one in the middle,
+    /// a pair, or a packet of up to four.
+    static func cystCells(_ count: Int, radius r: CGFloat) -> [(CGPoint, CGFloat)] {
+        switch count {
+        case ...1: [(.zero, r * 0.45)]
+        case 2: [(CGPoint(x: -r * 0.3, y: 0), r * 0.32), (CGPoint(x: r * 0.3, y: 0), r * 0.32)]
+        case 3: (0..<3).map { k in
+                let a = Double(k) / 3 * 2 * .pi - .pi / 2
+                return (CGPoint(x: cos(a) * r * 0.32, y: sin(a) * r * 0.32), r * 0.3)
+            }
+        default: [(-1.0, -1.0), (1, -1), (-1, 1), (1, 1)].map { (CGPoint(x: $0.0 * r * 0.27, y: $0.1 * r * 0.27), r * 0.25) }
+        }
+    }
+
     /// Melosira: a chain of glass cylinders full of golden-brown chloroplasts.
     private func drawMelosira(_ particle: Particle, at p: CGPoint, radius r: CGFloat, in context: GraphicsContext) {
         let t = localTransform(p, angle: particle.phase)
-        let cells = 5 + Int(cellHash(Int(particle.phase * 100), 61) * 3)
-        let cellLength = r * 2 / CGFloat(cells), height = r * 0.42
+        let look = particle.look
+        let cells = Self.chainCells(particle.phase, look: look)
+        let cellLength = r * 2 / CGFloat(cells), height = r * 0.42 / look.elongation
         let seed = Int(particle.phase * 1000)
         var dots = Path()
+        var links = Path()
         for k in 0..<cells {
             let x = -r + CGFloat(k) * cellLength
             let frustule = Path(roundedRect: CGRect(x: x + 1, y: -height / 2, width: cellLength - 2, height: height),
                                 cornerRadius: height * 0.18).applying(t)
-            context.fill(frustule, with: .color(Color(red: 0.92, green: 0.90, blue: 0.80).opacity(0.55)))
+            context.fill(frustule, with: .color(look.tintColor(default: Color(red: 0.92, green: 0.90, blue: 0.80)).opacity(0.55)))
             context.stroke(frustule, with: .color(ink.opacity(0.7)), lineWidth: 0.9)
+            // Small spines that lock neighbouring cells together (as in Aulacoseira).
+            if let spines = look.spines, spines > 0, k > 0 {
+                for j in 0..<spines {
+                    let y = -height / 2 + height * (CGFloat(j) + 0.5) / CGFloat(spines)
+                    links.move(to: CGPoint(x: x - 3, y: y))
+                    links.addLine(to: CGPoint(x: x + 3, y: y))
+                }
+            }
             for j in 0..<12 {
                 let dx = CGFloat(cellHash(seed + k * 13 + j, 62)) * (cellLength - 8) + 4
                 let dy = (CGFloat(cellHash(seed + k * 13 + j, 63)) - 0.5) * (height - 6)
                 dots.addEllipse(in: CGRect(x: x + dx - 1.6, y: dy - 1.6, width: 3.2, height: 3.2))
             }
         }
-        context.fill(dots.applying(t), with: .color(Color(red: 0.62, green: 0.48, blue: 0.20).opacity(0.85)))
+        context.fill(dots.applying(t), with: .color(look.accentColor(default: Color(red: 0.62, green: 0.48, blue: 0.20)).opacity(0.85)))
+        context.stroke(links.applying(t), with: .color(ink.opacity(0.8)), lineWidth: 1)
+    }
+
+    /// Number of cells in a chain: set by the species, or 5–7 varying between individuals.
+    static func chainCells(_ phase: Double, look: Look) -> Int {
+        look.count ?? 5 + Int(cellHash(Int(phase * 100), 61) * 3)
     }
 
     /// Synedra: a long glass needle with fine striae and two golden plastids.
     private func drawSynedra(_ particle: Particle, at p: CGPoint, radius r: CGFloat, in context: GraphicsContext) {
         let t = localTransform(p, angle: particle.phase)
-        let w = r * 0.09
-        let needle = Path(roundedRect: CGRect(x: -r, y: -w / 2, width: r * 2, height: w), cornerRadius: w / 2).applying(t)
-        context.fill(needle, with: .color(Color(red: 0.94, green: 0.95, blue: 0.92).opacity(0.6)))
+        let look = particle.look
+        let striaeCount = max(4, look.count ?? 20)
+        let w = r * 0.09 / look.elongation
+        let needle = Self.valvePath(length: r * 2, width: w, taper: look.taper).applying(t)
+        context.fill(needle, with: .color(look.tintColor(default: Color(red: 0.94, green: 0.95, blue: 0.92)).opacity(0.6)))
+        var inside = context
+        inside.clip(to: needle)
         for side in [-1.0, 1.0] {
             let plastid = Path(roundedRect: CGRect(x: side < 0 ? -r * 0.8 : r * 0.1, y: -w * 0.3, width: r * 0.7, height: w * 0.6),
                                cornerRadius: w * 0.3).applying(t)
-            context.fill(plastid, with: .color(Color(red: 0.70, green: 0.55, blue: 0.22).opacity(0.6)))
+            inside.fill(plastid, with: .color(look.accentColor(default: Color(red: 0.70, green: 0.55, blue: 0.22)).opacity(0.6)))
         }
         var striae = Path()
-        for k in -20...20 {
-            let x = CGFloat(k) * r / 21
+        for k in -striaeCount...striaeCount {
+            let x = CGFloat(k) * r / CGFloat(striaeCount + 1)
             striae.move(to: CGPoint(x: x, y: -w * 0.45))
             striae.addLine(to: CGPoint(x: x, y: w * 0.45))
         }
-        context.stroke(striae.applying(t), with: .color(ink.opacity(0.25)), lineWidth: 0.4)
+        inside.stroke(striae.applying(t), with: .color(ink.opacity(0.25)), lineWidth: 0.4)
         var glint = Path()
         glint.move(to: CGPoint(x: -r * 0.9, y: -w * 0.25))
         glint.addLine(to: CGPoint(x: r * 0.9, y: -w * 0.25))
-        context.stroke(glint.applying(t), with: .color(.white.opacity(0.9)), lineWidth: 0.6)
+        inside.stroke(glint.applying(t), with: .color(.white.opacity(0.9)), lineWidth: 0.6)
         context.stroke(needle, with: .color(ink.opacity(0.75)), lineWidth: 0.9)
     }
 
@@ -1476,7 +1632,7 @@ struct MicroscopeRenderer {
     // MARK: Organelles
 
     /// Nucleus with a double membrane, pores and a dark nucleolus.
-    private func drawNucleus(at c: CGPoint, radius r: CGFloat, in context: GraphicsContext) {
+    func drawNucleus(at c: CGPoint, radius r: CGFloat, in context: GraphicsContext) {
         let outer = Path(ellipseIn: CGRect(x: c.x - r, y: c.y - r, width: r * 2, height: r * 2))
         context.fill(outer, with: .color(Color(red: 0.62, green: 0.56, blue: 0.80).opacity(0.6)))
         context.stroke(outer, with: .color(ink.opacity(0.7)), lineWidth: 0.9)
@@ -1500,7 +1656,7 @@ struct MicroscopeRenderer {
 
     /// Mitochondrion: a capsule with a folded inner membrane (cristae). It
     /// glows with `activity` (0…1) while it turns food into ATP.
-    private func drawMitochondrion(at c: CGPoint, length: CGFloat, angle: Double, activity: Double,
+    func drawMitochondrion(at c: CGPoint, length: CGFloat, angle: Double, activity: Double,
                                    time: Double, in context: GraphicsContext) {
         let w = length * 0.45
         let toScreen = CGAffineTransform(rotationAngle: angle).concatenating(CGAffineTransform(translationX: c.x, y: c.y))
@@ -1525,7 +1681,7 @@ struct MicroscopeRenderer {
     }
 
     /// Contractile vacuole: slowly fills with water, then empties with a pop.
-    private func drawContractileVacuole(at c: CGPoint, radius r: CGFloat, phase: Double, time: Double,
+    func drawContractileVacuole(at c: CGPoint, radius r: CGFloat, phase: Double, time: Double,
                                         canals: Bool, in context: GraphicsContext) {
         let cycle = (time * 0.3 + phase).truncatingRemainder(dividingBy: 1)
         let size = r * CGFloat(cycle < 0.85 ? cycle / 0.85 : (1 - cycle) / 0.15)
@@ -1545,6 +1701,28 @@ struct MicroscopeRenderer {
 
     // MARK: More soil-water specimens
 
+    /// Outline of a diatom valve centred on the origin along x: a capsule with
+    /// rounded ends (`taper` 0) or a lens narrowing to pointed ends (`taper` 1).
+    static func valvePath(length: CGFloat, width w: CGFloat, taper: CGFloat) -> Path {
+        guard taper > 0 else {
+            return Path(roundedRect: CGRect(x: -length / 2, y: -w / 2, width: length, height: w), cornerRadius: w / 2)
+        }
+        // Flat sides with blunt ends when slightly tapered, a lens when fully tapered.
+        let n = Double(2 + 8 * (1 - min(1, taper))), m = Double(0.5 + 0.7 * min(1, taper))
+        let steps = 48
+        var top: [CGPoint] = [], bottom: [CGPoint] = []
+        for k in 0...steps {
+            let u = -1 + 2 * Double(k) / Double(steps)
+            let half = w / 2 * CGFloat(pow(max(0, 1 - pow(abs(u), n)), m))
+            top.append(CGPoint(x: CGFloat(u) * length / 2, y: -half))
+            bottom.append(CGPoint(x: CGFloat(u) * length / 2, y: half))
+        }
+        return Path { path in
+            path.addLines(top + bottom.reversed())
+            path.closeSubpath()
+        }
+    }
+
     func localTransform(_ p: CGPoint, angle: Double) -> CGAffineTransform {
         CGAffineTransform(rotationAngle: angle).concatenating(CGAffineTransform(translationX: p.x, y: p.y))
     }
@@ -1552,23 +1730,36 @@ struct MicroscopeRenderer {
     /// Difflugia: an urn-shaped shell of glued sand grains, neck towards `phase`.
     private func drawDifflugia(_ particle: Particle, at p: CGPoint, radius r: CGFloat, in context: GraphicsContext, time: Double) {
         let t = localTransform(p, angle: particle.phase)
+        let look = particle.look
+        let neck = look.depth, stretch = look.elongation
+        // Horns on the back of the shell (as in Difflugia corona).
+        if let horns = look.spines, horns > 0 {
+            var spikes = Path()
+            for k in 0..<horns {
+                let a = .pi * (0.6 + 0.8 * (Double(k) + 0.5) / Double(horns))
+                let base = CGPoint(x: CGFloat(cos(a)) * r * 0.8 * 1.1 * stretch - r * 0.15, y: CGFloat(sin(a)) * r * 0.8)
+                spikes.move(to: base)
+                spikes.addLine(to: CGPoint(x: base.x + CGFloat(cos(a)) * r * 0.32, y: base.y + CGFloat(sin(a)) * r * 0.32))
+            }
+            context.stroke(spikes.applying(t), with: .color(ink.opacity(0.75)), style: StrokeStyle(lineWidth: 2, lineCap: .round))
+        }
         let shell = Path { path in
             for k in 0...72 {
                 let a = Double(k) / 72 * 2 * .pi
                 let c = cos(a), s = sin(a)
                 let narrow = pow(max(0, c), 4)
                 let rr = r * CGFloat(0.85 - 0.45 * narrow)
-                let q = CGPoint(x: CGFloat(c) * rr * 1.1 + r * 0.45 * CGFloat(pow(max(0, c), 8)) - r * 0.15, y: CGFloat(s) * rr)
+                let q = CGPoint(x: CGFloat(c) * rr * 1.1 * stretch + r * 0.45 * neck * CGFloat(pow(max(0, c), 8)) - r * 0.15, y: CGFloat(s) * rr)
                 if k == 0 { path.move(to: q) } else { path.addLine(to: q) }
             }
             path.closeSubpath()
         }.applying(t)
-        context.fill(shell, with: .color(Color(red: 0.74, green: 0.64, blue: 0.48).opacity(0.65)))
+        context.fill(shell, with: .color(look.tintColor(default: Color(red: 0.74, green: 0.64, blue: 0.48)).opacity(0.65)))
         context.drawLayer { grains in
             grains.clip(to: shell)
             let seed = Int(particle.phase * 1000)
-            for k in 0..<46 {
-                let gx = (CGFloat(cellHash(seed + k, 1)) * 2 - 1) * r * 1.2
+            for k in 0..<max(0, look.count ?? 46) {
+                let gx = (CGFloat(cellHash(seed + k, 1)) * 2 - 1) * r * 1.2 * max(1, stretch)
                 let gy = (CGFloat(cellHash(seed + k, 2)) * 2 - 1) * r * 0.9
                 let g = r * CGFloat(0.07 + 0.07 * cellHash(seed + k, 3))
                 let grain = Path { path in
@@ -1587,7 +1778,7 @@ struct MicroscopeRenderer {
         context.stroke(shell, with: .color(ink.opacity(0.85)), lineWidth: 1.3)
         // Aperture at the neck, with lobed pseudopods reaching out.
         // The tip of the neck (see the outline above: 1.1 × 0.4r + 0.45r − 0.15r).
-        let mouth = CGPoint(x: r * 0.72, y: 0)
+        let mouth = CGPoint(x: r * Self.difflugiaMouth(look), y: 0)
         var pods = Path()
         for k in 0..<2 {
             let a = Double(k) * 0.7 - 0.35 + sin(time * 0.6 + Double(k)) * 0.2
@@ -1595,16 +1786,38 @@ struct MicroscopeRenderer {
             pods.move(to: mouth)
             pods.addLine(to: CGPoint(x: mouth.x + cos(a) * len, y: mouth.y + sin(a) * len))
         }
-        context.stroke(pods.applying(t), with: .color(Color(red: 0.62, green: 0.66, blue: 0.58).opacity(0.8)),
+        context.stroke(pods.applying(t), with: .color(look.accentColor(default: Color(red: 0.62, green: 0.66, blue: 0.58)).opacity(0.8)),
                        style: StrokeStyle(lineWidth: r * 0.12, lineCap: .round))
+    }
+
+    /// Where the neck of a sand-grain shell opens, in units of the radius
+    /// (the tip of the outline in `drawDifflugia`, slightly inside it).
+    static func difflugiaMouth(_ look: Look) -> CGFloat {
+        0.44 * look.elongation + 0.45 * look.depth - 0.17
     }
 
     /// Euglypha: an oval shell of overlapping glass scales with a toothed opening.
     private func drawEuglypha(_ particle: Particle, at p: CGPoint, radius r: CGFloat, in context: GraphicsContext, time: Double) {
         let t = localTransform(p, angle: particle.phase)
-        let shellRect = CGRect(x: -r, y: -r * 0.62, width: r * 2, height: r * 1.24)
+        let look = particle.look
+        let half = r * 0.62 / look.elongation
+        let shellRect = CGRect(x: -r, y: -half, width: r * 2, height: half * 2)
+        // Long glass spines sticking out between the scales (as in Euglypha strigosa).
+        if let spines = look.spines, spines > 0 {
+            var spikes = Path()
+            for k in 0..<spines {
+                let a = 2 * .pi * (Double(k) + 0.5) / Double(spines)
+                guard cos(a) < 0.75 else { continue }   // none around the aperture
+                let base = CGPoint(x: CGFloat(cos(a)) * r * 0.95, y: CGFloat(sin(a)) * half * 0.95)
+                let n = CGVector(dx: CGFloat(cos(a)) / r, dy: CGFloat(sin(a)) / half)
+                let len = hypot(n.dx, n.dy)
+                spikes.move(to: base)
+                spikes.addLine(to: CGPoint(x: base.x + n.dx / len * r * 0.35, y: base.y + n.dy / len * r * 0.35))
+            }
+            context.stroke(spikes.applying(t), with: .color(ink.opacity(0.55)), lineWidth: 0.8)
+        }
         let shell = Path(ellipseIn: shellRect).applying(t)
-        context.fill(shell, with: .color(Color(red: 0.88, green: 0.90, blue: 0.86).opacity(0.45)))
+        context.fill(shell, with: .color(look.tintColor(default: Color(red: 0.88, green: 0.90, blue: 0.86)).opacity(0.45)))
         drawNucleus(at: CGPoint(x: -r * 0.35, y: 0).applying(t), radius: r * 0.2, in: context)
         context.drawLayer { scales in
             scales.clip(to: shell)
@@ -1635,32 +1848,37 @@ struct MicroscopeRenderer {
             filopodia.move(to: CGPoint(x: r * 1.02, y: 0))
             filopodia.addLine(to: CGPoint(x: r * 1.02 + cos(a) * r * 0.7, y: sin(a) * r * 0.7))
         }
-        context.stroke(filopodia.applying(t), with: .color(Color(red: 0.55, green: 0.60, blue: 0.55).opacity(0.8)), lineWidth: 0.8)
+        context.stroke(filopodia.applying(t), with: .color(look.accentColor(default: Color(red: 0.55, green: 0.60, blue: 0.55)).opacity(0.8)), lineWidth: 0.8)
     }
 
     /// Pinnularia: a boat-shaped diatom with ribbed glass valves and a central raphe.
     private func drawPinnularia(_ particle: Particle, at p: CGPoint, radius r: CGFloat, in context: GraphicsContext) {
         let t = localTransform(p, angle: particle.phase)
-        let length = r * 2, w = r * 0.38
-        let valve = Path(roundedRect: CGRect(x: -length / 2, y: -w / 2, width: length, height: w), cornerRadius: w / 2).applying(t)
-        context.fill(valve, with: .color(Color(red: 0.88, green: 0.80, blue: 0.55).opacity(0.5)))
+        let look = particle.look
+        let ribCount = max(4, look.count ?? 15)
+        let length = r * 2, w = r * 0.38 / look.elongation
+        let valve = Self.valvePath(length: length, width: w, taper: look.taper).applying(t)
+        context.fill(valve, with: .color(look.tintColor(default: Color(red: 0.88, green: 0.80, blue: 0.55)).opacity(0.5)))
+        // Everything inside stays within the valve, however pointed its ends.
+        var inside = context
+        inside.clip(to: valve)
         // Two plate-like chloroplasts along the sides.
         for side in [-1.0, 1.0] {
             let band = Path(roundedRect: CGRect(x: -length * 0.4, y: CGFloat(side) * w * 0.22 - w * 0.12, width: length * 0.8, height: w * 0.24),
                             cornerRadius: w * 0.12).applying(t)
-            context.fill(band, with: .color(Color(red: 0.62, green: 0.48, blue: 0.20).opacity(0.5)))
+            inside.fill(band, with: .color(look.accentColor(default: Color(red: 0.62, green: 0.48, blue: 0.20)).opacity(0.5)))
         }
         // Transverse ribs (costae), slanting towards the centre.
         var ribs = Path()
-        for k in -15...15 where abs(k) > 1 {
-            let x = CGFloat(k) * length / 34
+        for k in -ribCount...ribCount where abs(k) > 1 {
+            let x = CGFloat(k) * length / CGFloat(2 * ribCount + 4)
             let slant = CGFloat(k > 0 ? -1 : 1) * w * 0.08
             ribs.move(to: CGPoint(x: x, y: -w * 0.46))
             ribs.addLine(to: CGPoint(x: x + slant, y: -w * 0.12))
             ribs.move(to: CGPoint(x: x, y: w * 0.46))
             ribs.addLine(to: CGPoint(x: x + slant, y: w * 0.12))
         }
-        context.stroke(ribs.applying(t), with: .color(ink.opacity(0.5)), lineWidth: 0.7)
+        inside.stroke(ribs.applying(t), with: .color(ink.opacity(0.5)), lineWidth: 0.7)
         // Raphe slits, central nodule and end nodules.
         var raphe = Path()
         raphe.move(to: CGPoint(x: -length * 0.45, y: 0))
@@ -1678,6 +1896,7 @@ struct MicroscopeRenderer {
     /// Keratella: a rotifer in a spiny, plated lorica with a beating ciliary crown.
     private func drawKeratella(_ particle: Particle, at p: CGPoint, radius r: CGFloat, in context: GraphicsContext, time: Double) {
         let t = localTransform(p, angle: particle.heading)
+        let look = particle.look
         let lorica = Path { path in
             path.move(to: CGPoint(x: r * 0.6, y: -r * 0.5))
             path.addQuadCurve(to: CGPoint(x: -r * 0.85, y: -r * 0.15), control: CGPoint(x: -r * 0.2, y: -r * 0.75))
@@ -1685,10 +1904,10 @@ struct MicroscopeRenderer {
             path.addQuadCurve(to: CGPoint(x: r * 0.6, y: r * 0.5), control: CGPoint(x: -r * 0.2, y: r * 0.75))
             path.closeSubpath()
         }.applying(t)
-        context.fill(lorica, with: .color(Color(red: 0.86, green: 0.74, blue: 0.48).opacity(0.5)))
+        context.fill(lorica, with: .color(look.tintColor(default: Color(red: 0.86, green: 0.74, blue: 0.48)).opacity(0.5)))
         // Gut with what it has eaten, and the chewing jaws (mastax).
         let gut = Path(ellipseIn: CGRect(x: -r * 0.5, y: -r * 0.2, width: r * 0.6, height: r * 0.4)).applying(t)
-        context.fill(gut, with: .color(Color(red: 0.45, green: 0.55, blue: 0.30).opacity(0.25 + 0.08 * Double(particle.meals))))
+        context.fill(gut, with: .color(look.accentColor(default: Color(red: 0.45, green: 0.55, blue: 0.30)).opacity(0.25 + 0.08 * Double(particle.meals))))
         let chew = CGFloat(sin(time * 8)) * r * 0.03
         var jaws = Path()
         jaws.move(to: CGPoint(x: r * 0.12, y: -r * 0.1 - chew))
@@ -1706,15 +1925,19 @@ struct MicroscopeRenderer {
             plates.addLine(to: CGPoint(x: r * CGFloat(x), y: r * 0.55))
         }
         context.stroke(plates.applying(t), with: .color(ink.opacity(0.35)), lineWidth: 0.6)
-        // Six front spines and a long rear spine.
+        // Front spines (six in Keratella) and a long rear spine.
         var spines = Path()
-        for (k, y) in [-0.5, -0.3, -0.1, 0.1, 0.3, 0.5].enumerated() {
-            let outer = k == 0 || k == 5
+        let front = max(0, look.count ?? 6)
+        for k in 0..<front {
+            let y = front == 1 ? 0 : -0.5 + Double(k) / Double(front - 1)
+            let outer = k == 0 || k == front - 1
             spines.move(to: CGPoint(x: r * 0.6, y: r * CGFloat(y)))
             spines.addLine(to: CGPoint(x: r * (outer ? 1.05 : 0.82), y: r * CGFloat(y) * (outer ? 1.25 : 1.05)))
         }
-        spines.move(to: CGPoint(x: -r * 0.88, y: 0))
-        spines.addLine(to: CGPoint(x: -r * 1.5, y: r * 0.06))
+        if look.depth > 0 {
+            spines.move(to: CGPoint(x: -r * 0.88, y: 0))
+            spines.addLine(to: CGPoint(x: -r * (0.88 + 0.62 * look.depth), y: r * 0.06 * look.depth))
+        }
         context.stroke(spines.applying(t), with: .color(ink.opacity(0.85)), lineWidth: 1.1)
         context.stroke(lorica, with: .color(ink.opacity(0.85)), lineWidth: 1.2)
         // The "wheel organ": two crowns of beating cilia.
@@ -1873,8 +2096,10 @@ struct MicroscopeRenderer {
                 cells.addEllipse(in: CGRect(x: r * (x - s), y: r * (y - s), width: r * s * 2, height: r * s * 1.8))
                 glints.addEllipse(in: CGRect(x: r * (x - s * 0.5), y: r * (y - s * 0.6), width: r * s * 0.6, height: r * s * 0.5))
             }
-            tissue.fill(cells.applying(t, squash: squash), with: .color(Color(red: 0.78, green: 0.60, blue: 0.28).opacity(0.45)))
-            tissue.stroke(cells.applying(t, squash: squash), with: .color(Color(red: 0.38, green: 0.26, blue: 0.10).opacity(0.45)), lineWidth: 0.5)
+            // Warp each path once (the squash is computed point by point) and reuse it.
+            let cellPath = cells.applying(t, squash: squash)
+            tissue.fill(cellPath, with: .color(Color(red: 0.78, green: 0.60, blue: 0.28).opacity(0.45)))
+            tissue.stroke(cellPath, with: .color(Color(red: 0.38, green: 0.26, blue: 0.10).opacity(0.45)), lineWidth: 0.5)
             tissue.fill(glints.applying(t, squash: squash), with: .color(Color(red: 0.98, green: 0.95, blue: 0.80).opacity(0.45)))
         }
 
@@ -1898,9 +2123,10 @@ struct MicroscopeRenderer {
             let y = 0.03 + 0.06 * sin(Double(u) * 13 + Double(seed % 7)) + 0.02 * (CGFloat(cellHash(k + seed, 42)) - 0.5)
             if k == 0 { gut.move(to: CGPoint(x: r * x, y: r * y)) } else { gut.addLine(to: CGPoint(x: r * x, y: r * y)) }
         }
-        context.stroke(gut.applying(t, squash: squash), with: .color(Color(red: 0.42, green: 0.26, blue: 0.10).opacity(0.5 * fed)),
+        let gutPath = gut.applying(t, squash: squash)
+        context.stroke(gutPath, with: .color(Color(red: 0.42, green: 0.26, blue: 0.10).opacity(0.5 * fed)),
                        style: StrokeStyle(lineWidth: r * 0.08, lineCap: .round, lineJoin: .round))
-        context.stroke(gut.applying(t, squash: squash), with: .color(Color(red: 0.22, green: 0.12, blue: 0.05).opacity(0.75 * fed)),
+        context.stroke(gutPath, with: .color(Color(red: 0.22, green: 0.12, blue: 0.05).opacity(0.75 * fed)),
                        style: StrokeStyle(lineWidth: r * 0.035, lineCap: .round, lineJoin: .round))
 
         // Storage cells (orange, rounded) drifting in the body cavity around the gut.
@@ -1919,8 +2145,9 @@ struct MicroscopeRenderer {
             let s = 0.008 + CGFloat(cellHash(k + seed, 36)) * 0.01
             granules.addRect(CGRect(x: r * (x - s), y: r * (y - s), width: r * s * 2, height: r * s * 2))
         }
-        context.fill(storage.applying(t, squash: squash), with: .color(Color(red: 0.82, green: 0.56, blue: 0.20).opacity(0.75)))
-        context.stroke(storage.applying(t, squash: squash), with: .color(Color(red: 0.40, green: 0.26, blue: 0.08).opacity(0.5)), lineWidth: 0.5)
+        let storagePath = storage.applying(t, squash: squash)
+        context.fill(storagePath, with: .color(Color(red: 0.82, green: 0.56, blue: 0.20).opacity(0.75)))
+        context.stroke(storagePath, with: .color(Color(red: 0.40, green: 0.26, blue: 0.08).opacity(0.5)), lineWidth: 0.5)
         context.fill(yellowish.applying(t, squash: squash), with: .color(Color(red: 0.70, green: 0.66, blue: 0.22).opacity(0.7)))
         // Bits of green algae it has sucked out.
         context.fill(granules.applying(t, squash: squash), with: .color(Color(red: 0.42, green: 0.62, blue: 0.18).opacity(0.75)))
@@ -1932,8 +2159,9 @@ struct MicroscopeRenderer {
             gonad.addEllipse(in: CGRect(x: -r * 0.6 + cos(a) * r * 0.04, y: -r * 0.05 + sin(a) * r * 0.04,
                                         width: r * 0.09, height: r * 0.08))
         }
-        context.fill(gonad.applying(t, squash: squash), with: .color(Color(red: 0.66, green: 0.44, blue: 0.30).opacity(0.4)))
-        context.stroke(gonad.applying(t, squash: squash), with: .color(cuticleEdge.opacity(0.45)), lineWidth: 0.6)
+        let gonadPath = gonad.applying(t, squash: squash)
+        context.fill(gonadPath, with: .color(Color(red: 0.66, green: 0.44, blue: 0.30).opacity(0.4)))
+        context.stroke(gonadPath, with: .color(cuticleEdge.opacity(0.45)), lineWidth: 0.6)
 
         // Buccal apparatus. Stylet supports: two cuticular wings beside the tube.
         var supports = Path()
@@ -2030,7 +2258,8 @@ struct MicroscopeRenderer {
     /// Nematode: a slender roundworm wriggling with a travelling wave.
     private func drawNematode(_ particle: Particle, at p: CGPoint, radius r: CGFloat, in context: GraphicsContext, time: Double) {
         let t = localTransform(p, angle: particle.heading)
-        let n = 40, base = r * 0.09
+        let look = particle.look
+        let n = 40, base = r * 0.09 / look.elongation
         let centre = Self.nematodeSpine(radius: r, time: time, phase: particle.phase, segments: n)
         var left: [CGPoint] = [], right: [CGPoint] = []
         // Hydrostatic skeleton: the body bulges where it bends and thins where it
@@ -2048,11 +2277,11 @@ struct MicroscopeRenderer {
             path.addLines(left + right.reversed())
             path.closeSubpath()
         }.applying(t)
-        context.fill(body, with: .color(Color(red: 0.90, green: 0.88, blue: 0.80).opacity(0.75)))
+        context.fill(body, with: .color(look.tintColor(default: Color(red: 0.90, green: 0.88, blue: 0.80)).opacity(0.75)))
         // Gut, and the pharynx with its bulb near the head.
         var gut = Path()
         gut.addLines(Array(centre[4...28]))
-        context.stroke(gut.applying(t), with: .color(Color(red: 0.55, green: 0.45, blue: 0.30).opacity(0.3 + 0.07 * Double(particle.meals))),
+        context.stroke(gut.applying(t), with: .color(look.accentColor(default: Color(red: 0.55, green: 0.45, blue: 0.30)).opacity(0.3 + 0.07 * Double(particle.meals))),
                        lineWidth: base * 0.7)
         var pharynx = Path()
         pharynx.addLines(Array(centre[31...n]))
@@ -2066,6 +2295,7 @@ struct MicroscopeRenderer {
     /// Vorticella: a bell on a stalk anchored at `p`; the stalk coils up when disturbed.
     private func drawVorticella(_ particle: Particle, at p: CGPoint, radius r: CGFloat, in context: GraphicsContext, time: Double) {
         let c = CGFloat(particle.contraction)
+        let look = particle.look
         let dir = CGVector(dx: cos(particle.phase), dy: sin(particle.phase))
         let normal = CGVector(dx: -dir.dy, dy: dir.dx)
         let length = r * 3 * (1 - 0.75 * c)
@@ -2091,11 +2321,11 @@ struct MicroscopeRenderer {
             path.addQuadCurve(to: CGPoint(x: 0, y: r * 0.15), control: CGPoint(x: reach * 0.55, y: r * 0.2))
             path.closeSubpath()
         }.applying(t)
-        context.fill(bell, with: .color(Color(red: 0.82, green: 0.86, blue: 0.84).opacity(0.65)))
+        context.fill(bell, with: .color(look.tintColor(default: Color(red: 0.82, green: 0.86, blue: 0.84)).opacity(0.65)))
         // C-shaped macronucleus, contractile vacuole and food vacuoles.
         var macro = Path()
         macro.addArc(center: CGPoint(x: reach * 0.55, y: 0), radius: r * 0.38, startAngle: .degrees(60), endAngle: .degrees(300), clockwise: false)
-        context.stroke(macro.applying(t), with: .color(Color(red: 0.55, green: 0.48, blue: 0.75).opacity(0.6)),
+        context.stroke(macro.applying(t), with: .color(look.accentColor(default: Color(red: 0.55, green: 0.48, blue: 0.75)).opacity(0.6)),
                        style: StrokeStyle(lineWidth: r * 0.14, lineCap: .round))
         drawContractileVacuole(at: CGPoint(x: reach * 0.75, y: r * 0.35).applying(t), radius: r * 0.12, phase: particle.phase,
                                time: time, canals: false, in: context)
@@ -2108,8 +2338,9 @@ struct MicroscopeRenderer {
         // Ring of beating cilia around the open rim.
         if c < 0.5 {
             var cilia = Path()
-            for k in 0..<14 {
-                let y = -rim + 2 * rim * CGFloat(k) / 13
+            let ciliaCount = max(3, look.count ?? 14)
+            for k in 0..<ciliaCount {
+                let y = -rim + 2 * rim * CGFloat(k) / CGFloat(ciliaCount - 1)
                 let beat = CGFloat(sin(time * 12 - Double(k) * 0.6)) * r * 0.06
                 cilia.move(to: CGPoint(x: reach * 1.05, y: y))
                 cilia.addLine(to: CGPoint(x: reach * 1.05 + r * 0.22, y: y + beat))
@@ -2349,7 +2580,7 @@ struct MicroscopeRenderer {
     Canvas { context, size in
         MicroscopeRenderer(world: world, size: size).drawGallery(in: context, time: 1.3)
     }
-    .frame(width: 1100, height: 1000)
+    .frame(width: 1100, height: 1300)
 }
 
 extension MicrobeWorld {
@@ -2362,6 +2593,64 @@ extension MicrobeWorld {
         rgb.y = min(1, rgb.y + 0.03 * nutrients)
         return rgb
     }
+}
+
+/// Each body plan that species can vary: the original look first, then
+/// looks after real genera that could share the drawing.
+#Preview("Species looks") {
+    let rows: [(BodyPlan, CGFloat, [(String, Look)])] = [
+        (.centricDiatom, 55, [("Cyclotella", .standard),
+                              ("Stephanodiscus", Look(tint: RGB(0.80, 0.78, 0.60), count: 36, spines: 36)),
+                              ("Coscinodiscus", Look(tint: RGB(0.90, 0.84, 0.62), accent: RGB(0.85, 0.75, 0.50), count: 48))]),
+        (.pennateDiatom, 60, [("Pinnularia", .standard),
+                              ("Navicula", Look(count: 22, elongation: 1.3, taper: 0.9)),
+                              ("Stauroneis", Look(accent: RGB(0.55, 0.50, 0.25), count: 18, elongation: 1.1, taper: 0.5))]),
+        (.needleDiatom, 85, [("Ulnaria", .standard),
+                             ("Nitzschia", Look(count: 30, elongation: 0.8, taper: 1)),
+                             ("Asterionella arm", Look(count: 14, elongation: 1.3, taper: 0.3))]),
+        (.chainDiatom, 70, [("Melosira", .standard),
+                            ("Aulacoseira", Look(tint: RGB(0.88, 0.86, 0.74), count: 8, spines: 3, elongation: 1.5)),
+                            ("Fragilaria", Look(accent: RGB(0.55, 0.52, 0.22), count: 10, elongation: 0.7))]),
+        (.lobedDesmid, 60, [("Micrasterias", .standard),
+                            ("Cosmarium", Look(count: 1, spines: 0, elongation: 0.8, depth: 0.25)),
+                            ("Euastrum", Look(tint: RGB(0.50, 0.72, 0.36), count: 3, spines: 0, elongation: 1.3, depth: 0.6))]),
+        (.heliozoan, 40, [("Actinophrys", .standard),
+                          ("Actinosphaerium", Look(tint: RGB(0.90, 0.88, 0.84), count: 60, depth: 0.8)),
+                          ("Raphidiophrys", Look(tint: RGB(0.85, 0.90, 0.75), count: 24, depth: 1.3))]),
+        (.honeycombTest, 48, [("Arcella", .standard),
+                              ("Centropyxis", Look(tint: RGB(0.70, 0.58, 0.38), count: 10, spines: 5, elongation: 1.15)),
+                              ("Arcella (pale)", Look(tint: RGB(0.90, 0.78, 0.50), count: 22))]),
+        (.sandTest, 46, [("Difflugia oblonga", .standard),
+                         ("Difflugia corona", Look(count: 70, spines: 6, elongation: 0.85, depth: 0.4)),
+                         ("Difflugia acuminata", Look(tint: RGB(0.80, 0.72, 0.58), count: 40, elongation: 1.3, depth: 1.3))]),
+        (.scaleTest, 40, [("Euglypha tuberculata", .standard),
+                          ("Euglypha strigosa", Look(spines: 16)),
+                          ("Trinema", Look(tint: RGB(0.90, 0.92, 0.90), elongation: 1.4))]),
+        (.loricateRotifer, 50, [("Keratella cochlearis", .standard),
+                                ("Keratella quadrata", Look(tint: RGB(0.80, 0.70, 0.50), count: 4, depth: 0.5)),
+                                ("Lepadella", Look(tint: RGB(0.90, 0.88, 0.80), count: 0, depth: 0))]),
+        (.redCyst, 26, [("Haematococcus", .standard),
+                        ("Chlorella", Look(accent: RGB(0.30, 0.62, 0.25))),
+                        ("Desmococcus", Look(accent: RGB(0.35, 0.60, 0.22), count: 4))]),
+    ]
+    Canvas { context, size in
+        context.fill(Path(CGRect(origin: .zero, size: size)), with: .color(Color(red: 0.90, green: 0.90, blue: 0.84)))
+        let renderer = MicroscopeRenderer(world: MicrobeWorld(), size: size)
+        let rowHeight = size.height / CGFloat(rows.count)
+        for (row, (plan, radius, looks)) in rows.enumerated() {
+            for (column, (name, look)) in looks.enumerated() {
+                let species = Species(id: name, title: name, icon: "", plate: PlateTitle(name, "", "", ""), fact: "",
+                                      body: plan, look: look, behaviour: .glider(pace: 0), radius: radius,
+                                      abundance: .everywhere(0))
+                let centre = CGPoint(x: size.width * (CGFloat(column) + 0.5) / 3, y: rowHeight * (CGFloat(row) + 0.42))
+                var particle = Particle(kind: .organism(species), position: centre, radius: radius * 0.7, phase: 0.3)
+                particle.meals = 2
+                renderer.drawSpecimen(particle, in: context, time: 1)
+                context.draw(Text(name).font(.caption).italic(), at: CGPoint(x: centre.x, y: rowHeight * (CGFloat(row) + 0.9)))
+            }
+        }
+    }
+    .frame(width: 900, height: 2000)
 }
 
 #Preview("Dive · Air") {
@@ -2392,4 +2681,20 @@ extension CGPoint {
     func applying(_ t: CGAffineTransform, squash: (CGPoint) -> CGPoint) -> CGPoint {
         squash(self).applying(t)
     }
+}
+
+// MARK: - Species looks
+
+extension Particle {
+    /// How this particle's species varies its body plan's drawing.
+    var look: Look { kind.species?.look ?? .standard }
+}
+
+extension Color {
+    init(_ rgb: RGB) { self.init(red: rgb.r, green: rgb.g, blue: rgb.b) }
+}
+
+extension Look {
+    func tintColor(default color: Color) -> Color { tint.map(Color.init) ?? color }
+    func accentColor(default color: Color) -> Color { accent.map(Color.init) ?? color }
 }

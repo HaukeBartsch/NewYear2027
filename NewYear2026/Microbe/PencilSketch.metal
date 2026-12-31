@@ -5,7 +5,7 @@
 //  Turns a colour drawing into a coloured-pencil plate on old paper, for the
 //  field album: wobbly graphite outlines, muted pigment laid down in strokes
 //  that catch on the paper's tooth, hatching in the darker parts, and a
-//  stained, foxed page that darkens towards the book's spine.
+//  stained, foxed page that ages towards its outer edges.
 //
 
 #include <metal_stdlib>
@@ -63,9 +63,11 @@ static float coverAt(SwiftUI::Layer layer, float2 p) {
     paper = mix(paper, paper * float3(0.93, 0.85, 0.72), foxing * 0.5);
     float fibres = noiseS(float2(position.x * 0.9, position.y * 0.08) + seed);
     paper *= 0.985 + 0.03 * fibres;
-    float spineDistance = spine > 0.0 ? 1.0 - uv.x : uv.x;
-    paper *= 1.0 - 0.22 * exp(-spineDistance * 16.0);
+    // Age the outer edges only: the spine edge stays clean, so the pages
+    // meet at the stitched seam rather than in a smudged fold.
     float2 rim = abs(uv - 0.5) * 2.0;
+    bool towardsSpine = spine > 0.0 ? uv.x > 0.5 : uv.x < 0.5;
+    if (towardsSpine) { rim.x = 0.0; }
     paper = mix(paper, paper * float3(0.90, 0.84, 0.72), smoothstep(0.86, 1.0, max(rim.x, rim.y)) * 0.6);
 
     // The drawing.

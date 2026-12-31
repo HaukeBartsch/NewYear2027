@@ -29,11 +29,11 @@ struct ContentView: View {
                     // Top-down focal plane of the active stratum, with the
                     // strata directly above and below faint and out of focus.
                     LayerCanvas(model: model, stratum: model.stratum, depthRange: 1, faintNeighbours: true,
-                                initialZoom: 2.5)
+                                initialZoom: 2.5, paused: diving)
                 case .layer:
-                    LayerCanvas(model: model, stratum: model.stratum)
+                    LayerCanvas(model: model, stratum: model.stratum, paused: diving)
                 case .section:
-                    SectionCanvas(model: model)
+                    SectionCanvas(model: model, paused: diving)
                 }
             }
             .overlay(alignment: .topLeading) {

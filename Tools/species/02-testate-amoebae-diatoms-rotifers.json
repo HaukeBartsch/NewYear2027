@@ -1,0 +1,328 @@
+[
+ {
+  "id": "centropyxis", "title": "Sand-shell amoeba", "icon": "🪨",
+  "latin": "Centropyxis sp.", "family": "Centropyxidae", "group": "Testate amoeba · Arcellinida", "size": "50–200 µm",
+  "fact": "Centropyxis glues sand grains and mineral flakes into a flat, round shell. The opening sits underneath and towards the front, so it creeps along with the shell held over it like a shield. Many species carry spines on the back rim.",
+  "radius": 40, "abundance": {"ground": 3, "topsoil": 3, "stems": 1}, "rarity": "common",
+  "behaviour": {"kind": "creeper", "pace": 3},
+  "anatomy": {
+   "profile": [0.55, 0.8, 0.9, 0.95, 0.95, 0.92, 0.86, 0.75, 0.55],
+   "tint": [0.80, 0.74, 0.60], "fillOpacity": 0.6,
+   "texture": {"kind": "grains", "count": 60},
+   "label": "Shell of glued sand grains",
+   "appendages": [
+    {"kind": "spine", "at": -0.6, "side": "both", "span": 0.5, "count": 3, "length": 0.25, "angle": -40, "label": "Spines on the back rim"},
+    {"kind": "pseudopods", "at": 1, "side": "axial", "count": 3, "length": 0.4, "beat": 0.3, "label": "Pseudopods – it creeps on these"}
+   ],
+   "organelles": [
+    {"kind": "nucleus", "at": -0.25, "size": 0.15, "label": "Nucleus"},
+    {"kind": "foodVacuoles", "at": 0.1, "span": 0.5, "count": 3, "size": 0.1, "drift": 0.3, "label": "Food vacuoles with bacteria and fungal spores"},
+    {"kind": "granules", "at": 0, "span": 0.7, "count": 14, "size": 0.02, "drift": 0.4}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Benthic_taxa_(10.3897-subtbiol.44.77980)_Figure_3.jpg", "license": "CC BY 4.0", "artist": "Angyal D, Cohuo S, Castro-Pérez JM, Mascaró M, Rosas C (2022)"}
+ },
+ {
+  "id": "nebela", "title": "Recycling shell amoeba", "icon": "🏺",
+  "latin": "Nebela sp.", "family": "Hyalospheniidae", "group": "Testate amoeba · Arcellinida", "size": "80–200 µm",
+  "fact": "Nebela builds its flask-shaped shell from second-hand parts: it eats smaller shell amoebae and glues their tiny shell plates into its own. It lives in wet moss and bog moss, where it hunts other protists.",
+  "radius": 44, "abundance": {"ground": 2, "stems": 1, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "creeper", "pace": 3},
+  "anatomy": {
+   "profile": [0.4, 0.55, 0.6, 0.6, 0.55, 0.46, 0.36, 0.27, 0.22], "ends": [1, 0.25],
+   "tint": [0.86, 0.80, 0.62], "fillOpacity": 0.55,
+   "texture": {"kind": "dots", "count": 80},
+   "label": "Shell of plates taken from the amoebae it ate",
+   "appendages": [
+    {"kind": "pseudopods", "at": 1, "side": "axial", "count": 3, "length": 0.35, "beat": 0.3, "label": "Pseudopods out of the narrow opening"}
+   ],
+   "organelles": [
+    {"kind": "nucleus", "at": -0.45, "size": 0.14, "label": "Nucleus"},
+    {"kind": "foodVacuoles", "at": -0.05, "span": 0.4, "count": 3, "size": 0.1, "drift": 0.3, "label": "Food vacuoles"},
+    {"kind": "granules", "at": -0.2, "span": 0.6, "count": 16, "size": 0.02, "drift": 0.4}
+   ]
+  },
+  "source": "a plate in J. Leidy, Fresh-water Rhizopods of North America (1879)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Nebela_Leidy,_1874.jpg", "license": "Public domain", "artist": "J. Leidy (F. V. Hayden survey)"}
+ },
+ {
+  "id": "trinema", "title": "Tiny scale amoeba", "icon": "🥚",
+  "latin": "Trinema sp.", "family": "Trinematidae", "group": "Testate amoeba · Cercozoa", "size": "25–60 µm",
+  "fact": "Trinema is one of the commonest single cells in woodland soil – a gram can hold thousands. It makes its own oval shell from round silica scales, with the opening set off-centre and turned slightly inwards, and reaches out with thread-thin pseudopods to catch bacteria.",
+  "radius": 26, "abundance": {"ground": 3, "topsoil": 4, "roots": 2, "stems": 1}, "rarity": "common",
+  "behaviour": {"kind": "creeper", "pace": 4},
+  "anatomy": {
+   "profile": [0.38, 0.48, 0.52, 0.53, 0.52, 0.5, 0.46, 0.4, 0.33], "ends": [1, 0.7],
+   "tint": [0.92, 0.90, 0.84], "fillOpacity": 0.45,
+   "texture": {"kind": "dots", "count": 40},
+   "label": "Shell of round silica scales it makes itself",
+   "appendages": [
+    {"kind": "filopodia", "at": 1, "side": "axial", "count": 4, "length": 0.5, "beat": 0.4, "label": "Thread-thin pseudopods reaching out of the opening"}
+   ],
+   "organelles": [
+    {"kind": "nucleus", "at": -0.5, "size": 0.16, "label": "Nucleus"},
+    {"kind": "foodVacuoles", "at": 0.1, "span": 0.4, "count": 2, "size": 0.09, "drift": 0.3, "label": "Food vacuoles with bacteria"},
+    {"kind": "contractileVacuole", "at": -0.1, "offset": 0.4, "size": 0.08}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Ameba,_Trinema_Enchelys.jpg", "license": "CC BY-SA 2.0", "artist": "Javier Santander"}
+ },
+ {
+  "id": "hyalosphenia", "title": "Green glass-shell amoeba", "icon": "🫙",
+  "latin": "Hyalosphenia papilio", "family": "Hyalospheniidae", "group": "Testate amoeba · Arcellinida", "size": "110–140 µm",
+  "fact": "Hyalosphenia papilio lives in bog moss inside a clear, flexible shell. It is green because it keeps hundreds of single-celled algae inside it, which feed it with sugar made from light. It cannot stand drying out, so it tells naturalists how wet a bog is.",
+  "radius": 42, "abundance": {"ground": 1}, "rarity": "rare", "thrivesInCleanWater": true,
+  "behaviour": {"kind": "creeper", "pace": 3},
+  "anatomy": {
+   "profile": [0.5, 0.6, 0.62, 0.6, 0.55, 0.48, 0.42, 0.36, 0.33], "ends": [1, 0.12],
+   "tint": [0.90, 0.93, 0.88], "fillOpacity": 0.3,
+   "label": "Clear, flexible shell",
+   "appendages": [
+    {"kind": "pseudopods", "at": 1, "side": "axial", "count": 3, "length": 0.35, "beat": 0.3, "label": "Pseudopods"}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": -0.25, "span": 0.65, "count": 40, "size": 0.05, "color": [0.45, 0.70, 0.25], "drift": 0.2, "label": "Green algae living inside it – they feed it sugar"},
+    {"kind": "nucleus", "at": -0.15, "size": 0.12}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Hyalosphenia_papilio_from_Hawley_Bog_Massachusetts.jpg", "license": "CC BY-SA 4.0", "artist": "Nostriker"}
+ },
+ {
+  "id": "navicula", "title": "Boat diatom", "icon": "🛶",
+  "latin": "Navicula sp.", "family": "Naviculaceae", "group": "Pennate diatom", "size": "10–100 µm",
+  "fact": "Navicula means 'little boat'. It glides by pushing out mucilage through a slit along its glass shell and can reverse without turning. With over a thousand species it is one of the biggest groups of diatoms, found in every puddle and damp soil.",
+  "radius": 30, "abundance": {"ground": 4, "topsoil": 2, "stems": 1}, "rarity": "common", "thrivesInCleanWater": true,
+  "behaviour": {"kind": "glider", "pace": 4},
+  "anatomy": {
+   "profile": [0.06, 0.16, 0.24, 0.28, 0.3, 0.28, 0.24, 0.16, 0.06], "ends": [0.6, 0.6],
+   "tint": [0.88, 0.84, 0.66], "fillOpacity": 0.45,
+   "texture": {"kind": "striae", "count": 24},
+   "label": "Glass shell – rows of fine pores",
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": 0, "span": 0.7, "offset": 0.55, "size": 0.05, "color": [0.75, 0.58, 0.22], "label": "Golden-brown chloroplasts – one along each side"},
+    {"kind": "ribbonChloroplast", "at": 0, "span": 0.7, "offset": -0.55, "size": 0.05, "color": [0.75, 0.58, 0.22]},
+    {"kind": "nucleus", "at": 0, "size": 0.09, "label": "Nucleus – in the bridge across the middle"},
+    {"kind": "oil", "at": 0, "span": 0.6, "count": 2, "size": 0.06, "label": "Oil droplets – its food store"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Al-Handal_et_al_2022_Figure_112.jpg", "license": "CC BY 4.0", "artist": "Adil Y. Al-Handal, Anders Torstensson and Angela Wulff"}
+ },
+ {
+  "id": "nitzschia", "title": "Needle keel diatom", "icon": "🥢",
+  "latin": "Nitzschia sp.", "family": "Bacillariaceae", "group": "Pennate diatom", "size": "20–200 µm",
+  "fact": "Nitzschia is long and slender, and its gliding slit runs along a keel at one edge of the shell. Many species thrive where the water is rich in nutrients and rotting matter, so a crowd of Nitzschia hints at muddy, dirty water.",
+  "radius": 50, "abundance": {"ground": 3, "topsoil": 2}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 6},
+  "anatomy": {
+   "profile": [0.02, 0.05, 0.07, 0.08, 0.085, 0.08, 0.07, 0.05, 0.02], "ends": [0.3, 0.3],
+   "tint": [0.88, 0.84, 0.66], "fillOpacity": 0.45,
+   "texture": {"kind": "striae", "count": 40},
+   "label": "Glass shell",
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": -0.45, "span": 0.35, "size": 0.05, "color": [0.75, 0.58, 0.22], "label": "Chloroplasts – one in each half"},
+    {"kind": "ribbonChloroplast", "at": 0.45, "span": 0.35, "size": 0.05, "color": [0.75, 0.58, 0.22]},
+    {"kind": "granules", "at": 0, "offset": 0.75, "span": 0.9, "count": 22, "size": 0.012, "color": [0.40, 0.36, 0.30], "label": "Keel with the gliding slit"},
+    {"kind": "nucleus", "at": 0, "size": 0.05}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Al-Handal_et_al_2022_Figure_100.jpg", "license": "CC BY 4.0", "artist": "Adil Y. Al-Handal, Anders Torstensson and Angela Wulff"}
+ },
+ {
+  "id": "surirella", "title": "Winged diatom", "icon": "🪶",
+  "latin": "Surirella sp.", "family": "Surirellaceae", "group": "Pennate diatom", "size": "30–300 µm",
+  "fact": "Surirella is egg-shaped, with its gliding slit running all the way round the rim on low wings. Ribs reaching in from the rim give it the look of a feather. It lives on the surface of mud and slowly rocks as it glides.",
+  "radius": 40, "abundance": {"ground": 2}, "rarity": "uncommon", "thrivesInCleanWater": true,
+  "behaviour": {"kind": "glider", "pace": 3},
+  "anatomy": {
+   "profile": [0.25, 0.42, 0.5, 0.54, 0.55, 0.53, 0.48, 0.38, 0.2], "ends": [1, 0.8],
+   "tint": [0.88, 0.84, 0.66], "fillOpacity": 0.45,
+   "texture": {"kind": "striae", "count": 14},
+   "label": "Ribs reaching in from the winged rim",
+   "motion": {"rocking": 8, "frequency": 0.3},
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": 0, "span": 0.75, "size": 0.32, "color": [0.75, 0.58, 0.22], "label": "Golden-brown chloroplast"},
+    {"kind": "nucleus", "at": 0.05, "size": 0.09},
+    {"kind": "oil", "at": 0, "span": 0.6, "count": 3, "size": 0.06, "label": "Oil droplets"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Al-Handal_et_al_2022_Figure_105.jpg", "license": "CC BY 4.0", "artist": "Adil Y. Al-Handal, Anders Torstensson and Angela Wulff"}
+ },
+ {
+  "id": "cymbella", "title": "Banana diatom", "icon": "🍌",
+  "latin": "Cymbella sp.", "family": "Cymbellaceae", "group": "Pennate diatom", "size": "20–150 µm",
+  "fact": "Cymbella is bent like a banana: one side of the shell is arched, the other almost straight. It often sits on a stalk of jelly on stones and water plants, but can let go and glide. It prefers clean, clear water.",
+  "radius": 38, "abundance": {"ground": 2, "stems": 1}, "rarity": "uncommon", "thrivesInCleanWater": true,
+  "behaviour": {"kind": "glider", "pace": 3},
+  "anatomy": {
+   "profile": [0.05, 0.14, 0.2, 0.24, 0.25, 0.24, 0.2, 0.14, 0.05], "ends": [0.5, 0.5], "bend": 0.2,
+   "tint": [0.88, 0.84, 0.66], "fillOpacity": 0.45,
+   "texture": {"kind": "striae", "count": 26},
+   "label": "Glass shell – arched on one side",
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": 0, "span": 0.8, "size": 0.14, "color": [0.72, 0.52, 0.18], "label": "Golden-brown chloroplast"},
+    {"kind": "nucleus", "at": 0, "size": 0.08},
+    {"kind": "oil", "at": 0.1, "span": 0.5, "count": 2, "size": 0.05}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Cymbella_27455569.png", "license": "CC BY-SA 4.0", "artist": "Wendy St. John"}
+ },
+ {
+  "id": "gomphonema", "title": "Club diatom", "icon": "🏏",
+  "latin": "Gomphonema sp.", "family": "Gomphonemataceae", "group": "Pennate diatom", "size": "15–80 µm",
+  "fact": "Gomphonema is shaped like a club, broad at one end and narrow at the other. With its narrow end it builds branching stalks of jelly, so a colony stands like a tiny tree on stones and moss. Cells that break free glide away.",
+  "radius": 30, "abundance": {"ground": 2, "stems": 1}, "rarity": "common", "thrivesInCleanWater": true,
+  "behaviour": {"kind": "glider", "pace": 3},
+  "anatomy": {
+   "profile": [0.06, 0.12, 0.16, 0.2, 0.23, 0.26, 0.28, 0.27, 0.2], "ends": [0.6, 1],
+   "tint": [0.88, 0.84, 0.66], "fillOpacity": 0.45,
+   "texture": {"kind": "striae", "count": 22},
+   "label": "Club-shaped glass shell",
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": 0.1, "span": 0.75, "size": 0.16, "color": [0.75, 0.58, 0.22], "label": "Golden-brown chloroplast"},
+    {"kind": "nucleus", "at": 0.05, "size": 0.08},
+    {"kind": "oil", "at": 0.3, "span": 0.4, "count": 2, "size": 0.05, "label": "Oil droplets"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Diatoms_(10.3897-BDJ.10.e89405)_Figure_2.png", "license": "CC BY 4.0", "artist": "Neplyukhina et al. (2022)"}
+ },
+ {
+  "id": "hantzschia", "title": "Soil diatom", "icon": "📏",
+  "latin": "Hantzschia amphioxys", "family": "Bacillariaceae", "group": "Pennate diatom · soil", "size": "20–100 µm",
+  "fact": "Hantzschia amphioxys is one of the commonest diatoms in soil rather than water. It glides through the water films between soil crumbs and survives weeks of drought, waking up again after rain.",
+  "radius": 36, "abundance": {"topsoil": 3, "ground": 2, "roots": 1, "stems": 1}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 5},
+  "anatomy": {
+   "profile": [0.14, 0.16, 0.17, 0.17, 0.17, 0.17, 0.17, 0.16, 0.14], "ends": [0.25, 0.25], "bend": 0.06,
+   "tint": [0.90, 0.88, 0.76], "fillOpacity": 0.4,
+   "texture": {"kind": "striae", "count": 34},
+   "label": "Glass shell, seen from the side",
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.45, "count": 2, "size": 0.13, "color": [0.85, 0.65, 0.20], "label": "Two golden chloroplasts"},
+    {"kind": "nucleus", "at": 0, "size": 0.06},
+    {"kind": "granules", "at": 0, "offset": -0.8, "span": 0.9, "count": 24, "size": 0.01, "color": [0.40, 0.36, 0.30], "label": "Keel with the gliding slit"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Hantzschia_345321712.jpg", "license": "CC0", "artist": "onotole"}
+ },
+ {
+  "id": "lecane", "title": "Armoured rotifer", "icon": "🛡️",
+  "latin": "Lecane sp.", "family": "Lecanidae", "group": "Rotifera · monogonont", "size": "80–200 µm",
+  "fact": "Lecane wears a flat shell of stiffened skin and steers with a pair of long toes. It scurries over decaying leaves and through moss, combing up bacteria and algae with its small wheel organ. There are around 200 species.",
+  "radius": 40, "abundance": {"ground": 2, "stems": 1, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 10, "gait": "steady", "menu": ["coccus", "flagellate"]},
+  "anatomy": {
+   "profile": [0.35, 0.55, 0.65, 0.7, 0.72, 0.7, 0.65, 0.55, 0.4], "ends": [1, 0.6],
+   "tint": [0.90, 0.86, 0.72], "fillOpacity": 0.5, "cuticle": 0.16,
+   "texture": {"kind": "dots", "count": 50},
+   "label": "Lorica – a flat shell of stiffened skin",
+   "appendages": [
+    {"kind": "corona", "at": 1, "count": 10, "length": 0.22, "beat": 3, "width": 0.5, "label": "Wheel organ"},
+    {"kind": "toes", "at": -1, "side": "axial", "count": 2, "length": 0.45, "angle": 6, "beat": 0.8, "sweep": 10, "label": "Long toes – it pushes off and steers with them"}
+   ],
+   "organelles": [
+    {"kind": "mastax", "at": 0.55, "size": 0.1, "label": "Mastax – jaws"},
+    {"kind": "gut", "at": -0.05, "span": 0.4, "size": 0.12, "label": "Gut"},
+    {"kind": "eyes", "at": 0.8, "size": 0.035, "color": [0.70, 0.15, 0.10], "label": "Eyespot"},
+    {"kind": "eggs", "at": -0.45, "offset": 0.35, "size": 0.12}
+   ]
+  },
+  "source": "a drawing by H. S. Jennings (1901)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:FMIB_40447_Cathypna_ungulata_Gosse_Side_view.jpeg", "license": "Public domain", "artist": "Herbert Spencer Jennings"}
+ },
+ {
+  "id": "rotaria", "title": "Telescope rotifer", "icon": "🔭",
+  "latin": "Rotaria sp.", "family": "Philodinidae", "group": "Rotifera · bdelloid", "size": "0.3–1.5 mm stretched out",
+  "fact": "Rotaria can stretch to several times its contracted length, sliding its body rings out like a telescope. It has two red eyes on its snout and, unlike most rotifers, gives birth to live young. Like all bdelloids it is an all-female group.",
+  "radius": 80, "abundance": {"ground": 2, "stems": 2, "branches": 1, "topsoil": 1}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 11, "gait": "steady", "menu": ["coccus", "flagellate"]},
+  "anatomy": {
+   "profile": [0.04, 0.08, 0.12, 0.18, 0.24, 0.26, 0.22, 0.15, 0.13], "segments": 12, "segmentDepth": 0.07,
+   "tint": [0.88, 0.84, 0.74], "fillOpacity": 0.55, "cuticle": 0.12,
+   "label": "Body rings – they slide into each other",
+   "motion": {"peristalsis": 0.06, "contraction": 0.45, "contractionPeriod": 5, "undulation": 0.06, "waves": 0.7, "frequency": 0.4},
+   "appendages": [
+    {"kind": "corona", "at": 1, "count": 18, "length": 0.3, "beat": 3, "width": 0.5, "label": "Wheel organ – two crowns of cilia"},
+    {"kind": "toes", "at": -1, "side": "axial", "count": 3, "length": 0.1, "angle": 25, "label": "Toes"},
+    {"kind": "spine", "at": -0.82, "length": 0.1, "angle": -40, "label": "Spurs on the foot"}
+   ],
+   "organelles": [
+    {"kind": "eyes", "at": 0.85, "size": 0.025, "color": [0.75, 0.12, 0.08], "label": "Two red eyes on the snout"},
+    {"kind": "mastax", "at": 0.55, "size": 0.08, "label": "Mastax – grinding jaws"},
+    {"kind": "gut", "at": 0.1, "span": 0.4, "size": 0.09, "label": "Gut"},
+    {"kind": "eggs", "at": -0.15, "offset": 0.3, "size": 0.12, "label": "A young one – it is born alive"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Rotaria_macrura.jpg", "license": "CC0", "artist": "Tomas Pocius"}
+ },
+ {
+  "id": "adineta", "title": "Gliding moss rotifer", "icon": "🧹",
+  "latin": "Adineta sp.", "family": "Adinetidae", "group": "Rotifera · bdelloid", "size": "0.2–0.4 mm",
+  "fact": "Adineta never swims. Its wheel organ does not spin: instead it glides head-first on a flat, ciliated face and rakes up bacteria. It survives complete drying in moss, and has picked up hundreds of genes from bacteria and fungi.",
+  "radius": 62, "abundance": {"stems": 3, "branches": 2, "treetops": 1, "ground": 2, "topsoil": 1}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 8, "gait": "plodding", "menu": ["coccus"]},
+  "anatomy": {
+   "profile": [0.06, 0.12, 0.18, 0.22, 0.24, 0.24, 0.25, 0.3, 0.3], "ends": [1, 0.6], "segments": 8, "segmentDepth": 0.06,
+   "tint": [0.90, 0.88, 0.80], "fillOpacity": 0.5, "cuticle": 0.12,
+   "label": "Body rings",
+   "motion": {"peristalsis": 0.05, "contraction": 0.2, "contractionPeriod": 7, "undulation": 0.03, "waves": 0.6, "frequency": 0.4},
+   "appendages": [
+    {"kind": "cilia", "at": 0.85, "side": "both", "span": 0.25, "count": 14, "length": 0.06, "beat": 5, "label": "Ciliated face – it glides on it and rakes up bacteria"},
+    {"kind": "toes", "at": -1, "side": "axial", "count": 2, "length": 0.14, "angle": 30, "label": "Toes"}
+   ],
+   "organelles": [
+    {"kind": "mastax", "at": 0.45, "size": 0.09, "label": "Mastax – jaws"},
+    {"kind": "gut", "at": -0.15, "span": 0.4, "size": 0.12, "label": "Gut"},
+    {"kind": "granules", "at": 0, "span": 0.6, "count": 14, "size": 0.015, "drift": 0.3}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Adineta_beysunae_(10.3897-zookeys.941.50465)_Figure_3.jpg", "license": "CC BY 4.0", "artist": "Zeng Y, Wei N, Wang Q, Iakovenko NS, Li Y, Yang Y (2020)"}
+ },
+ {
+  "id": "chaetonotus", "title": "Hairy-back", "icon": "🦔",
+  "latin": "Chaetonotus sp.", "family": "Chaetonotidae", "group": "Gastrotricha", "size": "70–300 µm",
+  "fact": "Gastrotrichs like Chaetonotus are among the smallest animals, no bigger than many single cells. They glide on bands of cilia on the belly, their back is covered in spined scales, and a forked tail with glue glands holds them in place. Most live only a few weeks.",
+  "radius": 48, "abundance": {"ground": 2, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 10, "gait": "steady", "menu": ["coccus", "detritus"]},
+  "anatomy": {
+   "profile": [0.05, 0.16, 0.2, 0.22, 0.22, 0.2, 0.16, 0.18, 0.2], "ends": [0.4, 1],
+   "tint": [0.88, 0.86, 0.80], "fillOpacity": 0.55, "cuticle": 0.1,
+   "texture": {"kind": "dots", "count": 70},
+   "label": "Scales, each with a spine",
+   "motion": {"undulation": 0.02, "waves": 0.8, "frequency": 0.5},
+   "appendages": [
+    {"kind": "bristles", "at": -0.1, "side": "both", "span": 0.85, "count": 24, "length": 0.12, "angle": -40, "width": 0.6, "label": "Spined scales"},
+    {"kind": "cilia", "at": 0.9, "side": "both", "span": 0.1, "count": 6, "length": 0.08, "beat": 5, "label": "Tufts of cilia on the head"},
+    {"kind": "toes", "at": -1, "side": "axial", "count": 2, "length": 0.18, "angle": 25, "label": "Forked tail with glue glands"}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": -0.2, "span": 0.4, "count": 16, "size": 0.051, "color": [0.9, 0.85, 0.65], "label": "Gut cells packed with food"},
+    {"kind": "gut", "at": 0, "span": 0.6, "size": 0.07, "label": "Straight gut"},
+    {"kind": "eggs", "at": -0.2, "offset": 0.3, "size": 0.12, "label": "A single big egg"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Chaetonotus_(Captochaetus)_robustus.jpg", "license": "CC BY 4.0", "artist": "Maria Balsamo"}
+ },
+ {
+  "id": "aeolosoma", "title": "Jewel worm", "icon": "🪱",
+  "latin": "Aeolosoma sp.", "family": "Aeolosomatidae", "group": "Annelida · Aeolosomatidae", "size": "1–10 mm (a chain of buds)",
+  "fact": "Aeolosoma is a tiny worm with coloured oil droplets sparkling in its skin – green, yellow or red. A broad head lobe covered in cilia sweeps food into its mouth. Instead of laying eggs it usually buds new worms off its tail, so it is often found as a little chain.",
+  "radius": 90, "abundance": {"ground": 1, "topsoil": 1}, "rarity": "rare",
+  "behaviour": {"kind": "grazer", "pace": 7, "gait": "steady", "menu": ["coccus", "detritus"]},
+  "anatomy": {
+   "profile": [0.04, 0.07, 0.08, 0.08, 0.085, 0.085, 0.09, 0.11, 0.16], "ends": [0.6, 1], "segments": 10, "segmentDepth": 0.06,
+   "tint": [0.92, 0.90, 0.84], "fillOpacity": 0.5, "cuticle": 0.1,
+   "label": "Segments",
+   "motion": {"peristalsis": 0.06, "undulation": 0.08, "waves": 1.2, "frequency": 0.4},
+   "appendages": [
+    {"kind": "cilia", "at": 0.92, "side": "both", "span": 0.12, "count": 14, "length": 0.05, "beat": 5, "label": "Ciliated head lobe – sweeps food into the mouth"},
+    {"kind": "bristles", "at": -0.1, "side": "both", "span": 0.8, "count": 18, "length": 0.12, "angle": -20, "width": 0.6, "label": "Bundles of long bristles"}
+   ],
+   "organelles": [
+    {"kind": "oil", "at": 0, "span": 0.85, "count": 14, "size": 0.035, "color": [0.55, 0.75, 0.35], "label": "Coloured oil droplets in the skin"},
+    {"kind": "gut", "at": -0.1, "span": 0.7, "size": 0.05, "label": "Gut"}
+   ]
+  },
+  "source": "a figure in Ottův slovník naučný (1888–1909)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Ott%C5%AFv_slovn%C3%ADk_nau%C4%8Dn%C3%BD_-_obr%C3%A1zek_%C4%8D._070.jpg", "license": "Public domain", "artist": "Ottův slovník naučný"}
+ }
+]

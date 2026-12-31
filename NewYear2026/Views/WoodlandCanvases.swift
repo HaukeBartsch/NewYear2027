@@ -716,6 +716,8 @@ struct LayerCanvas: View {
     var faintNeighbours = false
     /// Zoom the view starts at, so the first look already shows some detail.
     var initialZoom: CGFloat = 1
+    /// Stops redrawing while the view is covered (e.g. during a microbe dive).
+    var paused = false
 
     /// Pan offset from dragging (when not positioning by touch).
     @State private var pan: CGSize = .zero
@@ -762,7 +764,7 @@ struct LayerCanvas: View {
 
     var body: some View {
         GeometryReader { proxy in
-            TimelineView(.animation(minimumInterval: 1 / 20)) { timeline in
+            TimelineView(.animation(minimumInterval: 1 / 20, paused: paused)) { timeline in
                 let time = timeline.date.timeIntervalSinceReferenceDate
                 let camera = camera(in: proxy.size, time: time)
                 ZStack {
@@ -972,6 +974,8 @@ struct LayerCanvas: View {
 
 struct SectionCanvas: View {
     let model: GameModel
+    /// Stops redrawing while the view is covered (e.g. during a microbe dive).
+    var paused = false
 
     /// Relative heights of the strata bands, top to bottom.
     private static let bandHeights: [Stratum: CGFloat] = [
@@ -982,7 +986,7 @@ struct SectionCanvas: View {
     private typealias Bands = [Stratum: (y: CGFloat, h: CGFloat)]
 
     var body: some View {
-        TimelineView(.animation(minimumInterval: 1 / 15)) { timeline in
+        TimelineView(.animation(minimumInterval: 1 / 15, paused: paused)) { timeline in
             let time = timeline.date.timeIntervalSinceReferenceDate
             ZStack {
                 Canvas { context, size in

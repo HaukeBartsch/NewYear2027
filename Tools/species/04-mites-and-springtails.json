@@ -1,0 +1,122 @@
+[
+ {
+  "id": "nothrus", "title": "Bristly moss mite", "icon": "🪲",
+  "latin": "Nothrus sp.", "family": "Nothridae", "group": "Acari · Oribatida", "size": "0.7–1.2 mm",
+  "fact": "Nothrus is a slow, dark-brown beetle mite that chews decaying leaves and fungal threads. Like many beetle mites it can live for a year or more, and young mites carry their old moulted skins stacked on their backs.",
+  "radius": 80, "abundance": {"ground": 2, "topsoil": 2, "stems": 1}, "rarity": "common",
+  "behaviour": {"kind": "litterFeeder", "pace": 7, "defence": "none"},
+  "anatomy": {
+   "profile": [0.3, 0.42, 0.46, 0.47, 0.47, 0.46, 0.42, 0.34, 0.24], "ends": [1, 0.6],
+   "tint": [0.42, 0.30, 0.18], "fillOpacity": 0.85, "cuticle": 0.08,
+   "texture": {"kind": "ribs", "count": 4},
+   "label": "Hard, dark armour",
+   "appendages": [
+    {"kind": "leg", "at": 0.35, "side": "both", "span": 0.35, "count": 4, "length": 0.55, "joints": 3, "beat": 1.2, "sweep": 20, "claws": 1, "label": "Eight legs"},
+    {"kind": "bristles", "at": -0.2, "side": "both", "span": 0.7, "count": 7, "length": 0.22, "angle": -30, "width": 0.8, "label": "Stiff bristles on the back"},
+    {"kind": "antenna", "at": 0.95, "side": "both", "count": 1, "length": 0.2, "joints": 2, "angle": 50, "beat": 1.5, "sweep": 15, "label": "Palps"}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": -0.1, "span": 0.45, "size": 0.12, "color": [0.25, 0.18, 0.10], "label": "Gut full of leaf litter"}
+   ]
+  },
+  "source": "a plate by H. Nicolet in Archives du Muséum (1855)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Acariens_terrestres_N118_w1150_(9472523944).jpg", "license": "CC BY 2.0", "artist": "H. Nicolet (drawing), Lebrun (engraving)"}
+ },
+ {
+  "id": "pergamasus", "title": "Hunting mite", "icon": "🕷️",
+  "latin": "Pergamasus sp.", "family": "Parasitidae", "group": "Acari · Mesostigmata", "size": "0.8–1.5 mm",
+  "fact": "Pergamasus is a fast, long-legged hunter of the leaf litter. It holds its first pair of legs up like feelers, taps its way towards springtails, roundworms and insect eggs, and seizes them with pincer-like jaws.",
+  "radius": 75, "abundance": {"ground": 1, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "creeper", "pace": 28},
+  "anatomy": {
+   "profile": [0.36, 0.5, 0.56, 0.58, 0.58, 0.56, 0.5, 0.4, 0.24], "ends": [1, 0.5],
+   "tint": [0.78, 0.50, 0.30], "fillOpacity": 0.8, "cuticle": 0.08,
+   "texture": {"kind": "dots", "count": 60},
+   "label": "Shield on the back",
+   "appendages": [
+    {"kind": "antenna", "at": 0.8, "side": "both", "count": 1, "length": 0.95, "joints": 4, "angle": 55, "beat": 2.5, "sweep": 25, "label": "First legs – held up and tapped like feelers"},
+    {"kind": "leg", "at": 0.05, "side": "both", "span": 0.35, "count": 3, "length": 0.8, "joints": 3, "beat": 2.5, "sweep": 25, "claws": 2, "label": "Walking legs"},
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 0.2, "joints": 2, "angle": 25, "label": "Pincer jaws"}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": -0.1, "span": 0.55, "count": 22, "size": 0.06, "color": [0.88, 0.62, 0.38], "label": "Fat cells – food reserves"},
+    {"kind": "gut", "at": -0.1, "span": 0.45, "size": 0.14, "color": [0.55, 0.30, 0.15], "label": "Gut"}
+   ]
+  },
+  "source": "a drawing by A. C. Oudemans",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.980_-_Pergamasus_(spec.)_-_Mites_-_Collection_Anthonie_Cornelis_Oudemans.jpeg", "license": "CC0", "artist": "Anthonie Cornelis Oudemans"}
+ },
+ {
+  "id": "entomobrya", "title": "Hairy springtail", "icon": "🦗",
+  "latin": "Entomobrya sp.", "family": "Entomobryidae", "group": "Collembola", "size": "1–3 mm",
+  "fact": "Entomobrya is a slender, hairy springtail with long antennae, often patterned in bands. Under its belly a long fork is folded and latched; released, it slams against the ground and flings the animal many times its length out of danger.",
+  "radius": 95, "abundance": {"ground": 1, "stems": 2, "branches": 1, "treetops": 1}, "rarity": "common",
+  "behaviour": {"kind": "litterFeeder", "pace": 22, "defence": "jump"},
+  "anatomy": {
+   "profile": [0.12, 0.17, 0.2, 0.21, 0.21, 0.2, 0.18, 0.16, 0.15], "ends": [0.8, 1], "segments": 9, "segmentDepth": 0.05,
+   "tint": [0.82, 0.74, 0.55], "fillOpacity": 0.8, "cuticle": 0.14,
+   "texture": {"kind": "dots", "count": 60},
+   "label": "Body covered in hairs and scales",
+   "appendages": [
+    {"kind": "leg", "at": 0.55, "side": "both", "span": 0.15, "count": 3, "length": 0.35, "joints": 3, "beat": 3, "sweep": 25, "claws": 1, "label": "Six legs"},
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 0.8, "joints": 4, "angle": 30, "beat": 1.5, "sweep": 15, "label": "Long antennae"},
+    {"kind": "toes", "at": -1, "side": "axial", "count": 2, "length": 0.55, "angle": 8, "label": "Springing fork – snaps down to fling it away"},
+    {"kind": "bristles", "at": -0.1, "side": "both", "span": 0.8, "count": 8, "length": 0.15, "angle": -20, "width": 0.6}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": -0.2, "span": 0.6, "count": 29, "size": 0.051, "color": [0.92, 0.82, 0.55], "label": "Fat body – stores food for moulting"},
+    {"kind": "eyes", "at": 0.85, "offset": 0.5, "size": 0.035, "color": [0.15, 0.12, 0.10], "label": "Eye patches"},
+    {"kind": "gut", "at": -0.1, "span": 0.55, "size": 0.07, "color": [0.45, 0.35, 0.20], "label": "Gut"}
+   ]
+  },
+  "source": "a figure in the Encyclopædia Britannica (1911)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:1911_Britannica-Aptera-Collembola.png", "license": "Public domain", "artist": "Encyclopædia Britannica (1911)"}
+ },
+ {
+  "id": "hypogastrura", "title": "Snow flea", "icon": "❄️",
+  "latin": "Hypogastrura sp.", "family": "Hypogastruridae", "group": "Collembola", "size": "1–2 mm",
+  "fact": "Hypogastrura is a stout, blue-black springtail with short legs and a short fork. Sometimes millions swarm onto puddles or even snow on mild winter days – which is why some are called snow fleas.",
+  "radius": 70, "abundance": {"ground": 2, "topsoil": 2}, "rarity": "uncommon",
+  "behaviour": {"kind": "litterFeeder", "pace": 14, "defence": "jump"},
+  "anatomy": {
+   "profile": [0.14, 0.2, 0.24, 0.26, 0.27, 0.26, 0.24, 0.22, 0.2], "ends": [1, 1], "segments": 9, "segmentDepth": 0.07,
+   "tint": [0.28, 0.27, 0.35], "fillOpacity": 0.9, "cuticle": 0.08,
+   "label": "Stout, blue-black body",
+   "appendages": [
+    {"kind": "leg", "at": 0.55, "side": "both", "span": 0.15, "count": 3, "length": 0.22, "joints": 2, "beat": 2.5, "sweep": 20, "claws": 1, "label": "Short legs"},
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 0.3, "joints": 4, "angle": 35, "beat": 1.5, "sweep": 15, "label": "Short antennae"},
+    {"kind": "toes", "at": -1, "side": "axial", "count": 2, "length": 0.18, "angle": 10, "label": "Short springing fork"}
+   ],
+   "organelles": [
+    {"kind": "granules", "at": -0.1, "span": 0.6, "count": 8, "size": 0.04, "color": [0.85, 0.75, 0.30], "label": "Pale spots along the back"},
+    {"kind": "eyes", "at": 0.85, "offset": 0.45, "size": 0.035, "color": [0.05, 0.05, 0.08], "label": "Eye patches"}
+   ]
+  },
+  "source": "a plate in J. Lubbock, Monograph of the Collembola and Thysanura (1873)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Achorutes_purpurescens,_Monograph_of_the_Collembola_and_Thysanura,_Plate_41.jpg", "license": "Public domain", "artist": "John Lubbock"}
+ },
+ {
+  "id": "sminthurus", "title": "Globular springtail", "icon": "🟤",
+  "latin": "Sminthurus sp.", "family": "Sminthuridae", "group": "Collembola", "size": "1–3 mm",
+  "fact": "Sminthurus has a round, fused body like a tiny ball on legs, long elbowed antennae and big eyes. It lives up in moss and low plants rather than deep in the soil, and leaps away on its long fork at the slightest touch.",
+  "radius": 60, "abundance": {"stems": 2, "branches": 1, "ground": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "litterFeeder", "pace": 18, "defence": "jump"},
+  "anatomy": {
+   "profile": [0.3, 0.6, 0.72, 0.75, 0.72, 0.6, 0.42, 0.4, 0.42], "ends": [1, 1],
+   "tint": [0.88, 0.80, 0.62], "fillOpacity": 0.75, "cuticle": 0.1,
+   "texture": {"kind": "ribs", "count": 3},
+   "label": "Round, fused body",
+   "appendages": [
+    {"kind": "leg", "at": 0.35, "side": "both", "span": 0.12, "count": 3, "length": 0.4, "joints": 3, "beat": 3, "sweep": 25, "claws": 1, "label": "Six legs"},
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 0.9, "joints": 3, "angle": 35, "beat": 1.5, "sweep": 15, "label": "Long, elbowed antennae"},
+    {"kind": "bristles", "at": -0.3, "side": "both", "span": 0.5, "count": 7, "length": 0.18, "width": 0.6}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": -0.1, "span": 0.5, "count": 26, "size": 0.076, "color": [0.92, 0.8, 0.5], "label": "Fat body"},
+    {"kind": "eyes", "at": 0.8, "offset": 0.55, "size": 0.05, "color": [0.10, 0.08, 0.08], "label": "Big eye patches"},
+    {"kind": "gut", "at": -0.2, "span": 0.4, "size": 0.12, "color": [0.55, 0.42, 0.22], "label": "Gut"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Sminthurus_mencenbergae.jpg", "license": "CC BY-SA 4.0", "artist": "Lark999"}
+ }
+]

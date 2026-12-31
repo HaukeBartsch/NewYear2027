@@ -1,0 +1,517 @@
+[
+ {
+  "id": "podophrya", "title": "Stalked sucker", "icon": "🍭",
+  "latin": "Podophrya sp.", "family": "Podophryidae", "group": "Ciliophora · suctorian", "size": "body 20–60 µm",
+  "fact": "Podophrya is a ciliate that gave up swimming: the adult sits on a long stalk, bristling with knobbed, sucking tentacles. A small ciliate that bumps into them sticks fast and is sucked empty. Its young swim off on cilia to find a spot of their own.",
+  "radius": 28, "abundance": {"ground": 2, "topsoil": 1, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "ambush"},
+  "anatomy": {
+   "profile": [0.75, 0.9, 0.95, 0.97, 0.97, 0.97, 0.95, 0.9, 0.75],
+   "tint": [0.88, 0.86, 0.78], "fillOpacity": 0.55,
+   "texture": {"kind": "dots", "count": 30},
+   "label": "Round cell",
+   "appendages": [
+    {"kind": "tentacle", "at": 0.1, "side": "both", "span": 0.8, "count": 7, "length": 0.45, "beat": 0.4, "sweep": 15, "label": "Sucking tentacles with sticky knobs"},
+    {"kind": "tentacle", "at": 1, "side": "axial", "count": 5, "length": 0.45, "beat": 0.4, "sweep": 15},
+    {"kind": "tentacle", "at": -1, "side": "axial", "length": 1.8, "beat": 0.2, "sweep": 5, "width": 1, "label": "Stalk"}
+   ],
+   "organelles": [
+    {"kind": "macronucleus", "at": 0, "size": 0.2, "label": "Macronucleus"},
+    {"kind": "contractileVacuole", "at": 0.45, "offset": 0.4, "size": 0.12},
+    {"kind": "foodVacuoles", "at": -0.3, "span": 0.3, "count": 2, "size": 0.12, "drift": 0.2, "label": "A sucked-out ciliate"}
+   ]
+  },
+  "source": "a figure in G. N. Calkins, The Protozoa (1901)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:FMIB_40875_Podophyra_gracilis.jpeg", "license": "Public domain", "artist": "Gary N. Calkins"}
+ },
+ {
+  "id": "aspidisca", "title": "Shield ciliate", "icon": "🛡️",
+  "latin": "Aspidisca sp.", "family": "Aspidiscidae", "group": "Ciliophora · ciliate", "size": "25–50 µm",
+  "fact": "Aspidisca is a tiny, flat, shield-shaped ciliate with ridges along its back. It scuttles over surfaces on a few stout cirri grazing bacteria, and is one of the commonest ciliates wherever leaves rot.",
+  "radius": 20, "abundance": {"ground": 3, "topsoil": 2}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 14, "gait": "hopping", "menu": ["coccus"]},
+  "anatomy": {
+   "profile": [0.5, 0.66, 0.72, 0.74, 0.74, 0.72, 0.68, 0.6, 0.48], "ends": [0.8, 1],
+   "tint": [0.86, 0.86, 0.8], "fillOpacity": 0.5,
+   "texture": {"kind": "ribs", "count": 6},
+   "label": "Stiff shield with ridges",
+   "appendages": [
+    {"kind": "cirri", "at": -0.2, "side": "both", "span": 0.35, "count": 3, "length": 0.18, "beat": 3, "sweep": 30, "label": "Cirri – it scuttles on them"},
+    {"kind": "cirri", "at": -1, "side": "axial", "count": 5, "length": 0.3, "angle": 30, "beat": 2, "sweep": 15}
+   ],
+   "organelles": [
+    {"kind": "macronucleus", "at": -0.1, "offset": 0.3, "size": 0.14, "label": "Macronucleus – a C-shaped band"},
+    {"kind": "foodVacuoles", "at": 0.1, "span": 0.4, "count": 3, "size": 0.1, "drift": 0.3},
+    {"kind": "contractileVacuole", "at": -0.6, "offset": -0.3, "size": 0.1}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Aspidisca_(8422433779).jpg", "license": "CC BY 2.0", "artist": "Picturepest"}
+ },
+ {
+  "id": "pleuronema", "title": "Sail ciliate", "icon": "⛵",
+  "latin": "Pleuronema sp.", "family": "Pleuronematidae", "group": "Ciliophora · ciliate", "size": "50–120 µm",
+  "fact": "Pleuronema rests motionless with its long, stiff cilia spread out, then opens a large sail-like membrane beside its mouth to scoop in bacteria. Disturbed, it jumps away in a flash.",
+  "radius": 34, "abundance": {"ground": 2, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 10, "gait": "hopping", "menu": ["coccus"]},
+  "anatomy": {
+   "profile": [0.42, 0.56, 0.62, 0.64, 0.64, 0.63, 0.6, 0.54, 0.42],
+   "tint": [0.88, 0.86, 0.8], "fillOpacity": 0.45,
+   "texture": {"kind": "ribs", "count": 12},
+   "label": "Rows of long, stiff cilia",
+   "appendages": [
+    {"kind": "cilia", "at": 0, "side": "both", "span": 0.95, "count": 22, "length": 0.32, "beat": 1, "sweep": 8, "label": "Long, stiff cilia"},
+    {"kind": "cilia", "at": 0.1, "side": "left", "span": 0.45, "count": 14, "length": 0.42, "beat": 2, "sweep": 25, "width": 1.2, "label": "Sail-like membrane – scoops in bacteria"}
+   ],
+   "organelles": [
+    {"kind": "macronucleus", "at": 0.3, "offset": 0.3, "size": 0.14, "label": "Macronucleus"},
+    {"kind": "foodVacuoles", "at": -0.2, "span": 0.4, "count": 4, "size": 0.08, "drift": 0.4},
+    {"kind": "contractileVacuole", "at": -0.6, "offset": 0.4, "size": 0.08},
+    {"kind": "granules", "at": 0, "span": 0.8, "count": 20, "size": 0.015, "drift": 0.3}
+   ]
+  },
+  "source": "a figure in G. N. Calkins, The Protozoa (1901)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:FMIB_40850_Pleuronema_chrysalis.jpeg", "license": "Public domain", "artist": "Gary N. Calkins"}
+ },
+ {
+  "id": "gonium", "title": "Plate colony", "icon": "🔲",
+  "latin": "Gonium sp.", "family": "Goniaceae", "group": "Green alga · colonial flagellate", "size": "colonies 30–70 µm",
+  "fact": "Gonium is a flat plate of 4 to 16 green cells, each with two flagella beating from the same side, so the plate tumbles along like a spinning coin. A cousin of Volvox, it hints at how many-celled life may have begun.",
+  "radius": 26, "abundance": {"ground": 2, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 12},
+  "anatomy": {
+   "profile": [0.75, 0.9, 0.95, 0.97, 0.97, 0.97, 0.95, 0.9, 0.75],
+   "tint": [0.82, 0.9, 0.74], "fillOpacity": 0.25,
+   "label": "Plate of cells in a thin jelly",
+   "motion": {"rocking": 35, "frequency": 0.6},
+   "appendages": [
+    {"kind": "flagellum", "at": 0, "side": "both", "span": 0.7, "count": 4, "length": 0.45, "beat": 4, "label": "Two flagella on every cell"}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": 0, "span": 0.55, "count": 16, "size": 0.17, "color": [0.35, 0.6, 0.25], "label": "Sixteen green cells"},
+    {"kind": "eyespot", "at": 0.5, "offset": 0.4, "size": 0.04, "label": "Eyespots"},
+    {"kind": "eyespot", "at": -0.4, "offset": -0.5, "size": 0.04}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Gonium_cluster.jpg", "license": "CC BY-SA 4.0", "artist": "Jon Houseman"}
+ },
+ {
+  "id": "scenedesmus", "title": "Four-cell alga", "icon": "🀫",
+  "latin": "Scenedesmus sp.", "family": "Scenedesmaceae", "group": "Green alga · coenobium", "size": "colonies 10–40 µm",
+  "fact": "Scenedesmus lives as a row of four (sometimes two or eight) bean-shaped cells, often with curved spines at the outer corners. It is one of the commonest green algae in puddles and wet soil, and forms bigger colonies when water fleas are about – too big to swallow.",
+  "radius": 18, "abundance": {"ground": 3, "topsoil": 1, "stems": 1}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 1},
+  "anatomy": {
+   "profile": [0.45, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.45], "ends": [0.8, 0.8], "segments": 4, "segmentDepth": 0.4,
+   "tint": [0.58, 0.76, 0.38], "fillOpacity": 0.55,
+   "label": "Four cells side by side",
+   "appendages": [
+    {"kind": "spine", "at": 1, "side": "axial", "count": 2, "length": 0.4, "angle": 60, "label": "Curved corner spines"},
+    {"kind": "spine", "at": -1, "side": "axial", "count": 2, "length": 0.4, "angle": 60}
+   ],
+   "organelles": [
+    {"kind": "pyrenoids", "at": 0, "span": 0.75, "count": 4, "size": 0.12, "label": "A pyrenoid in every cell"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:1-Scenedesmus_sp..jpg", "license": "CC0", "artist": "Gabenitez"}
+ },
+ {
+  "id": "pediastrum", "title": "Star-tile alga", "icon": "🌟",
+  "latin": "Pediastrum sp.", "family": "Hydrodictyaceae", "group": "Green alga · coenobium", "size": "30–200 µm",
+  "fact": "Pediastrum is a flat star of green cells fitted together like tiles, the outer ones drawn out into horn-like points. Each cell can build a whole new star inside itself, which hatches in a bubble and settles as a ready-made colony.",
+  "radius": 34, "abundance": {"ground": 2}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 1},
+  "anatomy": {
+   "profile": [0.75, 0.9, 0.95, 0.97, 0.97, 0.97, 0.95, 0.9, 0.75],
+   "tint": [0.55, 0.74, 0.35], "fillOpacity": 0.45,
+   "texture": {"kind": "plates", "count": 5},
+   "label": "Cells fitted together like tiles",
+   "appendages": [
+    {"kind": "spine", "at": 0, "side": "both", "span": 0.75, "count": 5, "length": 0.2, "label": "Horned outer cells"},
+    {"kind": "spine", "at": 1, "side": "axial", "count": 3, "length": 0.2, "angle": 40},
+    {"kind": "spine", "at": -1, "side": "axial", "count": 3, "length": 0.2, "angle": 40}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": 0, "span": 0.6, "count": 18, "size": 0.12, "color": [0.32, 0.56, 0.22], "label": "Green cells"},
+    {"kind": "pyrenoids", "at": 0, "span": 0.5, "count": 6, "size": 0.05}
+   ]
+  },
+  "source": "a plate in E. Haeckel, Kunstformen der Natur (1904)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Haeckel_Melethallia.jpg", "license": "Public domain", "artist": "Ernst Haeckel"}
+ },
+ {
+  "id": "netrium", "title": "Cog desmid", "icon": "⚙️",
+  "latin": "Netrium sp.", "family": "Mesotaeniaceae", "group": "Green alga · saccoderm desmid", "size": "0.1–0.3 mm",
+  "fact": "Netrium is a smooth, cylinder-shaped desmid of bog moss and acid soil, with two big chloroplasts whose ridged edges look like the cogs of a gear. It oozes slime and glides slowly along in it.",
+  "radius": 50, "abundance": {"ground": 2, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 2},
+  "anatomy": {
+   "profile": [0.12, 0.26, 0.33, 0.36, 0.36, 0.36, 0.33, 0.26, 0.12],
+   "tint": [0.62, 0.78, 0.42], "fillOpacity": 0.4,
+   "label": "Smooth cell wall without a waist",
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": 0.45, "span": 0.38, "size": 0.2, "color": [0.32, 0.6, 0.22], "label": "Chloroplasts with ridged, cog-like edges"},
+    {"kind": "ribbonChloroplast", "at": -0.45, "span": 0.38, "size": 0.2, "color": [0.32, 0.6, 0.22]},
+    {"kind": "pyrenoids", "at": 0.45, "size": 0.06},
+    {"kind": "pyrenoids", "at": -0.45, "size": 0.06, "label": "Pyrenoids"},
+    {"kind": "nucleus", "at": 0, "size": 0.09, "label": "Nucleus – between the chloroplasts"},
+    {"kind": "crystals", "at": 0.85, "count": 2, "size": 0.06, "label": "End vacuoles"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:%22Dance%22_Green_Algae.jpg", "license": "CC BY 4.0", "artist": "Malgorzata Bogaczyk-Vormayr"}
+ },
+ {
+  "id": "eunotia", "title": "Bow diatom", "icon": "🏹",
+  "latin": "Eunotia sp.", "family": "Eunotiaceae", "group": "Pennate diatom", "size": "20–150 µm",
+  "fact": "Eunotia is a bow-shaped diatom, arched on one side and nearly straight on the other, common in acid water, bog moss and wet soil. Short slits near its ends let it glide a little on slime.",
+  "radius": 55, "abundance": {"ground": 2, "stems": 1, "topsoil": 1}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 2},
+  "anatomy": {
+   "profile": [0.04, 0.07, 0.08, 0.085, 0.085, 0.085, 0.08, 0.07, 0.04], "ends": [0.8, 0.8], "bend": 0.3,
+   "tint": [0.86, 0.82, 0.62], "fillOpacity": 0.5,
+   "texture": {"kind": "striae", "count": 50},
+   "label": "Glass wall with fine rows of pores",
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": 0, "span": 0.7, "size": 0.04, "color": [0.7, 0.55, 0.2], "label": "Golden-brown chloroplasts"},
+    {"kind": "oil", "at": 0, "span": 0.4, "count": 2, "size": 0.035, "label": "Oil droplets"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Eunotia_sp.jpeg", "license": "CC BY-SA 3.0", "artist": "Kristian Peters"}
+ },
+ {
+  "id": "meridion", "title": "Fan diatom", "icon": "🪭",
+  "latin": "Meridion circulare", "family": "Fragilariaceae", "group": "Pennate diatom", "size": "cells 20–80 µm",
+  "fact": "Meridion's wedge-shaped cells stick together side by side, so its colonies curl into fans and spirals. It thrives in cold, clean springs and trickles, even in the middle of winter.",
+  "radius": 30, "abundance": {"ground": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 1},
+  "anatomy": {
+   "profile": [0.06, 0.1, 0.15, 0.2, 0.25, 0.3, 0.34, 0.36, 0.3], "ends": [0.8, 1],
+   "tint": [0.86, 0.84, 0.66], "fillOpacity": 0.45,
+   "texture": {"kind": "striae", "count": 16},
+   "label": "Wedge-shaped glass wall with cross ribs",
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0.3, "span": 0.45, "count": 5, "size": 0.09, "color": [0.7, 0.55, 0.2], "label": "Golden-brown chloroplasts"},
+    {"kind": "oil", "at": 0.5, "size": 0.05, "label": "Oil droplet"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Meridion_2.png", "license": "Public domain", "artist": "Obsidian Soul"}
+ },
+ {
+  "id": "quadrulella", "title": "Tiled shell amoeba", "icon": "🧱",
+  "latin": "Quadrulella sp.", "family": "Hyalospheniidae", "group": "Testate amoeba · Arcellinida", "size": "60–130 µm",
+  "fact": "Quadrulella builds its pear-shaped shell from small square plates that it makes itself and lays out in neat rows, like tiles on a roof. It lives in bog moss and wet moss on rocks and trees.",
+  "radius": 38, "abundance": {"stems": 2, "ground": 1, "branches": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "creeper", "pace": 3},
+  "anatomy": {
+   "profile": [0.5, 0.62, 0.66, 0.64, 0.58, 0.5, 0.42, 0.34, 0.26], "ends": [1, 0.4],
+   "tint": [0.9, 0.88, 0.8], "fillOpacity": 0.4,
+   "texture": {"kind": "plates", "count": 9},
+   "label": "Shell of square plates in rows",
+   "appendages": [
+    {"kind": "pseudopods", "at": 1, "side": "axial", "count": 2, "length": 0.35, "beat": 0.3, "label": "Pseudopods"}
+   ],
+   "organelles": [
+    {"kind": "nucleus", "at": -0.5, "size": 0.13, "label": "Nucleus"},
+    {"kind": "foodVacuoles", "at": -0.1, "span": 0.3, "count": 2, "size": 0.1, "drift": 0.2}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Quadrulella_symmetrica_nobar.png", "license": "CC BY-SA 4.0", "artist": "Snoteleks"}
+ },
+ {
+  "id": "acanthocystis", "title": "Spiny sun animalcule", "icon": "☀️",
+  "latin": "Acanthocystis sp.", "family": "Acanthocystidae", "group": "Heliozoa · centrohelid", "size": "20–60 µm",
+  "fact": "Acanthocystis is a sun animalcule clad in tiny silica scales and long, forked spines. Between the spines it holds out fine sticky rays that trap flagellates; some kinds carry green algae inside and look like little green suns.",
+  "radius": 30, "abundance": {"ground": 2, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "ambush"},
+  "anatomy": {
+   "profile": [0.75, 0.9, 0.95, 0.97, 0.97, 0.97, 0.95, 0.9, 0.75],
+   "tint": [0.8, 0.84, 0.66], "fillOpacity": 0.55,
+   "texture": {"kind": "dots", "count": 70},
+   "label": "Coat of silica scales",
+   "appendages": [
+    {"kind": "bristles", "at": 0, "side": "both", "span": 0.95, "count": 14, "length": 0.75, "width": 0.6, "label": "Long silica spines, forked at the tip"},
+    {"kind": "bristles", "at": 1, "side": "axial", "count": 5, "length": 0.75, "angle": 60, "width": 0.6},
+    {"kind": "bristles", "at": -1, "side": "axial", "count": 5, "length": 0.75, "angle": 60, "width": 0.6},
+    {"kind": "filopodia", "at": 0, "side": "both", "span": 0.9, "count": 8, "length": 0.55, "beat": 0.4, "label": "Sticky rays that trap prey"}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.75, "count": 30, "size": 0.07, "drift": 0.2, "color": [0.4, 0.62, 0.25], "label": "Green algae living inside it"},
+    {"kind": "nucleus", "at": 0, "size": 0.16},
+    {"kind": "foodVacuoles", "at": 0.3, "span": 0.3, "count": 2, "size": 0.1, "drift": 0.2}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Acanthocystis_labeled_Picture1.1.png", "license": "CC BY 4.0", "artist": "George P. Sartiano"}
+ },
+ {
+  "id": "clathrulina", "title": "Lattice sun", "icon": "🎾",
+  "latin": "Clathrulina elegans", "family": "Clathrulinidae", "group": "Heliozoa · desmothoracid", "size": "60–90 µm",
+  "fact": "Clathrulina lives inside a hollow ball of silica full of round windows, held up on a slender stalk. Its fine rays poke out through the windows to catch passing prey.",
+  "radius": 32, "abundance": {"ground": 1, "stems": 1}, "rarity": "rare",
+  "behaviour": {"kind": "ambush"},
+  "anatomy": {
+   "profile": [0.75, 0.9, 0.95, 0.97, 0.97, 0.97, 0.95, 0.9, 0.75],
+   "tint": [0.86, 0.82, 0.7], "fillOpacity": 0.35, "cuticle": 0.14,
+   "texture": {"kind": "grains", "count": 30},
+   "label": "Lattice ball of silica with round windows",
+   "appendages": [
+    {"kind": "filopodia", "at": 0, "side": "both", "span": 0.9, "count": 9, "length": 0.6, "beat": 0.4, "label": "Fine rays poking out through the windows"},
+    {"kind": "filopodia", "at": 1, "side": "axial", "count": 4, "length": 0.6, "beat": 0.4},
+    {"kind": "tentacle", "at": -1, "side": "axial", "length": 1.5, "beat": 0.2, "sweep": 5, "width": 1, "label": "Stalk"}
+   ],
+   "organelles": [
+    {"kind": "nucleus", "at": 0, "size": 0.15, "label": "Cell inside the lattice"},
+    {"kind": "foodVacuoles", "at": 0.25, "span": 0.25, "count": 2, "size": 0.1, "drift": 0.2},
+    {"kind": "contractileVacuole", "at": -0.35, "offset": 0.3, "size": 0.09}
+   ]
+  },
+  "reference": {"page": "https://www.gbif.org/occurrence/5154788166", "license": "CC0", "artist": "onotole"}
+ },
+ {
+  "id": "lepidodermella", "title": "Scaly hairy-back", "icon": "🐟",
+  "latin": "Lepidodermella sp.", "family": "Chaetonotidae", "group": "Gastrotricha", "size": "0.1–0.25 mm",
+  "fact": "Lepidodermella is a gastrotrich covered in tiny overlapping scales, gliding along on bands of cilia under its belly. Its forked tail ends in two glue tubes that let it anchor itself while it grazes bacteria and small algae.",
+  "radius": 50, "abundance": {"ground": 2, "topsoil": 1}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 12, "gait": "steady", "menu": ["coccus", "flagellate"]},
+  "anatomy": {
+   "profile": [0.1, 0.17, 0.2, 0.22, 0.23, 0.23, 0.2, 0.18, 0.22], "ends": [0.4, 1],
+   "tint": [0.88, 0.86, 0.8], "fillOpacity": 0.5, "cuticle": 0.08,
+   "texture": {"kind": "dots", "count": 90},
+   "label": "Coat of tiny overlapping scales",
+   "motion": {"undulation": 0.02, "waves": 0.8, "frequency": 0.5},
+   "appendages": [
+    {"kind": "toes", "at": -1, "side": "axial", "count": 2, "length": 0.3, "angle": 60, "width": 0.6, "label": "Forked tail with glue tubes"},
+    {"kind": "cilia", "at": 0.9, "side": "both", "span": 0.08, "count": 4, "length": 0.15, "beat": 6, "label": "Head cilia"}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": 0.45, "span": 0.25, "size": 0.05, "color": [0.7, 0.62, 0.45], "label": "Muscular throat"},
+    {"kind": "gut", "at": -0.25, "span": 0.45, "size": 0.09, "color": [0.55, 0.5, 0.3], "label": "Gut"},
+    {"kind": "eggs", "at": -0.25, "offset": 0.3, "size": 0.09, "label": "Egg"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Lepidodermella_squamata.jpg", "license": "CC BY 4.0", "artist": "Maria Balsamo"}
+ },
+ {
+  "id": "chaetogaster", "title": "Glass worm", "icon": "🫙",
+  "latin": "Chaetogaster sp.", "family": "Naididae", "group": "Annelida · Oligochaeta", "size": "2–15 mm",
+  "fact": "Chaetogaster is a glassy little worm with a wide sucking mouth and tufts of hooked bristles. It gulps ciliates, rotifers and even water fleas whole, and makes new worms by budding them off its rear end.",
+  "radius": 100, "abundance": {"ground": 2}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 8, "gait": "tracking", "menu": ["ciliate", "flagellate"]},
+  "anatomy": {
+   "profile": [0.1, 0.16, 0.18, 0.19, 0.19, 0.19, 0.2, 0.21, 0.2], "ends": [0.8, 1], "segments": 8, "segmentDepth": 0.04,
+   "tint": [0.9, 0.88, 0.82], "fillOpacity": 0.4, "cuticle": 0.1,
+   "label": "Glassy, see-through body",
+   "motion": {"peristalsis": 0.08, "undulation": 0.06, "waves": 1, "frequency": 0.4},
+   "appendages": [
+    {"kind": "bristles", "at": -0.1, "side": "both", "span": 0.7, "count": 6, "length": 0.1, "angle": -20, "width": 0.7, "label": "Tufts of hooked bristles"}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": 0.6, "span": 0.25, "size": 0.12, "color": [0.75, 0.7, 0.6], "label": "Wide, sucking throat"},
+    {"kind": "foodVacuoles", "at": 0, "span": 0.35, "count": 3, "size": 0.12, "drift": 0.1, "label": "Swallowed prey"},
+    {"kind": "gut", "at": -0.4, "span": 0.45, "size": 0.08, "color": [0.55, 0.42, 0.25], "label": "Gut"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Chaetogaster_diaphanus.png", "license": "CC BY-SA 4.0", "artist": "Postaestetix"}
+ },
+ {
+  "id": "galumna", "title": "Winged mite", "icon": "🪽",
+  "latin": "Galumna sp.", "family": "Galumnidae", "group": "Acari · Oribatida", "size": "0.4–0.8 mm",
+  "fact": "Galumna is a round, shiny beetle mite with hinged, wing-like flaps at its sides. When threatened it pulls in its legs and folds the flaps down over them like a lid.",
+  "radius": 55, "abundance": {"ground": 2, "topsoil": 2, "stems": 1}, "rarity": "common",
+  "behaviour": {"kind": "litterFeeder", "pace": 6, "defence": "foldShut"},
+  "anatomy": {
+   "profile": [0.4, 0.6, 0.68, 0.7, 0.7, 0.66, 0.56, 0.4, 0.22], "ends": [1, 0.6],
+   "tint": [0.25, 0.2, 0.16], "fillOpacity": 0.9, "cuticle": 0.06,
+   "label": "Round, shiny dark shell",
+   "appendages": [
+    {"kind": "leg", "at": 0.5, "side": "both", "span": 0.3, "count": 4, "length": 0.45, "joints": 3, "beat": 1.4, "sweep": 20, "claws": 1, "label": "Eight legs"},
+    {"kind": "lobe", "at": 0.3, "side": "both", "length": 0.3, "beat": 0.05, "sweep": 3, "width": 1.8, "label": "Hinged wing-flaps – they fold down over the legs"},
+    {"kind": "bristles", "at": 0.9, "side": "both", "count": 1, "length": 0.3, "angle": 35, "width": 0.6, "label": "Sensory hairs"}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": -0.15, "span": 0.4, "size": 0.18, "color": [0.12, 0.1, 0.08], "label": "Gut"}
+   ]
+  },
+  "source": "a drawing by A. C. Oudemans",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.1910_-_Galumna_obvius_(Berlese)_-_Mites_-_Collection_Anthonie_Cornelis_Oudemans.jpeg", "license": "CC0", "artist": "Anthonie Cornelis Oudemans"}
+ },
+ {
+  "id": "bdella", "title": "Snout mite", "icon": "🔴",
+  "latin": "Bdella sp.", "family": "Bdellidae", "group": "Acari · Prostigmata", "size": "0.5–2 mm",
+  "fact": "Bdella is a bright red snout mite. It stalks springtails across bark, moss and soil, probing with elbowed feelers, then stabs them with the jaws at the tip of its long snout.",
+  "radius": 70, "abundance": {"ground": 2, "stems": 1, "branches": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "creeper", "pace": 20},
+  "anatomy": {
+   "profile": [0.32, 0.46, 0.5, 0.5, 0.46, 0.36, 0.16, 0.08, 0.05], "ends": [1, 0.3],
+   "tint": [0.82, 0.18, 0.15], "fillOpacity": 0.85, "cuticle": 0.06,
+   "label": "Bright red body",
+   "appendages": [
+    {"kind": "leg", "at": 0.1, "side": "both", "span": 0.35, "count": 4, "length": 0.6, "joints": 4, "beat": 3, "sweep": 25, "claws": 2, "label": "Eight legs"},
+    {"kind": "antenna", "at": 0.6, "side": "both", "count": 1, "length": 0.5, "joints": 3, "angle": 55, "beat": 2, "sweep": 20, "label": "Elbowed feelers (palps)"}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": -0.25, "span": 0.35, "size": 0.16, "color": [0.45, 0.08, 0.08], "label": "Gut"},
+    {"kind": "eyes", "at": 0.35, "offset": 0.75, "size": 0.035, "color": [0.15, 0.05, 0.05], "label": "Eyes"},
+    {"kind": "ribbonChloroplast", "at": 0.82, "span": 0.15, "size": 0.02, "color": [0.4, 0.08, 0.08], "label": "Long snout with jaws at the tip"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Bdella_sp._01.JPG", "license": "CC BY-SA 4.0", "artist": "Aleksandrs Balodis (AfroBrazilian)"}
+ },
+ {
+  "id": "uropoda", "title": "Tortoise mite", "icon": "🐢",
+  "latin": "Uropoda sp.", "family": "Uropodidae", "group": "Acari · Mesostigmata", "size": "0.4–1.2 mm",
+  "fact": "Uropoda is a tortoise mite: a flat, oval shield with grooves into which it tucks its legs when disturbed. Its young hitch rides on beetles, glued on by a little stalk they spin from their rear end.",
+  "radius": 60, "abundance": {"ground": 1, "topsoil": 2, "roots": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "litterFeeder", "pace": 3, "defence": "foldShut"},
+  "anatomy": {
+   "profile": [0.5, 0.68, 0.74, 0.76, 0.76, 0.74, 0.68, 0.56, 0.36], "ends": [1, 0.7],
+   "tint": [0.9, 0.78, 0.55], "fillOpacity": 0.75, "cuticle": 0.08,
+   "texture": {"kind": "dots", "count": 70},
+   "label": "Flat, oval shield",
+   "appendages": [
+    {"kind": "leg", "at": 0.45, "side": "both", "span": 0.35, "count": 4, "length": 0.3, "joints": 3, "beat": 1, "sweep": 15, "claws": 2, "label": "Short legs – tucked into grooves under the shield"},
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 0.22, "joints": 3, "angle": 25, "beat": 1.5, "sweep": 15, "label": "First legs used as feelers"}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": -0.1, "span": 0.4, "size": 0.16, "color": [0.6, 0.42, 0.25], "label": "Gut"},
+    {"kind": "storageCells", "at": -0.1, "span": 0.6, "count": 22, "size": 0.05, "color": [0.95, 0.85, 0.6], "label": "Fat cells"}
+   ]
+  },
+  "source": "a drawing by A. C. Oudemans",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.1267_-_Uropoda_bordagei_(Oudemans)_-_Mites_-_Collection_Anthonie_Cornelis_Oudemans.jpeg", "license": "CC0", "artist": "Anthonie Cornelis Oudemans"}
+ },
+ {
+  "id": "chthonius", "title": "Litter pseudoscorpion", "icon": "🦀",
+  "latin": "Chthonius sp.", "family": "Chthoniidae", "group": "Arachnida · Pseudoscorpiones", "size": "1–2 mm",
+  "fact": "Chthonius is a tiny pseudoscorpion – a scorpion shape without the stinging tail – hunting springtails and mites in leaf litter with its long, slender claws. It spins silk from its jaws to build a little chamber for moulting and for the winter.",
+  "radius": 90, "abundance": {"ground": 2, "topsoil": 2, "deepSoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "creeper", "pace": 14},
+  "anatomy": {
+   "profile": [0.2, 0.3, 0.33, 0.33, 0.3, 0.24, 0.2, 0.2, 0.16], "ends": [1, 0.7], "segments": 10, "segmentDepth": 0.05,
+   "tint": [0.72, 0.45, 0.25], "fillOpacity": 0.85, "cuticle": 0.06,
+   "texture": {"kind": "striae", "count": 9},
+   "label": "Banded abdomen",
+   "appendages": [
+    {"kind": "leg", "at": 0.85, "side": "both", "count": 1, "length": 1.0, "joints": 3, "angle": 55, "beat": 0.6, "sweep": 15, "width": 1.6, "claws": 2, "label": "Long claws (pedipalps) – they seize prey"},
+    {"kind": "leg", "at": 0.35, "side": "both", "span": 0.15, "count": 4, "length": 0.38, "joints": 3, "beat": 3, "sweep": 25, "claws": 1, "label": "Eight walking legs"}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": -0.3, "span": 0.45, "size": 0.12, "color": [0.45, 0.25, 0.12], "label": "Gut"},
+    {"kind": "eyes", "at": 0.9, "offset": 0.6, "size": 0.03, "color": [0.15, 0.08, 0.05], "label": "Eyes"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Chthonius_Serbia_01.jpg", "license": "CC BY-SA 4.0", "artist": "Wlodzimierz"}
+ },
+ {
+  "id": "neobisium", "title": "Woodland pseudoscorpion", "icon": "🦂",
+  "latin": "Neobisium sp.", "family": "Neobisiidae", "group": "Arachnida · Pseudoscorpiones", "size": "2–4 mm",
+  "fact": "Neobisium is a common woodland pseudoscorpion with reddish claws and a striped brown body. It ambushes small animals in moss and under bark, and like other pseudoscorpions it can scuttle backwards as fast as forwards.",
+  "radius": 110, "abundance": {"ground": 2, "stems": 1, "branches": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "creeper", "pace": 16},
+  "anatomy": {
+   "profile": [0.24, 0.34, 0.37, 0.37, 0.34, 0.26, 0.2, 0.2, 0.16], "ends": [1, 0.7], "segments": 10, "segmentDepth": 0.05,
+   "tint": [0.55, 0.36, 0.22], "fillOpacity": 0.85, "cuticle": 0.06,
+   "texture": {"kind": "striae", "count": 9},
+   "label": "Striped brown abdomen",
+   "appendages": [
+    {"kind": "leg", "at": 0.85, "side": "both", "count": 1, "length": 0.85, "joints": 3, "angle": 50, "beat": 0.6, "sweep": 15, "width": 1.9, "claws": 2, "label": "Reddish claws (pedipalps)"},
+    {"kind": "leg", "at": 0.35, "side": "both", "span": 0.15, "count": 4, "length": 0.4, "joints": 3, "beat": 3, "sweep": 25, "claws": 1, "label": "Eight walking legs"}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": -0.3, "span": 0.45, "size": 0.13, "color": [0.35, 0.2, 0.1], "label": "Gut"},
+    {"kind": "eyes", "at": 0.9, "offset": 0.6, "size": 0.03, "color": [0.15, 0.08, 0.05], "label": "Eyes"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Neobisium_33675340.jpg", "license": "CC BY 4.0", "artist": "Wolfgang Jauch"}
+ },
+ {
+  "id": "lepidocyrtus", "title": "Shimmering springtail", "icon": "✨",
+  "latin": "Lepidocyrtus sp.", "family": "Entomobryidae", "group": "Collembola", "size": "1–2 mm",
+  "fact": "Lepidocyrtus is a springtail covered in tiny scales that shimmer bronze and blue, with a humped front. It is one of the commonest springtails, from the leaf litter all the way up to moss and lichen on tree trunks.",
+  "radius": 70, "abundance": {"ground": 2, "stems": 2, "branches": 1, "treetops": 1}, "rarity": "common",
+  "behaviour": {"kind": "litterFeeder", "pace": 20, "defence": "jump"},
+  "anatomy": {
+   "profile": [0.14, 0.2, 0.23, 0.25, 0.25, 0.25, 0.25, 0.24, 0.18], "ends": [0.8, 1], "segments": 8, "segmentDepth": 0.04,
+   "tint": [0.32, 0.32, 0.4], "fillOpacity": 0.85, "cuticle": 0.08,
+   "texture": {"kind": "dots", "count": 60},
+   "label": "Shimmering scales",
+   "appendages": [
+    {"kind": "leg", "at": 0.55, "side": "both", "span": 0.15, "count": 3, "length": 0.35, "joints": 3, "beat": 3, "sweep": 25, "claws": 1, "label": "Six legs"},
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 0.55, "joints": 4, "angle": 30, "beat": 1.5, "sweep": 15, "label": "Antennae"},
+    {"kind": "toes", "at": -1, "side": "axial", "count": 2, "length": 0.45, "angle": 8, "label": "Springing fork"}
+   ],
+   "organelles": [
+    {"kind": "eyes", "at": 0.85, "offset": 0.5, "size": 0.035, "color": [0.08, 0.08, 0.1], "label": "Eye patches"},
+    {"kind": "storageCells", "at": -0.2, "span": 0.55, "count": 24, "size": 0.05, "color": [0.7, 0.62, 0.45], "label": "Fat body"},
+    {"kind": "gut", "at": -0.1, "span": 0.55, "size": 0.07, "color": [0.4, 0.35, 0.22], "label": "Gut"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:An_unknown_Lepidocyrtus_from_WA.jpg", "license": "CC BY-SA 4.0", "artist": "Lark999"}
+ },
+ {
+  "id": "dicyrtomina", "title": "Winter globular springtail", "icon": "🟡",
+  "latin": "Dicyrtomina sp.", "family": "Dicyrtomidae", "group": "Collembola", "size": "1–3 mm",
+  "fact": "Dicyrtomina is a round, yellow globular springtail with long antennae, often with a dark patch at its rear. It is most active in autumn and winter, grazing algae and fungi on fallen leaves and low plants.",
+  "radius": 60, "abundance": {"stems": 2, "ground": 1, "branches": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "litterFeeder", "pace": 16, "defence": "jump"},
+  "anatomy": {
+   "profile": [0.36, 0.62, 0.74, 0.76, 0.72, 0.58, 0.4, 0.38, 0.4], "ends": [1, 1],
+   "tint": [0.92, 0.78, 0.35], "fillOpacity": 0.8, "cuticle": 0.08,
+   "label": "Round, fused yellow body",
+   "appendages": [
+    {"kind": "leg", "at": 0.35, "side": "both", "span": 0.12, "count": 3, "length": 0.45, "joints": 3, "beat": 3, "sweep": 25, "claws": 1, "label": "Six legs"},
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 1.0, "joints": 4, "angle": 35, "beat": 1.5, "sweep": 15, "label": "Long, elbowed antennae"}
+   ],
+   "organelles": [
+    {"kind": "oil", "at": -0.75, "offset": 0.1, "size": 0.16, "color": [0.35, 0.15, 0.1], "label": "Dark patch at the rear"},
+    {"kind": "eyes", "at": 0.8, "offset": 0.55, "size": 0.05, "color": [0.1, 0.08, 0.08], "label": "Big eye patches"},
+    {"kind": "storageCells", "at": -0.2, "span": 0.45, "count": 24, "size": 0.07, "color": [0.98, 0.86, 0.5], "label": "Fat body"},
+    {"kind": "gut", "at": -0.2, "span": 0.4, "size": 0.1, "color": [0.55, 0.45, 0.2], "label": "Gut"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Dicyrtomina_minuta%3F_(43347697705).jpg", "license": "CC BY-SA 2.0", "artist": "AJC1"}
+ },
+ {
+  "id": "chydorus", "title": "Moss water flea", "icon": "🫘",
+  "latin": "Chydorus sp.", "family": "Chydoridae", "group": "Crustacea · Cladocera", "size": "0.3–0.5 mm",
+  "fact": "Chydorus is a tiny, round water flea that scrambles over moss and leaves in puddles instead of swimming in open water. Inside a shell like a little bean, its legs filter bacteria and algae from the water.",
+  "radius": 55, "abundance": {"ground": 2}, "rarity": "common",
+  "behaviour": {"kind": "grazer", "pace": 12, "gait": "hopping", "menu": ["coccus", "detritus"]},
+  "anatomy": {
+   "profile": [0.5, 0.7, 0.8, 0.84, 0.84, 0.82, 0.76, 0.64, 0.4], "ends": [1, 0.6], "bend": 0.1,
+   "tint": [0.86, 0.78, 0.62], "fillOpacity": 0.5, "cuticle": 0.08,
+   "texture": {"kind": "dots", "count": 40},
+   "label": "Bean-shaped shell",
+   "appendages": [
+    {"kind": "antenna", "at": 0.75, "side": "both", "count": 1, "length": 0.35, "joints": 2, "angle": 40, "beat": 4, "sweep": 30, "label": "Swimming antennae"},
+    {"kind": "spine", "at": -0.85, "side": "left", "count": 1, "length": 0.18, "angle": -40, "label": "Claw on the tail"}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": 0.05, "span": 0.5, "size": 0.09, "color": [0.4, 0.32, 0.2], "label": "Looped gut"},
+    {"kind": "eyes", "at": 0.82, "size": 0.06, "color": [0.08, 0.06, 0.06], "label": "Eye"},
+    {"kind": "eyes", "at": 0.65, "offset": -0.3, "size": 0.035, "color": [0.08, 0.06, 0.06]},
+    {"kind": "eggs", "at": -0.35, "offset": 0.4, "span": 0.1, "count": 2, "size": 0.12, "label": "Eggs in the brood chamber"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Chydorus_brevilabris_334466669.jpg", "license": "CC0", "artist": "David Bird"}
+ },
+ {
+  "id": "spirillum", "title": "Corkscrew bacterium", "icon": "🌀",
+  "latin": "Spirillum sp.", "family": "Spirillaceae", "group": "Betaproteobacteria · bacterium", "size": "10–60 µm long",
+  "fact": "Spirillum is a large, corkscrew-shaped bacterium with a tuft of flagella at each end. It spins its way through still water in puddles and mud, where there is just a little oxygen.",
+  "radius": 22, "abundance": {"ground": 2, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 18},
+  "anatomy": {
+   "profile": [0.04, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.06, 0.04], "ends": [1, 1],
+   "tint": [0.78, 0.6, 0.5], "fillOpacity": 0.7,
+   "label": "Rigid, spiral cell",
+   "motion": {"undulation": 0.16, "waves": 2.5, "frequency": 1.5},
+   "appendages": [
+    {"kind": "flagellum", "at": 1, "side": "axial", "count": 3, "length": 0.3, "angle": 30, "beat": 8, "label": "A tuft of flagella at each end"},
+    {"kind": "flagellum", "at": -1, "side": "axial", "count": 3, "length": 0.3, "angle": 30, "beat": 8}
+   ],
+   "organelles": [
+    {"kind": "granules", "at": 0, "span": 0.8, "count": 8, "size": 0.025, "color": [0.4, 0.3, 0.25], "label": "Storage granules"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Bacteria_Spirillum_6.jpg", "license": "CC BY-SA 4.0", "artist": "Sabamohammad"}
+ }
+]

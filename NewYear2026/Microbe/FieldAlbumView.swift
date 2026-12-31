@@ -30,10 +30,11 @@ struct FieldAlbumView: View {
         GeometryReader { proxy in
             let twoUp = proxy.size.width > proxy.size.height
             let perSpread = twoUp ? 2 : 1
-            let pages = album.pages
+            // Grouped like the journal; within a group, in the order they were found.
+            let pages = Self.grouped(album.pages)
             let spreads = max(1, (pages.count + (twoUp ? 1 : 0) + perSpread - 1) / perSpread)
             let current = min(spread, spreads - 1)
-            let pageHeight = min(proxy.size.height - 130, (proxy.size.width - 120) / (CGFloat(perSpread) * 0.72))
+            let pageHeight = min(proxy.size.height - 160,(proxy.size.width - 120) / (CGFloat(perSpread) * 0.72))
             let pageWidth = pageHeight * 0.72
 
             ZStack {
@@ -41,14 +42,15 @@ struct FieldAlbumView: View {
                 LinearGradient(colors: [Color(red: 0.22, green: 0.15, blue: 0.10), Color(red: 0.12, green: 0.08, blue: 0.05)],
                                startPoint: .top, endPoint: .bottom)
                     .ignoresSafeArea()
-                VStack(spacing: 12) {
+                VStack(spacing: 28) {
                     HStack {
                         Text("Field Album")
                             .font(.custom(handFontBold, size: 28))
-                        Text("\(pages.count) of \(MicrobeDiscovery.allCases.count) specimens · shared with your team")
+                        Text("\(pages.count) of \(Species.catalog.count) specimens · shared with your team")
                             .font(.custom(handFont, size: 16))
                             .opacity(0.8)
                         Spacer()
+                        contents(pages: pages, perSpread: perSpread)
                         Button("Close", systemImage: "xmark.circle.fill", action: onClose)
                             .labelStyle(.iconOnly)
                             .font(.title)
@@ -68,6 +70,9 @@ struct FieldAlbumView: View {
                                 .frame(width: pageWidth, height: pageHeight)
                                 .id(index)
                         }
+                    }
+                    .overlay {
+                        if twoUp { StitchedSeam().frame(width: 14) }
                     }
                     .shadow(color: .black.opacity(0.6), radius: 18, y: 8)
 
@@ -97,6 +102,80 @@ struct FieldAlbumView: View {
                 }
             )
         }
+    }
+
+    /// Album pages ordered by species group, then by when they were found.
+    static func grouped(_ pages: [SpecimenSketch]) -> [SpecimenSketch] {
+        let order = Dictionary(uniqueKeysWithValues: SpeciesGroup.allCases.enumerated().map { ($1, $0) })
+        func rank(_ page: SpecimenSketch) -> Int {
+            order[Species.named(page.discoveryID)?.group ?? .others] ?? SpeciesGroup.allCases.count
+        }
+        return pages.enumerated()
+            .sorted { (rank($0.element), $0.offset) < (rank($1.element), $1.offset) }
+            .map(\.element)
+    }
+
+    /// A contents menu: each group with how many of its species are in the
+    /// album, jumping to the group's first page.
+    private func contents(pages: [SpecimenSketch], perSpread: Int) -> some View {
+        Menu {
+            ForEach(Species.byGroup, id: \.group) { entry in
+                let ids = Set(entry.species.map(\.id))
+                let first = pages.firstIndex { ids.contains($0.discoveryID) }
+                let found = pages.count { ids.contains($0.discoveryID) }
+                Button("\(entry.group.icon) \(entry.group.title) – \(found) of \(entry.species.count)") {
+                    if let first { withAnimation { spread = first / perSpread } }
+                }
+                .disabled(first == nil)
+            }
+        } label: {
+            Label("Contents", systemImage: "list.bullet")
+                .font(.custom(handFont, size: 18))
+        }
+        .menuStyle(.button)
+        .buttonStyle(.bordered)
+    }
+}
+
+/// The binding between facing pages: a thin crease with linen thread
+/// stitched through it in a running seam.
+private struct StitchedSeam: View {
+    var body: some View {
+        Canvas { context, size in
+            let midX = size.width / 2
+            // The crease: a soft shadow line with a faint highlight beside it.
+            context.fill(Path(CGRect(x: midX - 0.75, y: 0, width: 1.5, height: size.height)),
+                         with: .color(Color(red: 0.45, green: 0.38, blue: 0.3).opacity(0.55)))
+            context.fill(Path(CGRect(x: midX + 0.75, y: 0, width: 1, height: size.height)),
+                         with: .color(.white.opacity(0.35)))
+
+            // Stitches: thread runs along the crease between punched holes, and
+            // each stitch is slightly tilted, as if pulled by hand.
+            let pitch: CGFloat = 26
+            let count = max(1, Int((size.height - pitch) / pitch))
+            let start = (size.height - CGFloat(count) * pitch) / 2
+            let thread = Color(red: 0.62, green: 0.5, blue: 0.36)
+            for k in 0..<count {
+                let y0 = start + CGFloat(k) * pitch + 4
+                let y1 = y0 + pitch * 0.62
+                let tilt: CGFloat = k.isMultiple(of: 2) ? 0.8 : -0.8
+                var stitch = Path()
+                stitch.move(to: CGPoint(x: midX - tilt, y: y0))
+                stitch.addLine(to: CGPoint(x: midX + tilt, y: y1))
+                // A shadow under the thread, then the thread itself.
+                context.stroke(stitch.applying(CGAffineTransform(translationX: 0.8, y: 0.8)),
+                               with: .color(.black.opacity(0.25)), style: StrokeStyle(lineWidth: 2.4, lineCap: .round))
+                context.stroke(stitch, with: .color(thread), style: StrokeStyle(lineWidth: 2.2, lineCap: .round))
+                context.stroke(stitch, with: .color(.white.opacity(0.35)), style: StrokeStyle(lineWidth: 0.6, lineCap: .round))
+                // Holes where the thread passes through the paper.
+                for y in [y0 - 2.5, y1 + 2.5] {
+                    context.fill(Path(ellipseIn: CGRect(x: midX - 1.3, y: y - 1.3, width: 2.6, height: 2.6)),
+                                 with: .color(Color(red: 0.3, green: 0.24, blue: 0.18).opacity(0.7)))
+                }
+            }
+        }
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
     }
 }
 
@@ -132,6 +211,8 @@ struct AlbumPageView: View {
                                                             .float(isLeftPage ? 1 : -1)),
                                  maxSampleOffset: CGSize(width: 20, height: 20))
                 }
+                // The effect paints a margin around the page; keep it off the facing page.
+                .clipped()
 
                 if let sketch {
                     Canvas { context, size in
@@ -162,7 +243,7 @@ struct AlbumPageView: View {
                 Text("Dive as a bacterium and touch the creatures you meet. Each one is sketched here, just as it looked at that moment – and shared with your team.")
                     .font(.custom(handFont, size: width * 0.035))
             } else {
-                Text("\(foundCount) of \(MicrobeDiscovery.allCases.count) specimens found")
+                Text("\(foundCount) of \(Species.catalog.count) specimens found")
                     .font(.custom(handFontBold, size: width * 0.045))
                 Text("Keep diving in other layers of the woods to fill the album.")
                     .font(.custom(handFont, size: width * 0.035))
@@ -254,7 +335,7 @@ private struct PlateNotes: View {
     let me: String
     let width: CGFloat
 
-    private var discovery: MicrobeDiscovery { MicrobeDiscovery(rawValue: sketch.discoveryID) ?? .diatom }
+    private var discovery: Species { Species.of(sketch) }
 
     var body: some View {
         let title = PlateTitle(sketch)
@@ -281,6 +362,7 @@ private struct PlateNotes: View {
             VStack(alignment: .leading, spacing: 3) {
                 Text("Size: \(title.size)")
                 if let shell = discovery.shell { Text(shell) }
+                if let source = discovery.source { Text("Drawn after \(source)").italic().opacity(0.75) }
             }
             .font(.custom(handFont, size: width * 0.026))
             .frame(width: width * 0.3, alignment: .leading)
@@ -352,14 +434,14 @@ extension FieldAlbum {
     static func sample() -> FieldAlbum {
         let album = FieldAlbum(fileURL: nil)
         let finders = ["Owl 42", "Fern 17", "Moss 63"]
-        let pages = MicrobeDiscovery.allCases.enumerated().map { k, discovery in
-            var sketch = SpecimenSketch(discoveryID: discovery.rawValue, finder: finders[k % 3],
+        let pages = Species.catalog.enumerated().map { k, discovery in
+            var sketch = SpecimenSketch(discoveryID: discovery.id, finder: finders[k % 3],
                                         date: Date(timeIntervalSinceNow: Double(k) * 600 - 86_400),
                                         stratum: Stratum.allCases[k % Stratum.allCases.count], diveTime: 20 + Double(k) * 7.3)
             sketch.phase = 0.3 + Double(k) * 0.11
             sketch.meals = 2
             sketch.age = 3
-            if discovery == .amoeba {
+            if discovery.bodyPlan == .amoeba {
                 sketch.radius = 90
                 sketch.heading = -0.4
                 sketch.pods = [-1.3, -0.4, 0.5]
@@ -388,5 +470,20 @@ extension FieldAlbum {
             }
         }
     }
-    .frame(width: 1850, height: 3060)
+    .frame(width: 1850, height: CGFloat((album.pages.count + 4) / 5) * 508 + 20)
+}
+
+/// The plates of the newest catalogue entries – for checking a new batch.
+#Preview("Newest plates") {
+    let album = FieldAlbum.sample()
+    let newest = Set(Species.catalog.suffix(6).map(\.id))
+    ScrollView {
+        LazyVGrid(columns: Array(repeating: GridItem(.fixed(360), spacing: 8), count: 3), spacing: 8) {
+            ForEach(Array(album.pages.enumerated()).filter { newest.contains($0.element.id) }, id: \.offset) { index, page in
+                AlbumPageView(sketch: page, pageNumber: index + 1, isLeftPage: index % 2 == 0, me: "Owl 42", foundCount: 25)
+                    .frame(width: 360, height: 500)
+            }
+        }
+    }
+    .frame(width: 1110, height: 1020)
 }

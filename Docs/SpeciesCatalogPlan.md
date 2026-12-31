@@ -1,0 +1,276 @@
+# Microbe Dive: a data-driven species catalogue
+
+## Why
+
+Every organism in the Microbe Dive is a hard-coded enum case (`MicrobeDiscovery`
+and `ParticleKind`). Its name, facts, size, abundance, behaviour, drawing, album
+plate, anatomy labels and journal icon are spread over about 15 `switch`
+statements in `MicrobeWorld`, `MicrobeDiveView`, `PlateLayout`, `FieldAlbum`
+and `FieldAlbumView`. Adding one organism means touching all of them.
+
+The goal is to make adding an organism mostly a matter of adding **one catalogue
+entry**, and to grow the dive from 29 to roughly 60–100 hand-picked freshwater
+and soil genera.
+
+## Design
+
+An organism is split into three parts:
+
+| Part | What it is | Where |
+|---|---|---|
+| `Species` | Data: id, common and scientific name, family, group, size, facts, shell, journal icon, base radius, abundance per woodland layer, body plan, behaviour, diet | `Microbe/Species.swift` (types), `Microbe/SpeciesCatalog.swift` (entries) |
+| `BodyPlan` | How it is **drawn**: the drawing routine, plate bounds, anatomy labels, motion study, idle motion on the album page, how meals show | `MicrobeDiveView`, `PlateLayout` (switch on body plan) |
+| `Behaviour` | How it **lives**: glider, ambush predator, creeping hunter, roaming grazer, stalked filter feeder, poison binder, litter feeder, phage, spore, food grain – each with parameters (pace, gait, defence…) | `MicrobeWorld` (switch on behaviour) |
+
+* `ParticleKind` keeps the non-organism kinds (poison, detritus, nutrient,
+  litter, pellet) and the prey (coccus, flagellate, ciliate), and gets one new
+  case `organism(Species)` instead of one case per organism.
+* `MicrobeDiscovery` is replaced by `Species`. The mycelium and the large amoeba
+  are species too (they are not particles, so their behaviour is `.mycelium` /
+  `.amoeba` and the world handles them as before).
+* `Species` is an immutable, `Sendable` final class, so a particle carries a
+  pointer, comparisons are identity checks and the hot simulation loops stay fast.
+* Things that were special-cased by name become data:
+  * prey keep away from organisms that eat them → `Species.deterrence`
+  * diatoms and desmids return when the water is clean → `Species.thrivesInCleanWater`
+  * nematodes release nitrogen while digesting → `Species.excretesNitrogen`
+  * Vorticella is anchored by its stalk → behaviour `.bellOnStalk`
+  * the meals shown inside a cell (oil droplets, starch, food vacuoles) → `BodyPlan.mealStyle`
+
+### Constraints
+
+* **Saved albums keep working.** `Species.id` is the old `MicrobeDiscovery.rawValue`
+  (`"diatom"`, `"tardigrade"`…), so `SpecimenSketch.discoveryID` in saved
+  `FieldAlbum.json` files and in pages shared over the peer network still resolves.
+* **Catalogue order = journal and album order**, the same as the old `allCases`.
+* **Step 1 changes no behaviour.** Every number (sizes, paces, menus, abundances,
+  ranges) is carried over exactly.
+
+## Phases
+
+### 1. Catalogue and conversion (no visible change) – done
+- [x] `Species`, `BodyPlan`, `Behaviour` types; catalogue with the existing 29 entries.
+- [x] `ParticleKind.organism(Species)`; simulation switches on behaviour.
+- [x] Rendering, plates, anatomy, motion studies switch on body plan.
+- [x] Journal, discovery card, album and plate titles read from `Species`.
+- [x] Build, and check the dive, gallery and album previews look as before.
+
+Only visible difference: in-game messages now use the species' common name
+("A roundworm is nibbling at you" instead of "A nematode is…").
+
+### 2. Parameterised body plans – done
+Each species has a `Look` (tint, accent colour, count of ribs/lobes/cells/spines,
+extra spines, elongation, pointed ends, depth of lobes/necks/appendages) so
+several species can share a drawing routine and still look different – e.g.
+*Navicula* vs *Pinnularia*, *Centropyxis* vs *Arcella*, *Lepadella* vs *Keratella*.
+The table in `Species.swift` lists what each field means per body plan; the
+"Species looks" preview in `MicrobeDiveView.swift` shows examples. Species can
+also reword or drop a body plan's anatomy labels (`anatomyLabels`) and credit
+the plate their drawing follows (`source`, shown on the album page).
+
+Still drawn as they are (no `Look` yet): viruses, spores, pollen, iron bacteria,
+tardigrade, copepod, water mite and the four soil mesofauna.
+
+### 3. Prey as species
+Make the free-swimming prey (bacteria, flagellates, ciliates) catalogue entries
+with a `prey` role (swim speed, flocking, swim style: run-and-tumble, helical,
+spiralling). This is where most of the visible variety is: *Euglena*, *Peranema*,
+*Colpoda*, *Stylonychia*, *Coleps*, *Spirostomum*, spirilla, rods…
+
+### 4. More organisms, in batches by body plan
+About 60–100 genera that a naturalist would really find in woodland water films,
+moss and soil. Candidates:
+
+| Body plan | Candidates |
+|---|---|
+| Pennate diatom | *Navicula*, *Nitzschia*, *Surirella*, *Cymbella*, *Gomphonema* |
+| Centric / chain diatom | *Aulacoseira*, *Stephanodiscus* |
+| Desmid | *Closterium*, *Cosmarium*, *Staurastrum*, *Euastrum* |
+| Test amoebae | *Centropyxis*, *Nebela*, *Trinema*, *Assulina*, *Hyalosphenia* |
+| Ciliates | *Stentor*, *Colpoda*, *Euplotes*, *Coleps*, *Spirostomum*, *Lacrymaria* |
+| Flagellates | *Euglena*, *Phacus*, *Peranema*, *Trachelomonas*, *Volvox* (colony) |
+| Rotifers | *Philodina* (bdelloid, can dry up like a tardigrade), *Lecane*, *Lepadella* |
+| Others | *Actinosphaerium*, gastrotrichs (*Chaetonotus*), enchytraeid worms, ostracods, soil mites (*Nothrus*, *Damaeus*), *Sminthurus* springtails |
+
+**Batch 1 – cyanobacteria and algae of bark and leaves (done):** *Nostoc commune*
+(fixes nitrogen), *Oscillatoria limosa*, *Gloeocapsa sanguinea*, *Desmococcus
+olivaceus*, *Trentepohlia umbrina*, *Klebsormidium flaccidum*. New body plans:
+`trichome`, `beadedFilament`, `branchedFilament` (`AlgaeDrawings.swift`). Each
+entry lives mainly in its own woodland layers (bark algae on stems and branches).
+Drawn after Gomont (1892), Bornet & Flahault (1886–88), Nägeli (1849), Cooke
+(1882–84) and West (1904).
+
+**Sources** – visuals from public-domain plates: Leidy, *Fresh-water Rhizopods
+of North America* (1879); Ehrenberg, *Die Infusionsthierchen* (1838); Haeckel,
+*Kunstformen der Natur* (1904), via the Biodiversity Heritage Library and
+Wikimedia Commons. Sizes and speeds from BioNumbers and EOL TraitBank; facts
+written in our own words. Each entry records its source plate.
+
+### 5. Scaling the game
+* **Per-dive selection – done:** each dive spawns all hand-drawn species plus a
+  weighted sample of `MicrobeWorld.speciesPerDive` (14) data species that live in
+  the dive's woodland layer (`MicrobeWorld.diveSelection`), so the frame rate
+  stays up and each dive feels different.
+* **Rarity – done:** `Species.rarity` (common 1, uncommon 0.4, rare 0.12,
+  very rare 0.03) weights the per-dive sample.
+* **Journal and album by group – done:** `SpeciesGroup` (`Microbe/SpeciesGroup.swift`)
+  sorts each species into one of nine broad groups by keywords in its plate's
+  group line. The dive's journal shows one chip per group with found/total;
+  tapping a chip (or finding a new species) opens that group's icons. Album
+  pages are ordered by group, then by when they were found, and a Contents
+  menu jumps to each group. New sheets must use a group line the keywords
+  recognise, or the species lands in "Others".
+
+### 6. Toward ~3000 species: composite anatomy from data – started
+Hand-written drawing routines do not scale to thousands of species. Species
+described as data use a new body plan, `.composite(Anatomy)`, assembled from
+the same kinds of parts the hand-drawn organisms use, drawn in the same style.
+
+**Anatomy** (`Microbe/Anatomy.swift`, drawn by `Microbe/CompositeDrawings.swift`):
+* **Body** – a spine from tail (−1) to head (+1) with a width `profile` (half
+  widths at evenly spaced stations, interpolated), `ends` bluntness (the ends are
+  rounded off inside the body with a fitted circle), `bend`, `segments`,
+  `tint`/`accent`, and a `texture` (striae, ribs with twist, grains, plates, dots).
+* **Appendages** attached at a position along the body, on the left, right, both
+  sides or the axial ends: flagellum, cilia, cirri, spine, leg, antenna, corona,
+  toes, pseudopods, filopodia, tentacle, bristles. Each has count, length, angle,
+  joints, and a `beat` frequency and `sweep` so it moves.
+* **Organelles** in body coordinates (along, across), clipped to the body:
+  nucleus, macronucleus, beaded macronucleus, contractile vacuole, food vacuoles,
+  chloroplasts, ribbon chloroplast, pyrenoids, eyespot, mitochondria, granules,
+  crystals, gut, mastax, eyes, eggs, oil, colonies. `drift` lets them circulate.
+* **Motion** – `undulation` (a wave running head to tail, for worms and
+  flagellates that bend), `metaboly` (a bulge travelling along the body, as in
+  *Euglena*), periodic `contraction` (*Stentor*, *Spirostomum*), `rocking`.
+* Every part can carry a `label`; the album plate's anatomy labels and motion
+  study are built from them.
+
+**Data pipeline:**
+1. `python3 -I Tools/fetch_reference_images.py /tmp/microbe-refs Euglena "Lacrymaria=Lacrymaria olor ciliate" …`
+   finds a freely licensed photo or plate (PD, CC0, CC BY, CC BY-SA only) per
+   taxon and downloads a thumbnail: first from the taxon's Wikimedia Commons
+   category, then from photos on GBIF observation records (exact name matches;
+   specimen records are skipped because their photos are mostly slide labels),
+   then by Commons full-text search unless `--no-search` is given. The thumbnails are only
+   looked at to read off the body shape; they are not shipped.
+2. Describe the species in a sheet in `Tools/species/*.json` (names, size, fact
+   in our own words, abundance per layer, rarity, behaviour, anatomy, reference
+   with page, licence and author).
+3. `python3 -I Tools/build_species_data.py` checks the sheets (required fields,
+   ids not taken by hand-drawn species, known layers/behaviours/parts, free
+   licence with an author) and writes `Microbe/SpeciesData.json`, which the app
+   loads at start-up and appends to the hand-drawn catalogue. The album credits
+   "Drawn after a photograph by *author* (*licence*)".
+4. Check the "Species from data" preview in `CompositeDrawings.swift` and the
+   "Newest plates" preview in `FieldAlbumView.swift`.
+
+**Batch 2 – protists and small animals (done, 14):** *Euglena*, *Phacus*,
+*Peranema*, *Closterium*, *Cosmarium*, *Stentor*, *Spirostomum*, *Euplotes*,
+*Coleps*, *Colpoda*, *Philodina*, an ostracod, *Enchytraeus* and *Volvox*.
+Plates are at genus level ("*Euglena* sp."). No suitable free image was found
+yet for *Lecane*, *Chaetonotus* and *Aeolosoma*; *Lacrymaria* needs the search
+override (the plain name matches a mushroom).
+
+**Batch 3 – testate amoebae, diatoms and small animals (done, 15):** *Centropyxis*,
+*Nebela*, *Trinema*, *Hyalosphenia papilio*; *Navicula*, *Nitzschia*, *Surirella*,
+*Cymbella*, *Gomphonema*, *Hantzschia amphioxys*; the rotifers *Lecane*, *Rotaria*
+and *Adineta*; the gastrotrich *Chaetonotus*; the worm *Aeolosoma*
+(`Tools/species/02-testate-amoebae-diatoms-rotifers.json`). The image tool now
+looks in the taxon's Commons category first, because full-text search is often
+"too busy". Still without a usable free image: *Lepadella* (the match showed
+only moss), *Cyphoderia*, *Assulina* and *Lacrymaria* (its category is the
+mushroom genus).
+
+**Batch 4 – ciliates, flagellates, mites and springtails (done, 15):** *Stylonychia*,
+*Blepharisma*, *Litonotus*, *Frontonia*, *Halteria*, *Chilodonella*, *Didinium*;
+*Trachelomonas*, *Chlamydomonas*, *Bodo*
+(`Tools/species/03-ciliates-and-flagellates.json`); the mites *Nothrus* and
+*Pergamasus* and the springtails *Entomobrya*, *Hypogastrura* and *Sminthurus*
+(`Tools/species/04-mites-and-springtails.json`). Rejected matches: *Paramecium*
+(a lab photo, a graph), *Didinium* by plain search (marine ciliates),
+*Plectus* (embryos), *Aphelenchoides* (plant damage), *Isotoma* (a plant of the
+same name); no free image yet for *Dorylaimus* or *Mononchus*, so soil nematodes
+are still missing. Side appendages now stand square to the outline rather than
+the axis, so bristles radiate from round bodies.
+
+**Batch 5 – air, treetops, roots and deep soil (done, 11):** the air alga
+*Stichococcus*; *Trichoderma* spores; *Streptomyces* spore chains; *Bacillus
+subtilis*; *Pseudomonas fluorescens*; the archaeon *Nitrososphaera*; the vampire
+amoeba *Vampyrella*; the ring nematode *Mesocriconema* (the first data
+nematode); *Campodea* (Diplura); *Scutigerella* (Symphyla); and *Asarum*
+pollen (`Tools/species/05-air-canopy-roots-deep-soil.json`). Data species can
+now be spores (`"kind": "spore"` – they germinate into mycelium in good water)
+or food grains (`"kind": "food"`); these are not part of the per-dive sample
+but spawn by their abundance. Food grains are now topped up to 4/5 of their
+abundance in the dive's layer (the birch pollen keeps its 12 per patch).
+*Adineta*, *Entomobrya* and *Chlamydomonas* were also given a home in the
+treetops. Data species per layer: air 4, treetops 6, branches 7, stems 18,
+ground 47, topsoil 43, roots 15, deep soil 6.
+
+**Batch 6 – nematodes, ciliates, desmids and golden algae (done, 16):** the
+dorylaim nematode *Laimydorus*; the ciliates *Lacrymaria olor*, *Dileptus*,
+*Loxodes striatus*, *Colpidium colpoda*, *Oxytricha* and *Paramecium bursaria*;
+the desmids *Staurastrum*, *Euastrum* and *Pleurotaenium*; the flagellates
+*Cryptomonas* and *Peridinium*; the golden algae *Dinobryon* and *Synura*; the
+springtail *Onychiurus* and the mite *Eupodes*
+(`Tools/species/06-nematodes-ciliates-desmids-golden-algae.json`). The image
+tool has a `--no-search` option that only looks in Commons categories: when
+the full-text search is busy, each lookup otherwise waits minutes for it.
+Rejected: *Rhabditis* (a graph), *Tomocerus* (head only), *Tyrophagus* (leg
+sketches), *Milnesium* (a range map); no category images for *Mononchus*,
+*Cephalobus*, *Euchlanis*, *Habrotrocha*, *Neanura*. Data species per layer:
+air 4, treetops 6, branches 9, stems 28, ground 61, topsoil 52, roots 18,
+deep soil 9.
+
+**Water-bear level of detail (done):** the anatomy gained the parts that make
+the hand-drawn water bear look alive, so data animals can use them too:
+`cuticle` (a glassy skin over a coloured body cavity with a shaded rim; the
+`tint` becomes the cavity colour), `storageCells` (bubbly fat or storage cells
+packed into the cavity), `claws` on legs and the new stubby `lobe` leg, and
+`motion.peristalsis` (bulges running head to tail as the body crawls).
+Applied to the mites, springtails, rotifers, nematodes, *Chaetonotus*, the
+potworm, *Aeolosoma*, *Campodea* and *Scutigerella*; two new data water bears
+use all of them: the hunter *Milnesium tardigradum* and the bark-dwelling
+*Ramazzottius* (73 data species). All of it is drawn directly, without
+offscreen layers, to keep the GPU cost down. Preview: "Detailed animals from
+data" in `CompositeDrawings.swift`.
+
+**Batch 7 – moss, bark, amoebae and deep soil (done, 15):** the rotifers
+*Euchlanis*, *Habrotrocha*, *Lepadella* and *Macrotrachela*; the armoured
+water bear *Echiniscus*; the bark mites *Carabodes* and *Scheloribates*; the
+pincer-tailed dipluran *Japyx*; the amoebae *Thecamoeba*, *Acanthamoeba* and
+the social amoeba *Dictyostelium*; the testate amoeba *Cyphoderia*; the ciliate
+*Tetrahymena*; the stalked bacterium *Caulobacter*; and *Mucor* spores
+(`Tools/species/07-moss-bark-amoebae-and-deep-soil.json`). Six of the images
+came from GBIF observations. Several toes at one end now sit together on the
+foot instead of fanning out round the end. Rejected: *Apatococcus*,
+*Epicoccum* (macro photos), *Xenylla*, *Chlorella*, *Arthrobacter* (figures of
+details or other subjects), *Aspergillus* (a culture dish), *Nitrospira*,
+*Rhizobium*, *Naegleria*, *Frankia*, *Mortierella*. Data species per layer:
+air 6, treetops 11, branches 16, stems 38, ground 74, topsoil 60, roots 22,
+deep soil 11.
+
+**Batch 8 – suctorians, pseudoscorpions, colonies and suns (done, 23):** the
+stalked suctorian *Podophrya*; the ciliates *Aspidisca* and *Pleuronema*; the
+green colonies *Gonium*, *Scenedesmus* and *Pediastrum*; the desmid *Netrium*;
+the diatoms *Eunotia* and *Meridion*; the testate amoeba *Quadrulella*; the sun
+animalcules *Acanthocystis* and *Clathrulina*; the gastrotrich *Lepidodermella*;
+the worm *Chaetogaster*; the mites *Galumna*, *Bdella* and *Uropoda*; the
+pseudoscorpions *Chthonius* and *Neobisium*; the springtails *Lepidocyrtus* and
+*Dicyrtomina*; the water flea *Chydorus*; and *Spirillum*
+(`Tools/species/08-suctorians-pseudoscorpions-colonies-and-suns.json`).
+Stalks are long tentacles at the rear; pseudoscorpion pedipalps are wide
+clawed front legs. Rejected: *Orchesella* (wrong subject, no author),
+*Fusarium*, *Puccinia*, *Pandorina* (image of another organism); *Tokophrya*
+and *Tabellaria* had no usable image. Data species per layer: air 6,
+treetops 12, branches 21, stems 51, ground 97, topsoil 70, roots 23,
+deep soil 12.
+
+**Next steps to ~3000:**
+* Batches by group, each a sheet of 50–200 entries: testate amoebae, ciliates,
+  flagellates, diatoms, desmids, rotifers, nematodes, mites, springtails.
+  Within a genus, species differ only where trait data says so (size, profile,
+  spines, colour), so variants stay truthful rather than invented.
+* A species list per group from GBIF/checklists of European woodland soil and
+  moss, with size ranges from trait databases, to seed the sheets.
+* Fact templates per group, with one hand-written sentence per genus.

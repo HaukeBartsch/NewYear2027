@@ -1,0 +1,216 @@
+[
+ {
+  "id": "stichococcus", "title": "Air alga", "icon": "🌬️",
+  "latin": "Stichococcus sp.", "family": "Prasiolaceae", "group": "Green alga · aerial", "size": "cells 2–4 µm wide",
+  "fact": "Stichococcus is one of the green algae that ride the wind. Its short chains of tiny cells break apart easily, blow about in dust and raindrops, and settle as green films on bark, twigs and walls, living on dew and rain alone.",
+  "radius": 24, "abundance": {"air": 3, "treetops": 3, "branches": 2, "stems": 2}, "rarity": "common", "thrivesInCleanWater": true,
+  "behaviour": {"kind": "glider", "pace": 2},
+  "anatomy": {
+   "profile": [0.14, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.17, 0.14], "ends": [1, 1], "bend": 0.3, "segments": 4, "segmentDepth": 0.25,
+   "tint": [0.70, 0.84, 0.62], "fillOpacity": 0.55,
+   "label": "A short chain of cells",
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.75, "count": 4, "size": 0.11, "color": [0.40, 0.66, 0.30], "label": "One chloroplast in each cell"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Stichococcus_contortus.jpg", "license": "CC0", "artist": "David Bird"}
+ },
+ {
+  "id": "trichoderma", "title": "Green mould spore", "icon": "🟢",
+  "latin": "Trichoderma sp.", "family": "Hypocreaceae", "group": "Fungi · conidium", "size": "3–5 µm",
+  "fact": "Trichoderma spores drift everywhere in woodland air. Once germinated, the fungus coils round other fungi and digests them, so gardeners use it to protect plant roots from moulds.",
+  "radius": 10, "sizeVariation": [0.9, 1.1], "abundance": {"air": 4, "ground": 3, "topsoil": 3, "roots": 2}, "rarity": "common",
+  "behaviour": {"kind": "spore"},
+  "anatomy": {
+   "profile": [0.8, 0.9, 0.93, 0.95, 0.95, 0.95, 0.93, 0.9, 0.8],
+   "tint": [0.55, 0.75, 0.45], "fillOpacity": 0.7,
+   "texture": {"kind": "dots", "count": 14},
+   "label": "Rough green wall",
+   "organelles": [
+    {"kind": "oil", "at": 0, "size": 0.3, "color": [0.92, 0.95, 0.80], "label": "Oil droplet – food for germinating"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Abb3.63_Fungi_Ascomycota_Hypocreales_Trichoderma_Hypocrea_life_cycle_2021_(M._Piepenbring).png", "license": "CC BY-SA 3.0", "artist": "Meike Piepenbring"}
+ },
+ {
+  "id": "streptomyces", "title": "Earth-smell bacterium", "icon": "🌧️",
+  "latin": "Streptomyces sp.", "family": "Streptomycetaceae", "group": "Actinobacteria · filamentous bacterium", "size": "spores ~1 µm, in chains",
+  "fact": "Streptomyces grows in branching threads like a fungus and makes chains of spores that blow away in the air. It makes geosmin – the smell of earth after rain – and most of the antibiotics doctors use, such as streptomycin.",
+  "radius": 28, "sizeVariation": [0.8, 1.2], "abundance": {"air": 3, "topsoil": 3, "roots": 3, "deepSoil": 2}, "rarity": "common",
+  "behaviour": {"kind": "spore"},
+  "anatomy": {
+   "profile": [0.1, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.1], "ends": [1, 1], "bend": 0.4, "segments": 10, "segmentDepth": 0.35,
+   "tint": [0.72, 0.85, 0.85], "fillOpacity": 0.6,
+   "label": "A chain of spores",
+   "organelles": [
+    {"kind": "granules", "at": 0, "span": 0.9, "count": 10, "size": 0.04, "color": [0.55, 0.70, 0.72], "label": "DNA – one copy in each spore"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Streptomyces_griseus_color_enhanced_scanning_electron_micrograph..jpg", "license": "CC BY-SA 4.0", "artist": "Docwarhol"}
+ },
+ {
+  "id": "bacillus", "title": "Hay bacterium", "icon": "💊",
+  "latin": "Bacillus subtilis", "family": "Bacillaceae", "group": "Bacterium · spore former", "size": "2–3 µm long",
+  "fact": "When food runs out, Bacillus builds a tough spore inside itself. Spores drift in dust and rain, sleep deep in the soil for centuries and survive boiling, drought and frost; given water and food they wake within an hour.",
+  "radius": 10, "sizeVariation": [0.9, 1.15], "abundance": {"air": 2, "topsoil": 2, "roots": 2, "deepSoil": 3}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 16},
+  "anatomy": {
+   "profile": [0.34, 0.36, 0.36, 0.36, 0.36, 0.36, 0.36, 0.36, 0.34], "ends": [1, 1],
+   "tint": [0.62, 0.80, 0.84], "fillOpacity": 0.6,
+   "label": "Rod-shaped cell",
+   "motion": {"rocking": 10, "frequency": 1},
+   "appendages": [
+    {"kind": "flagellum", "at": 0, "side": "both", "span": 0.6, "count": 2, "length": 1.1, "angle": -60, "beat": 6, "label": "Flagella all round the cell"}
+   ],
+   "organelles": [
+    {"kind": "oil", "at": 0.55, "size": 0.24, "color": [0.96, 0.97, 0.92], "label": "Endospore – survives boiling and centuries of sleep"},
+    {"kind": "gut", "at": -0.2, "span": 0.45, "size": 0.12, "color": [0.45, 0.45, 0.50], "label": "Tangled DNA (nucleoid)"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:201207_Bacillus_subtilis.png", "license": "CC BY 4.0", "artist": "DataBase Center for Life Science (DBCLS)"}
+ },
+ {
+  "id": "pseudomonasFluorescens", "title": "Glowing root bacterium", "icon": "✨",
+  "latin": "Pseudomonas fluorescens", "family": "Pseudomonadaceae", "group": "Bacterium · rhizosphere", "size": "2 µm long",
+  "fact": "Pseudomonas fluorescens swarms round roots and over leaves. It releases a pigment that glows under ultraviolet light and snatches iron from the soil, starving the moulds that cause root rot – so the plant feeds it in return.",
+  "radius": 9, "sizeVariation": [0.9, 1.1], "abundance": {"roots": 4, "topsoil": 2, "treetops": 2}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 24},
+  "anatomy": {
+   "profile": [0.28, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.28], "ends": [1, 1],
+   "tint": [0.86, 0.62, 0.72], "fillOpacity": 0.6,
+   "label": "Rod-shaped cell",
+   "motion": {"rocking": 12, "frequency": 1.4},
+   "appendages": [
+    {"kind": "flagellum", "at": -1, "side": "axial", "count": 3, "length": 1.4, "angle": 20, "beat": 7, "label": "A tuft of flagella at one end"}
+   ],
+   "organelles": [
+    {"kind": "gut", "at": 0, "span": 0.5, "size": 0.1, "color": [0.55, 0.40, 0.50], "label": "DNA (nucleoid)"},
+    {"kind": "granules", "at": 0, "span": 0.6, "count": 6, "size": 0.05, "color": [0.80, 0.95, 0.60], "label": "Fluorescent pigment that grabs iron"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Pseudomonas_fluorescens_Gram_Stain_on_Microscope_Slide.jpg", "license": "CC BY-SA 4.0", "artist": "B. Domangue"}
+ },
+ {
+  "id": "nitrososphaera", "title": "Ammonia archaeon", "icon": "🔆",
+  "latin": "Nitrososphaera sp.", "family": "Nitrososphaeraceae", "group": "Archaea · ammonia oxidiser", "size": "0.6–0.9 µm",
+  "fact": "Archaea look like bacteria but are a separate branch of life. Nitrososphaera lives by turning ammonia into nitrite, the first step in recycling nitrogen; deep in the soil there can be more of these archaea than of ammonia-eating bacteria.",
+  "radius": 8, "sizeVariation": [0.85, 1.15], "abundance": {"deepSoil": 4, "roots": 2, "topsoil": 2}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 1},
+  "anatomy": {
+   "profile": [0.7, 0.85, 0.82, 0.9, 0.86, 0.9, 0.84, 0.86, 0.7],
+   "tint": [0.80, 0.78, 0.60], "fillOpacity": 0.65,
+   "label": "Lumpy, irregular cell",
+   "organelles": [
+    {"kind": "gut", "at": 0, "span": 0.4, "size": 0.12, "color": [0.55, 0.52, 0.40], "label": "DNA, loose in the cell – archaea have no nucleus"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:MicroBioSoc-063172-f2-hc.png", "license": "CC BY 3.0", "artist": "Michaela Stieglmeier, Andreas Klingl, Ricardo J. E. Alves et al."}
+ },
+ {
+  "id": "vampyrella", "title": "Vampire amoeba", "icon": "🧛",
+  "latin": "Vampyrella sp.", "family": "Vampyrellidae", "group": "Rhizaria · vampyrellid amoeba", "size": "30–60 µm",
+  "fact": "Vampyrella is a red-orange amoeba with a halo of fine pseudopods. It latches onto an alga or a fungal spore, dissolves a neat round hole in its wall and sucks the contents out – then creeps off to the next victim.",
+  "radius": 30, "abundance": {"roots": 2, "topsoil": 2, "ground": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "creeper", "pace": 8},
+  "anatomy": {
+   "profile": [0.75, 0.88, 0.93, 0.95, 0.95, 0.95, 0.93, 0.88, 0.75],
+   "tint": [0.90, 0.55, 0.35], "fillOpacity": 0.6,
+   "label": "Red-orange cell",
+   "appendages": [
+    {"kind": "filopodia", "at": 0, "side": "both", "span": 0.8, "count": 7, "length": 0.5, "beat": 0.4, "label": "Fine pseudopods"},
+    {"kind": "filopodia", "at": 1, "side": "axial", "count": 3, "length": 0.5, "beat": 0.4},
+    {"kind": "filopodia", "at": -1, "side": "axial", "count": 3, "length": 0.5, "beat": 0.4}
+   ],
+   "organelles": [
+    {"kind": "foodVacuoles", "at": 0, "span": 0.5, "count": 3, "size": 0.16, "drift": 0.3, "color": [0.45, 0.62, 0.30], "label": "Sucked-out algal contents"},
+    {"kind": "granules", "at": 0, "span": 0.7, "count": 20, "size": 0.03, "drift": 0.3, "color": [0.80, 0.35, 0.20]}
+   ]
+  },
+  "source": "a plate in W. Zopf, Zur Morphologie und Biologie der niederen Pilzthiere (1885)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Zur_Morphologie_und_Biologie_der_niederen_Pilzthiere_(Zopf_1885),_Tafel_II.jpg", "license": "Public domain", "artist": "Wilhelm Zopf"}
+ },
+ {
+  "id": "mesocriconema", "title": "Ring nematode", "icon": "💍",
+  "latin": "Mesocriconema sp.", "family": "Criconematidae", "group": "Nematoda · ring nematode", "size": "0.3–0.6 mm",
+  "fact": "Ring nematodes are short, stout roundworms whose skin is folded into deep rings. They creep along roots, push a long hollow spear into a root cell and drink from it, sometimes for days without moving on.",
+  "radius": 60, "abundance": {"roots": 3, "deepSoil": 1, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "grazer", "pace": 3, "gait": "plodding", "menu": ["detritus"]},
+  "anatomy": {
+   "profile": [0.05, 0.12, 0.15, 0.16, 0.16, 0.16, 0.15, 0.13, 0.1], "ends": [0.6, 1], "bend": 0.25,
+   "tint": [0.82, 0.78, 0.62], "fillOpacity": 0.65, "cuticle": 0.18,
+   "texture": {"kind": "striae", "count": 48},
+   "label": "Deep rings in the skin",
+   "motion": {"undulation": 0.03, "waves": 0.6, "frequency": 0.2},
+   "organelles": [
+    {"kind": "ribbonChloroplast", "at": 0.72, "span": 0.22, "size": 0.012, "color": [0.30, 0.25, 0.18], "label": "Stylet – a hollow spear for drinking from root cells"},
+    {"kind": "gut", "at": -0.15, "span": 0.6, "size": 0.05, "color": [0.55, 0.45, 0.30], "label": "Gut"},
+    {"kind": "oil", "at": 0.42, "size": 0.07, "color": [0.70, 0.62, 0.45], "label": "Muscular bulb – pumps sap"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Mesocriconema_Tatarstan_Habitus.jpg", "license": "CC BY-SA 4.0", "artist": "Aleksandr Novikov"}
+ },
+ {
+  "id": "campodea", "title": "Two-tailed bristletail", "icon": "🐛",
+  "latin": "Campodea sp.", "family": "Campodeidae", "group": "Hexapoda · Diplura", "size": "3–6 mm",
+  "fact": "Campodea is a pale, blind six-legged animal of the deep soil, a distant cousin of insects. It feels its way with long antennae and two long tail feelers, and hunts mites, springtails and tiny worms in the cracks between soil grains.",
+  "radius": 110, "abundance": {"deepSoil": 2, "roots": 2, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "litterFeeder", "pace": 24, "defence": "dash"},
+  "anatomy": {
+   "profile": [0.08, 0.12, 0.14, 0.15, 0.15, 0.14, 0.13, 0.12, 0.11], "ends": [0.8, 1], "segments": 10, "segmentDepth": 0.06,
+   "tint": [0.95, 0.93, 0.88], "fillOpacity": 0.8, "cuticle": 0.12,
+   "label": "Pale, blind body",
+   "appendages": [
+    {"kind": "leg", "at": 0.5, "side": "both", "span": 0.15, "count": 3, "length": 0.3, "joints": 3, "beat": 3.5, "sweep": 25, "claws": 2, "label": "Six legs"},
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 0.75, "joints": 6, "angle": 30, "beat": 1.5, "sweep": 18, "label": "Long antennae – it is blind and feels its way"},
+    {"kind": "antenna", "at": -1, "side": "axial", "count": 2, "length": 0.7, "joints": 5, "angle": 25, "beat": 1, "sweep": 10, "label": "Two tail feelers"}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": -0.1, "span": 0.65, "count": 29, "size": 0.051, "color": [0.95, 0.9, 0.72], "label": "Fat body"},
+    {"kind": "gut", "at": -0.1, "span": 0.55, "size": 0.05, "color": [0.70, 0.62, 0.45], "label": "Gut"}
+   ]
+  },
+  "source": "a figure by Gaston Bonnier",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Campodca_-_insecte_cavernicole.jpg", "license": "Public domain", "artist": "Gaston Bonnier"}
+ },
+ {
+  "id": "scutigerella", "title": "Garden symphylan", "icon": "🦂",
+  "latin": "Scutigerella sp.", "family": "Scutigerellidae", "group": "Myriapoda · Symphyla", "size": "3–8 mm",
+  "fact": "Symphylans are white, blind relatives of centipedes with twelve pairs of legs. They run quickly through soil channels, eating root hairs, fungi and decaying matter, and follow moisture up and down – deep in summer, near the surface after rain.",
+  "radius": 115, "abundance": {"deepSoil": 2, "roots": 2}, "rarity": "uncommon",
+  "behaviour": {"kind": "litterFeeder", "pace": 28, "defence": "dash"},
+  "anatomy": {
+   "profile": [0.08, 0.12, 0.13, 0.13, 0.13, 0.13, 0.13, 0.12, 0.12], "ends": [0.8, 1], "segments": 14, "segmentDepth": 0.08,
+   "tint": [0.97, 0.96, 0.92], "fillOpacity": 0.85, "cuticle": 0.12,
+   "label": "Pale body with twelve leg-bearing segments",
+   "motion": {"undulation": 0.03, "waves": 1, "frequency": 0.8},
+   "appendages": [
+    {"kind": "leg", "at": 0.05, "side": "both", "span": 0.75, "count": 12, "length": 0.22, "joints": 2, "beat": 4, "sweep": 25, "claws": 2, "label": "Twelve pairs of legs"},
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 0.55, "joints": 7, "angle": 35, "beat": 1.5, "sweep": 15, "label": "Beaded antennae"},
+    {"kind": "spine", "at": -1, "side": "axial", "count": 2, "length": 0.1, "angle": 30, "label": "Spinnerets – it spins silk from them"}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": -0.1, "span": 0.7, "count": 32, "size": 0.043, "color": [0.96, 0.92, 0.75], "label": "Fat body"},
+    {"kind": "gut", "at": -0.1, "span": 0.6, "size": 0.05, "color": [0.70, 0.62, 0.48], "label": "Gut"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Scutigerella_116012328.jpg", "license": "CC BY-SA 4.0", "artist": "Gilles San Martin"}
+ },
+ {
+  "id": "asarumPollen", "title": "Wild ginger pollen", "icon": "🌼",
+  "latin": "Asarum europaeum", "family": "Aristolochiaceae", "group": "Pollen grain · asarabacca", "size": "30–40 µm",
+  "fact": "Asarabacca, or European wild ginger, flowers in early spring hidden under its leaves on the forest floor. Its pollen grains have a thick, finely netted wall and fall straight into the litter, where they make a meal for microbes – and for you.",
+  "radius": 16, "sizeVariation": [0.9, 1.1], "abundance": {"ground": 4, "topsoil": 2}, "rarity": "uncommon",
+  "behaviour": {"kind": "food"},
+  "shell": "Hard wall · sporopollenin",
+  "anatomy": {
+   "profile": [0.75, 0.88, 0.93, 0.95, 0.95, 0.94, 0.92, 0.86, 0.72],
+   "tint": [0.88, 0.80, 0.45], "fillOpacity": 0.7,
+   "texture": {"kind": "dots", "count": 60},
+   "label": "Thick, netted wall",
+   "organelles": [
+    {"kind": "granules", "at": 0, "span": 0.6, "count": 14, "size": 0.05, "color": [0.75, 0.62, 0.25], "label": "Starch and oil – a good meal"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Asaurum_europeaeum_Pollen_400x.jpg", "license": "CC BY-SA 4.0", "artist": "Wanderfee11"}
+ }
+]

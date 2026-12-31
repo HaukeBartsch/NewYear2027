@@ -54,8 +54,8 @@ struct PlateLayout {
     init(sketch: SpecimenSketch, size: CGSize) {
         self.sketch = sketch
         self.size = size
-        let discovery = MicrobeDiscovery(rawValue: sketch.discoveryID) ?? .diatom
-        let study = Self.motionStudy(of: discovery, sketch)
+        let species = Species.of(sketch)
+        let study = Self.motionStudy(of: species.bodyPlan, sketch)
         drawingRect = CGRect(x: size.width * 0.23, y: size.height * (study == nil ? 0.22 : 0.215),
                              width: size.width * 0.54, height: size.height * (study == nil ? 0.52 : 0.365))
 
@@ -68,7 +68,7 @@ struct PlateLayout {
             }
             insetCaption = study.caption
             insets = zip(study.poses, insetFrames).map { pose, frame in
-                (Self.content(of: discovery, pose, in: frame.insetBy(dx: 8, dy: 8), sideways: true).content, pose.diveTime)
+                (Self.content(of: species, pose, in: frame.insetBy(dx: 8, dy: 8), sideways: true).content, pose.diveTime)
             }
         } else {
             insetFrames = []
@@ -76,15 +76,15 @@ struct PlateLayout {
             insets = []
         }
 
-        let main = Self.content(of: discovery, sketch, in: drawingRect, sideways: false)
+        let main = Self.content(of: species, sketch, in: drawingRect, sideways: false)
         content = main.content
         marks = main.marks
     }
 
     /// Places a specimen in `rect` in the pose of `sketch`, with its anatomy marks.
-    private static func content(of discovery: MicrobeDiscovery, _ sketch: SpecimenSketch, in rect: CGRect,
+    private static func content(of species: Species, _ sketch: SpecimenSketch, in rect: CGRect,
                                 sideways: Bool) -> (content: Content, marks: [AnatomyMark]) {
-        switch discovery {
+        switch species.bodyPlan {
         case .mycelium:
             let (threads, marks) = layoutThreads(sketch.threads, in: rect)
             return (.threads(threads), marks)
@@ -95,8 +95,8 @@ struct PlateLayout {
                                 vacuoles: sketch.vacuoles)
             return (.amoeba(amoeba), amoebaMarks(amoeba))
         default:
-            let kind = discovery.particleKind ?? .diatom
-            let shape = shape(of: kind, sketch: sketch, sideways: sideways)
+            let kind = ParticleKind.organism(species)
+            let shape = shape(of: species.bodyPlan, look: species.look, sketch: sketch, sideways: sideways)
             // Fit the rotated bounds into the area.
             let corners = [CGPoint(x: shape.bounds.minX, y: shape.bounds.minY), CGPoint(x: shape.bounds.maxX, y: shape.bounds.minY),
                            CGPoint(x: shape.bounds.minX, y: shape.bounds.maxY), CGPoint(x: shape.bounds.maxX, y: shape.bounds.maxY)]
@@ -114,10 +114,15 @@ struct PlateLayout {
             particle.digest = sketch.digest
             particle.contraction = sketch.contraction
             particle.germinated = sketch.germinated
-            if kind == .vorticella { particle.phase = sideways ? 0 : -.pi / 2 }
-            if kind == .pollen { particle.phase = sketch.phase }
+            if species.bodyPlan == .stalkedBell { particle.phase = sideways ? 0 : -.pi / 2 }
+            if species.bodyPlan == .pollen { particle.phase = sketch.phase }
 
-            let (angle, local) = anatomy(of: particle, time: sketch.diveTime)
+            let (angle, standard) = anatomy(of: particle, time: sketch.diveTime)
+            // The species may rename the body plan's labels, or drop them ("").
+            let local = standard.compactMap { mark -> AnatomyMark? in
+                guard let renamed = species.anatomyLabels[mark.label] else { return mark }
+                return renamed.isEmpty ? nil : AnatomyMark(label: renamed, point: mark.point)
+            }
             let marks = local.map { mark in
                 let q = rotate(mark.point, by: angle)
                 return AnatomyMark(label: mark.label, point: CGPoint(x: centre.x + q.x * r, y: centre.y + q.y * r))
@@ -128,14 +133,30 @@ struct PlateLayout {
 
     /// For animals that change shape as they move: a caption and three poses,
     /// a moment apart, starting from the moment of discovery.
-    private static func motionStudy(of discovery: MicrobeDiscovery, _ sketch: SpecimenSketch) -> (caption: String, poses: [SpecimenSketch])? {
+    private static func motionStudy(of plan: BodyPlan, _ sketch: SpecimenSketch) -> (caption: String, poses: [SpecimenSketch])? {
         func later(_ seconds: Double) -> SpecimenSketch {
             var pose = sketch
             pose.diveTime += seconds
             pose.age += seconds
             return pose
         }
-        switch discovery {
+        if case .composite(let anatomy) = plan {
+            let motion = anatomy.motion
+            if motion.contraction > 0 {
+                // Through one contraction: stretched, snapped short, stretching again.
+                let period = motion.contractionPeriod
+                let start = period - (sketch.diveTime + sketch.phase / (2 * .pi) * period).truncatingRemainder(dividingBy: period)
+                return ("Contracting – it snaps short in a split second, then slowly stretches out again",
+                        [later(start - 0.3), later(start + 0.05), later(start + period * 0.3)])
+            }
+            if motion.undulation > 0 || motion.metaboly > 0 {
+                let quarter = 0.25 / max(0.1, motion.frequency * (motion.metaboly > 0 && motion.undulation == 0 ? 0.25 : 1))
+                return (motion.undulation > 0 ? "Swimming – a wave runs down the body" : "Squeezing – a bulge flows along the body",
+                        [later(0), later(quarter), later(quarter * 2)])
+            }
+            return nil
+        }
+        switch plan {
         case .tardigrade:
             if sketch.contraction > 0.5 {
                 // Found as a tun: show how it dries up into one.
@@ -155,7 +176,7 @@ struct PlateLayout {
             return ("Hopping – the antennae sweep back with every kick", [later(start), later(start + 0.3), later(start + 0.63)])
         case .waterMite:
             return ("Rowing – the hairy legs beat in pairs", [later(0), later(0.42), later(0.84)])
-        case .difflugia:
+        case .sandTest:
             return ("Pseudopods stretch out of the neck and pull back", [later(0), later(2.6), later(5.2)])
         case .amoeba:
             let poses = [0.0, 4.6, 9.3].map { dt -> SpecimenSketch in
@@ -164,22 +185,24 @@ struct PlateLayout {
                 return pose
             }
             return ("Crawling – pseudopods bulge out and the cell flows after them", poses)
-        case .vorticella:
+        case .stalkedBell:
             let poses = [0.0, 0.5, 1.0].map { c -> SpecimenSketch in
                 var pose = sketch
                 pose.contraction = c
                 return pose
             }
             return ("Startled – the stalk coils up like a spring in milliseconds", poses)
-        case .oribatidMite, .springtail:
+        case .boxMite, .springtail:
             let poses = [0.0, 0.5, 1.0].map { c -> SpecimenSketch in
                 var pose = sketch
                 pose.contraction = c
                 return pose
             }
-            return (discovery == .oribatidMite
+            return (plan == .boxMite
                     ? "Defence – it folds its head shield down and tucks in its legs, like a box"
                     : "Jumping – the spring (furcula) snaps down and flings it away", poses)
+        case .trichome where Species.of(sketch).look.depth >= 0.6:
+            return ("Gliding – the front end sways slowly from side to side", [later(0), later(0.8), later(1.6)])
         case .proturan:
             return ("Feeling its way – the front legs wave like antennae", [later(0), later(0.8), later(1.6)])
         case .pauropod:
@@ -219,9 +242,8 @@ struct PlateLayout {
     /// - `breath`: a slow, slight swelling of the whole body (fraction of its size).
     private func idleMotion(at clock: Double) -> (drift: Double, breath: Double) {
         guard clock != 0 else { return (0, 0) }
-        let discovery = MicrobeDiscovery(rawValue: sketch.discoveryID) ?? .diatom
         let stir: Double, swell: Double
-        switch discovery {
+        switch Species.of(sketch).bodyPlan {
         case .tardigrade:
             // A tun is dormant: barely a flicker of life.
             let tun = min(1, max(0, sketch.contraction))
@@ -230,14 +252,15 @@ struct PlateLayout {
         case .nematode: (stir, swell) = (0.25, 0.008)
         case .copepod: (stir, swell) = (0.15, 0.012)
         case .waterMite: (stir, swell) = (0.12, 0.012)
-        case .oribatidMite: (stir, swell) = (0.25, 0.006)
+        case .boxMite: (stir, swell) = (0.25, 0.006)
         case .springtail: (stir, swell) = (0.25, 0.01)
         case .proturan: (stir, swell) = (0.45, 0.01)
         case .pauropod: (stir, swell) = (0.1, 0.01)
-        case .keratella, .vorticella: (stir, swell) = (0.4, 0.012)
-        case .amoeba, .heliozoan, .testateAmoeba, .difflugia, .euglypha: (stir, swell) = (0.6, 0.014)
-        case .haematococcus: (stir, swell) = (0.4, 0.006)
+        case .loricateRotifer, .stalkedBell: (stir, swell) = (0.4, 0.012)
+        case .amoeba, .heliozoan, .honeycombTest, .sandTest, .scaleTest: (stir, swell) = (0.6, 0.014)
+        case .redCyst: (stir, swell) = (0.4, 0.006)
         case .mycelium: (stir, swell) = (0, 0)
+        case .composite: (stir, swell) = (0.5, 0.01)
         // Viruses, spores, diatoms, desmids, pollen: no breathing, only their inner life.
         default: (stir, swell) = (0.4, 0)
         }
@@ -282,37 +305,71 @@ struct PlateLayout {
     }
 
     /// Angles are kept positive: phase also seeds the drawing's random details.
-    private static func shape(of kind: ParticleKind, sketch: SpecimenSketch, sideways: Bool = false) -> Shape {
+    private static func shape(of plan: BodyPlan, look: Look, sketch: SpecimenSketch, sideways: Bool = false) -> Shape {
         let tilt = 2 * Double.pi
-        switch kind {
+        let el = look.elongation, spines = (look.spines ?? 0) > 0
+        if case .composite(let anatomy) = plan {
+            let reach = anatomy.reach
+            let along = reach.along + 0.1, across = reach.across + anatomy.motion.undulation + 0.1
+            let roams = Species.of(sketch).movesByHeading
+            return Shape(bounds: CGRect(x: -along, y: -across, width: along * 2, height: across * 2),
+                         pageAngle: roams ? -0.2 : tilt - 0.3, turnsWithPhase: !roams)
+        }
+        switch plan {
         case .tailedPhage: return Shape(bounds: CGRect(x: -0.8, y: -0.8, width: 1.6, height: 3.0), pageAngle: 0.0001, turnsWithPhase: true)
         case .filamentousPhage: return Shape(bounds: CGRect(x: -1.7, y: -0.15, width: 3.4, height: 0.3), pageAngle: tilt - 0.5, turnsWithPhase: true)
         case .envelopedVirus: return Shape(bounds: CGRect(x: -1.3, y: -1.3, width: 2.6, height: 2.6), pageAngle: 0.0001, turnsWithPhase: true)
         case .roundSpore: return Shape(bounds: CGRect(x: -1.05, y: -1.05, width: 2.1, height: 2.1), pageAngle: 0.0001, turnsWithPhase: true)
         case .ovalSpore: return Shape(bounds: CGRect(x: -1.25, y: -0.75, width: 2.5, height: 1.5), pageAngle: tilt - 0.3, turnsWithPhase: true)
-        case .diatom, .desmid, .testateAmoeba, .haematococcus:
+        case .redCyst:
             return Shape(bounds: CGRect(x: -1.05, y: -1.05, width: 2.1, height: 2.1), pageAngle: 0.0001, turnsWithPhase: true)
-        case .heliozoan: return Shape(bounds: CGRect(x: -2.4, y: -2.4, width: 4.8, height: 4.8), pageAngle: 0.0001, turnsWithPhase: true)
-        case .difflugia: return Shape(bounds: CGRect(x: -1.15, y: -0.9, width: 2.45, height: 1.8), pageAngle: tilt - 0.3, turnsWithPhase: true)
-        case .euglypha: return Shape(bounds: CGRect(x: -1.05, y: -0.7, width: 2.8, height: 1.4), pageAngle: tilt - 0.25, turnsWithPhase: true)
-        case .pinnularia: return Shape(bounds: CGRect(x: -1.05, y: -0.22, width: 2.1, height: 0.44), pageAngle: tilt - 0.45, turnsWithPhase: true)
-        case .ironBacteria: return Shape(bounds: CGRect(x: -1.05, y: -0.2, width: 2.2, height: 0.4), pageAngle: tilt - 0.45, turnsWithPhase: true)
-        case .melosira: return Shape(bounds: CGRect(x: -1.05, y: -0.25, width: 2.1, height: 0.5), pageAngle: tilt - 0.4, turnsWithPhase: true)
-        case .synedra: return Shape(bounds: CGRect(x: -1.05, y: -0.1, width: 2.1, height: 0.2), pageAngle: tilt - 0.6, turnsWithPhase: true)
+        case .centricDiatom:
+            let reach = (look.spines ?? 0) > 0 ? 1.2 : 1.05
+            return Shape(bounds: CGRect(x: -reach, y: -reach, width: reach * 2, height: reach * 2), pageAngle: 0.0001, turnsWithPhase: true)
+        case .lobedDesmid:
+            return Shape(bounds: CGRect(x: -1.05 * el, y: -1.05, width: 2.1 * el, height: 2.1), pageAngle: 0.0001, turnsWithPhase: true)
+        case .honeycombTest:
+            let left = spines ? 1.35 : 1.05, half = (spines ? 1.32 : 1.05) / el
+            return Shape(bounds: CGRect(x: -left, y: -half, width: left + 1.05, height: half * 2), pageAngle: 0.0001, turnsWithPhase: true)
+        case .heliozoan:
+            let reach = max(1.1, 2.4 * look.depth)
+            return Shape(bounds: CGRect(x: -reach, y: -reach, width: reach * 2, height: reach * 2), pageAngle: 0.0001, turnsWithPhase: true)
+        case .sandTest:
+            let left = 0.935 * el + 0.215 + (spines ? 0.3 : 0), right = MicroscopeRenderer.difflugiaMouth(look) + 0.58
+            return Shape(bounds: CGRect(x: -left, y: -0.9, width: left + right, height: 1.8), pageAngle: tilt - 0.3, turnsWithPhase: true)
+        case .scaleTest:
+            let half = 0.62 / el + (spines ? 0.4 : 0.08), left = spines ? 1.4 : 1.05
+            return Shape(bounds: CGRect(x: -left, y: -half, width: left + 1.75, height: half * 2), pageAngle: tilt - 0.25, turnsWithPhase: true)
+        case .pennateDiatom:
+            return Shape(bounds: CGRect(x: -1.05, y: -0.22 / el, width: 2.1, height: 0.44 / el), pageAngle: tilt - 0.45, turnsWithPhase: true)
+        case .ironStalk: return Shape(bounds: CGRect(x: -1.05, y: -0.2, width: 2.2, height: 0.4), pageAngle: tilt - 0.45, turnsWithPhase: true)
+        case .trichome:
+            let half = 0.43 * look.depth + 0.1
+            return Shape(bounds: CGRect(x: -1.12, y: -half, width: 2.24, height: half * 2), pageAngle: tilt - 0.35, turnsWithPhase: true)
+        case .beadedFilament:
+            return Shape(bounds: CGRect(x: -1.08, y: -0.7, width: 2.16, height: 1.4), pageAngle: tilt - 0.2, turnsWithPhase: true)
+        case .branchedFilament:
+            return Shape(bounds: CGRect(x: -1.1, y: -0.85, width: 2.3, height: 1.7), pageAngle: tilt - 0.25, turnsWithPhase: true)
+        case .chainDiatom:
+            return Shape(bounds: CGRect(x: -1.05, y: -0.25 / el, width: 2.1, height: 0.5 / el), pageAngle: tilt - 0.4, turnsWithPhase: true)
+        case .needleDiatom:
+            return Shape(bounds: CGRect(x: -1.05, y: -0.1 / el, width: 2.1, height: 0.2 / el), pageAngle: tilt - 0.6, turnsWithPhase: true)
         case .pollen: return Shape(bounds: CGRect(x: -1.2, y: -1.2, width: 2.4, height: 2.4), pageAngle: sketch.phase, turnsWithPhase: true)
-        case .keratella: return Shape(bounds: CGRect(x: -1.55, y: -0.8, width: 2.65, height: 1.6), pageAngle: -0.15, turnsWithPhase: false)
+        case .loricateRotifer:
+            let rear = max(0.95, 0.93 + 0.62 * look.depth)
+            return Shape(bounds: CGRect(x: -rear, y: -0.8, width: rear + 1.1, height: 1.6), pageAngle: -0.15, turnsWithPhase: false)
         case .tardigrade: return Shape(bounds: CGRect(x: -1.1, y: -0.62, width: 2.15, height: 1.24), pageAngle: -0.12, turnsWithPhase: false)
         case .nematode: return Shape(bounds: CGRect(x: -1.05, y: -0.25, width: 2.1, height: 0.5), pageAngle: -0.5, turnsWithPhase: false)
         case .copepod: return Shape(bounds: CGRect(x: -1.5, y: -1.15, width: 2.8, height: 2.3), pageAngle: -0.2, turnsWithPhase: false)
         case .waterMite: return Shape(bounds: CGRect(x: -1.0, y: -1.9, width: 3.0, height: 3.8), pageAngle: -0.3, turnsWithPhase: false)
-        case .oribatidMite: return Shape(bounds: CGRect(x: -0.9, y: -0.98, width: 2.0, height: 1.96), pageAngle: -0.2, turnsWithPhase: false)
+        case .boxMite: return Shape(bounds: CGRect(x: -0.9, y: -0.98, width: 2.0, height: 1.96), pageAngle: -0.2, turnsWithPhase: false)
         case .springtail:
             // Leave room behind the tail only once the spring has fired.
             let tail = sketch.contraction > 0.25 ? -1.42 : -1.0
             return Shape(bounds: CGRect(x: tail, y: -0.48, width: 1.5 - tail, height: 0.96), pageAngle: -0.15, turnsWithPhase: false)
         case .proturan: return Shape(bounds: CGRect(x: -1.0, y: -0.44, width: 2.4, height: 0.88), pageAngle: -0.15, turnsWithPhase: false)
         case .pauropod: return Shape(bounds: CGRect(x: -0.9, y: -0.82, width: 2.4, height: 1.64), pageAngle: -0.12, turnsWithPhase: false)
-        case .vorticella:
+        case .stalkedBell:
             // Drawn upright from its holdfast; bounds already on the page.
             let c = sketch.contraction
             let length = 3 * (1 - 0.75 * c), reach = 1.6 * (1 - 0.35 * c)
@@ -327,11 +384,48 @@ struct PlateLayout {
 
     // MARK: Anatomy
 
+    /// Labels of a body assembled from parts: each labelled part is marked
+    /// where it sits (organelles) or part-way along it (appendages).
+    private static func compositeMarks(_ anatomy: Anatomy, phase: Double, time: Double) -> [AnatomyMark] {
+        let frame = BodyFrame(anatomy, time: time, phase: phase)
+        var marks: [AnatomyMark] = []
+        if let label = anatomy.label {
+            marks.append(AnatomyMark(label: label, point: frame.point(at: -0.35, across: 0.85)))
+        }
+        for o in anatomy.organelles {
+            guard let label = o.label else { continue }
+            let u = o.kind == .crystals ? abs(o.at) : o.at
+            marks.append(AnatomyMark(label: label, point: frame.point(at: u, across: o.offset)))
+        }
+        for a in anatomy.appendages {
+            guard let label = a.label else { continue }
+            let point: CGPoint
+            if a.side == .axial || a.kind == .corona {
+                let u: Double = a.at >= 0 ? 1 : -1
+                let end = frame.centre(at: u), tangent = frame.tangent(at: u)
+                let out = CGFloat(u) * (frame.width(at: u) + CGFloat(a.length) * 0.5)
+                point = CGPoint(x: end.x + tangent.dx * out, y: end.y + tangent.dy * out)
+            } else {
+                let side: Double = a.side == .left ? -1 : 1
+                let n = frame.normal(at: a.at), base = frame.point(at: a.at, across: side)
+                let out = CGFloat(a.length * 0.6 * side)
+                point = CGPoint(x: base.x + n.dx * out, y: base.y + n.dy * out)
+            }
+            marks.append(AnatomyMark(label: label, point: point))
+        }
+        return marks
+    }
+
     /// Labelled points in the drawing's own frame (units of the radius), and
     /// the angle that frame is turned by – replicating each drawer's geometry.
     private static func anatomy(of p: Particle, time: Double) -> (Double, [AnatomyMark]) {
         func m(_ label: String, _ x: Double, _ y: Double) -> AnatomyMark { AnatomyMark(label: label, point: CGPoint(x: x, y: y)) }
-        switch p.kind {
+        guard let plan = p.kind.species?.bodyPlan else { return (0, []) }
+        let look = p.look, el = look.elongation, spines = look.spines ?? 0
+        if case .composite(let anatomy) = plan {
+            return (MicroscopeRenderer.compositeOrientation(of: p), compositeMarks(anatomy, phase: p.phase, time: time))
+        }
+        switch plan {
         case .tailedPhage:
             return (p.phase + sin(time + p.phase) * 0.3, [
                 m("Head – a protein shell packed with DNA", 0.3, -0.3),
@@ -354,55 +448,59 @@ struct PlateLayout {
             return (p.phase, [
                 m("Dark melanin wall resists drying and UV", 0, -0.7),
                 m("Resting cytoplasm, rich in oil", 0.2, 0.15)])
-        case .diatom:
+        case .centricDiatom:
             return (p.phase + time * 0.05, [
                 m("Glass box (frustule) of silica", cos(-2.3), sin(-2.3)),
                 m("Radial ribs", 0.6, 0),
                 m("Rows of pores (areolae)", 0.78 * cos(1.7), 0.78 * sin(1.7)),
-                m("Central rosette", 0.12, 0.1)])
-        case .desmid:
+                m("Central rosette", 0.12, 0.1)] + (spines > 0 ? [m("Marginal spines", 0, -1.1)] : []))
+        case .lobedDesmid:
             return (p.phase + sin(time * 0.3 + p.phase) * 0.15, [
                 m("Isthmus – the waist between two half-cells", 0, -0.12),
-                m("Lobes with toothed tips", 0.97, 0),
-                m("Chloroplast", 0.3, 0.25)])
+                m(spines > 0 || look.spines == nil ? "Lobes with toothed tips" : "Lobes", 0.97 * el, 0),
+                m("Chloroplast", 0.3 * el, 0.25)])
         case .heliozoan:
             return (p.phase + time * 0.04, [
-                m("Axopods – stiff arms on a core of microtubules", 1.6, 0),
+                m("Axopods – stiff arms on a core of microtubules", 1 + 0.6 * look.depth, 0),
                 m("Foamy outer layer full of vacuoles", -0.74, 0),
                 m("Nucleus", 0.05, -0.05),
                 m("Mitochondria", 0.5 * cos(0.4), 0.5 * sin(0.4))])
-        case .testateAmoeba:
+        case .honeycombTest:
             let a = sin(time * 0.5) * 0.4
             return (p.phase, [
-                m("Shell of hexagonal plates it builds itself", 0.55, -0.55),
+                m("Shell of hexagonal plates it builds itself", 0.55, -0.55 / el),
                 m("Aperture – the opening underneath", 0.3 * cos(2.4), 0.3 * sin(2.4)),
-                m("Pseudopods reach out", 0.3 * cos(a), 0.3 * sin(a))])
-        case .difflugia:
+                m("Pseudopods reach out", 0.3 * cos(a), 0.3 * sin(a))] + (spines > 0 ? [m("Spines on the back of the shell", -1.15, 0)] : []))
+        case .sandTest:
             let a = -0.35 + sin(time * 0.6) * 0.2, len = 0.35 + 0.15 * sin(time * 0.8)
+            let mouth = Double(MicroscopeRenderer.difflugiaMouth(look))
             return (p.phase, [
-                m("House of glued sand grains", -0.45, -0.45),
-                m("Neck with the aperture", 0.62, 0.08),
-                m("Lobed pseudopods", 0.72 + cos(a) * len * 0.8, sin(a) * len * 0.8)])
-        case .euglypha:
+                m("House of glued sand grains", -0.45 * el, -0.45),
+                m("Neck with the aperture", mouth - 0.1, 0.08),
+                m("Lobed pseudopods", mouth + cos(a) * len * 0.8, sin(a) * len * 0.8)]
+                + (spines > 0 ? [m("Horns on the back of the house", -1.05 * el - 0.15, 0)] : []))
+        case .scaleTest:
             return (p.phase, [
-                m("Overlapping glass scales", 0.15, -0.42),
+                m("Overlapping glass scales", 0.15, -0.42 / el),
                 m("Nucleus", -0.35, 0.05),
                 m("Toothed aperture", 0.98, 0.1),
-                m("Thread-like filopodia", 1.4, -0.07)])
-        case .pinnularia:
+                m("Thread-like filopodia", 1.4, -0.07)] + (spines > 0 ? [m("Long glass spines", -0.95, -0.62 / el - 0.2)] : []))
+        case .pennateDiatom:
             return (p.phase, [
                 m("Raphe – a slit that oozes mucus for gliding", 0.55, 0),
-                m("Glass ribs (costae)", -0.62, -0.15),
+                m("Glass ribs (costae)", -0.62, -0.15 / el),
                 m("Central nodule", 0, 0),
-                m("Golden-brown chloroplast", 0.35, 0.085)])
-        case .keratella:
+                m("Golden-brown chloroplast", 0.35, 0.085 / el)])
+        case .loricateRotifer:
+            let front = look.count ?? 6
+            let spineMark = front == 6 ? "Six front spines" : "\(front) front spines"
             return (p.heading, [
-                m("Six front spines", 0.83, -0.56),
+                m(front > 0 ? spineMark : "Smooth front edge", 0.83, front > 0 ? -0.56 : -0.45),
                 m("Wheel organ – two crowns of beating cilia", 0.66, 0.36),
                 m("Mastax – grinding jaws", 0.25, 0.05),
                 m("Stomach", -0.25, 0.1),
                 m("Armoured lorica", -0.24, -0.52),
-                m("Rear spine", -1.2, 0.03)])
+            ] + (look.depth > 0 ? [m("Rear spine", -0.88 - 0.32 * look.depth, 0.03 * look.depth)] : []))
         case .tardigrade:
             let seed = Int(p.phase * 1000)
             let storage = CGPoint(x: -0.5 + cellHash(1 + seed, 31) * 0.75, y: (cellHash(1 + seed, 32) - 0.5) * 0.46)
@@ -440,7 +538,7 @@ struct PlateLayout {
                 m("Intestine", gut.0, gut.1),
                 m("Tail", tail.0, tail.1),
                 m("Cuticle – moulted four times as it grows", skin.0, skin.1 + 0.08)])
-        case .vorticella:
+        case .stalkedBell:
             let c = p.contraction
             let length = 3 * (1 - 0.75 * c), reach = 1.6 * (1 - 0.35 * c), rim = 0.9 * (1 - 0.5 * c)
             // Bell frame turned upright: local (x, y) → page (y, −length − x).
@@ -455,24 +553,60 @@ struct PlateLayout {
                 m("Contractile vacuole", vacuole.0, vacuole.1)]
             if p.meals > 0 { marks.append(m("Food vacuoles", food.0, food.1)) }
             return (0, marks)
-        case .ironBacteria:
+        case .ironStalk:
             return (p.phase + sin(time * 0.1 + p.phase) * 0.1, [
                 m("Twisted stalk of rusty iron oxide", -0.35, 0),
                 m("Bean-shaped cell at the growing tip", 1.02, 0),
                 m("The rust binds arsenic and heavy metals", 0.45, 0.05)])
-        case .haematococcus:
+        case .redCyst:
             return (0, [
                 m("Thick, glassy cyst wall", 0.71, 0.71),
                 m("Red astaxanthin – a sunscreen pigment", 0.15, 0.1),
-                m("A single cell rests inside", -0.42, 0.15)])
-        case .melosira:
-            let cells = 5 + Int(cellHash(Int(p.phase * 100), 61) * 3)
+                m((look.count ?? 1) > 1 ? "Cells stay together in a packet" : "A single cell rests inside", -0.42, 0.15)])
+        case .trichome:
+            func at(_ u: Double) -> CGPoint {
+                MicroscopeRenderer.trichomePoint(u, time: time, phase: p.phase, sway: look.depth)
+            }
+            let cells = Double(max(4, look.count ?? 26))
+            let wall = at(round(cells * 0.3) / cells), middle = at(0.52), tip = at(0.97)
+            let thickness = 0.065 / Double(el)
+            var marks = [
+                m("Cross-walls between the cells", Double(wall.x), Double(wall.y) - thickness),
+                look.accent != nil
+                    ? m("Band-shaped chloroplast", Double(middle.x), Double(middle.y) + thickness * 0.3)
+                    : m("Granules store nitrogen (cyanophycin)", Double(middle.x), Double(middle.y) + thickness * 0.5)]
+            if look.depth >= 0.6 {
+                marks.append(m("Swaying tip – it glides on slime", Double(tip.x), Double(tip.y)))
+            }
+            return (p.phase, marks)
+        case .beadedFilament:
+            let beads = MicroscopeRenderer.nostocBeads(time: time, phase: p.phase, look: look)
+            var marks = [m("Tough jelly holds the colony together", -0.55, -0.52)]
+            if let cell = beads.dropFirst(beads.count / 4).first(where: { !$0.heterocyst }) {
+                marks.append(m("Cells strung like beads", Double(cell.centre.x), Double(cell.centre.y)))
+            }
+            if let heterocyst = beads.last(where: \.heterocyst) {
+                marks.append(m("Heterocyst – fixes nitrogen from the air", Double(heterocyst.centre.x), Double(heterocyst.centre.y)))
+            }
+            return (p.phase, marks)
+        case .branchedFilament:
+            let cells = MicroscopeRenderer.trentepohliaCells(phase: p.phase, look: look)
+            var marks = [m("Thick-walled, barrel-shaped cells", Double(cells[1].centre.x), Double(cells[1].centre.y - cells[1].width * 0.5))]
+            let middle = cells[min(cells.count - 1, max(3, look.count ?? 8) / 2)]
+            marks.append(m("Orange oil (carotenoids) – a sunscreen", Double(middle.centre.x), Double(middle.centre.y)))
+            if let sporangium = cells.first(where: \.sporangium) {
+                marks.append(m("Sporangium – releases swimming spores", Double(sporangium.centre.x), Double(sporangium.centre.y)))
+            }
+            return (p.phase, marks)
+        case .chainDiatom:
+            let cells = MicroscopeRenderer.chainCells(p.phase, look: look)
             let cl = 2 / Double(cells)
             return (p.phase, [
-                m("Glass cylinder (frustule)", -1 + cl * 0.5, -0.21),
-                m("Golden-brown chloroplasts", -1 + cl * 2.5, 0.05),
-                m("Cells stay joined after dividing", -1 + cl * 4, 0)])
-        case .synedra:
+                m("Glass cylinder (frustule)", -1 + cl * 0.5, -0.21 / el),
+                m("Golden-brown chloroplasts", -1 + cl * 2.5, 0.05 / el),
+                m("Cells stay joined after dividing", -1 + cl * Double(min(4, cells - 1)), 0)]
+                + (spines > 0 ? [m("Spines lock the cells together", -1 + cl, 0.15 / el)] : []))
+        case .needleDiatom:
             return (p.phase, [
                 m("Needle-shaped glass valve", -0.95, -0.03),
                 m("Fine striae – rows of pores", 0.62, 0.04),
@@ -510,7 +644,7 @@ struct PlateLayout {
                 m("Hairy legs for rowing", hair.x, hair.y),
                 m("Gut showing through the back", gut.x, gut.y),
                 m("Red warning colour – fish spit them out", -0.45, 0.3)])
-        case .oribatidMite:
+        case .boxMite:
             let fold = p.contraction
             let leg = MicroscopeRenderer.oribatidLeg(2, side: 1, time: time, phase: p.phase, fold: fold)
             let backX = -0.45 + 0.1 * fold
