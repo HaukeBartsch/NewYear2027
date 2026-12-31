@@ -45,6 +45,9 @@ nonisolated struct SpecimenSketch: Codable, Sendable, Identifiable, Equatable {
 final class FieldAlbum {
     /// Pages in the order they were first found.
     private(set) var pages: [SpecimenSketch] = []
+    /// When the album was last emptied by a restart; older pages are refused,
+    /// so a team mate who missed the restart cannot bring them back.
+    private(set) var startedAt: Date?
     @ObservationIgnored private let fileURL: URL?
 
     /// - Parameter fileURL: where the album is kept; `nil` keeps it in memory only.
@@ -54,6 +57,28 @@ final class FieldAlbum {
            let saved = try? JSONDecoder().decode([SpecimenSketch].self, from: data) {
             pages = saved.sorted { $0.date < $1.date }
         }
+        if let startURL, let data = try? Data(contentsOf: startURL) {
+            startedAt = try? JSONDecoder().decode(Date.self, from: data)
+        }
+    }
+
+    /// Where the date of the last restart is kept, next to the pages.
+    private var startURL: URL? {
+        fileURL?.deletingLastPathComponent().appendingPathComponent("FieldAlbumStart.json")
+    }
+
+    /// Empties the album and refuses pages found before `date`.
+    /// - Returns: `false` if the album was already reset at or after `date`.
+    @discardableResult
+    func reset(since date: Date) -> Bool {
+        if let startedAt, startedAt >= date { return false }
+        startedAt = date
+        pages = []
+        save()
+        if let startURL, let data = try? JSONEncoder().encode(date) {
+            try? data.write(to: startURL, options: .atomic)
+        }
+        return true
     }
 
     static var defaultURL: URL? {
@@ -68,7 +93,7 @@ final class FieldAlbum {
     @discardableResult
     func merge(_ incoming: [SpecimenSketch]) -> Bool {
         var byID = Dictionary(uniqueKeysWithValues: pages.map { ($0.id, $0) })
-        for sketch in incoming where !sketch.finder.isEmpty {
+        for sketch in incoming where !sketch.finder.isEmpty && sketch.date >= startedAt ?? .distantPast {
             guard let existing = byID[sketch.id] else {
                 byID[sketch.id] = sketch
                 continue

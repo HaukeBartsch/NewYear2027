@@ -15,6 +15,7 @@ struct ContentView: View {
     @State private var diving = false
     @State private var showGuide = false
     @State private var showAlbum = false
+    @State private var showCellLab = false
     /// The guide opens by itself only on the very first launch.
     @AppStorage("hasSeenOverviewGuide") private var hasSeenGuide = false
 
@@ -75,6 +76,15 @@ struct ContentView: View {
                         }
                         .buttonStyle(.bordered)
                         .background(.regularMaterial, in: .capsule)
+                        Button {
+                            withAnimation(.easeInOut) { showCellLab = true }
+                        } label: {
+                            Label("Your bacterium", systemImage: "magnifyingglass")
+                                .font(.caption.bold())
+                                .frame(width: 150)
+                        }
+                        .buttonStyle(.bordered)
+                        .background(.regularMaterial, in: .capsule)
                     }
                 }
                 Spacer()
@@ -93,6 +103,14 @@ struct ContentView: View {
             if showAlbum {
                 FieldAlbumView(album: model.album, me: model.playerName) {
                     withAnimation(.easeInOut) { showAlbum = false }
+                }
+                .transition(.opacity)
+                .zIndex(2)
+            }
+
+            if showCellLab {
+                CellLabView {
+                    withAnimation(.easeInOut) { showCellLab = false }
                 }
                 .transition(.opacity)
                 .zIndex(2)

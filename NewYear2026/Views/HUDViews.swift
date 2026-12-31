@@ -24,6 +24,7 @@ extension View {
 struct StatusBar: View {
     let model: GameModel
     @Binding var mode: MapMode
+    @State private var confirmRestart = false
 
     var body: some View {
         HStack(spacing: 12) {
@@ -98,6 +99,11 @@ struct StatusBar: View {
             } label: {
                 Label("Grow a new woodland", systemImage: "arrow.triangle.2.circlepath")
             }
+            Button(role: .destructive) {
+                confirmRestart = true
+            } label: {
+                Label("Start over for everyone…", systemImage: "arrow.counterclockwise")
+            }
             Button(role: model.isOnline ? .destructive : nil) {
                 model.toggleOnline()
             } label: {
@@ -109,6 +115,11 @@ struct StatusBar: View {
                 .font(.title2)
         }
         .accessibilityLabel("Game options")
+        .confirmationDialog("Start over for everyone?", isPresented: $confirmRestart, titleVisibility: .visible) {
+            Button("Start over", role: .destructive) { model.requestRestart() }
+        } message: {
+            Text("Grows a new woodland and empties the field album on every device at the table. This cannot be undone.")
+        }
     }
 }
 

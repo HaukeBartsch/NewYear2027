@@ -187,6 +187,22 @@ final class GameModel {
         }
     }
 
+    /// Starts over for everyone at the table: a new woodland and an empty field album.
+    func requestRestart() {
+        if isHost {
+            restart()
+        } else {
+            network.send(.requestRestart, to: [hostID])
+        }
+    }
+
+    private func restart() {
+        let now = Date()
+        album.reset(since: now)
+        network.send(.albumReset(since: now))
+        newWoodland()
+    }
+
     /// The Microbe Dive runs only on this device; its result is sent to the host,
     /// which applies it here and at several other places in the woods.
     func completeMicrobeDive(improvement: Double, discoveries: Int) {
@@ -255,6 +271,8 @@ final class GameModel {
                 shareAlbum()
             }
             if isHost, let ecosystem { network.send(.world(snapshot(of: ecosystem)), to: [peer]) }
+            // A newcomer who missed a restart drops its old pages first.
+            if isHost, let since = album.startedAt { network.send(.albumReset(since: since), to: [peer]) }
             if isHost { shareAlbum(to: [peer]) }
         case .disconnected(let peer):
             connectedPeers.remove(peer)
@@ -278,6 +296,10 @@ final class GameModel {
             if isHost { grant(aspect, to: peer) }
         case .requestNewWoodland:
             if isHost { newWoodland() }
+        case .requestRestart:
+            if isHost { restart() }
+        case .albumReset(let since):
+            if peer == hostID { album.reset(since: since) }
         case .microbeDive(let strength, let extraSites):
             if isHost { applyMicrobeDive(from: peer, strength: strength, extraSites: extraSites) }
         case .albumPages(let pages):

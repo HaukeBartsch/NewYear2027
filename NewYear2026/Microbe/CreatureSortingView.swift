@@ -429,7 +429,7 @@ final class SortingSwarm {
             celebrationStart = now
         }
         if let start = celebrationStart {
-            let swing = Double.pi * (0.5 - 0.5 * cos((now - start) * 2 * .pi / 4))
+            let swing = Self.celebrationTurn(at: now - start)
             for k in creatures.indices where k != focused {
                 // Catch up smoothly with the others after being looked at.
                 let diff = Self.difference(up + swing, creatures[k].angle)
@@ -479,6 +479,14 @@ final class SortingSwarm {
         c.speed += (c.maxSpeed * 0.22 - c.speed) * min(1, dt)
         c.position.x += cos(c.angle) * c.speed * dt
         c.position.y += sin(c.angle) * c.speed * dt
+    }
+
+    /// How far (radians) the creatures have turned from up, `t` seconds into
+    /// the celebration: once round by 180°, then halfway back, and they stay at 90°.
+    static func celebrationTurn(at t: Double) -> Double {
+        func ease(_ u: Double) -> Double { 0.5 - 0.5 * cos(.pi * min(1, max(0, u))) }
+        if t < 2 { return .pi * ease(t / 2) }
+        return .pi - .pi / 2 * ease((t - 2) / 1.5)
     }
 
     /// Signed angle from `b` to `a`, in −π…π.

@@ -41,6 +41,10 @@ nonisolated enum GameMessage: Codable, Sendable {
     case hello(name: String, stratum: Stratum, manual: Bool, echoReady: Bool, position: SIMD2<Float>?)
     case requestAspect(Aspect)
     case requestNewWoodland
+    /// Asks the host to start over for everyone: new woods and an empty album.
+    case requestRestart
+    /// From the host: empty the field album; pages found before `since` are refused from now on.
+    case albumReset(since: Date)
     /// A player surfaced from a Microbe Dive (played locally on their device).
     case microbeDive(strength: Float, extraSites: Int)
     /// Field-album pages: sent to the host, which merges and shares them with everyone.
