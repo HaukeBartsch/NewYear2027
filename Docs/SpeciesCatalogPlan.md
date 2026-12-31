@@ -303,8 +303,31 @@ Rejected: *Beggiatoa*, *Phormidium* (landscape photos of mats and springs),
 map), *Coccomyxa*; no usable image for *Thiospirillum*, *Stenostomum*,
 *Catenula*, *Steinernema*, *Panagrolaimus*, *Thiothrix*, *Lamprocystis*,
 *Carchesium*, *Spathidium*, *Protaphorura*, pine, birch and hazel pollen,
-horsetail spores. Data species per layer: air 9, treetops 17, branches 28,
-stems 63, ground 121, topsoil 78, roots 28, deep soil 16.
+horsetail spores. (Its *Cladosporium* entry was later dropped: the
+hand-drawn catalogue already has it.)
+
+**Batch 11 – filaments, colonies, tube rotifers and moss copepods (done,
+21):** the ciliates *Urocentrum*, *Nassula* and *Zoothamnium*; the flagellates
+*Chilomonas* and *Entosiphon*; the dinoflagellate *Ceratium*; the thread algae
+*Spirogyra*, *Zygnema*, *Oedogonium*, *Ulothrix* and *Vaucheria*; the green
+colonies *Coelastrum*, *Ankistrodesmus* and *Botryococcus*; the rotifers
+*Brachionus*, *Collotheca*, *Floscularia* and *Cephalodella*; the copepod
+*Canthocamptus*; and the mites *Veigaia* and *Anystis*
+(`Tools/species/11-filaments-colonies-tube-rotifers-and-moss-copepods.json`).
+Ribs with an `accent` colour now draw as pigment bands (Spirogyra's spiral
+chloroplast). *Bryocamptus* was dropped as a duplicate of the hand-drawn
+copepod. Rejected: *Paramecium caudatum* (a graph), *Bursaria* (another
+organism), *Folsomia* (gut contents), *Isotoma* and *Hermannia* (plants of
+the same name), *Alona*, *Tydeus* (unrelated pictures), *Damaeus* (detail),
+*Erythraeus*; nothing usable for *Acineta*, *Neanura*, chironomid larvae.
+Data species per layer: air 8, treetops 17, branches 28, stems 69,
+ground 140, topsoil 87, roots 29, deep soil 16.
+
+**Iconic species still missing** (checked against the whole catalogue of 196):
+*Paramecium caudatum*, *Hydra*, *Daphnia*, *Cyclops*, a planarian
+(*Dugesia*), the slime mould *Physarum*, baker's yeast (*Saccharomyces*),
+*Anabaena* (heterocysts), *Myxococcus* (fruiting bodies), *Rhizobium*,
+*Chlorella*, *Aspergillus*, and arbuscular mycorrhizal fungi (*Glomus*).
 
 **Next steps to ~3000:**
 * Batches by group, each a sheet of 50–200 entries: testate amoebae, ciliates,

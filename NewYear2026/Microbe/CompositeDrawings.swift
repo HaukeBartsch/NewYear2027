@@ -144,7 +144,16 @@ extension MicroscopeRenderer {
                     drawing = true
                 }
             }
-            context.stroke(lines.applying(t), with: .color(ink.opacity(0.28)), lineWidth: 0.5)
+            if let band = a.accent {
+                // With an accent colour the ribs are bands of pigment, like
+                // Spirogyra's spiral ribbon chloroplasts.
+                let width = 0.18 * frame.width(at: 0) * t.a.magnitude(with: t.b)
+                context.stroke(lines.applying(t), with: .color(Color(band).opacity(0.75)),
+                               style: StrokeStyle(lineWidth: max(1.5, width), lineCap: .round))
+                context.stroke(lines.applying(t), with: .color(ink.opacity(0.3)), lineWidth: 0.5)
+            } else {
+                context.stroke(lines.applying(t), with: .color(ink.opacity(0.28)), lineWidth: 0.5)
+            }
         case .grains, .dots:
             let seed = Int(phase * 1000)
             for k in 0..<count {
@@ -707,7 +716,7 @@ extension MicroscopeRenderer {
 
 /// The newest data species – for checking a new batch.
 #Preview("Newest species from data") {
-    SpeciesSheet(species: Array(Species.fromData.suffix(18)))
+    SpeciesSheet(species: Array(Species.fromData.suffix(16)))
 }
 
 /// Animals drawn with a cuticle over a body cavity (the water-bear level of detail).

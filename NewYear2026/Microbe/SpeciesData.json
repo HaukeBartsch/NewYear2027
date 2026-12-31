@@ -12835,82 +12835,6 @@
   }
  },
  {
-  "id": "cladosporium",
-  "title": "Sooty-mould spores",
-  "icon": "🌫️",
-  "latin": "Cladosporium sp.",
-  "family": "Cladosporiaceae",
-  "group": "Fungi · Ascomycota · spore",
-  "size": "spores 3–15 µm",
-  "fact": "Cladosporium is the commonest mould spore in the air outdoors. Its dark spores bud off one another in branching chains, then break apart and drift on the breeze – onto leaves, bark and the forest floor.",
-  "radius": 10,
-  "abundance": {
-   "air": 4,
-   "treetops": 2,
-   "branches": 1,
-   "ground": 1
-  },
-  "rarity": "common",
-  "behaviour": {
-   "kind": "spore"
-  },
-  "anatomy": {
-   "profile": [
-    0.18,
-    0.3,
-    0.34,
-    0.3,
-    0.26,
-    0.3,
-    0.34,
-    0.3,
-    0.18
-   ],
-   "ends": [
-    0.8,
-    0.8
-   ],
-   "segments": 2,
-   "segmentDepth": 0.3,
-   "tint": [
-    0.55,
-    0.45,
-    0.32
-   ],
-   "fillOpacity": 0.8,
-   "label": "Dark spores budding in a chain",
-   "appendages": [
-    {
-     "kind": "spine",
-     "at": 1,
-     "side": "axial",
-     "count": 1,
-     "length": 0.08,
-     "label": "Scar where the next spore budded off"
-    }
-   ],
-   "organelles": [
-    {
-     "kind": "oil",
-     "at": 0.5,
-     "size": 0.12,
-     "label": "Oil droplets"
-    },
-    {
-     "kind": "oil",
-     "at": -0.5,
-     "size": 0.12
-    }
-   ]
-  },
-  "source": "a drawing by M. Piepenbring",
-  "reference": {
-   "page": "https://commons.wikimedia.org/wiki/File:04_03_48_asexual_forms,_Mycosphaerella,_Mycosphaerellales,_Ascomycota_(M._Piepenbring).png",
-   "license": "CC BY-SA 3.0",
-   "artist": "M. Piepenbring"
-  }
- },
- {
   "id": "pilobolus",
   "title": "Hat-thrower fungus",
   "icon": "🎩",
@@ -14558,6 +14482,1936 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_text-book_of_agricultural_entomology_(Page_33)_BHL9798221.jpg",
    "license": "Public domain",
    "artist": "Eleanor A. Ormerod"
+  }
+ },
+ {
+  "id": "urocentrum",
+  "title": "Spinning-top ciliate",
+  "icon": "🪀",
+  "latin": "Urocentrum turbo",
+  "family": "Urocentridae",
+  "group": "Ciliophora · ciliate",
+  "size": "50–100 µm",
+  "fact": "Urocentrum is a barrel-shaped ciliate with two broad belts of cilia and a bare waist between them. It spins like a top as it swims, and can anchor itself for a while with a sticky tuft at its rear.",
+  "radius": 32,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 16,
+   "gait": "hopping",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.7,
+    0.76,
+    0.7,
+    0.6,
+    0.68,
+    0.76,
+    0.7,
+    0.5
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "ribs",
+    "count": 14,
+    "twist": 0.4
+   },
+   "label": "Two belts of cilia with a bare waist",
+   "motion": {
+    "rocking": 25,
+    "frequency": 1.2
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.5,
+     "side": "both",
+     "span": 0.35,
+     "count": 14,
+     "length": 0.18,
+     "beat": 9,
+     "label": "Front belt of cilia"
+    },
+    {
+     "kind": "cilia",
+     "at": -0.5,
+     "side": "both",
+     "span": 0.35,
+     "count": 14,
+     "length": 0.18,
+     "beat": 9
+    },
+    {
+     "kind": "cirri",
+     "at": -1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.25,
+     "angle": 15,
+     "beat": 1,
+     "sweep": 10,
+     "label": "Sticky anchoring tuft"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.1,
+     "size": 0.2,
+     "label": "Horseshoe-shaped macronucleus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.2,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.1,
+     "drift": 0.4
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.55,
+     "offset": 0.4,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Urocentrum_turbo_(M%C3%BCller,_1786)_Nitzsch,_1827.jpg",
+   "license": "CC0",
+   "artist": "Jean Roux"
+  }
+ },
+ {
+  "id": "nassula",
+  "title": "Basket-mouth ciliate",
+  "icon": "🧺",
+  "latin": "Nassula sp.",
+  "family": "Nassulidae",
+  "group": "Ciliophora · ciliate",
+  "size": "50–250 µm",
+  "fact": "Nassula swallows whole threads of blue-green cyanobacteria through a mouth stiffened like a fish trap. As it digests them, their pigments turn into brilliant blue, violet and green food vacuoles.",
+  "radius": 42,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "steady",
+   "menu": [
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.46,
+    0.6,
+    0.66,
+    0.68,
+    0.68,
+    0.68,
+    0.66,
+    0.6,
+    0.48
+   ],
+   "tint": [
+    0.86,
+    0.84,
+    0.76
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "ribs",
+    "count": 18,
+    "twist": 0.2
+   },
+   "label": "Rows of cilia",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 26,
+     "length": 0.1,
+     "beat": 9,
+     "label": "Cilia all over"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.45,
+     "offset": 0.3,
+     "size": 0.14,
+     "label": "Fish-trap mouth basket"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.1,
+     "span": 0.6,
+     "count": 7,
+     "size": 0.12,
+     "drift": 0.3,
+     "color": [
+      0.35,
+      0.45,
+      0.75
+     ],
+     "label": "Blue and violet digested cyanobacteria"
+    },
+    {
+     "kind": "macronucleus",
+     "at": 0.1,
+     "offset": -0.35,
+     "size": 0.16
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.5,
+     "offset": 0.45,
+     "size": 0.1
+    }
+   ]
+  },
+  "source": "a figure in G. N. Calkins, The Protozoa (1901)",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_40844_Nassula_microstoma.jpeg",
+   "license": "Public domain",
+   "artist": "Gary N. Calkins"
+  }
+ },
+ {
+  "id": "zoothamnium",
+  "title": "Tree bell colony",
+  "icon": "🌳",
+  "latin": "Zoothamnium sp.",
+  "family": "Zoothamniidae",
+  "group": "Ciliophora · peritrich",
+  "size": "colonies up to several mm",
+  "fact": "Zoothamnium grows into a little tree of bell-shaped ciliates. A single muscle thread runs through the whole branching stalk, so when one bell is touched the entire colony snaps back into a ball at once.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2,
+   "roots": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.22,
+    0.3,
+    0.36,
+    0.42,
+    0.46,
+    0.5,
+    0.52,
+    0.52,
+    0.46
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.86,
+    0.86,
+    0.76
+   ],
+   "fillOpacity": 0.5,
+   "label": "Bell-shaped cell",
+   "motion": {
+    "contraction": 0.45,
+    "contractionPeriod": 6
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.18,
+     "beat": 5,
+     "label": "Ring of cilia round the mouth"
+    },
+    {
+     "kind": "tentacle",
+     "at": -1,
+     "side": "axial",
+     "length": 2.2,
+     "beat": 0.4,
+     "sweep": 10,
+     "width": 1.2,
+     "label": "Branching stalk with one shared muscle"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.1,
+     "size": 0.18,
+     "label": "Macronucleus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 5,
+     "size": 0.1,
+     "drift": 0.4
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.7,
+     "offset": 0.4,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Mikrofoto.de-Zoothamnium_8.jpg",
+   "license": "CC BY-SA 3.0 de",
+   "artist": "Frank Fox"
+  }
+ },
+ {
+  "id": "chilomonas",
+  "title": "Starch flagellate",
+  "icon": "🥔",
+  "latin": "Chilomonas paramecium",
+  "family": "Cryptomonadaceae",
+  "group": "Cryptophyta · colourless flagellate",
+  "size": "20–40 µm",
+  "fact": "Chilomonas is a colourless cousin of Cryptomonas that has lost its chloroplast. It lives on substances dissolved in rotting water and fills itself with grains of starch. Two flagella spring from a groove at its front.",
+  "radius": 16,
+  "abundance": {
+   "ground": 3,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 18
+  },
+  "anatomy": {
+   "profile": [
+    0.24,
+    0.36,
+    0.42,
+    0.44,
+    0.44,
+    0.42,
+    0.38,
+    0.3,
+    0.18
+   ],
+   "ends": [
+    0.9,
+    0.6
+   ],
+   "bend": 0.12,
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.45,
+   "label": "Colourless cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.9,
+     "angle": 20,
+     "beat": 7,
+     "label": "Two flagella from a front groove"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": -0.1,
+     "span": 0.7,
+     "count": 18,
+     "size": 0.06,
+     "drift": 0.1,
+     "color": [
+      0.96,
+      0.96,
+      0.92
+     ],
+     "label": "Starch grains"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.5,
+     "size": 0.14,
+     "label": "Nucleus"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.7,
+     "offset": 0.3,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Chilomonas_-_400x_(8999832507).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "entosiphon",
+  "title": "Siphon flagellate",
+  "icon": "🥢",
+  "latin": "Entosiphon sulcatum",
+  "family": "Entosiphonidae",
+  "group": "Euglenozoa · colourless euglenoid",
+  "size": "20–30 µm",
+  "fact": "Entosiphon is a stiff, grooved euglenoid that glides on one flagellum while the other trails. Inside it runs a long feeding tube – the siphon – which it pushes out like a piston to suck in bacteria.",
+  "radius": 16,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.42,
+    0.48,
+    0.5,
+    0.5,
+    0.5,
+    0.46,
+    0.38,
+    0.24
+   ],
+   "ends": [
+    0.8,
+    0.8
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.8
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "ribs",
+    "count": 12
+   },
+   "label": "Stiff pellicle with grooves",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.0,
+     "beat": 6,
+     "label": "Leading flagellum"
+    },
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.4,
+     "angle": 160,
+     "beat": 2,
+     "label": "Trailing flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0.2,
+     "span": 0.6,
+     "size": 0.05,
+     "color": [
+      0.6,
+      0.58,
+      0.5
+     ],
+     "label": "Siphon – a piston-like feeding tube"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.5,
+     "offset": 0.3,
+     "size": 0.14
+    },
+    {
+     "kind": "granules",
+     "at": -0.2,
+     "span": 0.5,
+     "count": 10,
+     "size": 0.04,
+     "drift": 0.2
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Entosiphon_(8422428633).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "ceratium",
+  "title": "Horned dinoflagellate",
+  "icon": "🦌",
+  "latin": "Ceratium hirundinella",
+  "family": "Ceratiaceae",
+  "group": "Dinoflagellata",
+  "size": "0.1–0.45 mm",
+  "fact": "Ceratium hirundinella wears armour of cellulose plates drawn out into one long front horn and two or three back horns, which slow its sinking. It spins along on two flagella in grooves of its armour, and fills ponds with golden-brown blooms in summer.",
+  "radius": 50,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.36,
+    0.46,
+    0.5,
+    0.48,
+    0.4,
+    0.26,
+    0.14,
+    0.08
+   ],
+   "ends": [
+    0.5,
+    0.3
+   ],
+   "tint": [
+    0.82,
+    0.74,
+    0.5
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "plates",
+    "count": 6
+   },
+   "label": "Armour of cellulose plates",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.0,
+     "label": "Long front horn"
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.6,
+     "angle": 40,
+     "label": "Back horns"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.1,
+     "side": "left",
+     "count": 1,
+     "length": 0.6,
+     "beat": 6,
+     "label": "Flagella in the grooves"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.6,
+     "count": 14,
+     "size": 0.08,
+     "color": [
+      0.7,
+      0.55,
+      0.2
+     ],
+     "label": "Golden-brown chloroplasts"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.2,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_green_warriors.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Veryn4ik89"
+  }
+ },
+ {
+  "id": "spirogyra",
+  "title": "Spiral pond silk",
+  "icon": "🧬",
+  "latin": "Spirogyra sp.",
+  "family": "Zygnemataceae",
+  "group": "Green alga · filament",
+  "size": "cells 10–100 µm wide",
+  "fact": "Spirogyra forms the slippery green 'pond silk' of puddles and ditches. Each cell of its thread holds one or more ribbon-shaped chloroplasts wound in a spiral, studded with pyrenoids like beads on a string.",
+  "radius": 70,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.13,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.13
+   ],
+   "ends": [
+    0.1,
+    0.1
+   ],
+   "segments": 3,
+   "segmentDepth": 0.05,
+   "tint": [
+    0.82,
+    0.9,
+    0.74
+   ],
+   "fillOpacity": 0.35,
+   "accent": [
+    0.3,
+    0.58,
+    0.22
+   ],
+   "texture": {
+    "kind": "ribs",
+    "count": 2,
+    "twist": 4
+   },
+   "label": "Ribbon chloroplast wound in a spiral",
+   "organelles": [
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.9,
+     "count": 12,
+     "size": 0.05,
+     "label": "Pyrenoids like beads"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.66,
+     "size": 0.06
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.06,
+     "label": "Nucleus hung in the middle of each cell"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.66,
+     "size": 0.06
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_10-10_Spirogyra_sp.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Sándor Bancsó"
+  }
+ },
+ {
+  "id": "zygnema",
+  "title": "Star-chloroplast alga",
+  "icon": "✳️",
+  "latin": "Zygnema sp.",
+  "family": "Zygnemataceae",
+  "group": "Green alga · filament",
+  "size": "cells 20–40 µm wide",
+  "fact": "Zygnema is a thread alga whose every cell holds two star-shaped chloroplasts, each with a pyrenoid at its heart. Some kinds live on wet soil and survive dry spells by thickening their walls and packing themselves with oil.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.21,
+    0.21,
+    0.21,
+    0.21,
+    0.21,
+    0.21,
+    0.21,
+    0.2
+   ],
+   "ends": [
+    0.1,
+    0.1
+   ],
+   "segments": 3,
+   "segmentDepth": 0.06,
+   "tint": [
+    0.76,
+    0.86,
+    0.66
+   ],
+   "fillOpacity": 0.4,
+   "label": "Thread of cells",
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.9,
+     "count": 6,
+     "size": 0.22,
+     "color": [
+      0.3,
+      0.56,
+      0.22
+     ],
+     "label": "Two star-shaped chloroplasts in each cell"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.9,
+     "count": 6,
+     "size": 0.07,
+     "label": "Pyrenoid at the heart of each star"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:20090906_022641_Algae.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Bob Blaylock"
+  }
+ },
+ {
+  "id": "oedogonium",
+  "title": "Capped thread alga",
+  "icon": "🧢",
+  "latin": "Oedogonium sp.",
+  "family": "Oedogoniaceae",
+  "group": "Green alga · filament",
+  "size": "cells 10–50 µm wide",
+  "fact": "Oedogonium grows as unbranched threads anchored by a holdfast. Each time a cell divides it leaves a little ring, so busy cells wear stacks of 'caps' at one end; swollen egg cells bulge out of the thread.",
+  "radius": 70,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.13,
+    0.14,
+    0.14,
+    0.14,
+    0.24,
+    0.24,
+    0.14,
+    0.14,
+    0.13
+   ],
+   "ends": [
+    0.1,
+    0.4
+   ],
+   "segments": 4,
+   "segmentDepth": 0.05,
+   "tint": [
+    0.74,
+    0.86,
+    0.62
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 5
+   },
+   "label": "Rings (caps) left by cell division",
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": -1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.15,
+     "beat": 0.05,
+     "label": "Holdfast"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.9,
+     "size": 0.1,
+     "color": [
+      0.32,
+      0.58,
+      0.22
+     ],
+     "label": "Net-like chloroplast"
+    },
+    {
+     "kind": "oil",
+     "at": 0,
+     "size": 0.18,
+     "color": [
+      0.55,
+      0.45,
+      0.2
+     ],
+     "label": "Swollen egg cell"
+    }
+   ]
+  },
+  "source": "a figure in Meyers Konversations-Lexikon",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Meyers_b1_s0344_b2.png",
+   "license": "Public domain",
+   "artist": "unknown (Meyers Konversations-Lexikon)"
+  }
+ },
+ {
+  "id": "ulothrix",
+  "title": "Girdle thread alga",
+  "icon": "🎗️",
+  "latin": "Ulothrix sp.",
+  "family": "Ulotrichaceae",
+  "group": "Green alga · filament",
+  "size": "cells 5–40 µm wide",
+  "fact": "Ulothrix makes short green threads in cold springs and on wet soil, each cell with a chloroplast wrapped round it like a belt. In spring its cells release swarms of four-flagellated zoospores.",
+  "radius": 55,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.17,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.17
+   ],
+   "ends": [
+    0.1,
+    0.1
+   ],
+   "segments": 5,
+   "segmentDepth": 0.06,
+   "tint": [
+    0.82,
+    0.9,
+    0.74
+   ],
+   "fillOpacity": 0.4,
+   "label": "Thread of short cells",
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.9,
+     "count": 5,
+     "size": 0.24,
+     "color": [
+      0.32,
+      0.6,
+      0.24
+     ],
+     "label": "Belt-shaped chloroplast in each cell"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.9,
+     "count": 5,
+     "size": 0.05
+    }
+   ]
+  },
+  "source": "a figure in Popular Science Monthly (1901)",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:PSM_V60_D079_Ulothrix.png",
+   "license": "Public domain",
+   "artist": "unknown (Popular Science Monthly)"
+  }
+ },
+ {
+  "id": "vaucheria",
+  "title": "Water felt",
+  "icon": "🟩",
+  "latin": "Vaucheria sp.",
+  "family": "Vaucheriaceae",
+  "group": "Xanthophyceae · yellow-green alga",
+  "size": "threads 30–150 µm wide",
+  "fact": "Vaucheria forms dark green felts on damp soil and paths. Its threads are one giant cell with no cross walls, full of streaming chloroplasts and thousands of nuclei – and it can heal a cut within minutes.",
+  "radius": 70,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.16,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.2,
+    0.22
+   ],
+   "ends": [
+    0.1,
+    1
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.7,
+    0.82,
+    0.52
+   ],
+   "fillOpacity": 0.45,
+   "label": "One giant cell without cross walls",
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.95,
+     "count": 30,
+     "size": 0.06,
+     "drift": 0.6,
+     "color": [
+      0.4,
+      0.6,
+      0.2
+     ],
+     "label": "Streaming chloroplasts"
+    },
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.8,
+     "count": 5,
+     "size": 0.05,
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "source": "a drawing by É. Wuitner",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_53560_Vaucheria.jpeg",
+   "license": "Public domain",
+   "artist": "Emile Wuitner"
+  }
+ },
+ {
+  "id": "coelastrum",
+  "title": "Hollow-ball colony",
+  "icon": "⚽",
+  "latin": "Coelastrum sp.",
+  "family": "Scenedesmaceae",
+  "group": "Green alga · coenobium",
+  "size": "colonies 20–100 µm",
+  "fact": "Coelastrum is a hollow ball of round green cells, each joined to its neighbours by short pegs so that little windows open between them. It is common in puddles and ponds rich in nutrients.",
+  "radius": 22,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.82,
+    0.9,
+    0.74
+   ],
+   "fillOpacity": 0.15,
+   "label": "Hollow ball of cells",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.7,
+     "count": 14,
+     "size": 0.2,
+     "color": [
+      0.4,
+      0.66,
+      0.26
+     ],
+     "label": "Round green cells joined by pegs"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:2_x_coelastrum.jpg",
+   "license": "CC BY 2.5",
+   "artist": "Panek"
+  }
+ },
+ {
+  "id": "ankistrodesmus",
+  "title": "Needle alga",
+  "icon": "🪡",
+  "latin": "Ankistrodesmus sp.",
+  "family": "Selenastraceae",
+  "group": "Green alga",
+  "size": "20–150 µm long",
+  "fact": "Ankistrodesmus is a needle-thin, slightly curved green cell, often lying in loose bundles. It is one of the commonest small algae in puddles and wet soil.",
+  "radius": 34,
+  "abundance": {
+   "ground": 3,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.02,
+    0.05,
+    0.07,
+    0.08,
+    0.08,
+    0.08,
+    0.07,
+    0.05,
+    0.02
+   ],
+   "ends": [
+    0.4,
+    0.4
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.55,
+    0.75,
+    0.38
+   ],
+   "fillOpacity": 0.7,
+   "label": "Needle-shaped cell",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.04,
+     "color": [
+      0.32,
+      0.58,
+      0.22
+     ],
+     "label": "Chloroplast"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Ankistrodesmus_2.png",
+   "license": "Public domain",
+   "artist": "Obsidian Soul"
+  }
+ },
+ {
+  "id": "botryococcus",
+  "title": "Oil-grape alga",
+  "icon": "🍇",
+  "latin": "Botryococcus braunii",
+  "family": "Botryococcaceae",
+  "group": "Green alga · colony",
+  "size": "colonies 30–500 µm",
+  "fact": "Botryococcus lives in grape-like clusters of cells held in a cup of orange oil it makes itself – up to half its weight is oil. Ancient blooms of it helped make some of the world's oil shales.",
+  "radius": 30,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.55,
+    0.75,
+    0.85,
+    0.9,
+    0.9,
+    0.88,
+    0.82,
+    0.7,
+    0.5
+   ],
+   "tint": [
+    0.9,
+    0.72,
+    0.38
+   ],
+   "fillOpacity": 0.55,
+   "label": "Cushion of orange oil",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.7,
+     "count": 26,
+     "size": 0.12,
+     "color": [
+      0.55,
+      0.66,
+      0.26
+     ],
+     "label": "Grape-like cells"
+    },
+    {
+     "kind": "oil",
+     "at": 0.3,
+     "offset": 0.4,
+     "size": 0.1,
+     "label": "Oil droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Botrycoccus_braunii.jpeg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Kristian Peters"
+  }
+ },
+ {
+  "id": "brachionus",
+  "title": "Spined wheel animal",
+  "icon": "👑",
+  "latin": "Brachionus calyciflorus",
+  "family": "Brachionidae",
+  "group": "Rotifera · wheel animal",
+  "size": "0.2–0.5 mm",
+  "fact": "Brachionus wears a stiff, vase-shaped shell with sharp spines at the front edge. When it senses predatory rotifers in the water, its young grow longer back spines – armour that makes them hard to swallow.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.42,
+    0.56,
+    0.62,
+    0.64,
+    0.62,
+    0.58,
+    0.56,
+    0.5
+   ],
+   "ends": [
+    0.5,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.45,
+   "cuticle": 0.06,
+   "label": "Vase-shaped shell (lorica)",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 4,
+     "length": 0.25,
+     "angle": 60,
+     "label": "Front spines"
+    },
+    {
+     "kind": "spine",
+     "at": -0.6,
+     "side": "both",
+     "count": 1,
+     "length": 0.3,
+     "angle": -50,
+     "label": "Back spines – grown longer when predators are near"
+    },
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 16,
+     "length": 0.2,
+     "beat": 6,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.35,
+     "angle": 10,
+     "label": "Wrinkled foot"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.35,
+     "size": 0.12,
+     "label": "Mastax (jaws)"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.45,
+     "size": 0.14,
+     "color": [
+      0.6,
+      0.62,
+      0.35
+     ],
+     "label": "Stomach"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.75,
+     "offset": 0.5,
+     "size": 0.16,
+     "label": "Egg carried on a thread"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Brachionus_(10.1371-journal.pone.0203168)_Figure_4.jpg",
+   "license": "CC BY 4.0",
+   "artist": "E. Michaloudi et al. (2018)"
+  }
+ },
+ {
+  "id": "collotheca",
+  "title": "Trap-funnel rotifer",
+  "icon": "🏺",
+  "latin": "Collotheca sp.",
+  "family": "Collothecidae",
+  "group": "Rotifera · wheel animal",
+  "size": "0.3–1 mm",
+  "fact": "Collotheca sits in a clear jelly tube on a water plant and holds out a funnel fringed with long, motionless bristles. When a ciliate swims into the funnel, the bristles fold over it like the bars of a cage and it is swallowed.",
+  "radius": 60,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.06,
+    0.1,
+    0.14,
+    0.2,
+    0.26,
+    0.32,
+    0.4,
+    0.5,
+    0.5
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.4,
+   "label": "Funnel-shaped head",
+   "motion": {
+    "contraction": 0.3,
+    "contractionPeriod": 10
+   },
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 1,
+     "side": "axial",
+     "count": 14,
+     "length": 0.8,
+     "angle": 70,
+     "width": 0.4,
+     "label": "Long, still bristles – the bars of a cage"
+    },
+    {
+     "kind": "tentacle",
+     "at": -1,
+     "side": "axial",
+     "length": 0.8,
+     "beat": 0.2,
+     "sweep": 5,
+     "width": 1.6,
+     "label": "Foot in a jelly tube"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "foodVacuoles",
+     "at": 0.3,
+     "size": 0.22,
+     "color": [
+      0.75,
+      0.7,
+      0.5
+     ],
+     "label": "A swallowed ciliate"
+    },
+    {
+     "kind": "mastax",
+     "at": -0.1,
+     "size": 0.1
+    },
+    {
+     "kind": "gut",
+     "at": -0.4,
+     "span": 0.25,
+     "size": 0.12,
+     "color": [
+      0.6,
+      0.58,
+      0.35
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%BE%D0%B2%D1%80%D0%B0%D1%82%D0%BA%D0%B0_Collotheca_%D0%B2_%D0%BC%D0%BE%D0%BC%D0%B5%D0%BD%D1%82_%D0%BF%D1%80%D0%BE%D0%B3%D0%BB%D0%B0%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B8%D0%BD%D1%84%D1%83%D0%B7%D0%BE%D1%80%D0%B8%D0%B8_Coleps.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Andrei Savitsky"
+  }
+ },
+ {
+  "id": "floscularia",
+  "title": "Brick-tube rotifer",
+  "icon": "🧱",
+  "latin": "Floscularia ringens",
+  "family": "Flosculariidae",
+  "group": "Rotifera · wheel animal",
+  "size": "up to 1.5 mm",
+  "fact": "Floscularia builds its own tube, brick by brick: it rolls bits of food and dirt into little pellets in a special cup on its head and sticks them, one after another, onto the rim. Its four-lobed wheel organ looks like a flower.",
+  "radius": 60,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.36,
+    0.4,
+    0.42,
+    0.42,
+    0.42,
+    0.42,
+    0.44,
+    0.5,
+    0.56
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.8,
+    0.6,
+    0.32
+   ],
+   "fillOpacity": 0.7,
+   "texture": {
+    "kind": "grains",
+    "count": 60
+   },
+   "label": "Tube of home-made pellets",
+   "motion": {
+    "contraction": 0.25,
+    "contractionPeriod": 9
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 22,
+     "length": 0.4,
+     "beat": 6,
+     "label": "Flower-like, four-lobed wheel organ"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.85,
+     "size": 0.06,
+     "color": [
+      0.75,
+      0.25,
+      0.15
+     ],
+     "label": "Pellet cup"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6934496406",
+   "license": "CC0",
+   "artist": "David Bird"
+  }
+ },
+ {
+  "id": "cephalodella",
+  "title": "Gliding wheel animal",
+  "icon": "🛷",
+  "latin": "Cephalodella sp.",
+  "family": "Notommatidae",
+  "group": "Rotifera · wheel animal",
+  "size": "0.1–0.3 mm",
+  "fact": "Cephalodella is a small, glassy rotifer with a thin, flexible shell. It creeps over leaves and soil particles on a ciliated face, often piercing algae with its jaws and sucking them out.",
+  "radius": 42,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 12,
+   "gait": "steady",
+   "menu": [
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.3,
+    0.34,
+    0.36,
+    0.36,
+    0.34,
+    0.3,
+    0.22,
+    0.12
+   ],
+   "ends": [
+    0.8,
+    0.6
+   ],
+   "bend": 0.1,
+   "tint": [
+    0.9,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.45,
+   "cuticle": 0.05,
+   "label": "Thin, flexible shell",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.9,
+     "side": "both",
+     "span": 0.15,
+     "count": 8,
+     "length": 0.12,
+     "beat": 8,
+     "label": "Ciliated face"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.35,
+     "angle": 8,
+     "label": "Two long toes"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.5,
+     "size": 0.12,
+     "label": "Piercing jaws"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.8,
+     "size": 0.05,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.12,
+     "color": [
+      0.45,
+      0.6,
+      0.3
+     ],
+     "label": "Gut with green algae"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cephalodella_(8122187986).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "canthocamptus",
+  "title": "Egg-sac copepod",
+  "icon": "🎒",
+  "latin": "Canthocamptus staphylinus",
+  "family": "Canthocamptidae",
+  "group": "Crustacea · harpacticoid copepod",
+  "size": "0.6–1 mm",
+  "fact": "Canthocamptus is a bottom-living copepod of puddles and wet litter, most common in the cold months. The female carries her eggs in a single sac under her tail until they hatch into tiny, three-legged nauplius larvae.",
+  "radius": 85,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 14,
+   "gait": "hopping",
+   "menu": [
+    "coccus",
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.26,
+    0.28,
+    0.27,
+    0.24,
+    0.22,
+    0.2,
+    0.17,
+    0.13
+   ],
+   "ends": [
+    0.8,
+    0.6
+   ],
+   "segments": 9,
+   "segmentDepth": 0.05,
+   "tint": [
+    0.8,
+    0.74,
+    0.58
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.06,
+   "label": "Segmented body",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.3,
+     "joints": 3,
+     "angle": 55,
+     "beat": 2,
+     "sweep": 20,
+     "label": "Antennae"
+    },
+    {
+     "kind": "leg",
+     "at": 0.45,
+     "side": "both",
+     "span": 0.2,
+     "count": 4,
+     "length": 0.22,
+     "joints": 2,
+     "beat": 4,
+     "sweep": 30,
+     "label": "Swimming legs"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.35,
+     "angle": 12,
+     "label": "Tail fork"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.9,
+     "size": 0.05,
+     "color": [
+      0.75,
+      0.15,
+      0.1
+     ],
+     "label": "Red eye"
+    },
+    {
+     "kind": "gut",
+     "at": 0.1,
+     "span": 0.6,
+     "size": 0.08,
+     "color": [
+      0.5,
+      0.42,
+      0.25
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.55,
+     "span": 0.15,
+     "count": 6,
+     "size": 0.09,
+     "color": [
+      0.55,
+      0.5,
+      0.35
+     ],
+     "label": "Egg sac"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6352592037",
+   "license": "CC BY 4.0",
+   "artist": "Вячеслав Юсупов"
+  }
+ },
+ {
+  "id": "veigaia",
+  "title": "Racing predator mite",
+  "icon": "🏎️",
+  "latin": "Veigaia sp.",
+  "family": "Veigaiidae",
+  "group": "Acari · Mesostigmata",
+  "size": "0.4–0.8 mm",
+  "fact": "Veigaia is a fast, pale-brown hunting mite of the leaf litter. It darts after springtails and other mites, feeling ahead with its long front legs, and grabs them with pincer jaws edged with teeth.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 24
+  },
+  "anatomy": {
+   "profile": [
+    0.22,
+    0.34,
+    0.4,
+    0.44,
+    0.46,
+    0.46,
+    0.42,
+    0.34,
+    0.2
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "tint": [
+    0.82,
+    0.64,
+    0.4
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.06,
+   "texture": {
+    "kind": "dots",
+    "count": 40
+   },
+   "label": "Divided back shields",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.25,
+     "side": "both",
+     "span": 0.3,
+     "count": 3,
+     "length": 0.65,
+     "joints": 4,
+     "beat": 3.5,
+     "sweep": 30,
+     "claws": 2,
+     "label": "Walking legs"
+    },
+    {
+     "kind": "antenna",
+     "at": 0.95,
+     "side": "axial",
+     "count": 2,
+     "length": 0.75,
+     "joints": 5,
+     "angle": 30,
+     "beat": 2.5,
+     "sweep": 20,
+     "label": "Long front legs used as feelers"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.15,
+     "span": 0.4,
+     "size": 0.15,
+     "color": [
+      0.4,
+      0.25,
+      0.15
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "source": "a drawing by A. C. Oudemans",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.893_-_Veigaia_cervus_(Kram.)_-_Mites_-_Collection_Anthonie_Cornelis_Oudemans.jpeg",
+   "license": "CC0",
+   "artist": "Anthonie Cornelis Oudemans"
+  }
+ },
+ {
+  "id": "anystis",
+  "title": "Whirligig mite",
+  "icon": "🌀",
+  "latin": "Anystis baccarum",
+  "family": "Anystidae",
+  "group": "Acari · Prostigmata",
+  "size": "about 1 mm",
+  "fact": "The whirligig mite is a bright red hunter that runs in fast, dizzy circles over bark, walls and leaves, stopping suddenly to pounce on aphids, thrips and smaller mites.",
+  "radius": 80,
+  "abundance": {
+   "branches": 2,
+   "treetops": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 32
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.58,
+    0.66,
+    0.7,
+    0.7,
+    0.68,
+    0.62,
+    0.52,
+    0.36
+   ],
+   "tint": [
+    0.88,
+    0.3,
+    0.2
+   ],
+   "fillOpacity": 0.9,
+   "cuticle": 0.05,
+   "label": "Round red body",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.3,
+     "side": "both",
+     "span": 0.5,
+     "count": 4,
+     "length": 0.85,
+     "joints": 4,
+     "beat": 4.5,
+     "sweep": 35,
+     "claws": 2,
+     "label": "Long legs splayed in all directions"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.25,
+     "joints": 2,
+     "angle": 25,
+     "beat": 2,
+     "sweep": 15,
+     "label": "Palps"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.75,
+     "offset": 0.5,
+     "size": 0.04,
+     "color": [
+      0.15,
+      0.05,
+      0.05
+     ],
+     "label": "Eyes"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.4,
+     "size": 0.15,
+     "color": [
+      0.55,
+      0.12,
+      0.08
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Anystis_-_La_Baule-Escoublac_-_2021-06-14_-_INPN_591045.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Pierebean"
   }
  }
 ]
