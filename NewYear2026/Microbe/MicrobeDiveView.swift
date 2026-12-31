@@ -533,6 +533,7 @@ struct MicroscopeRenderer {
         drawPlaneCreatures(in: context, parallax: 0.55, salt: 3, scale: 0.5, blur: 2.2, opacity: 0.75, time: t)
 
         drawFocalDebris(in: context, time: t)
+        drawMats(in: context, time: t)
         drawBurrows(in: context)
         // Litter and droppings lie underneath everything that lives on them.
         for particle in world.particles where particle.kind == .litter || particle.kind == .pellet {
@@ -649,6 +650,78 @@ struct MicroscopeRenderer {
                         drawHaeckel(creature, plan: kind.bodyPlan, at: p, in: plane, time: time)
                     }
                 }
+            }
+        }
+    }
+
+    /// Microbial mats: a slime halo, then the stacked layers (green
+    /// cyanobacteria, purple sulfur bacteria, a dark oxygen-free core), with
+    /// gliding cyanobacterial threads and oxygen bubbles swelling on top.
+    private func drawMats(in context: GraphicsContext, time: Double) {
+        for mat in world.mats {
+            let c = screen(mat.center)
+            guard visible(c, margin: mat.radius * 1.4) else { continue }
+
+            /// A smooth lobed outline, `scale` times the mat's edge.
+            func outline(scale: CGFloat, salt: Double) -> Path {
+                let n = 40
+                let points = (0..<n).map { k -> CGPoint in
+                    let a = Double(k) / Double(n) * 2 * .pi
+                    let r = mat.edge(a, salt: salt) * scale
+                    return CGPoint(x: c.x + cos(a) * r, y: c.y + sin(a) * r)
+                }
+                return Path { path in
+                    func mid(_ a: CGPoint, _ b: CGPoint) -> CGPoint { CGPoint(x: (a.x + b.x) / 2, y: (a.y + b.y) / 2) }
+                    path.move(to: mid(points[n - 1], points[0]))
+                    for k in 0..<n { path.addQuadCurve(to: mid(points[k], points[(k + 1) % n]), control: points[k]) }
+                    path.closeSubpath()
+                }
+            }
+
+            // Slime (EPS) halo, then the layers from the top down, each a little smaller.
+            let slime = outline(scale: 1.12, salt: 0.7)
+            context.fill(slime, with: .color(Color(red: 0.86, green: 0.84, blue: 0.62).opacity(0.28)))
+            context.stroke(slime, with: .color(Color(red: 0.55, green: 0.52, blue: 0.35).opacity(0.25)), lineWidth: 1)
+            let green = outline(scale: 1, salt: 0)
+            context.fill(green, with: .color(Color(red: 0.36, green: 0.56, blue: 0.30).opacity(0.42)))
+            context.stroke(green, with: .color(Color(red: 0.18, green: 0.32, blue: 0.16).opacity(0.45)), lineWidth: 1.4)
+            let purple = outline(scale: 0.7, salt: 1.9)
+            context.fill(purple, with: .color(Color(red: 0.66, green: 0.30, blue: 0.72).opacity(0.5)))
+            context.stroke(purple, with: .color(Color(red: 0.36, green: 0.14, blue: 0.40).opacity(0.35)), lineWidth: 1)
+            context.fill(outline(scale: 0.42, salt: 3.3), with: .color(Color(red: 0.16, green: 0.14, blue: 0.16).opacity(0.45)))
+
+            // Gliding threads of cyanobacteria, cells shown as a dashed core.
+            var threads = Path()
+            for f in mat.filaments {
+                let r = mat.edge(f.angle) * CGFloat(f.distance)
+                let base = CGPoint(x: c.x + cos(f.angle) * r, y: c.y + sin(f.angle) * r)
+                // Threads lie roughly along the mat, slowly gliding back and forth.
+                let along = f.angle + .pi / 2 + sin(f.phase) * 0.9
+                let glide = CGFloat(sin(time * 0.25 + f.phase)) * 8
+                let dx = CGFloat(cos(along)), dy = CGFloat(sin(along))
+                let start = CGPoint(x: base.x + dx * (glide - f.length / 2), y: base.y + dy * (glide - f.length / 2))
+                let end = CGPoint(x: base.x + dx * (glide + f.length / 2), y: base.y + dy * (glide + f.length / 2))
+                let bend = CGFloat(sin(time * 0.6 + f.phase * 3)) * 6
+                threads.move(to: start)
+                threads.addQuadCurve(to: end, control: CGPoint(x: base.x + dx * glide - dy * bend,
+                                                               y: base.y + dy * glide + dx * bend))
+            }
+            context.stroke(threads, with: .color(Color(red: 0.16, green: 0.34, blue: 0.18).opacity(0.75)),
+                           style: StrokeStyle(lineWidth: 3.4, lineCap: .round))
+            context.stroke(threads, with: .color(Color(red: 0.52, green: 0.76, blue: 0.42).opacity(0.85)),
+                           style: StrokeStyle(lineWidth: 1.8, lineCap: .butt, dash: [3.2, 1.1]))
+
+            // Oxygen bubbles from photosynthesis: they swell, then let go.
+            for k in 0..<7 {
+                let h = cellHash(k, Int(mat.seed * 1000))
+                let a = h * 2 * .pi
+                let r = mat.edge(a) * CGFloat(0.25 + 0.6 * cellHash(k + 31, Int(mat.seed * 1000)))
+                let cycle = (time / 7 + h * 5).truncatingRemainder(dividingBy: 1)
+                let size = CGFloat(2 + 7 * cycle)
+                let p = CGPoint(x: c.x + cos(a) * r, y: c.y + sin(a) * r)
+                let bubble = Path(ellipseIn: CGRect(x: p.x - size, y: p.y - size, width: size * 2, height: size * 2))
+                context.fill(bubble, with: .color(.white.opacity(0.25 * (1 - cycle * 0.5))))
+                context.stroke(bubble, with: .color(.white.opacity(0.7 * (1 - cycle * 0.6))), lineWidth: 1)
             }
         }
     }

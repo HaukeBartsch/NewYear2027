@@ -1,0 +1,263 @@
+[
+ {
+  "id": "lesquereusia", "title": "Coiled shell amoeba", "icon": "🌀",
+  "latin": "Lesquereusia spiralis", "family": "Lesquereusiidae", "group": "Testate amoeba · Arcellinida", "size": "0.1–0.15 mm",
+  "fact": "Lesquereusia builds a flattened shell that is coiled like a snail's, from curved rods of silica, and drawn out into a short neck. Out of the neck it pushes long, clear pseudopods to catch algae.",
+  "radius": 40, "abundance": {"ground": 2, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "creeper", "pace": 3},
+  "anatomy": {
+   "profile": [0.62, 0.8, 0.86, 0.84, 0.74, 0.52, 0.3, 0.24, 0.24], "ends": [1, 0.6],
+   "tint": [0.82, 0.78, 0.66], "fillOpacity": 0.55,
+   "texture": {"kind": "spiral", "count": 14, "twist": 1.8, "at": -0.35, "size": 0.95},
+   "label": "Coiled shell of curved silica rods",
+   "appendages": [
+    {"kind": "pseudopods", "at": 1, "side": "axial", "count": 1, "length": 0.9, "beat": 0.3, "label": "Long, clear pseudopod"}
+   ],
+   "organelles": [
+    {"kind": "nucleus", "at": -0.4, "offset": 0.3, "size": 0.12, "label": "Nucleus"},
+    {"kind": "foodVacuoles", "at": -0.1, "span": 0.3, "count": 2, "size": 0.1, "drift": 0.2}
+   ]
+  },
+  "reference": {"page": "https://www.gbif.org/occurrence/6885952974", "license": "CC BY 4.0", "artist": "Jack McCausland"}
+ },
+ {
+  "id": "punctum", "title": "Dwarf snail", "icon": "🐌",
+  "latin": "Punctum pygmaeum", "family": "Punctidae", "group": "Mollusca · land snail", "size": "shell 1.2–1.5 mm",
+  "fact": "Punctum pygmaeum is one of the smallest land snails in Europe – its whole shell is about as wide as a pinhead. It creeps through damp leaf litter grazing fungi and the film of microbes on dead leaves, and pulls back into its coiled shell when disturbed.",
+  "radius": 110, "abundance": {"ground": 2, "topsoil": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "litterFeeder", "pace": 3, "defence": "foldShut"},
+  "anatomy": {
+   "profile": [0.72, 0.88, 0.94, 0.96, 0.96, 0.95, 0.92, 0.86, 0.72],
+   "tint": [0.78, 0.62, 0.42], "fillOpacity": 0.85, "cuticle": 0.05,
+   "texture": {"kind": "spiral", "count": 0, "twist": 3.5, "size": 0.95},
+   "label": "Coiled shell with fine growth ridges",
+   "appendages": [
+    {"kind": "antenna", "at": 0.95, "side": "axial", "count": 2, "length": 0.35, "joints": 2, "angle": 25, "beat": 0.6, "sweep": 15, "label": "Eye stalks"}
+   ],
+   "organelles": [
+    {"kind": "oil", "at": 0.75, "offset": 0.3, "size": 0.12, "color": [0.55, 0.42, 0.3], "label": "Shell opening"}
+   ]
+  },
+  "source": "a plate in G. B. Sowerby II, Illustrated Index of British Shells (1859)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Illustrated_Index_of_British_Shells_Plate_23.jpg", "license": "Public domain", "artist": "George Brettingham Sowerby II"}
+ },
+ {
+  "id": "acanthinula", "title": "Prickly snail", "icon": "🦔",
+  "latin": "Acanthinula aculeata", "family": "Valloniidae", "group": "Mollusca · land snail", "size": "shell about 2 mm",
+  "fact": "The prickly snail's tiny coiled shell carries ridges that rise into spines. Soil clings to them, so the snail looks like a crumb of earth as it grazes fungi in the leaf litter of old woods.",
+  "radius": 120, "abundance": {"ground": 2, "topsoil": 1}, "rarity": "rare",
+  "behaviour": {"kind": "litterFeeder", "pace": 3, "defence": "foldShut"},
+  "anatomy": {
+   "profile": [0.72, 0.88, 0.94, 0.96, 0.96, 0.95, 0.92, 0.86, 0.72],
+   "tint": [0.62, 0.45, 0.25], "fillOpacity": 0.85, "cuticle": 0.05,
+   "texture": {"kind": "spiral", "count": 24, "twist": 3.2, "size": 0.95},
+   "label": "Coiled shell with spiny ridges",
+   "appendages": [
+    {"kind": "spine", "at": 0, "side": "both", "span": 0.9, "count": 7, "length": 0.12, "label": "Spines on the ridges"},
+    {"kind": "spine", "at": -1, "side": "axial", "count": 3, "length": 0.12, "angle": 50},
+    {"kind": "antenna", "at": 0.95, "side": "axial", "count": 2, "length": 0.35, "joints": 2, "angle": 25, "beat": 0.6, "sweep": 15, "label": "Eye stalks"}
+   ],
+   "organelles": [
+    {"kind": "oil", "at": 0.75, "offset": 0.3, "size": 0.12, "color": [0.4, 0.28, 0.16], "label": "Shell opening"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Acanthinula_aculeata_02.jpg", "license": "CC BY-SA 3.0", "artist": "H. Zell"}
+ },
+ {
+  "id": "carychium", "title": "Herald snail", "icon": "🐚",
+  "latin": "Carychium minimum", "family": "Ellobiidae", "group": "Mollusca · land snail", "size": "shell about 2 mm",
+  "fact": "Carychium is a glassy, spired snail barely two millimetres tall, with folds like teeth inside its shell mouth. Its relatives live in salt marshes, but it lives in wet moss and litter, breathing air with a lung.",
+  "radius": 100, "abundance": {"ground": 2, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "litterFeeder", "pace": 3, "defence": "foldShut"},
+  "anatomy": {
+   "profile": [0.12, 0.2, 0.28, 0.36, 0.42, 0.48, 0.54, 0.56, 0.48], "ends": [0.5, 1], "segments": 5, "segmentDepth": 0.1,
+   "tint": [0.9, 0.88, 0.8], "fillOpacity": 0.6, "cuticle": 0.06,
+   "texture": {"kind": "striae", "count": 40},
+   "label": "Glassy, spired shell",
+   "appendages": [
+    {"kind": "antenna", "at": 1, "side": "axial", "count": 2, "length": 0.18, "joints": 2, "angle": 30, "beat": 0.6, "sweep": 15, "label": "Tentacles"}
+   ],
+   "organelles": [
+    {"kind": "oil", "at": 0.72, "size": 0.2, "color": [0.95, 0.93, 0.85], "label": "Shell mouth with tooth-like folds"},
+    {"kind": "gut", "at": 0.1, "span": 0.5, "size": 0.12, "color": [0.72, 0.62, 0.35], "label": "Body coiled inside"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Carichium_minimum.jpg", "license": "CC BY-SA 3.0", "artist": "Snailmail"}
+ },
+ {
+  "id": "stephanodiscus", "title": "Crown diatom", "icon": "👑",
+  "latin": "Stephanodiscus hantzschii", "family": "Stephanodiscaceae", "group": "Centric diatom", "size": "8–30 µm",
+  "fact": "Stephanodiscus is a round, pillbox-shaped diatom whose glass valve is patterned with rays of pores and ringed by a crown of tiny spines. It blooms in early spring in nutrient-rich ponds and puddles.",
+  "radius": 30, "abundance": {"ground": 2}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 1},
+  "anatomy": {
+   "profile": [0.75, 0.9, 0.95, 0.97, 0.97, 0.97, 0.95, 0.9, 0.75],
+   "tint": [0.86, 0.84, 0.66], "fillOpacity": 0.45,
+   "texture": {"kind": "radial", "count": 44, "size": 0.95},
+   "label": "Glass valve with rays of pores",
+   "appendages": [
+    {"kind": "spine", "at": 0, "side": "both", "span": 0.95, "count": 12, "length": 0.1, "label": "Crown of tiny spines"},
+    {"kind": "spine", "at": 1, "side": "axial", "count": 4, "length": 0.1, "angle": 50},
+    {"kind": "spine", "at": -1, "side": "axial", "count": 4, "length": 0.1, "angle": 50}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.6, "count": 6, "size": 0.12, "color": [0.7, 0.55, 0.2], "label": "Golden-brown chloroplasts"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:%22Diatoms_cake%22._Typical_diatom_species_-_Stephanodiscus_hantzschii_Grunow_in_Cleve_%26_Grunow.JPG", "license": "CC BY-SA 4.0", "artist": "Berezovska"}
+ },
+ {
+  "id": "aulacoseira", "title": "Barrel-chain diatom", "icon": "🛢️",
+  "latin": "Aulacoseira sp.", "family": "Aulacoseiraceae", "group": "Centric diatom · chain", "size": "cells 5–20 µm",
+  "fact": "Aulacoseira's cylindrical cells link end to end with small spines into long chains, like a stack of barrels. Some kinds live in wet soil and moss as well as in ponds; to grow large again after many divisions, a cell swells into a round auxospore.",
+  "radius": 50, "abundance": {"ground": 2, "topsoil": 1}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 1},
+  "anatomy": {
+   "profile": [0.14, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.14], "ends": [0.15, 0.15], "segments": 4, "segmentDepth": 0.25,
+   "tint": [0.84, 0.82, 0.64], "fillOpacity": 0.45,
+   "texture": {"kind": "dots", "count": 90},
+   "label": "Cylinders of glass with rows of pores",
+   "appendages": [
+    {"kind": "spine", "at": 1, "side": "axial", "count": 4, "length": 0.05, "angle": 40, "label": "Linking spines"},
+    {"kind": "spine", "at": -1, "side": "axial", "count": 4, "length": 0.05, "angle": 40}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.85, "count": 10, "size": 0.06, "color": [0.7, 0.55, 0.2], "label": "Golden-brown chloroplasts"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Aulacoseira_auxospore.jpg", "license": "CC BY 4.0", "artist": "Someplant"}
+ },
+ {
+  "id": "diatoma", "title": "Zigzag diatom", "icon": "〰️",
+  "latin": "Diatoma sp.", "family": "Tabellariaceae", "group": "Pennate diatom · chain", "size": "cells 10–60 µm",
+  "fact": "Diatoma's box-shaped cells stay joined at alternate corners, so their chains fold into zigzags. Seen from the side, each cell is a little rectangle crossed by strong ribs.",
+  "radius": 32, "abundance": {"ground": 2, "stems": 1}, "rarity": "common",
+  "behaviour": {"kind": "glider", "pace": 1},
+  "anatomy": {
+   "profile": [0.26, 0.27, 0.27, 0.27, 0.27, 0.27, 0.27, 0.27, 0.26], "ends": [0.15, 0.15],
+   "tint": [0.86, 0.84, 0.66], "fillOpacity": 0.45,
+   "texture": {"kind": "striae", "count": 9},
+   "label": "Box-shaped cell with strong cross ribs",
+   "appendages": [
+    {"kind": "spine", "at": 1, "side": "left", "count": 1, "length": 0.1, "angle": 60, "label": "Mucilage pad joining the next cell"},
+    {"kind": "spine", "at": -1, "side": "right", "count": 1, "length": 0.1, "angle": 60}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": 0, "span": 0.75, "count": 8, "size": 0.1, "color": [0.7, 0.55, 0.2], "label": "Golden-brown chloroplasts"},
+    {"kind": "oil", "at": 0.3, "size": 0.06, "label": "Oil droplet"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Diatoma_tenuis_guertelbandansicht.jpeg", "license": "CC BY-SA 3.0", "artist": "Kristian Peters"}
+ },
+ {
+  "id": "raphidiophrys", "title": "Needle-coat sun", "icon": "🌞",
+  "latin": "Raphidiophrys sp.", "family": "Raphidiophryidae", "group": "Heliozoa · centrohelid", "size": "30–80 µm",
+  "fact": "Raphidiophrys wears a thick coat of tiny, curved silica needles, piled up around its body and along the bases of its rays. Several often join into a little colony, linked by bridges of cytoplasm.",
+  "radius": 32, "abundance": {"ground": 2, "stems": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "ambush"},
+  "anatomy": {
+   "profile": [0.75, 0.9, 0.95, 0.97, 0.97, 0.97, 0.95, 0.9, 0.75],
+   "tint": [0.86, 0.84, 0.74], "fillOpacity": 0.5, "cuticle": 0.18,
+   "texture": {"kind": "grains", "count": 80},
+   "label": "Mantle of curved silica needles",
+   "appendages": [
+    {"kind": "filopodia", "at": 0, "side": "both", "span": 0.95, "count": 14, "length": 0.9, "beat": 0.3, "label": "Long, fine rays"},
+    {"kind": "filopodia", "at": 1, "side": "axial", "count": 6, "length": 0.9, "beat": 0.3},
+    {"kind": "filopodia", "at": -1, "side": "axial", "count": 6, "length": 0.9, "beat": 0.3}
+   ],
+   "organelles": [
+    {"kind": "nucleus", "at": 0.1, "offset": 0.2, "size": 0.14, "label": "Nucleus"},
+    {"kind": "granules", "at": 0, "size": 0.05, "label": "Centroplast – the rays' anchor"},
+    {"kind": "foodVacuoles", "at": -0.3, "span": 0.3, "count": 3, "size": 0.09, "drift": 0.2}
+   ]
+  },
+  "source": "a figure in the Encyclopaedia Britannica (1911)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:EB1911_Heliozoa_(1).jpg", "license": "Public domain", "artist": "Marcus Manuel Hartog"}
+ },
+ {
+  "id": "heleopera", "title": "Green purse amoeba", "icon": "👛",
+  "latin": "Heleopera sphagni", "family": "Heleoperidae", "group": "Testate amoeba · Arcellinida", "size": "80–120 µm",
+  "fact": "Heleopera sphagni lives in bog moss inside a flat, purse-shaped shell with a slit-like mouth. It is packed with green algae that live inside it and share the sugar they make – so it glows green under the microscope.",
+  "radius": 40, "abundance": {"stems": 2, "ground": 1}, "rarity": "uncommon",
+  "behaviour": {"kind": "creeper", "pace": 3},
+  "anatomy": {
+   "profile": [0.5, 0.64, 0.7, 0.72, 0.72, 0.7, 0.66, 0.58, 0.44], "ends": [0.6, 1],
+   "tint": [0.86, 0.82, 0.68], "fillOpacity": 0.45,
+   "texture": {"kind": "grains", "count": 40},
+   "label": "Purse-shaped shell",
+   "appendages": [
+    {"kind": "pseudopods", "at": 1, "side": "axial", "count": 2, "length": 0.35, "beat": 0.3, "label": "Pseudopods from the slit-like mouth"}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": -0.1, "span": 0.7, "count": 40, "size": 0.08, "drift": 0.15, "color": [0.35, 0.6, 0.25], "label": "Green algae living inside it"},
+    {"kind": "nucleus", "at": -0.5, "size": 0.12, "label": "Nucleus"}
+   ]
+  },
+  "source": "a plate in J. Leidy, Fresh-water Rhizopods of North America (1879)",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Heleopera_Leidy,_1879.jpg", "license": "Public domain", "artist": "Joseph Leidy (F. V. Hayden, ed.)"}
+ },
+ {
+  "id": "placocista", "title": "Spiny scale amoeba", "icon": "🌰",
+  "latin": "Placocista spinosa", "family": "Euglyphidae", "group": "Testate amoeba · Euglyphida", "size": "100–170 µm",
+  "fact": "Placocista builds a flat, oval shell from overlapping silica scales that it makes inside its own cell, and sets long spines all round the rim. It lives among bog moss, often with green algae inside it.",
+  "radius": 45, "abundance": {"stems": 2, "ground": 1}, "rarity": "rare",
+  "behaviour": {"kind": "creeper", "pace": 3},
+  "anatomy": {
+   "profile": [0.5, 0.64, 0.7, 0.72, 0.72, 0.72, 0.7, 0.64, 0.5],
+   "tint": [0.88, 0.86, 0.78], "fillOpacity": 0.45,
+   "texture": {"kind": "plates", "count": 14},
+   "label": "Overlapping silica scales",
+   "appendages": [
+    {"kind": "bristles", "at": 0, "side": "both", "span": 0.9, "count": 9, "length": 0.4, "width": 0.6, "label": "Spines round the rim"},
+    {"kind": "bristles", "at": -1, "side": "axial", "count": 4, "length": 0.4, "angle": 60, "width": 0.6},
+    {"kind": "filopodia", "at": 1, "side": "axial", "count": 3, "length": 0.4, "beat": 0.3, "label": "Fine pseudopods"}
+   ],
+   "organelles": [
+    {"kind": "chloroplasts", "at": -0.1, "span": 0.6, "count": 20, "size": 0.07, "drift": 0.15, "color": [0.35, 0.6, 0.25], "label": "Green algae living inside it"},
+    {"kind": "nucleus", "at": -0.5, "size": 0.12, "label": "Nucleus"}
+   ]
+  },
+  "reference": {"page": "https://www.gbif.org/occurrence/5187741720", "license": "CC BY 4.0", "artist": "Bruce Taylor"}
+ },
+ {
+  "id": "arthrospira", "title": "Spiral cyanobacterium", "icon": "➰",
+  "latin": "Arthrospira jenneri", "family": "Microcoleaceae", "group": "Cyanobacteria · filament", "size": "filaments 0.05–0.5 mm",
+  "fact": "Arthrospira grows as a loose corkscrew of short cells and rotates slowly as it glides, screwing its way through the water. Its relatives are sold as 'spirulina'.",
+  "radius": 50, "abundance": {"ground": 2}, "rarity": "uncommon",
+  "behaviour": {"kind": "glider", "pace": 3},
+  "anatomy": {
+   "profile": [0.06, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.06], "ends": [1, 1],
+   "tint": [0.45, 0.62, 0.4], "fillOpacity": 0.75,
+   "texture": {"kind": "striae", "count": 50},
+   "label": "Corkscrew of short cells",
+   "motion": {"undulation": 0.17, "waves": 4, "frequency": 0.4},
+   "organelles": [
+    {"kind": "granules", "at": 0, "span": 0.9, "count": 16, "size": 0.02, "color": [0.25, 0.4, 0.2], "label": "Gas vesicles and storage granules"}
+   ]
+  },
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Arthrospira_jenneri_237902238.jpg", "license": "CC BY 4.0", "artist": "crseaquist"}
+ },
+ {
+  "id": "ephydatia", "title": "Sponge gemmule", "icon": "🧽",
+  "latin": "Ephydatia fluviatilis", "family": "Spongillidae", "group": "Porifera · freshwater sponge", "size": "gemmule 0.3–0.5 mm",
+  "fact": "Freshwater sponges grow on stones and roots in clean pools and streams. Before winter or drought they pack groups of cells into gemmules – tough little balls armoured with silica needles and tiny dumbbell-shaped spicules – which wash about and sprout new sponges when the water returns.",
+  "radius": 60, "abundance": {"ground": 1, "roots": 1}, "rarity": "rare",
+  "behaviour": {"kind": "glider", "pace": 0.5},
+  "anatomy": {
+   "profile": [0.75, 0.9, 0.95, 0.97, 0.97, 0.97, 0.95, 0.9, 0.75],
+   "tint": [0.82, 0.74, 0.52], "fillOpacity": 0.7, "cuticle": 0.16,
+   "texture": {"kind": "radial", "count": 60, "size": 0.98},
+   "label": "Coat of dumbbell-shaped spicules (amphidiscs)",
+   "appendages": [
+    {"kind": "bristles", "at": 0.2, "side": "left", "count": 1, "length": 1.1, "angle": -70, "width": 1.4, "label": "Loose silica needle (megasclere)"},
+    {"kind": "bristles", "at": -0.5, "side": "right", "count": 1, "length": 0.9, "angle": 80, "width": 1.4}
+   ],
+   "organelles": [
+    {"kind": "storageCells", "at": 0, "span": 0.55, "count": 30, "size": 0.08, "color": [0.92, 0.82, 0.55], "label": "Packed cells waiting to sprout"},
+    {"kind": "oil", "at": 0.85, "size": 0.1, "color": [0.4, 0.3, 0.2], "label": "Opening (foramen)"}
+   ]
+  },
+  "source": "a figure in Robert, Pereira & Thollesson (2022), European Journal of Taxonomy",
+  "reference": {"page": "https://commons.wikimedia.org/wiki/File:Ephydatia_fluviatilis_(10.5852-ejt.2022.828.1861)_Figure_3.png", "license": "CC BY 4.0", "artist": "C. Robert, R. Pereira & M. Thollesson"}
+ }
+]

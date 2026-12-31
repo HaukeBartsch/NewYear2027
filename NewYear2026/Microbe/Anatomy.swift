@@ -68,11 +68,21 @@ nonisolated struct Anatomy: Codable, Sendable, Equatable {
             case plates
             /// Small dots: pores, or the cells of a colony (Volvox).
             case dots
+            /// Rays from a centre, with a central and a marginal ring (a
+            /// centric diatom's valve, a sun-like scale).
+            case radial
+            /// A coiled suture winding out from a centre, crossed by `count`
+            /// chamber walls (a snail's shell, a coiled testate amoeba).
+            case spiral
         }
         var kind: Kind
         var count: Int
-        /// Turns of a spiral along the body for ribs.
+        /// Turns of a spiral along the body for ribs; whorls of a coil for spiral.
         var twist: Double = 0
+        /// Centre of a radial or spiral pattern along the body (-1…1).
+        var at: Double = 0
+        /// Radius of a radial or spiral pattern, as a fraction of the body's half-width there.
+        var size: Double = 1
     }
 
     struct Appendage: Codable, Sendable, Equatable {
@@ -245,6 +255,8 @@ nonisolated extension Anatomy.Texture {
         kind = try c.decode(Kind.self, forKey: .kind)
         count = try c.value(.count, default: 12)
         twist = try c.value(.twist, default: 0)
+        at = try c.value(.at, default: 0)
+        size = try c.value(.size, default: 1)
     }
 }
 

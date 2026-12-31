@@ -156,6 +156,63 @@ extension MicroscopeRenderer {
                 context.fill(dot, with: .color(accent.opacity(texture.kind == .grains ? 0.45 : 0.7)))
                 context.stroke(dot, with: .color(ink.opacity(0.35)), lineWidth: 0.5)
             }
+        case .radial:
+            // Drawn round the pattern's centre in body units; the body clips it.
+            let c = frame.point(at: texture.at, across: 0)
+            let r = frame.width(at: texture.at) * CGFloat(texture.size)
+            var rays = Path(), rings = Path()
+            for k in 0..<count {
+                let a = Double(k) / Double(count) * 2 * .pi + phase
+                // Rays start at the central area; every other one stops short, as in Cyclotella.
+                let inner = r * (k % 2 == 0 ? 0.28 : 0.5)
+                rays.move(to: CGPoint(x: c.x + cos(a) * inner, y: c.y + sin(a) * inner))
+                rays.addLine(to: CGPoint(x: c.x + cos(a) * r * 1.05, y: c.y + sin(a) * r * 1.05))
+            }
+            for f: CGFloat in [0.26, 0.86] {
+                rings.addEllipse(in: CGRect(x: c.x - r * f, y: c.y - r * f, width: 2 * r * f, height: 2 * r * f))
+            }
+            context.stroke(rays.applying(t), with: .color(ink.opacity(0.3)), lineWidth: 0.5)
+            context.stroke(rings.applying(t), with: .color(ink.opacity(0.35)), lineWidth: 0.7)
+            // A few pores (fultoportulae) in the central area.
+            var pores = Path()
+            for k in 0..<5 {
+                let a = Double(k) * 2.4 + phase
+                let p = CGPoint(x: c.x + cos(a) * r * 0.13, y: c.y + sin(a) * r * 0.13).applying(t)
+                pores.addEllipse(in: CGRect(x: p.x - 0.8, y: p.y - 0.8, width: 1.6, height: 1.6))
+            }
+            context.fill(pores, with: .color(ink.opacity(0.4)))
+        case .spiral:
+            // A logarithmic coil: the suture winds out `twist` whorls to the rim,
+            // and chamber walls run from each point of it to the whorl outside.
+            let c = frame.point(at: texture.at, across: 0)
+            let r = frame.width(at: texture.at) * CGFloat(texture.size)
+            let whorls = max(0.5, texture.twist == 0 ? 2.5 : texture.twist)
+            let total = whorls * 2 * .pi
+            let growth = log(12.0) / total
+            func radius(_ theta: Double) -> CGFloat { r * CGFloat(exp(growth * (theta - total))) }
+            func point(_ theta: Double, _ rr: CGFloat) -> CGPoint {
+                CGPoint(x: c.x + cos(theta) * rr, y: c.y + sin(theta) * rr)
+            }
+            var suture = Path()
+            for k in 0...120 {
+                let theta = total * Double(k) / 120
+                let q = point(theta, radius(theta))
+                if k == 0 { suture.move(to: q) } else { suture.addLine(to: q) }
+            }
+            var walls = Path()
+            if texture.count > 1 {
+                // Septa spaced evenly in angle along the last whorls, curving slightly backwards.
+                for k in 1..<count {
+                    let theta = total * Double(k) / Double(count)
+                    guard theta > 2 * .pi * 0.5 else { continue }
+                    let a = point(theta, radius(theta)), b = point(theta + 2 * .pi, radius(theta + 2 * .pi) * 0.98)
+                    let mid = point(theta + 0.25, (radius(theta) + radius(theta + 2 * .pi)) / 2)
+                    walls.move(to: a)
+                    walls.addQuadCurve(to: b, control: mid)
+                }
+            }
+            context.stroke(suture.applying(t), with: .color(ink.opacity(0.5)), lineWidth: 0.9)
+            context.stroke(walls.applying(t), with: .color(ink.opacity(0.3)), lineWidth: 0.6)
         }
     }
 
@@ -650,7 +707,7 @@ extension MicroscopeRenderer {
 
 /// The newest data species – for checking a new batch.
 #Preview("Newest species from data") {
-    SpeciesSheet(species: Array(Species.fromData.suffix(23)))
+    SpeciesSheet(species: Array(Species.fromData.suffix(12)))
 }
 
 /// Animals drawn with a cuticle over a body cavity (the water-bear level of detail).

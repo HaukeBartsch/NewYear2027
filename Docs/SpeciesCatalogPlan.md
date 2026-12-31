@@ -266,6 +266,26 @@ and *Tabellaria* had no usable image. Data species per layer: air 6,
 treetops 12, branches 21, stems 51, ground 97, topsoil 70, roots 23,
 deep soil 12.
 
+**Batch 9 – coils, discs, spicules and moss shells (done, 12):** prompted by a
+plate of microfossils, the woodland relatives of its forms: the coiled testate
+amoeba *Lesquereusia*; the litter snails *Punctum*, *Acanthinula* and
+*Carychium*; the diatoms *Stephanodiscus*, *Aulacoseira* and *Diatoma*; the
+heliozoan *Raphidiophrys*; the moss amoebae *Heleopera* and *Placocista*; the
+spiral cyanobacterium *Arthrospira*; and the gemmule of the freshwater sponge
+*Ephydatia* (`Tools/species/09-coils-discs-spicules-and-moss-shells.json`).
+Two new textures: `radial` (rays with a central and a marginal ring) and
+`spiral` (a logarithmic coil crossed by chamber walls), both placed with `at`
+and `size`. Molluscs and sponges now sort under small animals. Rejected:
+*Spongilla* (macro photo); no usable image for *Spirulina*, *Orthoseira*,
+*Terpsinoë*, *Assulina*, *Trigonopyxis*, *Paraquadrula*, *Pontigulasia*,
+*Cucurbitella*. Left out as marine: chambered foraminifera, radiolarians,
+triradiate spicules. Data species per layer: air 6, treetops 12,
+branches 21, stems 57, ground 109, topsoil 73, roots 24, deep soil 12.
+
+The dive's water film now also holds **microbial mats** (`MicrobialMat`):
+layered green / purple / dark patches with gliding cyanobacteria and oxygen
+bubbles, slowing the cell but feeding it.
+
 **Next steps to ~3000:**
 * Batches by group, each a sheet of 50–200 entries: testate amoebae, ciliates,
   flagellates, diatoms, desmids, rotifers, nematodes, mites, springtails.

@@ -30,7 +30,7 @@ nonisolated enum SpeciesGroup: String, CaseIterable, Identifiable, Sendable {
         case .amoebae: "Amoebae"
         case .flagellates: "Flagellates"
         case .ciliates: "Ciliates"
-        case .smallAnimals: "Worms, rotifers & water bears"
+        case .smallAnimals: "Worms, rotifers, snails & water bears"
         case .arthropods: "Mites, springtails & crustaceans"
         case .others: "Others"
         }
@@ -62,6 +62,7 @@ nonisolated enum SpeciesGroup: String, CaseIterable, Identifiable, Sendable {
         ("ciliophora", .ciliates), ("ciliate", .ciliates),
         ("rotifera", .smallAnimals), ("tardigrada", .smallAnimals), ("nematoda", .smallAnimals),
         ("annelida", .smallAnimals), ("gastrotricha", .smallAnimals), ("platyhelminth", .smallAnimals),
+        ("mollusca", .smallAnimals), ("porifera", .smallAnimals),
         ("crustacea", .arthropods), ("arachnida", .arthropods), ("acari", .arthropods), ("collembola", .arthropods),
         ("protura", .arthropods), ("diplura", .arthropods), ("myriapoda", .arthropods), ("insecta", .arthropods),
     ]

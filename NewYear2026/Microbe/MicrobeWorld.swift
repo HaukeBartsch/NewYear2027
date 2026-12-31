@@ -1785,6 +1785,19 @@ final class MicrobeWorld {
                               pods: [heading - 0.9, heading, heading + 0.9]))
     }
 
+    /// A microbial mat somewhere away from the start, with threads of
+    /// cyanobacteria gliding over its surface and fraying out at its edge.
+    private func spawnMat() {
+        var mat = MicrobialMat(center: randomPoint(awayFromCell: true), radius: .random(in: 170...300),
+                               seed: .random(in: 0...(2 * .pi)), filaments: [])
+        let count = Int(mat.radius / 5)
+        mat.filaments = (0..<count).map { _ in
+            (angle: .random(in: 0...(2 * .pi)), distance: sqrt(.random(in: 0.05...1.05)),
+             length: .random(in: 26...60), phase: .random(in: 0...(2 * .pi)))
+        }
+        mats.append(mat)
+    }
+
     private func spawnHypha(at point: CGPoint, length: Int, grown: Bool) {
         var hypha = Hypha(points: [point], heading: .random(in: 0...(2 * .pi)), maxLength: length)
         if grown {

@@ -44,7 +44,7 @@ APPENDAGES = {"flagellum", "cilia", "cirri", "spine", "leg", "antenna", "corona"
 ORGANELLES = {"nucleus", "macronucleus", "beadedMacronucleus", "contractileVacuole", "foodVacuoles", "chloroplasts",
               "ribbonChloroplast", "pyrenoids", "eyespot", "mitochondria", "granules", "crystals", "gut", "mastax",
               "eyes", "eggs", "oil", "colonies", "storageCells"}
-TEXTURES = {"striae", "ribs", "grains", "plates", "dots"}
+TEXTURES = {"striae", "ribs", "grains", "plates", "dots", "radial", "spiral"}
 FREE = re.compile(r"^(public domain|pd|cc0|cc[ -]by(-sa)?)", re.IGNORECASE)
 
 
