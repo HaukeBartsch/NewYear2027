@@ -85,11 +85,15 @@ struct MicrobeDiveView: View {
         .task {
             soundscape.start()
             soundscape.setMuted(soundMuted)
-            var last = Date()
+            // A monotonic clock: the wall clock (Date) can jump backwards when
+            // the device syncs its time, which would make the step negative.
+            let clock = ContinuousClock()
+            var last = clock.now
             while !Task.isCancelled {
                 try? await Task.sleep(for: .milliseconds(16))
-                let now = Date()
-                world.step(dt: now.timeIntervalSince(last))
+                let now = clock.now
+                let elapsed = now - last
+                world.step(dt: Double(elapsed.components.seconds) + Double(elapsed.components.attoseconds) * 1e-18)
                 soundscape.post(world.takeSoundEvents(), ambience: world.ambience)
                 last = now
             }

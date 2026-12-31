@@ -505,6 +505,9 @@ final class MicrobeWorld {
     // MARK: Simulation
 
     func step(dt rawDt: Double) {
+        // A step backwards (or a broken clock) would turn sqrt(dt) into NaN
+        // and poison every position; skip it.
+        guard rawDt.isFinite, rawDt > 0 else { return }
         let dt = min(rawDt, 1.0 / 20)
         time += dt
         frame &+= 1

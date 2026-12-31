@@ -286,6 +286,26 @@ The dive's water film now also holds **microbial mats** (`MicrobialMat`):
 layered green / purple / dark patches with gliding cyanobacteria and oxygen
 bubbles, slowing the cell but feeding it.
 
+**Batch 10 – bark insects, trap fungi, flatworms and sulfur bacteria (done,
+18):** the purple sulfur bacterium *Chromatium* (it belongs in the mats'
+purple layer); the fungi *Cladosporium* (air spores), *Pilobolus* and the
+nematode-trapping *Arthrobotrys*; the collar flagellate *Codosiga*, the
+bouquet flagellate *Anthophysa* and the colonial bell ciliate *Epistylis*; the
+flatworms *Mesostoma* and *Microstomum*; the lichen alga *Trebouxia*; the mites
+*Camisia*, *Tectocepheus*, *Oppiella*, *Rhagidia* and *Trombidium*; and the
+insects barklouse, booklouse (*Liposcelis*) and thrips
+(`Tools/species/10-bark-insects-trap-fungi-flatworms-and-sulfur-bacteria.json`).
+Aimed at the thin layers: air, treetops, branches, roots and deep soil.
+Rejected: *Beggiatoa*, *Phormidium* (landscape photos of mats and springs),
+*Macrobiotus*, *Meloidogyne* (cuticle details), *Glomus* (diagram),
+*Alternaria* (leaf lesions), *Pratylenchus* (root damage), *Plectus*
+(embryos), *Azotobacter* (culture dish), *Hypsibius* (collage), *Cunaxa* (a
+map), *Coccomyxa*; no usable image for *Thiospirillum*, *Stenostomum*,
+*Catenula*, *Steinernema*, *Panagrolaimus*, *Thiothrix*, *Lamprocystis*,
+*Carchesium*, *Spathidium*, *Protaphorura*, pine, birch and hazel pollen,
+horsetail spores. Data species per layer: air 9, treetops 17, branches 28,
+stems 63, ground 121, topsoil 78, roots 28, deep soil 16.
+
 **Next steps to ~3000:**
 * Batches by group, each a sheet of 50–200 entries: testate amoebae, ciliates,
   flagellates, diatoms, desmids, rotifers, nematodes, mites, springtails.

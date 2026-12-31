@@ -12756,5 +12756,1808 @@
    "license": "CC BY 4.0",
    "artist": "C. Robert, R. Pereira & M. Thollesson"
   }
+ },
+ {
+  "id": "chromatium",
+  "title": "Purple sulfur bacterium",
+  "icon": "🟣",
+  "latin": "Chromatium okenii",
+  "family": "Chromatiaceae",
+  "group": "Gammaproteobacteria · bacterium",
+  "size": "5–6 × 8–15 µm",
+  "fact": "Chromatium is a big, purple-red bacterium that lives in the purple layer of microbial mats, below the green cyanobacteria. It uses light and hydrogen sulfide instead of water to make its food, and stores the leftover sulfur as shiny globules inside.",
+  "radius": 14,
+  "abundance": {
+   "ground": 3,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.36,
+    0.44,
+    0.46,
+    0.46,
+    0.46,
+    0.46,
+    0.46,
+    0.44,
+    0.36
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.78,
+    0.42,
+    0.55
+   ],
+   "fillOpacity": 0.7,
+   "label": "Purple cell (bacteriochlorophyll)",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.7,
+     "angle": 15,
+     "beat": 6,
+     "label": "Tuft of flagella"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.75,
+     "count": 10,
+     "size": 0.09,
+     "drift": 0.1,
+     "color": [
+      0.96,
+      0.92,
+      0.7
+     ],
+     "label": "Shiny sulfur globules"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Chromatium_Okenii_al_microscopio.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Mariiantoniietta"
+  }
+ },
+ {
+  "id": "cladosporium",
+  "title": "Sooty-mould spores",
+  "icon": "🌫️",
+  "latin": "Cladosporium sp.",
+  "family": "Cladosporiaceae",
+  "group": "Fungi · Ascomycota · spore",
+  "size": "spores 3–15 µm",
+  "fact": "Cladosporium is the commonest mould spore in the air outdoors. Its dark spores bud off one another in branching chains, then break apart and drift on the breeze – onto leaves, bark and the forest floor.",
+  "radius": 10,
+  "abundance": {
+   "air": 4,
+   "treetops": 2,
+   "branches": 1,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.18,
+    0.3,
+    0.34,
+    0.3,
+    0.26,
+    0.3,
+    0.34,
+    0.3,
+    0.18
+   ],
+   "ends": [
+    0.8,
+    0.8
+   ],
+   "segments": 2,
+   "segmentDepth": 0.3,
+   "tint": [
+    0.55,
+    0.45,
+    0.32
+   ],
+   "fillOpacity": 0.8,
+   "label": "Dark spores budding in a chain",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.08,
+     "label": "Scar where the next spore budded off"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0.5,
+     "size": 0.12,
+     "label": "Oil droplets"
+    },
+    {
+     "kind": "oil",
+     "at": -0.5,
+     "size": 0.12
+    }
+   ]
+  },
+  "source": "a drawing by M. Piepenbring",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:04_03_48_asexual_forms,_Mycosphaerella,_Mycosphaerellales,_Ascomycota_(M._Piepenbring).png",
+   "license": "CC BY-SA 3.0",
+   "artist": "M. Piepenbring"
+  }
+ },
+ {
+  "id": "pilobolus",
+  "title": "Hat-thrower fungus",
+  "icon": "🎩",
+  "latin": "Pilobolus sp.",
+  "family": "Pilobolaceae",
+  "group": "Fungi · Mucoromycota",
+  "size": "stalks 5–10 mm",
+  "fact": "Pilobolus grows on dung. Each stalk swells into a clear, light-seeking bubble that aims a black cap of spores at the sun – then bursts, flinging the cap up to two metres onto fresh grass, where a grazing animal will swallow it.",
+  "radius": 40,
+  "abundance": {
+   "ground": 1,
+   "air": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.06,
+    0.07,
+    0.08,
+    0.1,
+    0.16,
+    0.34,
+    0.5,
+    0.5,
+    0.38
+   ],
+   "ends": [
+    0.4,
+    0.9
+   ],
+   "tint": [
+    0.9,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.35,
+   "label": "Clear, light-seeking swelling",
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0.92,
+     "size": 0.32,
+     "color": [
+      0.12,
+      0.1,
+      0.1
+     ],
+     "label": "Black cap of spores – fired at the sun"
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.45,
+     "size": 0.08,
+     "color": [
+      0.95,
+      0.65,
+      0.2
+     ],
+     "label": "Orange pigment that senses light"
+    },
+    {
+     "kind": "granules",
+     "at": -0.4,
+     "span": 0.5,
+     "count": 8,
+     "size": 0.02,
+     "drift": 0.3
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6179412971",
+   "license": "CC BY 4.0",
+   "artist": "Nadja Berglund"
+  }
+ },
+ {
+  "id": "arthrobotrys",
+  "title": "Nematode-trapping fungus",
+  "icon": "🪤",
+  "latin": "Arthrobotrys oligospora",
+  "family": "Orbiliaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "loops 20–30 µm",
+  "fact": "Arthrobotrys is a soil fungus that hunts. When nematodes are about, its threads grow sticky loops and nets; a worm that pushes through gets glued fast, and the fungus grows into it and digests it from the inside.",
+  "radius": 34,
+  "abundance": {
+   "topsoil": 2,
+   "roots": 2,
+   "deepSoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.7,
+    0.78,
+    0.8,
+    0.8,
+    0.78,
+    0.72,
+    0.62,
+    0.48
+   ],
+   "tint": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.12,
+   "label": "Sticky trap net",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.4,
+     "beat": 0.05,
+     "width": 1.6,
+     "label": "Fungal threads (hyphae)"
+    },
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 1.2,
+     "angle": 40,
+     "beat": 0.05,
+     "width": 1.6
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eggs",
+     "at": 0.3,
+     "offset": 0.35,
+     "size": 0.4,
+     "color": [
+      0.95,
+      0.95,
+      0.9
+     ],
+     "label": "Sticky loops – a nematode trap"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.3,
+     "offset": -0.3,
+     "size": 0.4,
+     "color": [
+      0.95,
+      0.95,
+      0.9
+     ]
+    },
+    {
+     "kind": "eggs",
+     "at": -0.1,
+     "offset": 0.55,
+     "size": 0.32,
+     "color": [
+      0.95,
+      0.95,
+      0.9
+     ]
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.8,
+     "count": 16,
+     "size": 0.025,
+     "drift": 0.2,
+     "label": "Glue droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:20100828_005957_Fungus.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Bob Blaylock"
+  }
+ },
+ {
+  "id": "codosiga",
+  "title": "Collar flagellate",
+  "icon": "🍸",
+  "latin": "Codosiga sp.",
+  "family": "Salpingoecidae",
+  "group": "Choanoflagellate · flagellate",
+  "size": "cells 5–15 µm",
+  "fact": "Codosiga is a choanoflagellate: a cell with a single flagellum inside a funnel-shaped collar of fine fingers, on a stalk. The beating flagellum draws water through the collar, which strains out bacteria. They are the closest living single-celled relatives of animals.",
+  "radius": 16,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.44,
+    0.5,
+    0.52,
+    0.52,
+    0.5,
+    0.46,
+    0.4,
+    0.34
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "tint": [
+    0.86,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.5,
+   "label": "Cell body",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 1,
+     "side": "axial",
+     "count": 9,
+     "length": 0.55,
+     "angle": 18,
+     "beat": 0.1,
+     "label": "Collar of fine fingers – a sieve for bacteria"
+    },
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.1,
+     "beat": 8,
+     "label": "Flagellum that pumps water through the collar"
+    },
+    {
+     "kind": "tentacle",
+     "at": -1,
+     "side": "axial",
+     "length": 1.6,
+     "beat": 0.1,
+     "sweep": 4,
+     "width": 0.8,
+     "label": "Stalk"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.1,
+     "size": 0.18,
+     "label": "Nucleus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.4,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.12,
+     "drift": 0.2,
+     "label": "Swallowed bacteria"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.6,
+     "offset": 0.4,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:0803Colony3cells.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Daniel Stoupin"
+  }
+ },
+ {
+  "id": "anthophysa",
+  "title": "Bouquet flagellate",
+  "icon": "💐",
+  "latin": "Anthophysa vegetans",
+  "family": "Ochromonadaceae",
+  "group": "Chrysophyceae · colonial flagellate",
+  "size": "colonies 30–50 µm",
+  "fact": "Anthophysa lives in little round bouquets of cells at the tips of a branched, rust-brown stalk, which it builds from iron and manganese. From time to time a bouquet lets go and tumbles away to start a new stalk.",
+  "radius": 22,
+  "abundance": {
+   "ground": 2,
+   "roots": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.2,
+   "label": "Bouquet of cells",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 8,
+     "length": 0.4,
+     "beat": 7,
+     "label": "Flagella of the outer cells"
+    },
+    {
+     "kind": "tentacle",
+     "at": -1,
+     "side": "axial",
+     "length": 2.4,
+     "beat": 0.05,
+     "sweep": 3,
+     "width": 1.6,
+     "label": "Rust-brown stalk of iron and manganese"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 14,
+     "size": 0.16,
+     "color": [
+      0.9,
+      0.88,
+      0.76
+     ],
+     "label": "Cells of the bouquet"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Anthophysa_colonies.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Djpmapfer"
+  }
+ },
+ {
+  "id": "epistylis",
+  "title": "Branching bell ciliate",
+  "icon": "🔔",
+  "latin": "Epistylis sp.",
+  "family": "Epistylididae",
+  "group": "Ciliophora · peritrich",
+  "size": "zooids 50–200 µm",
+  "fact": "Epistylis grows in branching colonies of bell-shaped ciliates on stiff stalks. Unlike Vorticella, its stalks can't coil up, so when startled only the bells fold shut. It often settles on the shells of water snails and crustaceans.",
+  "radius": 36,
+  "abundance": {
+   "ground": 2,
+   "roots": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.22,
+    0.3,
+    0.36,
+    0.42,
+    0.46,
+    0.5,
+    0.52,
+    0.52,
+    0.46
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.88,
+    0.78
+   ],
+   "fillOpacity": 0.5,
+   "label": "Bell-shaped cell",
+   "motion": {
+    "contraction": 0.25,
+    "contractionPeriod": 9
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 14,
+     "length": 0.18,
+     "beat": 5,
+     "label": "Ring of cilia round the mouth"
+    },
+    {
+     "kind": "tentacle",
+     "at": -1,
+     "side": "axial",
+     "length": 1.6,
+     "beat": 0.05,
+     "sweep": 3,
+     "width": 1.4,
+     "label": "Stiff, branching stalk"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.1,
+     "size": 0.18,
+     "label": "Sausage-shaped macronucleus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.2,
+     "span": 0.5,
+     "count": 6,
+     "size": 0.1,
+     "drift": 0.4,
+     "label": "Food vacuoles"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.7,
+     "offset": 0.4,
+     "size": 0.1
+    },
+    {
+     "kind": "chloroplasts",
+     "at": 0.3,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.08,
+     "color": [
+      0.4,
+      0.62,
+      0.3
+     ],
+     "label": "Swallowed algae"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Epistylis_sp.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "WikipedistaOcasional"
+  }
+ },
+ {
+  "id": "mesostoma",
+  "title": "Glass flatworm",
+  "icon": "🍃",
+  "latin": "Mesostoma ehrenbergii",
+  "family": "Typhloplanidae",
+  "group": "Platyhelminthes · flatworm",
+  "size": "up to 15 mm",
+  "fact": "Mesostoma is a big, glassy flatworm that glides on cilia over the bottom of puddles. It hunts water fleas and mosquito larvae, trapping them with slime, and its see-through body shows the branching tubes that drain its water.",
+  "radius": 130,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "steady",
+   "menu": [
+    "ciliate",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.24,
+    0.32,
+    0.36,
+    0.38,
+    0.38,
+    0.34,
+    0.24,
+    0.1
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.35,
+   "label": "Flat, see-through body",
+   "motion": {
+    "undulation": 0.03,
+    "waves": 1,
+    "frequency": 0.4,
+    "metaboly": 0.06
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 30,
+     "length": 0.04,
+     "beat": 8,
+     "label": "Gliding cilia all over"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.05,
+     "size": 0.14,
+     "label": "Round sucking pharynx"
+    },
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.75,
+     "size": 0.12,
+     "color": [
+      0.75,
+      0.68,
+      0.5
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.82,
+     "offset": 0.35,
+     "size": 0.04,
+     "color": [
+      0.1,
+      0.08,
+      0.08
+     ],
+     "label": "Eye spots"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0.1,
+     "span": 0.7,
+     "size": 0.02,
+     "offset": 0.55,
+     "color": [
+      0.6,
+      0.58,
+      0.5
+     ],
+     "label": "Branching drainage tubes"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0.1,
+     "span": 0.7,
+     "size": 0.02,
+     "offset": -0.55,
+     "color": [
+      0.6,
+      0.58,
+      0.5
+     ]
+    },
+    {
+     "kind": "eggs",
+     "at": -0.4,
+     "span": 0.3,
+     "count": 3,
+     "size": 0.1,
+     "label": "Eggs"
+    }
+   ]
+  },
+  "source": "a figure in the Encyclopaedia Britannica (1911)",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:EB1911_Planarians_-_Excretory_System_of_Mesostoma_ehrenbergii.jpg",
+   "license": "Public domain",
+   "artist": "Frederick William Gamble"
+  }
+ },
+ {
+  "id": "microstomum",
+  "title": "Chain flatworm",
+  "icon": "🔗",
+  "latin": "Microstomum sp.",
+  "family": "Macrostomidae",
+  "group": "Platyhelminthes · flatworm",
+  "size": "1–4 mm",
+  "fact": "Microstomum is a small flatworm that often swims as a chain of two to sixteen worms budding off one another. It eats freshwater hydras – and keeps their unfired stinging cells in its own skin for defence.",
+  "radius": 70,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 12,
+   "gait": "tracking",
+   "menu": [
+    "ciliate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.16,
+    0.2,
+    0.22,
+    0.22,
+    0.2,
+    0.22,
+    0.22,
+    0.2,
+    0.1
+   ],
+   "ends": [
+    0.8,
+    0.5
+   ],
+   "segments": 2,
+   "segmentDepth": 0.18,
+   "tint": [
+    0.86,
+    0.8,
+    0.68
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "dots",
+    "count": 50
+   },
+   "label": "Borrowed stinging cells in the skin",
+   "motion": {
+    "undulation": 0.03,
+    "waves": 1,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 24,
+     "length": 0.05,
+     "beat": 8,
+     "label": "Gliding cilia"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0.1,
+     "span": 0.8,
+     "size": 0.1,
+     "color": [
+      0.72,
+      0.5,
+      0.35
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.85,
+     "offset": 0.4,
+     "size": 0.04,
+     "color": [
+      0.8,
+      0.3,
+      0.15
+     ],
+     "label": "Ciliated pits that sense the water"
+    },
+    {
+     "kind": "eyes",
+     "at": -0.05,
+     "offset": 0.4,
+     "size": 0.04,
+     "color": [
+      0.8,
+      0.3,
+      0.15
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:M._marisrubri_Digestivo.png",
+   "license": "CC BY-SA 4.0",
+   "artist": "S. Atherton & U. Jondelius"
+  }
+ },
+ {
+  "id": "trebouxia",
+  "title": "Lichen alga",
+  "icon": "🫛",
+  "latin": "Trebouxia sp.",
+  "family": "Trebouxiaceae",
+  "group": "Green alga · lichen partner",
+  "size": "8–25 µm",
+  "fact": "Trebouxia is the green alga inside most lichens. Wrapped in fungal threads on bark and twigs, it makes sugar for its fungal partner, and survives drying out completely – then starts photosynthesising again within minutes of a shower.",
+  "radius": 15,
+  "abundance": {
+   "branches": 3,
+   "treetops": 3,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.55,
+   "label": "Round cell",
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.6,
+     "count": 7,
+     "size": 0.26,
+     "color": [
+      0.32,
+      0.58,
+      0.22
+     ],
+     "label": "Star-shaped, lobed chloroplast"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "size": 0.16,
+     "label": "Pyrenoid"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Mikhailyuk_et_al_2025_Figure_1J.jpg",
+   "license": "CC BY 4.0",
+   "artist": "T. I. Mikhailyuk et al."
+  }
+ },
+ {
+  "id": "camisia",
+  "title": "Disguised bark mite",
+  "icon": "🪵",
+  "latin": "Camisia sp.",
+  "family": "Camisiidae",
+  "group": "Acari · Oribatida",
+  "size": "0.7–1.2 mm",
+  "fact": "Camisia is a slow beetle mite of tree bark and lichens. It keeps the old skins of its earlier moults stacked on its back and lets dirt, fungal threads and lichen crumbs cling to them – a camouflage coat that hides it from predators.",
+  "radius": 75,
+  "abundance": {
+   "branches": 2,
+   "treetops": 1,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 3,
+   "defence": "foldShut"
+  },
+  "anatomy": {
+   "profile": [
+    0.32,
+    0.44,
+    0.5,
+    0.54,
+    0.56,
+    0.56,
+    0.54,
+    0.48,
+    0.36
+   ],
+   "ends": [
+    0.8,
+    0.8
+   ],
+   "segments": 3,
+   "segmentDepth": 0.06,
+   "tint": [
+    0.62,
+    0.48,
+    0.32
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.06,
+   "texture": {
+    "kind": "grains",
+    "count": 50
+   },
+   "label": "Old moult skins with dirt stuck on",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.45,
+     "side": "both",
+     "span": 0.3,
+     "count": 4,
+     "length": 0.45,
+     "joints": 3,
+     "beat": 1,
+     "sweep": 15,
+     "claws": 1,
+     "label": "Eight legs"
+    },
+    {
+     "kind": "bristles",
+     "at": -1,
+     "side": "axial",
+     "count": 4,
+     "length": 0.3,
+     "angle": 40,
+     "width": 0.8,
+     "label": "Long hairs on the rear"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.45,
+     "size": 0.14,
+     "color": [
+      0.35,
+      0.25,
+      0.15
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6414071347",
+   "license": "CC BY 4.0",
+   "artist": "Thomas Dalley"
+  }
+ },
+ {
+  "id": "tectocepheus",
+  "title": "Little turtle mite",
+  "icon": "🟤",
+  "latin": "Tectocepheus velatus",
+  "family": "Tectocepheidae",
+  "group": "Acari · Oribatida",
+  "size": "0.25–0.35 mm",
+  "fact": "Tectocepheus velatus is one of the commonest mites on Earth – from forest soils to the Antarctic. It reproduces without males, and is often the first beetle mite to move into new or disturbed soil.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 3,
+   "deepSoil": 1,
+   "branches": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 4,
+   "defence": "foldShut"
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.42,
+    0.5,
+    0.56,
+    0.6,
+    0.62,
+    0.62,
+    0.56,
+    0.42
+   ],
+   "ends": [
+    0.8,
+    1
+   ],
+   "tint": [
+    0.66,
+    0.46,
+    0.22
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.06,
+   "texture": {
+    "kind": "dots",
+    "count": 50
+   },
+   "label": "Pitted, shiny brown shell",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.45,
+     "side": "both",
+     "span": 0.3,
+     "count": 4,
+     "length": 0.4,
+     "joints": 3,
+     "beat": 1.4,
+     "sweep": 20,
+     "claws": 1,
+     "label": "Eight legs"
+    },
+    {
+     "kind": "bristles",
+     "at": 0.7,
+     "side": "both",
+     "count": 1,
+     "length": 0.3,
+     "angle": 35,
+     "width": 0.6,
+     "label": "Club-shaped sense organs"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.15,
+     "span": 0.4,
+     "size": 0.16,
+     "color": [
+      0.35,
+      0.22,
+      0.12
+     ],
+     "label": "Gut full of fungal crumbs"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6579851527",
+   "license": "CC BY 4.0",
+   "artist": "Pete Lypkie"
+  }
+ },
+ {
+  "id": "oppiella",
+  "title": "Pale soil mite",
+  "icon": "🫧",
+  "latin": "Oppiella nova",
+  "family": "Oppiidae",
+  "group": "Acari · Oribatida",
+  "size": "0.2–0.3 mm",
+  "fact": "Oppiella nova is a tiny, pale beetle mite found in soils all over the world, often in their thousands in a single handful. It grazes fungal threads deep in the soil, and like Tectocepheus it gets by without males.",
+  "radius": 36,
+  "abundance": {
+   "topsoil": 3,
+   "deepSoil": 2,
+   "roots": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 5,
+   "defence": "foldShut"
+  },
+  "anatomy": {
+   "profile": [
+    0.24,
+    0.34,
+    0.38,
+    0.4,
+    0.5,
+    0.58,
+    0.6,
+    0.56,
+    0.42
+   ],
+   "ends": [
+    0.8,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.76,
+    0.52
+   ],
+   "fillOpacity": 0.75,
+   "cuticle": 0.06,
+   "label": "Pale, egg-shaped body",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.35,
+     "side": "both",
+     "span": 0.3,
+     "count": 4,
+     "length": 0.45,
+     "joints": 3,
+     "beat": 1.6,
+     "sweep": 20,
+     "claws": 1,
+     "label": "Eight legs"
+    },
+    {
+     "kind": "bristles",
+     "at": 0.6,
+     "side": "both",
+     "count": 1,
+     "length": 0.35,
+     "angle": 30,
+     "width": 0.6,
+     "label": "Sense hairs"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.2,
+     "span": 0.4,
+     "size": 0.15,
+     "color": [
+      0.55,
+      0.4,
+      0.22
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "storageCells",
+     "at": -0.2,
+     "span": 0.55,
+     "count": 18,
+     "size": 0.06,
+     "color": [
+      0.96,
+      0.88,
+      0.62
+     ],
+     "label": "Fat cells"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6919248522",
+   "license": "CC BY 4.0",
+   "artist": "Pete Lypkie"
+  }
+ },
+ {
+  "id": "rhagidia",
+  "title": "Racing snout mite",
+  "icon": "🏃",
+  "latin": "Rhagidia sp.",
+  "family": "Rhagidiidae",
+  "group": "Acari · Prostigmata",
+  "size": "0.5–1.5 mm",
+  "fact": "Rhagidia is a pale, long-legged hunting mite that races through moist litter and caves, seizing springtails with its big pincer jaws. It is most active in the cold – even in winter.",
+  "radius": 65,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1,
+   "deepSoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 26
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.4,
+    0.42,
+    0.42,
+    0.4,
+    0.38,
+    0.34,
+    0.26,
+    0.2
+   ],
+   "ends": [
+    1,
+    0.6
+   ],
+   "tint": [
+    0.94,
+    0.88,
+    0.76
+   ],
+   "fillOpacity": 0.75,
+   "cuticle": 0.05,
+   "label": "Pale, soft body",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.1,
+     "side": "both",
+     "span": 0.35,
+     "count": 4,
+     "length": 0.8,
+     "joints": 4,
+     "beat": 3.5,
+     "sweep": 30,
+     "claws": 2,
+     "label": "Long, racing legs"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.28,
+     "joints": 2,
+     "angle": 15,
+     "beat": 2,
+     "sweep": 15,
+     "width": 1.8,
+     "label": "Big pincer jaws"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.2,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.55,
+      0.42,
+      0.28
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "source": "a drawing by A. C. Oudemans",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.1334_-_Rhagidia_mordax_(Oudemans)_-_Mites_-_Collection_Anthonie_Cornelis_Oudemans.jpeg",
+   "license": "CC0",
+   "artist": "Anthonie Cornelis Oudemans"
+  }
+ },
+ {
+  "id": "trombidium",
+  "title": "Velvet mite",
+  "icon": "🟥",
+  "latin": "Trombidium holosericeum",
+  "family": "Trombidiidae",
+  "group": "Acari · Prostigmata",
+  "size": "2–4 mm",
+  "fact": "The red velvet mite is a giant among mites, its body covered in dense, velvety red hairs. The adults hunt small insects and their eggs in leaf litter, while their larvae hitch a ride on harvestmen and insects, sipping their blood.",
+  "radius": 150,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 18
+  },
+  "anatomy": {
+   "profile": [
+    0.18,
+    0.34,
+    0.46,
+    0.56,
+    0.62,
+    0.64,
+    0.62,
+    0.54,
+    0.38
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.82,
+    0.14,
+    0.12
+   ],
+   "fillOpacity": 0.9,
+   "cuticle": 0.05,
+   "texture": {
+    "kind": "dots",
+    "count": 140
+   },
+   "label": "Dense coat of velvety red hairs",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.55,
+     "side": "both",
+     "span": 0.3,
+     "count": 4,
+     "length": 0.55,
+     "joints": 4,
+     "beat": 2.5,
+     "sweep": 25,
+     "claws": 2,
+     "label": "Eight hairy legs"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.2,
+     "joints": 2,
+     "angle": 25,
+     "beat": 1.5,
+     "sweep": 15,
+     "width": 1.6,
+     "label": "Palps"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.8,
+     "offset": 0.55,
+     "size": 0.04,
+     "color": [
+      0.1,
+      0.05,
+      0.05
+     ],
+     "label": "Eyes on short stalks"
+    },
+    {
+     "kind": "gut",
+     "at": -0.15,
+     "span": 0.4,
+     "size": 0.15,
+     "color": [
+      0.45,
+      0.06,
+      0.06
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "source": "a drawing by A. C. Oudemans",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.1492_-_Thrombidium_tinctorium_(L.)_-_Mites_-_Collection_Anthonie_Cornelis_Oudemans.jpg",
+   "license": "CC0",
+   "artist": "Anthonie Cornelis Oudemans"
+  }
+ },
+ {
+  "id": "barklouse",
+  "title": "Barklouse",
+  "icon": "🦟",
+  "latin": "Psocoptera",
+  "family": "Psocodea",
+  "group": "Insecta · barklice",
+  "size": "1–6 mm",
+  "fact": "Barklice are soft little insects with long antennae and bulging faces that graze algae, lichens and fungi on bark and leaves. Some species spin silk sheets over the trunk to shelter their families underneath.",
+  "radius": 150,
+  "abundance": {
+   "branches": 2,
+   "treetops": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 10,
+   "defence": "dash"
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.3,
+    0.3,
+    0.24,
+    0.3,
+    0.38,
+    0.4,
+    0.36,
+    0.22
+   ],
+   "ends": [
+    0.8,
+    1
+   ],
+   "segments": 7,
+   "segmentDepth": 0.04,
+   "tint": [
+    0.86,
+    0.68,
+    0.48
+   ],
+   "fillOpacity": 0.8,
+   "cuticle": 0.05,
+   "texture": {
+    "kind": "striae",
+    "count": 7
+   },
+   "label": "Soft, banded abdomen",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.45,
+     "side": "both",
+     "span": 0.15,
+     "count": 3,
+     "length": 0.4,
+     "joints": 3,
+     "beat": 3,
+     "sweep": 25,
+     "claws": 2,
+     "label": "Six legs"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.9,
+     "joints": 5,
+     "angle": 30,
+     "beat": 1.5,
+     "sweep": 15,
+     "width": 0.6,
+     "label": "Long, thread-like antennae"
+    },
+    {
+     "kind": "lobe",
+     "at": 0.25,
+     "side": "both",
+     "length": 0.6,
+     "beat": 0.05,
+     "sweep": 3,
+     "width": 0.9,
+     "label": "Wings folded like a roof"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.85,
+     "offset": 0.7,
+     "size": 0.06,
+     "color": [
+      0.15,
+      0.1,
+      0.08
+     ],
+     "label": "Compound eyes"
+    },
+    {
+     "kind": "gut",
+     "at": -0.3,
+     "span": 0.4,
+     "size": 0.12,
+     "color": [
+      0.55,
+      0.4,
+      0.2
+     ],
+     "label": "Gut full of algae"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:2016_09_28_Psocoptera.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Slimguy"
+  }
+ },
+ {
+  "id": "liposcelis",
+  "title": "Booklouse",
+  "icon": "📖",
+  "latin": "Liposcelis sp.",
+  "family": "Liposcelididae",
+  "group": "Insecta · barklice",
+  "size": "about 1 mm",
+  "fact": "Booklice are wingless, flattened relatives of barklice. Indoors they nibble moulds on old paper and flour, but most kinds live outdoors under bark, in birds' nests and in leaf litter, grazing fungi.",
+  "radius": 90,
+  "abundance": {
+   "ground": 1,
+   "branches": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 14,
+   "defence": "dash"
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.3,
+    0.32,
+    0.28,
+    0.24,
+    0.3,
+    0.36,
+    0.36,
+    0.26
+   ],
+   "ends": [
+    0.8,
+    1
+   ],
+   "segments": 8,
+   "segmentDepth": 0.04,
+   "tint": [
+    0.82,
+    0.66,
+    0.42
+   ],
+   "fillOpacity": 0.8,
+   "cuticle": 0.05,
+   "texture": {
+    "kind": "striae",
+    "count": 8
+   },
+   "label": "Flattened, banded body",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.45,
+     "side": "both",
+     "span": 0.15,
+     "count": 3,
+     "length": 0.4,
+     "joints": 3,
+     "beat": 3,
+     "sweep": 25,
+     "claws": 2,
+     "width": 1.3,
+     "label": "Six legs – the hind legs thickened"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.75,
+     "joints": 5,
+     "angle": 35,
+     "beat": 1.5,
+     "sweep": 15,
+     "width": 0.6,
+     "label": "Long antennae"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.85,
+     "offset": 0.65,
+     "size": 0.035,
+     "color": [
+      0.15,
+      0.1,
+      0.08
+     ],
+     "label": "Tiny eyes"
+    },
+    {
+     "kind": "gut",
+     "at": -0.3,
+     "span": 0.4,
+     "size": 0.12,
+     "color": [
+      0.55,
+      0.4,
+      0.2
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:2017.11.05.-01-Mannheim_Vogelstang--Buecherlaus_im_Mehl.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Andreas Eichler"
+  }
+ },
+ {
+  "id": "thrips",
+  "title": "Thrips",
+  "icon": "🪶",
+  "latin": "Thysanoptera",
+  "family": "Thripidae",
+  "group": "Insecta · thrips",
+  "size": "1–2 mm",
+  "fact": "Thrips are slender insects with wings that are just a stalk fringed with long hairs – too small for flapping to work like ours, they row through the air. Light as dust, they drift up into the treetops on warm days in their millions.",
+  "radius": 110,
+  "abundance": {
+   "treetops": 3,
+   "air": 2,
+   "branches": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 12,
+   "defence": "jump"
+  },
+  "anatomy": {
+   "profile": [
+    0.14,
+    0.18,
+    0.2,
+    0.18,
+    0.2,
+    0.22,
+    0.22,
+    0.18,
+    0.08
+   ],
+   "ends": [
+    0.8,
+    0.3
+   ],
+   "segments": 10,
+   "segmentDepth": 0.04,
+   "tint": [
+    0.32,
+    0.26,
+    0.2
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.05,
+   "label": "Slender, dark body",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.5,
+     "side": "both",
+     "span": 0.12,
+     "count": 3,
+     "length": 0.25,
+     "joints": 3,
+     "beat": 2.5,
+     "sweep": 25,
+     "label": "Six legs with bladder feet"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.28,
+     "joints": 4,
+     "angle": 30,
+     "beat": 1.5,
+     "sweep": 15,
+     "label": "Bead-like antennae"
+    },
+    {
+     "kind": "bristles",
+     "at": 0.25,
+     "side": "both",
+     "count": 2,
+     "length": 0.8,
+     "angle": -60,
+     "width": 0.7,
+     "label": "Wings – a stalk fringed with long hairs"
+    },
+    {
+     "kind": "cilia",
+     "at": 0.0,
+     "side": "both",
+     "span": 0.35,
+     "count": 12,
+     "length": 0.18,
+     "beat": 1,
+     "sweep": 6
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.85,
+     "offset": 0.6,
+     "size": 0.04,
+     "color": [
+      0.55,
+      0.12,
+      0.1
+     ],
+     "label": "Red compound eyes"
+    }
+   ]
+  },
+  "source": "a figure in E. A. Ormerod, A Text-book of Agricultural Entomology (1892)",
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:A_text-book_of_agricultural_entomology_(Page_33)_BHL9798221.jpg",
+   "license": "Public domain",
+   "artist": "Eleanor A. Ormerod"
+  }
  }
 ]
