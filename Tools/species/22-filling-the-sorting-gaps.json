@@ -1,0 +1,1142 @@
+[
+ {
+  "id": "gemmata",
+  "title": "Compartment bacterium",
+  "icon": "🫙",
+  "latin": "Gemmata obscuriglobus",
+  "family": "Gemmataceae",
+  "group": "Planctomycetota · bacterium",
+  "size": "cells 0.002–0.003 mm",
+  "fact": "Gemmata, from soil and fresh water, folds its inner membrane into compartments round its DNA – so like a nucleus that scientists once wondered whether it was a link to cells with nuclei. It multiplies by budding instead of splitting in two.",
+  "radius": 14,
+  "abundance": {
+   "topsoil": 2,
+   "ground": 1,
+   "deepSoil": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.84,
+    0.82,
+    0.86
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "label": "Round cell with folded inner membranes",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.4,
+     "beat": 0.02,
+     "width": 1.2,
+     "label": "Bud – a daughter cell growing"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.1,
+     "size": 0.3,
+     "color": [
+      0.55,
+      0.5,
+      0.7
+     ],
+     "label": "DNA wrapped in a double membrane"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 5,
+     "size": 0.12,
+     "color": [
+      0.75,
+      0.72,
+      0.8
+     ],
+     "label": "Membrane compartments"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Gemmata_endomembrana.png",
+   "license": "CC BY 3.0",
+   "artist": "Santarella-Mellwig R, Franke J, Jaedicke A, Gorjanacz M, Bauer U, Budd A, et al"
+  }
+ },
+ {
+  "id": "achromatium",
+  "title": "Chalk-grain giant bacterium",
+  "icon": "🥚",
+  "latin": "Achromatium oxaliferum",
+  "family": "Chromatiaceae",
+  "group": "Gammaproteobacteria · giant bacterium",
+  "size": "0.015–0.1 mm",
+  "fact": "One of the biggest bacteria in fresh water, up to a tenth of a millimetre long – a thousand times the volume of an ordinary bacterium. It is stuffed with grains of calcite (chalk) and droplets of sulfur, and carries many copies of its chromosome.",
+  "radius": 40,
+  "abundance": {
+   "ground": 1,
+   "deepSoil": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.8
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.05,
+   "label": "Huge oval cell",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.8,
+     "count": 12,
+     "size": 0.13,
+     "color": [
+      0.97,
+      0.97,
+      0.95
+     ],
+     "label": "Calcite grains"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.8,
+     "count": 18,
+     "size": 0.035,
+     "color": [
+      0.98,
+      0.94,
+      0.6
+     ],
+     "label": "Sulfur droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Achromatium_oxaliferum_-_Bact%C3%A9ries.jpg",
+   "license": "CC BY 2.0",
+   "artist": "Philippe Garcelon"
+  }
+ },
+ {
+  "id": "stylopage",
+  "title": "Amoeba-trap fungus",
+  "icon": "🪤",
+  "latin": "Stylopage hadra",
+  "family": "Zoopagaceae",
+  "group": "Fungi · Zoopagomycota",
+  "size": "hyphae 0.005 mm, traps amoebae 0.05 mm",
+  "fact": "Stylopage hunts amoebae in leaf mould. An amoeba that touches its sticky threads is glued fast; the fungus pushes a feeding branch into it and digests it from inside.",
+  "radius": 50,
+  "abundance": {
+   "topsoil": 1,
+   "ground": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05
+   ],
+   "ends": [
+    0.4,
+    0.4
+   ],
+   "bend": 0.25,
+   "tint": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.6,
+   "label": "Sticky hypha",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.3,
+     "side": "left",
+     "count": 1,
+     "length": 0.45,
+     "beat": 0.05,
+     "width": 2.4,
+     "label": "A captured amoeba, glued fast"
+    },
+    {
+     "kind": "spine",
+     "at": -0.5,
+     "side": "both",
+     "span": 0.3,
+     "count": 3,
+     "length": 0.3,
+     "label": "Upright spore stalks"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "foodVacuoles",
+     "at": 0.3,
+     "offset": -0.9,
+     "span": 0.15,
+     "count": 3,
+     "size": 0.06,
+     "label": "Feeding branch inside the prey"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Stylopage_illustr.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "C. Drechsler (1935)"
+  }
+ },
+ {
+  "id": "phycomyces",
+  "title": "Light-seeking pin mould",
+  "icon": "📍",
+  "latin": "Phycomyces blakesleeanus",
+  "family": "Phycomycetaceae",
+  "group": "Fungi · Mucoromycota",
+  "size": "stalks up to 10 cm, zygospores 0.25 mm",
+  "fact": "Phycomyces grows spore stalks up to 10 cm tall that bend towards light – a favourite of biologists studying how living things sense light. When two mating types meet, they form a black zygospore gripped by branching, spiky supports.",
+  "radius": 70,
+  "abundance": {
+   "ground": 1,
+   "topsoil": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.25,
+    0.22,
+    0.2
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "grains",
+    "count": 30
+   },
+   "label": "Black, warty zygospore",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 0,
+     "side": "both",
+     "count": 3,
+     "length": 0.7,
+     "joints": 3,
+     "angle": 60,
+     "beat": 0.02,
+     "label": "Branching, spiky supports (suspensors)"
+    },
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.35,
+     "beat": 0.02,
+     "width": 1.4,
+     "label": "Swollen end of a mating hypha"
+    },
+    {
+     "kind": "lobe",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.35,
+     "beat": 0.02,
+     "width": 1.4
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.1,
+     "color": [
+      0.55,
+      0.45,
+      0.3
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:%27Phycomyces_blakesleeanus%27_2.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "zygolife"
+  }
+ },
+ {
+  "id": "euglenaehrenbergii",
+  "title": "Giant ribbon euglena",
+  "icon": "🎗️",
+  "latin": "Euglena ehrenbergii",
+  "family": "Euglenaceae",
+  "group": "Euglenozoa · euglenid",
+  "size": "0.08–0.4 mm",
+  "fact": "One of the largest euglenas: a flat, ribbon-like cell up to 0.4 mm long. Rather than swimming much, it squirms and changes shape ('euglenoid movement'), packed with green chloroplasts and rods of paramylon starch.",
+  "radius": 70,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.2,
+    0.24,
+    0.26,
+    0.26,
+    0.26,
+    0.25,
+    0.22,
+    0.16
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.62,
+    0.8,
+    0.45
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "spiral",
+    "count": 10
+   },
+   "label": "Flat, twisting ribbon of a cell",
+   "motion": {
+    "metaboly": 0.5,
+    "frequency": 0.2
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.4,
+     "beat": 3,
+     "label": "Short flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.85,
+     "count": 40,
+     "size": 0.07,
+     "color": [
+      0.35,
+      0.62,
+      0.25
+     ],
+     "label": "Many disc-shaped chloroplasts"
+    },
+    {
+     "kind": "crystals",
+     "at": 0,
+     "span": 0.6,
+     "count": 2,
+     "size": 0.18,
+     "color": [
+      0.96,
+      0.96,
+      0.9
+     ],
+     "label": "Long paramylon rods – stored starch"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.1,
+     "size": 0.1
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.9,
+     "size": 0.05,
+     "label": "Red eyespot"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_7-11_Euglena_ehrenbergii.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Sándor Bancsó"
+  }
+ },
+ {
+  "id": "bodosaltans",
+  "title": "Hopping bodo",
+  "icon": "🦘",
+  "latin": "Bodo saltans",
+  "family": "Bodonidae",
+  "group": "Euglenozoa · kinetoplastid flagellate",
+  "size": "0.005–0.01 mm",
+  "fact": "A tiny bacteria-eater that anchors itself with its long trailing flagellum and feeds with the short front one, so it seems to hop as it jerks about. Its hardy cysts can be carried off by the wind.",
+  "radius": 12,
+  "abundance": {
+   "air": 1,
+   "treetops": 1,
+   "ground": 3,
+   "stems": 1,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.45,
+    0.52,
+    0.55,
+    0.55,
+    0.52,
+    0.46,
+    0.38,
+    0.26
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.88,
+    0.88,
+    0.84
+   ],
+   "fillOpacity": 0.5,
+   "label": "Bean-shaped cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0.9,
+     "side": "left",
+     "count": 1,
+     "length": 0.8,
+     "beat": 8,
+     "label": "Short front flagellum"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.8,
+     "side": "right",
+     "count": 1,
+     "length": 2.0,
+     "beat": 1,
+     "sweep": 10,
+     "label": "Long trailing flagellum – the anchor"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.16
+    },
+    {
+     "kind": "granules",
+     "at": 0.55,
+     "size": 0.1,
+     "color": [
+      0.45,
+      0.4,
+      0.6
+     ],
+     "count": 1,
+     "label": "Kinetoplast – a ball of mitochondrial DNA"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.5,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.09
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4116314973",
+   "license": "CC BY 4.0",
+   "artist": "Igor Shelpiakov"
+  }
+ },
+ {
+  "id": "spumella",
+  "title": "Colourless golden flagellate",
+  "icon": "🫧",
+  "latin": "Spumella",
+  "family": "Chromulinaceae",
+  "group": "Ochrophyta · colourless flagellate",
+  "size": "0.005–0.015 mm",
+  "fact": "Spumella is a golden alga that has lost its chloroplasts and eats bacteria instead. It is one of the commonest flagellates in soil, in moss and in the water films on bark.",
+  "radius": 12,
+  "abundance": {
+   "branches": 2,
+   "treetops": 1,
+   "stems": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.45,
+   "label": "Naked, round cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.6,
+     "beat": 9,
+     "label": "Long flagellum"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.9,
+     "side": "left",
+     "count": 1,
+     "length": 0.4,
+     "beat": 4,
+     "label": "Short second flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "foodVacuoles",
+     "at": -0.3,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.12,
+     "drift": 0.3,
+     "label": "Swallowed bacteria"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.3,
+     "size": 0.16
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.6,
+     "offset": 0.4,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Spumella_PMC8577464_figure_F4_X-Y.png",
+   "license": "CC BY 4.0",
+   "artist": "Minseok Jeong, Jong Im Kim, Seung Won Nam &amp; Woongghi Shin"
+  }
+ },
+ {
+  "id": "rhynchomonas",
+  "title": "Snouted flagellate",
+  "icon": "👃",
+  "latin": "Rhynchomonas nasuta",
+  "family": "Neobodonidae",
+  "group": "Euglenozoa · kinetoplastid flagellate",
+  "size": "0.004–0.008 mm",
+  "fact": "Rhynchomonas gropes for bacteria on surfaces with a mobile 'snout' – its front flagellum, fused to the body. It turns up everywhere from surface soil down to deep, waterlogged sediments.",
+  "radius": 12,
+  "abundance": {
+   "deepSoil": 2,
+   "roots": 1,
+   "topsoil": 1,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 8
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    0.6
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.82
+   ],
+   "fillOpacity": 0.5,
+   "label": "Oval cell",
+   "appendages": [
+    {
+     "kind": "tentacle",
+     "at": 1,
+     "side": "axial",
+     "length": 0.5,
+     "beat": 2,
+     "sweep": 25,
+     "width": 1.0,
+     "label": "Mobile snout (fused front flagellum)"
+    },
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.4,
+     "beat": 4,
+     "label": "Trailing flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.1,
+     "size": 0.16
+    },
+    {
+     "kind": "granules",
+     "at": 0.5,
+     "size": 0.09,
+     "color": [
+      0.45,
+      0.4,
+      0.6
+     ],
+     "count": 1,
+     "label": "Kinetoplast"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Rhynchomonas_nasuta_-_400x_-_7.5-8my_(9394254657).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "bursaria",
+  "title": "Purse ciliate",
+  "icon": "👛",
+  "latin": "Bursaria truncatella",
+  "family": "Bursariidae",
+  "group": "Ciliophora · colpodean",
+  "size": "0.5–1 mm",
+  "fact": "A giant ciliate up to 1 mm long, with an enormous mouth pouch reaching deep into its body. It swallows other ciliates whole and lives in ponds and forest pools rich in rotting leaves.",
+  "radius": 90,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 6
+  },
+  "anatomy": {
+   "profile": [
+    0.6,
+    0.72,
+    0.8,
+    0.84,
+    0.86,
+    0.86,
+    0.84,
+    0.8,
+    0.72
+   ],
+   "ends": [
+    1,
+    0.3
+   ],
+   "tint": [
+    0.88,
+    0.82,
+    0.7
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "striae",
+    "count": 24
+   },
+   "label": "Barrel-shaped body, cut off flat in front",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 40,
+     "length": 0.08,
+     "beat": 6,
+     "label": "Rows of cilia"
+    },
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 20,
+     "length": 0.12,
+     "beat": 5,
+     "label": "Band of mouth cilia"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0.35,
+     "span": 0.55,
+     "size": 0.35,
+     "color": [
+      0.8,
+      0.74,
+      0.62
+     ],
+     "label": "Huge mouth pouch"
+    },
+    {
+     "kind": "beadedMacronucleus",
+     "at": -0.3,
+     "span": 0.6,
+     "size": 0.08,
+     "label": "Long, beaded macronucleus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.4,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.14,
+     "label": "Swallowed ciliates"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/3032077032",
+   "license": "CC0",
+   "artist": "Ken Kneidel"
+  }
+ },
+ {
+  "id": "trichocercapusilla",
+  "title": "Dwarf one-toed rotifer",
+  "icon": "🦶",
+  "latin": "Trichocerca pusilla",
+  "family": "Trichocercidae",
+  "group": "Rotifera · wheel animal",
+  "size": "0.06–0.1 mm",
+  "fact": "One of the smallest rotifers, well under a tenth of a millimetre. Its slightly twisted shell ends in a single long toe, and it pierces algae with lopsided jaws to suck them out.",
+  "radius": 20,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.42,
+    0.5,
+    0.52,
+    0.52,
+    0.5,
+    0.48,
+    0.44,
+    0.36
+   ],
+   "ends": [
+    0.5,
+    0.6
+   ],
+   "bend": 0.15,
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.4,
+   "cuticle": 0.14,
+   "label": "Twisted, barrel-shaped shell",
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "count": 8,
+     "length": 0.18,
+     "beat": 3,
+     "width": 0.5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.8,
+     "angle": 5,
+     "beat": 0.6,
+     "sweep": 8,
+     "label": "A single long toe"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.5,
+     "size": 0.14,
+     "label": "Lopsided jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.35,
+     "size": 0.16,
+     "color": [
+      0.55,
+      0.62,
+      0.3
+     ],
+     "label": "Gut with sucked-out algae"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.75,
+     "size": 0.04,
+     "color": [
+      0.7,
+      0.15,
+      0.1
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6441209061",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "craspedacusta",
+  "title": "Freshwater jellyfish",
+  "icon": "🪼",
+  "latin": "Craspedacusta sowerbii",
+  "family": "Olindiidae",
+  "group": "Cnidaria · hydrozoan",
+  "size": "polyps 0.5–2 mm, medusae 1–2.5 cm",
+  "fact": "For years it lives unseen as tiny polyps, under 2 mm long, on stones and twigs in a pond. Then, in a warm summer, the polyps bud off coin-sized jellyfish that suddenly appear – and are gone again in autumn.",
+  "radius": 140,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.82,
+    0.7,
+    0.52,
+    0.25
+   ],
+   "ends": [
+    0.2,
+    1
+   ],
+   "tint": [
+    0.92,
+    0.94,
+    0.92
+   ],
+   "fillOpacity": 0.3,
+   "label": "Glassy bell",
+   "motion": {
+    "contraction": 0.15,
+    "contractionPeriod": 1.5
+   },
+   "appendages": [
+    {
+     "kind": "tentacle",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.6,
+     "beat": 0.5,
+     "sweep": 10,
+     "width": 0.4,
+     "label": "Hundreds of fine tentacles round the rim"
+    },
+    {
+     "kind": "spine",
+     "at": -0.9,
+     "side": "both",
+     "span": 0.1,
+     "count": 4,
+     "length": 0.5,
+     "width": 0.3
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.2,
+     "span": 0.4,
+     "size": 0.12,
+     "color": [
+      0.85,
+      0.8,
+      0.7
+     ],
+     "label": "Mouth tube (manubrium)"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0.1,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.12,
+     "color": [
+      0.9,
+      0.82,
+      0.55
+     ],
+     "label": "Four gonads"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:C._sowerbyi_-_near_Ales.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Rokoma"
+  }
+ },
+ {
+  "id": "eukoenenia",
+  "title": "Micro whip scorpion",
+  "icon": "🦂",
+  "latin": "Eukoenenia",
+  "family": "Eukoeneniidae",
+  "group": "Arachnida · Palpigradi",
+  "size": "0.5–1 mm",
+  "fact": "A pale, eyeless arachnid under a millimetre long that lives deep in soil cracks and caves and is very rarely seen. It feels its way with its long front legs and trails a jointed tail whip.",
+  "radius": 60,
+  "abundance": {
+   "deepSoil": 2,
+   "topsoil": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.14,
+    0.2,
+    0.24,
+    0.26,
+    0.26,
+    0.26,
+    0.24,
+    0.2
+   ],
+   "ends": [
+    0.8,
+    0.8
+   ],
+   "segments": 11,
+   "segmentDepth": 0.04,
+   "tint": [
+    0.95,
+    0.93,
+    0.86
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.05,
+   "label": "Pale, eyeless body",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.9,
+     "joints": 14,
+     "angle": 0,
+     "label": "Jointed tail whip (flagellum)"
+    },
+    {
+     "kind": "leg",
+     "at": 0.85,
+     "side": "both",
+     "count": 1,
+     "length": 1.0,
+     "joints": 4,
+     "angle": 40,
+     "beat": 1,
+     "sweep": 20,
+     "label": "Long front legs used as feelers"
+    },
+    {
+     "kind": "leg",
+     "at": 0.45,
+     "side": "both",
+     "span": 0.15,
+     "count": 3,
+     "length": 0.4,
+     "joints": 3,
+     "beat": 3,
+     "sweep": 25,
+     "claws": 1,
+     "label": "Walking legs"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.2,
+     "span": 0.5,
+     "size": 0.1,
+     "color": [
+      0.75,
+      0.68,
+      0.5
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Eukoenenia_zariquieyi.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Mdomenan"
+  }
+ }
+]

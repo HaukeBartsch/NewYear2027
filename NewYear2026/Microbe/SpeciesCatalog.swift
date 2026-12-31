@@ -242,7 +242,7 @@ nonisolated extension Species {
             shell: "Soft · cells in a tough jelly",
             fact: "Nostoc strings its cells like beads inside a tough jelly. The larger, pale beads are heterocysts: they take nitrogen gas from the air and turn it into fertiliser. Dried colonies look like black crusts on the ground and swell back to life within hours of rain.",
             body: .beadedFilament, behaviour: .glider(pace: 0), radius: 70,
-            abundance: Abundance([.ground: 4, .topsoil: 2, .roots: 1, .stems: 1]),
+            abundance: Abundance([.ground: 4, .topsoil: 2, .roots: 1, .stems: 1, .air: 1]),
             fixesNitrogen: true,
             source: "Bornet & Flahault, Révision des Nostocacées hétérocystées (1886–88)"),
         Species(
@@ -283,7 +283,7 @@ nonisolated extension Species {
             shell: "Soft · thick-walled cells full of orange oil",
             fact: "A green alga that isn't green: its cells are packed with orange oil (carotenoids) that shields them from strong light. It paints tree bark and old stones rusty orange, and one kind smells of violets when it gets wet.",
             body: .branchedFilament, behaviour: .glider(pace: 0), radius: 70,
-            abundance: Abundance([.stems: 4, .branches: 4, .treetops: 2]),
+            abundance: Abundance([.stems: 4, .branches: 4, .treetops: 2, .air: 1]),
             source: "Cooke, British Fresh-water Algae (1882–84)"),
         Species(
             id: "klebsormidium", title: "Hardy thread alga", icon: "🧵",
@@ -293,7 +293,7 @@ nonisolated extension Species {
             body: .trichome,
             look: Look(tint: RGB(0.78, 0.88, 0.70), accent: RGB(0.30, 0.58, 0.22), count: 14, elongation: 1.6, depth: 0.3),
             behaviour: .glider(pace: 1), radius: 80,
-            abundance: Abundance([.ground: 4, .topsoil: 3, .stems: 2, .branches: 2, .treetops: 1]),
+            abundance: Abundance([.ground: 4, .topsoil: 3, .stems: 2, .branches: 2, .treetops: 1, .air: 1]),
             source: "West, A Treatise on the British Freshwater Algae (1904)"),
     ]
 }

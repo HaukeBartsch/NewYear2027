@@ -930,7 +930,8 @@
    "topsoil": 4,
    "roots": 2,
    "stems": 1,
-   "branches": 1
+   "branches": 1,
+   "air": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -2575,7 +2576,8 @@
    "branches": 2,
    "treetops": 1,
    "ground": 2,
-   "topsoil": 1
+   "topsoil": 1,
+   "air": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -7394,7 +7396,8 @@
   "abundance": {
    "stems": 2,
    "branches": 1,
-   "ground": 1
+   "ground": 1,
+   "air": 1
   },
   "rarity": "uncommon",
   "behaviour": {
@@ -17442,7 +17445,8 @@
    "ground": 3,
    "topsoil": 2,
    "stems": 1,
-   "branches": 1
+   "branches": 1,
+   "air": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -31979,6 +31983,2336 @@
    "page": "https://www.gbif.org/occurrence/5104411578",
    "license": "CC0",
    "artist": "Luka S. (someplant)"
+  }
+ },
+ {
+  "id": "gemmata",
+  "title": "Compartment bacterium",
+  "icon": "🫙",
+  "latin": "Gemmata obscuriglobus",
+  "family": "Gemmataceae",
+  "group": "Planctomycetota · bacterium",
+  "size": "cells 0.002–0.003 mm",
+  "fact": "Gemmata, from soil and fresh water, folds its inner membrane into compartments round its DNA – so like a nucleus that scientists once wondered whether it was a link to cells with nuclei. It multiplies by budding instead of splitting in two.",
+  "radius": 14,
+  "abundance": {
+   "topsoil": 2,
+   "ground": 1,
+   "deepSoil": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.84,
+    0.82,
+    0.86
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "label": "Round cell with folded inner membranes",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.4,
+     "beat": 0.02,
+     "width": 1.2,
+     "label": "Bud – a daughter cell growing"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.1,
+     "size": 0.3,
+     "color": [
+      0.55,
+      0.5,
+      0.7
+     ],
+     "label": "DNA wrapped in a double membrane"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 5,
+     "size": 0.12,
+     "color": [
+      0.75,
+      0.72,
+      0.8
+     ],
+     "label": "Membrane compartments"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Gemmata_endomembrana.png",
+   "license": "CC BY 3.0",
+   "artist": "Santarella-Mellwig R, Franke J, Jaedicke A, Gorjanacz M, Bauer U, Budd A, et al"
+  }
+ },
+ {
+  "id": "achromatium",
+  "title": "Chalk-grain giant bacterium",
+  "icon": "🥚",
+  "latin": "Achromatium oxaliferum",
+  "family": "Chromatiaceae",
+  "group": "Gammaproteobacteria · giant bacterium",
+  "size": "0.015–0.1 mm",
+  "fact": "One of the biggest bacteria in fresh water, up to a tenth of a millimetre long – a thousand times the volume of an ordinary bacterium. It is stuffed with grains of calcite (chalk) and droplets of sulfur, and carries many copies of its chromosome.",
+  "radius": 40,
+  "abundance": {
+   "ground": 1,
+   "deepSoil": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.8
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.05,
+   "label": "Huge oval cell",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.8,
+     "count": 12,
+     "size": 0.13,
+     "color": [
+      0.97,
+      0.97,
+      0.95
+     ],
+     "label": "Calcite grains"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.8,
+     "count": 18,
+     "size": 0.035,
+     "color": [
+      0.98,
+      0.94,
+      0.6
+     ],
+     "label": "Sulfur droplets"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Achromatium_oxaliferum_-_Bact%C3%A9ries.jpg",
+   "license": "CC BY 2.0",
+   "artist": "Philippe Garcelon"
+  }
+ },
+ {
+  "id": "stylopage",
+  "title": "Amoeba-trap fungus",
+  "icon": "🪤",
+  "latin": "Stylopage hadra",
+  "family": "Zoopagaceae",
+  "group": "Fungi · Zoopagomycota",
+  "size": "hyphae 0.005 mm, traps amoebae 0.05 mm",
+  "fact": "Stylopage hunts amoebae in leaf mould. An amoeba that touches its sticky threads is glued fast; the fungus pushes a feeding branch into it and digests it from inside.",
+  "radius": 50,
+  "abundance": {
+   "topsoil": 1,
+   "ground": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05
+   ],
+   "ends": [
+    0.4,
+    0.4
+   ],
+   "bend": 0.25,
+   "tint": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.6,
+   "label": "Sticky hypha",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.3,
+     "side": "left",
+     "count": 1,
+     "length": 0.45,
+     "beat": 0.05,
+     "width": 2.4,
+     "label": "A captured amoeba, glued fast"
+    },
+    {
+     "kind": "spine",
+     "at": -0.5,
+     "side": "both",
+     "span": 0.3,
+     "count": 3,
+     "length": 0.3,
+     "label": "Upright spore stalks"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "foodVacuoles",
+     "at": 0.3,
+     "offset": -0.9,
+     "span": 0.15,
+     "count": 3,
+     "size": 0.06,
+     "label": "Feeding branch inside the prey"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Stylopage_illustr.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "C. Drechsler (1935)"
+  }
+ },
+ {
+  "id": "phycomyces",
+  "title": "Light-seeking pin mould",
+  "icon": "📍",
+  "latin": "Phycomyces blakesleeanus",
+  "family": "Phycomycetaceae",
+  "group": "Fungi · Mucoromycota",
+  "size": "stalks up to 10 cm, zygospores 0.25 mm",
+  "fact": "Phycomyces grows spore stalks up to 10 cm tall that bend towards light – a favourite of biologists studying how living things sense light. When two mating types meet, they form a black zygospore gripped by branching, spiky supports.",
+  "radius": 70,
+  "abundance": {
+   "ground": 1,
+   "topsoil": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.25,
+    0.22,
+    0.2
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "grains",
+    "count": 30
+   },
+   "label": "Black, warty zygospore",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 0,
+     "side": "both",
+     "count": 3,
+     "length": 0.7,
+     "joints": 3,
+     "angle": 60,
+     "beat": 0.02,
+     "label": "Branching, spiky supports (suspensors)"
+    },
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.35,
+     "beat": 0.02,
+     "width": 1.4,
+     "label": "Swollen end of a mating hypha"
+    },
+    {
+     "kind": "lobe",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.35,
+     "beat": 0.02,
+     "width": 1.4
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.1,
+     "color": [
+      0.55,
+      0.45,
+      0.3
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:%27Phycomyces_blakesleeanus%27_2.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "zygolife"
+  }
+ },
+ {
+  "id": "euglenaehrenbergii",
+  "title": "Giant ribbon euglena",
+  "icon": "🎗️",
+  "latin": "Euglena ehrenbergii",
+  "family": "Euglenaceae",
+  "group": "Euglenozoa · euglenid",
+  "size": "0.08–0.4 mm",
+  "fact": "One of the largest euglenas: a flat, ribbon-like cell up to 0.4 mm long. Rather than swimming much, it squirms and changes shape ('euglenoid movement'), packed with green chloroplasts and rods of paramylon starch.",
+  "radius": 70,
+  "abundance": {
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.2,
+    0.24,
+    0.26,
+    0.26,
+    0.26,
+    0.25,
+    0.22,
+    0.16
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.62,
+    0.8,
+    0.45
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "spiral",
+    "count": 10
+   },
+   "label": "Flat, twisting ribbon of a cell",
+   "motion": {
+    "metaboly": 0.5,
+    "frequency": 0.2
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.4,
+     "beat": 3,
+     "label": "Short flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.85,
+     "count": 40,
+     "size": 0.07,
+     "color": [
+      0.35,
+      0.62,
+      0.25
+     ],
+     "label": "Many disc-shaped chloroplasts"
+    },
+    {
+     "kind": "crystals",
+     "at": 0,
+     "span": 0.6,
+     "count": 2,
+     "size": 0.18,
+     "color": [
+      0.96,
+      0.96,
+      0.9
+     ],
+     "label": "Long paramylon rods – stored starch"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.1,
+     "size": 0.1
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.9,
+     "size": 0.05,
+     "label": "Red eyespot"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_7-11_Euglena_ehrenbergii.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Sándor Bancsó"
+  }
+ },
+ {
+  "id": "bodosaltans",
+  "title": "Hopping bodo",
+  "icon": "🦘",
+  "latin": "Bodo saltans",
+  "family": "Bodonidae",
+  "group": "Euglenozoa · kinetoplastid flagellate",
+  "size": "0.005–0.01 mm",
+  "fact": "A tiny bacteria-eater that anchors itself with its long trailing flagellum and feeds with the short front one, so it seems to hop as it jerks about. Its hardy cysts can be carried off by the wind.",
+  "radius": 12,
+  "abundance": {
+   "air": 1,
+   "treetops": 1,
+   "ground": 3,
+   "stems": 1,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.45,
+    0.52,
+    0.55,
+    0.55,
+    0.52,
+    0.46,
+    0.38,
+    0.26
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.88,
+    0.88,
+    0.84
+   ],
+   "fillOpacity": 0.5,
+   "label": "Bean-shaped cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0.9,
+     "side": "left",
+     "count": 1,
+     "length": 0.8,
+     "beat": 8,
+     "label": "Short front flagellum"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.8,
+     "side": "right",
+     "count": 1,
+     "length": 2.0,
+     "beat": 1,
+     "sweep": 10,
+     "label": "Long trailing flagellum – the anchor"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.16
+    },
+    {
+     "kind": "granules",
+     "at": 0.55,
+     "size": 0.1,
+     "color": [
+      0.45,
+      0.4,
+      0.6
+     ],
+     "count": 1,
+     "label": "Kinetoplast – a ball of mitochondrial DNA"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.5,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.09
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4116314973",
+   "license": "CC BY 4.0",
+   "artist": "Igor Shelpiakov"
+  }
+ },
+ {
+  "id": "spumella",
+  "title": "Colourless golden flagellate",
+  "icon": "🫧",
+  "latin": "Spumella",
+  "family": "Chromulinaceae",
+  "group": "Ochrophyta · colourless flagellate",
+  "size": "0.005–0.015 mm",
+  "fact": "Spumella is a golden alga that has lost its chloroplasts and eats bacteria instead. It is one of the commonest flagellates in soil, in moss and in the water films on bark.",
+  "radius": 12,
+  "abundance": {
+   "branches": 2,
+   "treetops": 1,
+   "stems": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.45,
+   "label": "Naked, round cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.6,
+     "beat": 9,
+     "label": "Long flagellum"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.9,
+     "side": "left",
+     "count": 1,
+     "length": 0.4,
+     "beat": 4,
+     "label": "Short second flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "foodVacuoles",
+     "at": -0.3,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.12,
+     "drift": 0.3,
+     "label": "Swallowed bacteria"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.3,
+     "size": 0.16
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.6,
+     "offset": 0.4,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Spumella_PMC8577464_figure_F4_X-Y.png",
+   "license": "CC BY 4.0",
+   "artist": "Minseok Jeong, Jong Im Kim, Seung Won Nam &amp; Woongghi Shin"
+  }
+ },
+ {
+  "id": "rhynchomonas",
+  "title": "Snouted flagellate",
+  "icon": "👃",
+  "latin": "Rhynchomonas nasuta",
+  "family": "Neobodonidae",
+  "group": "Euglenozoa · kinetoplastid flagellate",
+  "size": "0.004–0.008 mm",
+  "fact": "Rhynchomonas gropes for bacteria on surfaces with a mobile 'snout' – its front flagellum, fused to the body. It turns up everywhere from surface soil down to deep, waterlogged sediments.",
+  "radius": 12,
+  "abundance": {
+   "deepSoil": 2,
+   "roots": 1,
+   "topsoil": 1,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 8
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    0.6
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.82
+   ],
+   "fillOpacity": 0.5,
+   "label": "Oval cell",
+   "appendages": [
+    {
+     "kind": "tentacle",
+     "at": 1,
+     "side": "axial",
+     "length": 0.5,
+     "beat": 2,
+     "sweep": 25,
+     "width": 1.0,
+     "label": "Mobile snout (fused front flagellum)"
+    },
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.4,
+     "beat": 4,
+     "label": "Trailing flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.1,
+     "size": 0.16
+    },
+    {
+     "kind": "granules",
+     "at": 0.5,
+     "size": 0.09,
+     "color": [
+      0.45,
+      0.4,
+      0.6
+     ],
+     "count": 1,
+     "label": "Kinetoplast"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Rhynchomonas_nasuta_-_400x_-_7.5-8my_(9394254657).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "bursaria",
+  "title": "Purse ciliate",
+  "icon": "👛",
+  "latin": "Bursaria truncatella",
+  "family": "Bursariidae",
+  "group": "Ciliophora · colpodean",
+  "size": "0.5–1 mm",
+  "fact": "A giant ciliate up to 1 mm long, with an enormous mouth pouch reaching deep into its body. It swallows other ciliates whole and lives in ponds and forest pools rich in rotting leaves.",
+  "radius": 90,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 6
+  },
+  "anatomy": {
+   "profile": [
+    0.6,
+    0.72,
+    0.8,
+    0.84,
+    0.86,
+    0.86,
+    0.84,
+    0.8,
+    0.72
+   ],
+   "ends": [
+    1,
+    0.3
+   ],
+   "tint": [
+    0.88,
+    0.82,
+    0.7
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "striae",
+    "count": 24
+   },
+   "label": "Barrel-shaped body, cut off flat in front",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 40,
+     "length": 0.08,
+     "beat": 6,
+     "label": "Rows of cilia"
+    },
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 20,
+     "length": 0.12,
+     "beat": 5,
+     "label": "Band of mouth cilia"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0.35,
+     "span": 0.55,
+     "size": 0.35,
+     "color": [
+      0.8,
+      0.74,
+      0.62
+     ],
+     "label": "Huge mouth pouch"
+    },
+    {
+     "kind": "beadedMacronucleus",
+     "at": -0.3,
+     "span": 0.6,
+     "size": 0.08,
+     "label": "Long, beaded macronucleus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.4,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.14,
+     "label": "Swallowed ciliates"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/3032077032",
+   "license": "CC0",
+   "artist": "Ken Kneidel"
+  }
+ },
+ {
+  "id": "trichocercapusilla",
+  "title": "Dwarf one-toed rotifer",
+  "icon": "🦶",
+  "latin": "Trichocerca pusilla",
+  "family": "Trichocercidae",
+  "group": "Rotifera · wheel animal",
+  "size": "0.06–0.1 mm",
+  "fact": "One of the smallest rotifers, well under a tenth of a millimetre. Its slightly twisted shell ends in a single long toe, and it pierces algae with lopsided jaws to suck them out.",
+  "radius": 20,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.42,
+    0.5,
+    0.52,
+    0.52,
+    0.5,
+    0.48,
+    0.44,
+    0.36
+   ],
+   "ends": [
+    0.5,
+    0.6
+   ],
+   "bend": 0.15,
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.4,
+   "cuticle": 0.14,
+   "label": "Twisted, barrel-shaped shell",
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "count": 8,
+     "length": 0.18,
+     "beat": 3,
+     "width": 0.5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.8,
+     "angle": 5,
+     "beat": 0.6,
+     "sweep": 8,
+     "label": "A single long toe"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.5,
+     "size": 0.14,
+     "label": "Lopsided jaws"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.35,
+     "size": 0.16,
+     "color": [
+      0.55,
+      0.62,
+      0.3
+     ],
+     "label": "Gut with sucked-out algae"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.75,
+     "size": 0.04,
+     "color": [
+      0.7,
+      0.15,
+      0.1
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6441209061",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "craspedacusta",
+  "title": "Freshwater jellyfish",
+  "icon": "🪼",
+  "latin": "Craspedacusta sowerbii",
+  "family": "Olindiidae",
+  "group": "Cnidaria · hydrozoan",
+  "size": "polyps 0.5–2 mm, medusae 1–2.5 cm",
+  "fact": "For years it lives unseen as tiny polyps, under 2 mm long, on stones and twigs in a pond. Then, in a warm summer, the polyps bud off coin-sized jellyfish that suddenly appear – and are gone again in autumn.",
+  "radius": 140,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.82,
+    0.7,
+    0.52,
+    0.25
+   ],
+   "ends": [
+    0.2,
+    1
+   ],
+   "tint": [
+    0.92,
+    0.94,
+    0.92
+   ],
+   "fillOpacity": 0.3,
+   "label": "Glassy bell",
+   "motion": {
+    "contraction": 0.15,
+    "contractionPeriod": 1.5
+   },
+   "appendages": [
+    {
+     "kind": "tentacle",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.6,
+     "beat": 0.5,
+     "sweep": 10,
+     "width": 0.4,
+     "label": "Hundreds of fine tentacles round the rim"
+    },
+    {
+     "kind": "spine",
+     "at": -0.9,
+     "side": "both",
+     "span": 0.1,
+     "count": 4,
+     "length": 0.5,
+     "width": 0.3
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.2,
+     "span": 0.4,
+     "size": 0.12,
+     "color": [
+      0.85,
+      0.8,
+      0.7
+     ],
+     "label": "Mouth tube (manubrium)"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0.1,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.12,
+     "color": [
+      0.9,
+      0.82,
+      0.55
+     ],
+     "label": "Four gonads"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:C._sowerbyi_-_near_Ales.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Rokoma"
+  }
+ },
+ {
+  "id": "eukoenenia",
+  "title": "Micro whip scorpion",
+  "icon": "🦂",
+  "latin": "Eukoenenia",
+  "family": "Eukoeneniidae",
+  "group": "Arachnida · Palpigradi",
+  "size": "0.5–1 mm",
+  "fact": "A pale, eyeless arachnid under a millimetre long that lives deep in soil cracks and caves and is very rarely seen. It feels its way with its long front legs and trails a jointed tail whip.",
+  "radius": 60,
+  "abundance": {
+   "deepSoil": 2,
+   "topsoil": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.14,
+    0.2,
+    0.24,
+    0.26,
+    0.26,
+    0.26,
+    0.24,
+    0.2
+   ],
+   "ends": [
+    0.8,
+    0.8
+   ],
+   "segments": 11,
+   "segmentDepth": 0.04,
+   "tint": [
+    0.95,
+    0.93,
+    0.86
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.05,
+   "label": "Pale, eyeless body",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.9,
+     "joints": 14,
+     "angle": 0,
+     "label": "Jointed tail whip (flagellum)"
+    },
+    {
+     "kind": "leg",
+     "at": 0.85,
+     "side": "both",
+     "count": 1,
+     "length": 1.0,
+     "joints": 4,
+     "angle": 40,
+     "beat": 1,
+     "sweep": 20,
+     "label": "Long front legs used as feelers"
+    },
+    {
+     "kind": "leg",
+     "at": 0.45,
+     "side": "both",
+     "span": 0.15,
+     "count": 3,
+     "length": 0.4,
+     "joints": 3,
+     "beat": 3,
+     "sweep": 25,
+     "claws": 1,
+     "label": "Walking legs"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.2,
+     "span": 0.5,
+     "size": 0.1,
+     "color": [
+      0.75,
+      0.68,
+      0.5
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Eukoenenia_zariquieyi.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Mdomenan"
+  }
+ },
+ {
+  "id": "pseudomonassyringae",
+  "title": "Rain-making bacterium",
+  "icon": "🌧️",
+  "latin": "Pseudomonas syringae",
+  "family": "Pseudomonadaceae",
+  "group": "Gammaproteobacteria · bacterium",
+  "size": "cells 0.002 mm",
+  "fact": "Pseudomonas syringae lives on leaves and is blown high into the clouds. A protein on its surface makes water freeze at just below zero, so cloud droplets turn to ice round it and fall as snow or rain – often onto new leaves. On plants it causes frost damage.",
+  "radius": 10,
+  "abundance": {
+   "air": 3,
+   "treetops": 3,
+   "branches": 1,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 22
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.32,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.32,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.86,
+    0.88,
+    0.84
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "label": "Rod-shaped cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 1.6,
+     "beat": 10,
+     "label": "Tuft of flagella"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.7,
+     "count": 6,
+     "size": 0.06,
+     "color": [
+      0.75,
+      0.85,
+      0.95
+     ],
+     "label": "Ice-nucleation proteins on the surface"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Pseudomonas_syringae_cultures.jpg",
+   "license": "CC BY 3.0 us",
+   "artist": "Howard F. Schwartz"
+  }
+ },
+ {
+  "id": "deinococcus",
+  "title": "Indestructible bacterium",
+  "icon": "🛡️",
+  "latin": "Deinococcus radiodurans",
+  "family": "Deinococcaceae",
+  "group": "Deinococcota · bacterium",
+  "size": "cells 0.0015–0.0035 mm, in fours",
+  "fact": "Deinococcus can survive drying out, cold, sunlight and a dose of radiation a thousand times what would kill a person. It quickly mends its broken DNA from the spare copies it carries. It has been found high in the air and has even survived years outside the space station.",
+  "radius": 12,
+  "abundance": {
+   "air": 1,
+   "treetops": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.92,
+    0.66,
+    0.62
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.14,
+   "label": "Four cells in a square (a tetrad)",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 4,
+     "size": 0.32,
+     "color": [
+      0.88,
+      0.5,
+      0.48
+     ],
+     "label": "Each cell keeps several copies of its DNA"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.6,
+     "count": 8,
+     "size": 0.05,
+     "color": [
+      0.75,
+      0.3,
+      0.3
+     ],
+     "label": "Red pigment that soaks up harmful light"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Deinococcus_radiodurans_dibuix.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "BQUB24-Diraheta"
+  }
+ },
+ {
+  "id": "methylobacterium",
+  "title": "Pink leaf bacterium",
+  "icon": "🩷",
+  "latin": "Methylobacterium",
+  "family": "Methylobacteriaceae",
+  "group": "Alphaproteobacteria · bacterium",
+  "size": "cells 0.001–0.008 mm",
+  "fact": "Pink colonies of Methylobacterium cover the leaves of almost every plant. They live on methanol that leaves breathe out, and the wind lifts them into the air. They even turn up as pink film in bathrooms.",
+  "radius": 10,
+  "abundance": {
+   "treetops": 3,
+   "branches": 2,
+   "air": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 12
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.32,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.32,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.95,
+    0.68,
+    0.78
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.08,
+   "label": "Pink rod",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.3,
+     "beat": 8,
+     "label": "Single flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.6,
+     "count": 3,
+     "size": 0.14,
+     "color": [
+      0.98,
+      0.95,
+      0.85
+     ],
+     "label": "Fat-like storage granules"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Methylobacterium_(Gram_stain).jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Dr. Sahay"
+  }
+ },
+ {
+  "id": "epicoccum",
+  "title": "Ball spore mould",
+  "icon": "🟤",
+  "latin": "Epicoccum nigrum",
+  "family": "Didymellaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "spores 0.015–0.025 mm",
+  "fact": "Epicoccum is one of the commonest moulds in outdoor air, growing on dead leaves and grasses. Its round, golden-brown spores are divided into many cells and covered in warts, and it makes a yellow-orange pigment.",
+  "radius": 12,
+  "abundance": {
+   "air": 4,
+   "ground": 2,
+   "treetops": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.62,
+    0.45,
+    0.25
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "grains",
+    "count": 36
+   },
+   "label": "Round, warty, many-celled spore",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.2,
+     "beat": 0.02,
+     "width": 0.6,
+     "label": "Short stalk scar"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 6,
+     "size": 0.2,
+     "color": [
+      0.5,
+      0.35,
+      0.18
+     ],
+     "label": "Inner cells"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Epicoccum_nigrum_80352.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "This image was created by user Walt Sturgeon (Mycowalt) at Mushroom Observer, a source for mycological images.You can contact this user here."
+  }
+ },
+ {
+  "id": "fusarium",
+  "title": "Canoe spore mould",
+  "icon": "🛶",
+  "latin": "Fusarium",
+  "family": "Nectriaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "spores 0.03–0.06 mm",
+  "fact": "Fusarium moulds live on dead plants and in soil, and some attack crops. Their spores look like little canoes divided by walls into four to six cells, with a pointed tip and a foot cell at the other end. Rain splashes them up and the wind carries them away.",
+  "radius": 18,
+  "abundance": {
+   "air": 2,
+   "ground": 2,
+   "topsoil": 2,
+   "roots": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.14,
+    0.2,
+    0.22,
+    0.22,
+    0.22,
+    0.2,
+    0.14,
+    0.05
+   ],
+   "ends": [
+    0.5,
+    0.3
+   ],
+   "bend": 0.35,
+   "segments": 5,
+   "segmentDepth": 0.14,
+   "tint": [
+    0.92,
+    0.85,
+    0.82
+   ],
+   "fillOpacity": 0.6,
+   "label": "Curved, canoe-shaped spore",
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.7,
+     "count": 5,
+     "size": 0.08,
+     "color": [
+      0.9,
+      0.8,
+      0.6
+     ],
+     "label": "Five cells, divided by walls"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Fusarium_macroconidia_and_microconidia_160X.png",
+   "license": "CC BY-SA 3.0",
+   "artist": "Ninjatacoshell"
+  }
+ },
+ {
+  "id": "aureobasidium",
+  "title": "Black yeast",
+  "icon": "⚫",
+  "latin": "Aureobasidium pullulans",
+  "family": "Saccotheciaceae",
+  "group": "Fungi · Ascomycota · black yeast",
+  "size": "cells 0.005–0.015 mm",
+  "fact": "One of the commonest fungi on leaves and in the air. It grows as budding, yeast-like cells and as threads, and as it ages it turns black with melanin – a pigment that shields it from sunlight and drying out. It also blackens damp window frames and shower curtains.",
+  "radius": 10,
+  "abundance": {
+   "treetops": 3,
+   "air": 3,
+   "branches": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "tint": [
+    0.72,
+    0.68,
+    0.6
+   ],
+   "fillOpacity": 0.65,
+   "cuticle": 0.12,
+   "label": "Budding cell with a thick, darkening wall",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.35,
+     "beat": 0.02,
+     "width": 0.9,
+     "label": "Buds – new yeast cells"
+    },
+    {
+     "kind": "lobe",
+     "at": 0.3,
+     "side": "left",
+     "count": 1,
+     "length": 0.3,
+     "beat": 0.02,
+     "width": 0.8
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.18
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.7,
+     "count": 14,
+     "size": 0.05,
+     "color": [
+      0.2,
+      0.18,
+      0.16
+     ],
+     "label": "Black melanin – a sunscreen"
+    },
+    {
+     "kind": "oil",
+     "at": -0.5,
+     "count": 2,
+     "span": 0.3,
+     "size": 0.1,
+     "color": [
+      0.9,
+      0.85,
+      0.7
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Aureobasidium_pullulans_02.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Korinna"
+  }
+ },
+ {
+  "id": "puccinia",
+  "title": "Black stem rust",
+  "icon": "🌾",
+  "latin": "Puccinia graminis",
+  "family": "Pucciniaceae",
+  "group": "Fungi · Basidiomycota · rust",
+  "size": "spores 0.02–0.04 mm",
+  "fact": "A rust fungus of grasses and wheat that switches between grass and barberry bushes. Its rusty-red summer spores are so tough they ride the wind for hundreds or even thousands of kilometres. In autumn it makes black, two-celled resting spores.",
+  "radius": 14,
+  "abundance": {
+   "air": 3,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.78,
+    0.4,
+    0.2
+   ],
+   "fillOpacity": 0.8,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "dots",
+    "count": 50
+   },
+   "label": "Rusty, spiny summer spore",
+   "organelles": [
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "offset": 0.8,
+     "count": 4,
+     "span": 0.6,
+     "size": 0.06,
+     "color": [
+      0.95,
+      0.85,
+      0.7
+     ],
+     "label": "Germ pores, where it sprouts on a leaf"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.2,
+     "size": 0.12,
+     "label": "Two nuclei"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.2,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Avena_strigosa_primary_leaf_inoculated_with_oat_stem_rust.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Gordon, T.C., Jin, Y., Tinker, N.A. et al."
+  }
+ },
+ {
+  "id": "hazelpollen",
+  "title": "Hazel pollen",
+  "icon": "🌰",
+  "latin": "Corylus avellana",
+  "family": "Betulaceae",
+  "group": "Pollen grain · hazel",
+  "size": "25–30 µm",
+  "fact": "Hazel flowers first, often in January: its catkins shake out millions of grains on the wind. Each grain is a rounded triangle with a pore at every corner, through which a pollen tube grows when it lands on a tiny red hazel flower.",
+  "radius": 17,
+  "abundance": {
+   "air": 3,
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "food"
+  },
+  "anatomy": {
+   "profile": [
+    0.82,
+    0.92,
+    0.96,
+    0.98,
+    0.98,
+    0.98,
+    0.96,
+    0.92,
+    0.82
+   ],
+   "tint": [
+    0.9,
+    0.82,
+    0.5
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "dots",
+    "count": 40
+   },
+   "label": "Smooth, triangular grain",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.2,
+     "beat": 0.01,
+     "width": 1.3,
+     "label": "Three pores, one at each corner"
+    },
+    {
+     "kind": "lobe",
+     "at": -0.5,
+     "side": "both",
+     "count": 1,
+     "length": 0.2,
+     "beat": 0.01,
+     "width": 1.3
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.5,
+     "count": 10,
+     "size": 0.05,
+     "color": [
+      0.75,
+      0.62,
+      0.25
+     ],
+     "label": "Starch and oil"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Corylus_avellana_Pollenkorn_400x.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Wanderfee11"
+  }
+ },
+ {
+  "id": "alderpollen",
+  "title": "Alder pollen",
+  "icon": "🍂",
+  "latin": "Alnus glutinosa",
+  "family": "Betulaceae",
+  "group": "Pollen grain · black alder",
+  "size": "20–25 µm",
+  "fact": "Alder grows along woodland streams and flowers in February and March. Its pollen grains have four or five pores joined by curved bands of thickened wall, like the seams of a ball.",
+  "radius": 16,
+  "abundance": {
+   "air": 3,
+   "ground": 1,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "food"
+  },
+  "anatomy": {
+   "profile": [
+    0.82,
+    0.92,
+    0.96,
+    0.98,
+    0.98,
+    0.98,
+    0.96,
+    0.92,
+    0.82
+   ],
+   "tint": [
+    0.88,
+    0.8,
+    0.5
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "spiral",
+    "count": 4
+   },
+   "label": "Grain with curved bands joining its pores",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.18,
+     "beat": 0.01,
+     "width": 1.2,
+     "label": "Five pores"
+    },
+    {
+     "kind": "lobe",
+     "at": 0.2,
+     "side": "both",
+     "count": 1,
+     "length": 0.18,
+     "beat": 0.01,
+     "width": 1.2
+    },
+    {
+     "kind": "lobe",
+     "at": -0.7,
+     "side": "both",
+     "count": 1,
+     "length": 0.18,
+     "beat": 0.01,
+     "width": 1.2
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.5,
+     "count": 8,
+     "size": 0.05,
+     "color": [
+      0.75,
+      0.62,
+      0.25
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_Pollen_400x.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Wanderfee11"
+  }
+ },
+ {
+  "id": "oakpollen",
+  "title": "Oak pollen",
+  "icon": "🌳",
+  "latin": "Quercus robur",
+  "family": "Fagaceae",
+  "group": "Pollen grain · English oak",
+  "size": "25–35 µm",
+  "fact": "An old oak can release a billion pollen grains in a single May. Each grain has three long furrows with a small pore in each, and its surface is covered in fine warts.",
+  "radius": 19,
+  "abundance": {
+   "air": 3,
+   "treetops": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "food"
+  },
+  "anatomy": {
+   "profile": [
+    0.55,
+    0.7,
+    0.78,
+    0.82,
+    0.83,
+    0.82,
+    0.78,
+    0.7,
+    0.55
+   ],
+   "tint": [
+    0.92,
+    0.85,
+    0.55
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "grains",
+    "count": 40
+   },
+   "label": "Oval, warty grain",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.85,
+     "size": 0.05,
+     "color": [
+      0.7,
+      0.58,
+      0.28
+     ],
+     "label": "Three long furrows"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.5,
+     "count": 8,
+     "size": 0.05,
+     "color": [
+      0.75,
+      0.62,
+      0.25
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Oak_flower_pollon_(8717384332).png",
+   "license": "CC BY-SA 2.0",
+   "artist": "tracy the astonishing"
+  }
+ },
+ {
+  "id": "grasspollen",
+  "title": "Grass pollen",
+  "icon": "🌾",
+  "latin": "Phleum pratense",
+  "family": "Poaceae",
+  "group": "Pollen grain · timothy grass",
+  "size": "30–40 µm",
+  "fact": "Timothy grass blooms in early summer in woodland clearings. Its round grains have just one pore, ringed by a thick collar. Grass pollen is the commonest cause of hay fever.",
+  "radius": 20,
+  "abundance": {
+   "air": 3,
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "food"
+  },
+  "anatomy": {
+   "profile": [
+    0.82,
+    0.92,
+    0.96,
+    0.98,
+    0.98,
+    0.98,
+    0.96,
+    0.92,
+    0.82
+   ],
+   "tint": [
+    0.92,
+    0.86,
+    0.6
+   ],
+   "fillOpacity": 0.65,
+   "cuticle": 0.06,
+   "texture": {
+    "kind": "dots",
+    "count": 70
+   },
+   "label": "Round, finely speckled grain",
+   "organelles": [
+    {
+     "kind": "eyespot",
+     "at": 0.55,
+     "offset": 0.3,
+     "size": 0.14,
+     "color": [
+      0.7,
+      0.58,
+      0.3
+     ],
+     "label": "Single pore with a thick collar"
+    },
+    {
+     "kind": "granules",
+     "at": -0.1,
+     "span": 0.5,
+     "count": 10,
+     "size": 0.05,
+     "color": [
+      0.75,
+      0.62,
+      0.25
+     ],
+     "label": "Starch"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Pollen_grains_observed_in_aeroplankton_of_South_Europe.png",
+   "license": "CC BY-SA 4.0",
+   "artist": "Denisow, B. and Weryszko-Chmielewska, E. Photo: Irene Câmara Camacho."
+  }
+ },
+ {
+  "id": "nettlepollen",
+  "title": "Nettle pollen",
+  "icon": "🌿",
+  "latin": "Urtica dioica",
+  "family": "Urticaceae",
+  "group": "Pollen grain · stinging nettle",
+  "size": "11–16 µm",
+  "fact": "Nettle flowers fling their pollen out: the stamens are bent like springs and snap straight when the flower opens, throwing a puff of tiny grains into the air. The grains are among the smallest of all pollen.",
+  "radius": 11,
+  "abundance": {
+   "air": 2,
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "food"
+  },
+  "anatomy": {
+   "profile": [
+    0.82,
+    0.92,
+    0.96,
+    0.98,
+    0.98,
+    0.98,
+    0.96,
+    0.92,
+    0.82
+   ],
+   "tint": [
+    0.9,
+    0.86,
+    0.62
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.06,
+   "label": "Tiny, smooth grain",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.16,
+     "beat": 0.01,
+     "width": 1.0,
+     "label": "Three small pores"
+    },
+    {
+     "kind": "lobe",
+     "at": -0.5,
+     "side": "both",
+     "count": 1,
+     "length": 0.16,
+     "beat": 0.01,
+     "width": 1.0
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.4,
+     "count": 5,
+     "size": 0.06,
+     "color": [
+      0.75,
+      0.62,
+      0.25
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Urtica_dioica_pollen.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Ittybittykittycommittee"
+  }
+ },
+ {
+  "id": "erigone",
+  "title": "Ballooning spiderling",
+  "icon": "🎈",
+  "latin": "Erigone atra",
+  "family": "Linyphiidae",
+  "group": "Arachnida · money spider",
+  "size": "1.5–2.5 mm",
+  "fact": "Money spiders fly without wings. On a warm, still morning a spider climbs to a grass tip, raises its rear and lets out silk threads until the breeze – and the electric field of the air – lifts it away. Some have landed on ships far out at sea.",
+  "radius": 90,
+  "abundance": {
+   "air": 1,
+   "treetops": 1,
+   "ground": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 12
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.46,
+    0.52,
+    0.5,
+    0.36,
+    0.3,
+    0.36,
+    0.38,
+    0.3
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "segments": 2,
+   "segmentDepth": 0.2,
+   "tint": [
+    0.22,
+    0.18,
+    0.16
+   ],
+   "fillOpacity": 0.9,
+   "cuticle": 0.05,
+   "label": "Shiny black body in two parts",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.45,
+     "side": "both",
+     "span": 0.2,
+     "count": 4,
+     "length": 1.2,
+     "joints": 4,
+     "beat": 1.5,
+     "sweep": 20,
+     "claws": 1,
+     "label": "Eight legs"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "both",
+     "count": 1,
+     "length": 0.3,
+     "joints": 2,
+     "angle": 25,
+     "beat": 1,
+     "sweep": 10,
+     "label": "Palps"
+    },
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 3,
+     "length": 2.5,
+     "beat": 0.6,
+     "sweep": 6,
+     "label": "Silk threads – the balloon"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.9,
+     "offset": 0.4,
+     "size": 0.04,
+     "color": [
+      0.1,
+      0.05,
+      0.05
+     ],
+     "label": "Eight eyes"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Blackwall_1864_A_history_of_the_spiders_of_Great_Britain_and_Ireland_pl._XIX_fig._188a_Neriene_longipalpis.jpg",
+   "license": "Public domain",
+   "artist": "John Blackwall"
+  }
+ },
+ {
+  "id": "culicoides",
+  "title": "Biting midge",
+  "icon": "🦟",
+  "latin": "Culicoides",
+  "family": "Ceratopogonidae",
+  "group": "Insecta · biting midge",
+  "size": "1–3 mm",
+  "fact": "Biting midges are so small they slip through window screens, and the wind carries them for many kilometres. Their wings are patterned with pale and dark spots. Their larvae live in wet leaf mould and mud.",
+  "radius": 100,
+  "abundance": {
+   "air": 1,
+   "ground": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 16,
+   "defence": "dash"
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.16,
+    0.2,
+    0.2,
+    0.18,
+    0.22,
+    0.24,
+    0.2,
+    0.18
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "segments": 3,
+   "segmentDepth": 0.15,
+   "tint": [
+    0.3,
+    0.26,
+    0.22
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.05,
+   "label": "Humped, dark body",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.45,
+     "side": "both",
+     "span": 0.12,
+     "count": 3,
+     "length": 0.7,
+     "joints": 3,
+     "beat": 2,
+     "sweep": 20,
+     "claws": 1,
+     "label": "Six long legs"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.5,
+     "joints": 8,
+     "angle": 30,
+     "beat": 1.5,
+     "sweep": 15,
+     "label": "Bead-chain antennae"
+    },
+    {
+     "kind": "lobe",
+     "at": 0.35,
+     "side": "both",
+     "count": 1,
+     "length": 0.9,
+     "beat": 6,
+     "width": 1.0,
+     "label": "Spotted wings"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.92,
+     "offset": 0.5,
+     "size": 0.06,
+     "color": [
+      0.15,
+      0.1,
+      0.1
+     ],
+     "label": "Large compound eyes"
+    },
+    {
+     "kind": "gut",
+     "at": -0.4,
+     "span": 0.4,
+     "size": 0.12,
+     "color": [
+      0.6,
+      0.15,
+      0.12
+     ],
+     "label": "A meal of blood"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Austen1909PlateI.jpg",
+   "license": "Public domain",
+   "artist": "Grace Edwards"
   }
  }
 ]

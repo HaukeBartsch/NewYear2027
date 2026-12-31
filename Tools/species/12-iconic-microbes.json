@@ -1027,7 +1027,8 @@
    "ground": 3,
    "topsoil": 2,
    "stems": 1,
-   "branches": 1
+   "branches": 1,
+   "air": 1
   },
   "rarity": "common",
   "behaviour": {

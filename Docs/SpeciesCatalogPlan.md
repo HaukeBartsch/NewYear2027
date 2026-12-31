@@ -476,6 +476,58 @@ Left out:
 - Only mushroom photos, no microscopic view: *Hebeloma*, *Laccaria*,
   *Pisolithus*.
 
+**Batch 22 – filling the sorting table's empty cells (done, 12):**
+Chosen so that every group has species of every rarity, in every layer and
+in every size class (checked over the whole catalogue of 369 species).
+- Bacteria: the compartmented *Gemmata obscuriglobus* (rare) and the
+  chalk-grain giant *Achromatium oxaliferum* (very rare).
+- Fungi: the amoeba-trapping *Stylopage hadra* (very rare, large) and the
+  light-seeking pin mould *Phycomyces blakesleeanus* (giant).
+- Flagellates: the giant *Euglena ehrenbergii* (very rare), the wind-borne
+  *Bodo saltans* (air, treetops), *Spumella* of bark water films (branches)
+  and *Rhynchomonas nasuta* (deep soil).
+- Ciliates: the purse ciliate *Bursaria truncatella* (very rare).
+- Small animals: the dwarf rotifer *Trichocerca pusilla* (tiny) and the
+  freshwater jellyfish *Craspedacusta sowerbii* (very rare).
+- Arthropods: the micro whip scorpion *Eukoenenia* (very rare, deep soil).
+
+All 12 names are exact, accepted matches in the GBIF taxonomy.
+
+Sheet: `Tools/species/22-filling-the-sorting-gaps.json`.
+
+Replaced:
+- *Pilobolus crystallinus* by *Phycomyces*: *Pilobolus* is already in the
+  catalogue.
+- *Ascomorpha ecaudis* by *Trichocerca pusilla*: no freely licensed image.
+
+**Batch 23 – airborne life (done, 14, plus 7 existing species given the air layer):**
+The air layer grows from 49 to 70 entries and now has very rare creatures.
+- Bacteria: the rain-making *Pseudomonas syringae*, the indestructible
+  *Deinococcus radiodurans* (very rare) and the pink leaf bacterium
+  *Methylobacterium*.
+- Fungal spores: *Epicoccum nigrum*, the canoe spores of *Fusarium*, the black
+  yeast *Aureobasidium pullulans* and black stem rust *Puccinia graminis*.
+- Pollen: hazel, alder, oak, timothy grass and nettle.
+- Aerial plankton: the ballooning money spider *Erigone atra* (very rare) and
+  the biting midge *Culicoides* (rare).
+- Given the air layer (studies have caught them in the wind): *Colpoda*,
+  *Adineta*, *Milnesium*, *Chlorella*, *Nostoc*, *Trentepohlia*,
+  *Klebsormidium*.
+
+All 14 names are accepted in GBIF. *Erigone atra*'s reference is Blackwall's
+1864 plate of "Neriene longipalpis", a synonym of it.
+
+Sheet: `Tools/species/23-airborne-life.json`.
+
+Replaced:
+- *Sporobolomyces roseus* (mirror yeast) by *Aureobasidium pullulans*: no free
+  image could be found.
+- *Methylobacterium extorquens* by the genus *Methylobacterium*: the only free
+  image names just the genus.
+
+Grass pollen uses a general Poaceae grain as its reference; Commons has none of
+*Phleum* itself.
+
 **Next steps to ~3000:**
 * Batches by group, each a sheet of 50–200 entries: testate amoebae, ciliates,
   flagellates, diatoms, desmids, rotifers, nematodes, mites, springtails.

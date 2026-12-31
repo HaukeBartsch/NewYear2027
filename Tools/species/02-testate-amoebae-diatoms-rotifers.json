@@ -258,7 +258,7 @@
   "id": "adineta", "title": "Gliding moss rotifer", "icon": "🧹",
   "latin": "Adineta sp.", "family": "Adinetidae", "group": "Rotifera · bdelloid", "size": "0.2–0.4 mm",
   "fact": "Adineta never swims. Its wheel organ does not spin: instead it glides head-first on a flat, ciliated face and rakes up bacteria. It survives complete drying in moss, and has picked up hundreds of genes from bacteria and fungi.",
-  "radius": 62, "abundance": {"stems": 3, "branches": 2, "treetops": 1, "ground": 2, "topsoil": 1}, "rarity": "common",
+  "radius": 62, "abundance": {"stems": 3, "branches": 2, "treetops": 1, "ground": 2, "topsoil": 1, "air": 1}, "rarity": "common",
   "behaviour": {"kind": "grazer", "pace": 8, "gait": "plodding", "menu": ["coccus"]},
   "anatomy": {
    "profile": [0.06, 0.12, 0.18, 0.22, 0.24, 0.24, 0.25, 0.3, 0.3], "ends": [1, 0.6], "segments": 8, "segmentDepth": 0.06,

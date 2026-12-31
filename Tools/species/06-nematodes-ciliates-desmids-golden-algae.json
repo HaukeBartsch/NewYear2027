@@ -377,7 +377,7 @@
   "id": "milnesium", "title": "Hunting water bear", "icon": "🐾",
   "latin": "Milnesium tardigradum", "family": "Milnesiidae", "group": "Tardigrada · water bear", "size": "0.2–1.2 mm",
   "fact": "Milnesium is the hunter among water bears. With a wide mouth tube and long, thin claws it grabs rotifers, roundworms and even other water bears and sucks them empty. When the moss dries out, it too curls up into a tun and waits for rain.",
-  "radius": 80, "abundance": {"stems": 2, "branches": 1, "ground": 1}, "rarity": "uncommon",
+  "radius": 80, "abundance": {"stems": 2, "branches": 1, "ground": 1, "air": 1}, "rarity": "uncommon",
   "behaviour": {"kind": "grazer", "pace": 7, "gait": "plodding", "menu": ["ciliate", "flagellate"]},
   "anatomy": {
    "profile": [0.34, 0.46, 0.5, 0.52, 0.52, 0.51, 0.48, 0.42, 0.32], "ends": [1, 0.8], "segments": 5, "segmentDepth": 0.05,
