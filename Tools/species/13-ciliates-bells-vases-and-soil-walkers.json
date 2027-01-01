@@ -737,7 +737,8 @@
   "abundance": {
    "ground": 3,
    "topsoil": 2,
-   "roots": 1
+   "roots": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -841,7 +842,8 @@
   "abundance": {
    "topsoil": 3,
    "ground": 2,
-   "roots": 1
+   "roots": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {

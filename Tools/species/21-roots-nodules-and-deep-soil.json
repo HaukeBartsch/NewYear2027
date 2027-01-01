@@ -308,7 +308,8 @@
   "radius": 40,
   "abundance": {
    "roots": 3,
-   "topsoil": 1
+   "topsoil": 1,
+   "deepSoil": 1
   },
   "rarity": "uncommon",
   "behaviour": {
@@ -450,7 +451,8 @@
   "radius": 12,
   "abundance": {
    "topsoil": 3,
-   "roots": 2
+   "roots": 2,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -607,7 +609,8 @@
   "radius": 26,
   "abundance": {
    "topsoil": 2,
-   "roots": 2
+   "roots": 2,
+   "deepSoil": 1
   },
   "rarity": "uncommon",
   "behaviour": {

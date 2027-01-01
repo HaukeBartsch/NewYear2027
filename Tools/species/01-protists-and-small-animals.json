@@ -142,7 +142,7 @@
   "id": "spirostomum", "title": "Giant worm ciliate", "icon": "🥢",
   "latin": "Spirostomum sp.", "family": "Spirostomidae", "group": "Ciliophora · heterotrich", "size": "up to 4 mm",
   "fact": "Spirostomum is one of the longest single cells, up to 4 mm. When disturbed it shortens to less than half its length within a few thousandths of a second – one of the fastest movements in any living thing.",
-  "radius": 95, "abundance": {"ground": 1, "topsoil": 1}, "rarity": "uncommon",
+  "radius": 95, "abundance": {"ground": 1, "topsoil": 1, "deepSoil": 1}, "rarity": "uncommon",
   "behaviour": {"kind": "grazer", "pace": 14, "gait": "steady", "menu": ["coccus"]},
   "anatomy": {
    "profile": [0.08, 0.08, 0.085, 0.085, 0.085, 0.085, 0.085, 0.08, 0.08], "bend": 0.05,
@@ -215,7 +215,7 @@
   "id": "colpoda", "title": "Kidney ciliate", "icon": "🫘",
   "latin": "Colpoda sp.", "family": "Colpodidae", "group": "Ciliophora · colpodid", "size": "15–110 µm",
   "fact": "Colpoda is a soil specialist. When the soil dries out it rounds up into a tough resting cyst and can wait for years; within hours of rain it hatches and feeds on bacteria again.",
-  "radius": 30, "abundance": {"ground": 4, "topsoil": 4, "roots": 2, "stems": 1, "branches": 1, "air": 1}, "rarity": "common",
+  "radius": 30, "abundance": {"ground": 4, "topsoil": 4, "roots": 2, "stems": 1, "branches": 1, "air": 1, "deepSoil": 2}, "rarity": "common",
   "behaviour": {"kind": "grazer", "pace": 22, "gait": "steady", "menu": ["coccus"]},
   "anatomy": {
    "profile": [0.35, 0.55, 0.62, 0.6, 0.55, 0.5, 0.5, 0.45, 0.3], "bend": 0.25,
@@ -287,7 +287,7 @@
   "id": "potworm", "title": "Potworm", "icon": "🧶",
   "latin": "Enchytraeus sp.", "family": "Enchytraeidae", "group": "Annelida · Clitellata", "size": "2–40 mm",
   "fact": "Potworms are small, pale relatives of earthworms and often the most numerous worms in acid woodland soil. They swallow decaying leaves together with the fungi and bacteria on them and leave crumbly droppings that build the soil.",
-  "radius": 100, "abundance": {"ground": 2, "topsoil": 3, "roots": 2}, "rarity": "common",
+  "radius": 100, "abundance": {"ground": 2, "topsoil": 3, "roots": 2, "deepSoil": 1}, "rarity": "common",
   "behaviour": {"kind": "litterFeeder", "pace": 8, "defence": "none"},
   "anatomy": {
    "profile": [0.03, 0.05, 0.06, 0.065, 0.065, 0.065, 0.065, 0.06, 0.04], "segments": 30, "segmentDepth": 0.1,

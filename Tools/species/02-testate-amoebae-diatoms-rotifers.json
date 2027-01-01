@@ -3,7 +3,7 @@
   "id": "centropyxis", "title": "Sand-shell amoeba", "icon": "🪨",
   "latin": "Centropyxis sp.", "family": "Centropyxidae", "group": "Testate amoeba · Arcellinida", "size": "50–200 µm",
   "fact": "Centropyxis glues sand grains and mineral flakes into a flat, round shell. The opening sits underneath and towards the front, so it creeps along with the shell held over it like a shield. Many species carry spines on the back rim.",
-  "radius": 40, "abundance": {"ground": 3, "topsoil": 3, "stems": 1}, "rarity": "common",
+  "radius": 40, "abundance": {"ground": 3, "topsoil": 3, "stems": 1, "deepSoil": 1}, "rarity": "common",
   "behaviour": {"kind": "creeper", "pace": 3},
   "anatomy": {
    "profile": [0.55, 0.8, 0.9, 0.95, 0.95, 0.92, 0.86, 0.75, 0.55],
@@ -49,7 +49,7 @@
   "id": "trinema", "title": "Tiny scale amoeba", "icon": "🥚",
   "latin": "Trinema sp.", "family": "Trinematidae", "group": "Testate amoeba · Cercozoa", "size": "25–60 µm",
   "fact": "Trinema is one of the commonest single cells in woodland soil – a gram can hold thousands. It makes its own oval shell from round silica scales, with the opening set off-centre and turned slightly inwards, and reaches out with thread-thin pseudopods to catch bacteria.",
-  "radius": 26, "abundance": {"ground": 3, "topsoil": 4, "roots": 2, "stems": 1}, "rarity": "common",
+  "radius": 26, "abundance": {"ground": 3, "topsoil": 4, "roots": 2, "stems": 1, "deepSoil": 1}, "rarity": "common",
   "behaviour": {"kind": "creeper", "pace": 4},
   "anatomy": {
    "profile": [0.38, 0.48, 0.52, 0.53, 0.52, 0.5, 0.46, 0.4, 0.33], "ends": [1, 0.7],

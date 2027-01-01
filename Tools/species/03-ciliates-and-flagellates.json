@@ -128,7 +128,7 @@
   "id": "chilodonella", "title": "Basket-mouth ciliate", "icon": "🧺",
   "latin": "Chilodonella sp.", "family": "Chilodonellidae", "group": "Ciliophora · cyrtophorid", "size": "30–150 µm",
   "fact": "Chilodonella is flat as a leaf and creeps over surfaces grazing bacteria and diatoms. Its mouth is stiffened by a basket of rods that pushes out to grab food and pulls it in.",
-  "radius": 32, "abundance": {"ground": 2, "topsoil": 2}, "rarity": "common",
+  "radius": 32, "abundance": {"ground": 2, "topsoil": 2, "deepSoil": 1}, "rarity": "common",
   "behaviour": {"kind": "grazer", "pace": 9, "gait": "steady", "menu": ["coccus"]},
   "anatomy": {
    "profile": [0.3, 0.42, 0.48, 0.5, 0.5, 0.48, 0.44, 0.36, 0.24], "ends": [1, 0.7], "bend": 0.08,
@@ -225,7 +225,7 @@
   "id": "bodo", "title": "Twin-whip flagellate", "icon": "🎐",
   "latin": "Bodo sp.", "family": "Bodonidae", "group": "Euglenozoa · kinetoplastid", "size": "5–15 µm",
   "fact": "Bodo is one of the commonest flagellates in soil and rotting leaves. It swims with one flagellum and trails the other, snapping up bacteria. All its mitochondrial DNA is packed into one dark lump, the kinetoplast – a feature it shares with its relative, the sleeping-sickness parasite.",
-  "radius": 12, "abundance": {"topsoil": 4, "ground": 3, "roots": 3}, "rarity": "common",
+  "radius": 12, "abundance": {"topsoil": 4, "ground": 3, "roots": 3, "deepSoil": 2}, "rarity": "common",
   "behaviour": {"kind": "glider", "pace": 22},
   "anatomy": {
    "profile": [0.25, 0.45, 0.55, 0.58, 0.58, 0.55, 0.5, 0.42, 0.3], "bend": 0.15,

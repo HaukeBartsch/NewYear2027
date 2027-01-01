@@ -460,7 +460,8 @@
    "treetops": 1,
    "ground": 3,
    "stems": 1,
-   "topsoil": 1
+   "topsoil": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {

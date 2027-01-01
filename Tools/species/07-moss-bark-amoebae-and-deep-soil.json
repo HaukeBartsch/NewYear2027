@@ -188,7 +188,7 @@
   "id": "thecamoeba", "title": "Wrinkled amoeba", "icon": "🫓",
   "latin": "Thecamoeba sp.", "family": "Thecamoebidae", "group": "Amoebozoa · naked amoeba", "size": "30–100 µm",
   "fact": "Thecamoeba is a flat, oval amoeba with a stiff, wrinkled skin. Instead of putting out separate pseudopods it glides along as one smooth sheet, led by a clear front edge.",
-  "radius": 32, "abundance": {"topsoil": 2, "ground": 2, "roots": 1}, "rarity": "common",
+  "radius": 32, "abundance": {"topsoil": 2, "ground": 2, "roots": 1, "deepSoil": 1}, "rarity": "common",
   "behaviour": {"kind": "creeper", "pace": 4},
   "anatomy": {
    "profile": [0.45, 0.6, 0.66, 0.68, 0.68, 0.67, 0.64, 0.58, 0.48],
@@ -235,7 +235,7 @@
   "id": "dictyostelium", "title": "Social amoeba", "icon": "🤝",
   "latin": "Dictyostelium sp.", "family": "Dictyosteliidae", "group": "Amoebozoa · social amoeba", "size": "amoebae 10–20 µm",
   "fact": "Dictyostelium lives as single amoebae eating bacteria in leaf litter. When food runs out, thousands stream together into a slug that crawls towards the light, then rise into a stalk topped by a ball of spores – and the cells of the stalk give their lives for the others.",
-  "radius": 16, "abundance": {"ground": 2, "topsoil": 2}, "rarity": "common",
+  "radius": 16, "abundance": {"ground": 2, "topsoil": 2, "deepSoil": 1}, "rarity": "common",
   "behaviour": {"kind": "creeper", "pace": 7},
   "anatomy": {
    "profile": [0.45, 0.6, 0.68, 0.7, 0.7, 0.68, 0.62, 0.55, 0.5], "ends": [1, 0.6],

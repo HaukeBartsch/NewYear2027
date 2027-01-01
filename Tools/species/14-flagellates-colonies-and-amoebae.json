@@ -11,7 +11,8 @@
   "radius": 26,
   "abundance": {
    "ground": 2,
-   "topsoil": 1
+   "topsoil": 1,
+   "deepSoil": 1
   },
   "rarity": "uncommon",
   "behaviour": {

@@ -528,6 +528,73 @@ Replaced:
 Grass pollen uses a general Poaceae grain as its reference; Commons has none of
 *Phleum* itself.
 
+**Batch 24 – canopy and deep soil (done, 14):**
+Aimed at the thin rows of the sorting table: flagellates, ciliates and shell
+amoebae up in the canopy and down by the roots; algae, bacteria and fungi below
+ground.
+- Flagellates: the half-amoeba *Cercomonas*, the golden hunter *Ochromonas
+  danica* (bark moss), the leaf-shaped euglenid *Petalomonas* and the
+  deep-soil *Goniomonas*.
+- Ciliates: the ribbed moss ciliate *Leptopharynx costatus* and the slime-tube
+  ciliate *Cyrtolophosis mucicola*.
+- Shell amoebae of bark moss: *Assulina muscorum*, *Corythion dubium*.
+- Algae: the soil alga *Bracteacoccus* and the balloon alga *Botrydium
+  granulatum*.
+- Bacteria: the yellow leaf bacterium *Sphingomonas* and the ammonia-eating
+  *Nitrosomonas*.
+- Fungi: the orange twig lichen *Xanthoria parietina* and the cyclosporin
+  fungus *Tolypocladium inflatum*.
+
+All 14 names are accepted in GBIF.
+
+Sheet: `Tools/species/24-canopy-and-deep-soil.json`.
+
+Notes on references:
+- *Goniomonas* uses Kent's 1880 plate of *Cyathomonas*, its old name.
+- *Nitrosomonas* is kept at genus level, because the only free micrograph is
+  of *N. eutropha*.
+
+Dropped for want of any free image:
+- *Pseudoplatyophrya nana*.
+- *Xanthonema*: replaced by *Botrydium*.
+- *Umbelopsis isabellina*: replaced by *Tolypocladium*.
+- *Codosiga botrytis*: already in the catalogue as *Codosiga* sp.
+
+**Batch 25 – life of the deep soil (done, 17, plus 23 existing species given the deep-soil layer):**
+Deep soil grows from 66 to 106 species: flagellates from 3 to 12, ciliates from
+4 to 12, amoebae from 7 to 12.
+- Flagellates: the doubled, oxygen-free *Trepomonas agilis*, the colourless
+  *Polytomella* and the three-lived *Tetramitus rostratus*.
+- Amoebae: *Mastigamoeba* and *Naegleria gruberi*.
+- Ciliates: the anaerobic *Metopus es* and *Plagiopyla nasuta*, with methane
+  makers inside them, and the hunter *Spathidium spathula*.
+- Bacteria: the electric *Geobacter sulfurreducens*, the drumstick *Clostridium
+  acetobutylicum*, the compass bacterium *Magnetospirillum* and the
+  wolf-pack *Myxococcus*.
+- Truffles: *Tuber aestivum* and *Elaphomyces granulatus*.
+- Animals: the potworm *Fridericia ratzeli*, and the groundwater crustaceans
+  *Bathynella* (very rare) and *Niphargus aquilex* (very rare).
+- Given the deep-soil layer: *Bodo* sp., *Bodo saltans*, *Chilomonas*,
+  *Entosiphon*, *Astasia*, *Petalomonas*, *Colpoda*, *Spirostomum*,
+  *Cyclidium*, *Gonostomum*, *Chilodonella*, *Trinema*, *Centropyxis*,
+  *Thecamoeba*, *Dictyostelium*, *Trichoderma*, *Gigaspora*, *Metarhizium*,
+  *Pythium*, the potworm *Enchytraeus*, *Pristionchus*, *Nitrobacter* and
+  *Pseudomonas fluorescens*.
+
+All 17 names are accepted in GBIF.
+
+Sheet: `Tools/species/25-life-of-the-deep-soil.json`.
+
+Notes on references:
+- *Spathidium* uses Kahl's 1935 plate of its congener *S. furcatum*.
+- *Myxococcus* is kept at genus level, because GBIF does not list
+  *M. xanthus*.
+
+Dropped:
+- *Hexamita* and *Heteromita*: doubtful names in GBIF.
+- *Vannella* and *Drepanomonas revoluta*: no free image.
+- *Fridericia bulbosa*: replaced by *F. ratzeli*, which has a free photo.
+
 **Next steps to ~3000:**
 * Batches by group, each a sheet of 50–200 entries: testate amoebae, ciliates,
   flagellates, diatoms, desmids, rotifers, nematodes, mites, springtails.

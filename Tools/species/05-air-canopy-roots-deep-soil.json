@@ -19,7 +19,7 @@
   "id": "trichoderma", "title": "Green mould spore", "icon": "🟢",
   "latin": "Trichoderma sp.", "family": "Hypocreaceae", "group": "Fungi · conidium", "size": "3–5 µm",
   "fact": "Trichoderma spores drift everywhere in woodland air. Once germinated, the fungus coils round other fungi and digests them, so gardeners use it to protect plant roots from moulds.",
-  "radius": 10, "sizeVariation": [0.9, 1.1], "abundance": {"air": 4, "ground": 3, "topsoil": 3, "roots": 2}, "rarity": "common",
+  "radius": 10, "sizeVariation": [0.9, 1.1], "abundance": {"air": 4, "ground": 3, "topsoil": 3, "roots": 2, "deepSoil": 1}, "rarity": "common",
   "behaviour": {"kind": "spore"},
   "anatomy": {
    "profile": [0.8, 0.9, 0.93, 0.95, 0.95, 0.95, 0.93, 0.9, 0.8],
@@ -73,7 +73,7 @@
   "id": "pseudomonasFluorescens", "title": "Glowing root bacterium", "icon": "✨",
   "latin": "Pseudomonas fluorescens", "family": "Pseudomonadaceae", "group": "Bacterium · rhizosphere", "size": "2 µm long",
   "fact": "Pseudomonas fluorescens swarms round roots and over leaves. It releases a pigment that glows under ultraviolet light and snatches iron from the soil, starving the moulds that cause root rot – so the plant feeds it in return.",
-  "radius": 9, "sizeVariation": [0.9, 1.1], "abundance": {"roots": 4, "topsoil": 2, "treetops": 2}, "rarity": "common",
+  "radius": 9, "sizeVariation": [0.9, 1.1], "abundance": {"roots": 4, "topsoil": 2, "treetops": 2, "deepSoil": 1}, "rarity": "common",
   "behaviour": {"kind": "glider", "pace": 24},
   "anatomy": {
    "profile": [0.28, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.28], "ends": [1, 1],

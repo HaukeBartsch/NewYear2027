@@ -1941,7 +1941,8 @@
   "radius": 80,
   "abundance": {
    "topsoil": 2,
-   "ground": 1
+   "ground": 1,
+   "deepSoil": 1
   },
   "rarity": "uncommon",
   "behaviour": {

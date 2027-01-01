@@ -607,7 +607,8 @@
   "radius": 95,
   "abundance": {
    "ground": 1,
-   "topsoil": 1
+   "topsoil": 1,
+   "deepSoil": 1
   },
   "rarity": "uncommon",
   "behaviour": {
@@ -931,7 +932,8 @@
    "roots": 2,
    "stems": 1,
    "branches": 1,
-   "air": 1
+   "air": 1,
+   "deepSoil": 2
   },
   "rarity": "common",
   "behaviour": {
@@ -1283,7 +1285,8 @@
   "abundance": {
    "ground": 2,
    "topsoil": 3,
-   "roots": 2
+   "roots": 2,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -1450,7 +1453,8 @@
   "abundance": {
    "ground": 3,
    "topsoil": 3,
-   "stems": 1
+   "stems": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -1638,7 +1642,8 @@
    "ground": 3,
    "topsoil": 4,
    "roots": 2,
-   "stems": 1
+   "stems": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -3494,7 +3499,8 @@
   "radius": 32,
   "abundance": {
    "ground": 2,
-   "topsoil": 2
+   "topsoil": 2,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -3920,7 +3926,8 @@
   "abundance": {
    "topsoil": 4,
    "ground": 3,
-   "roots": 3
+   "roots": 3,
+   "deepSoil": 2
   },
   "rarity": "common",
   "behaviour": {
@@ -4713,7 +4720,8 @@
    "air": 4,
    "ground": 3,
    "topsoil": 3,
-   "roots": 2
+   "roots": 2,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -4948,7 +4956,8 @@
   "abundance": {
    "roots": 4,
    "topsoil": 2,
-   "treetops": 2
+   "treetops": 2,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -8634,7 +8643,8 @@
   "abundance": {
    "topsoil": 2,
    "ground": 2,
-   "roots": 1
+   "roots": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -8838,7 +8848,8 @@
   "radius": 16,
   "abundance": {
    "ground": 2,
-   "topsoil": 2
+   "topsoil": 2,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -14811,7 +14822,8 @@
   "radius": 16,
   "abundance": {
    "ground": 3,
-   "topsoil": 1
+   "topsoil": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -14901,7 +14913,8 @@
   "radius": 16,
   "abundance": {
    "ground": 2,
-   "topsoil": 2
+   "topsoil": 2,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -18416,7 +18429,8 @@
   "abundance": {
    "ground": 3,
    "topsoil": 2,
-   "roots": 1
+   "roots": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -18520,7 +18534,8 @@
   "abundance": {
    "topsoil": 3,
    "ground": 2,
-   "roots": 1
+   "roots": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -19468,7 +19483,8 @@
   "radius": 26,
   "abundance": {
    "ground": 2,
-   "topsoil": 1
+   "topsoil": 1,
+   "deepSoil": 1
   },
   "rarity": "uncommon",
   "behaviour": {
@@ -25348,7 +25364,8 @@
   "radius": 80,
   "abundance": {
    "topsoil": 2,
-   "ground": 1
+   "ground": 1,
+   "deepSoil": 1
   },
   "rarity": "uncommon",
   "behaviour": {
@@ -29777,7 +29794,8 @@
   "abundance": {
    "topsoil": 2,
    "roots": 2,
-   "ground": 1
+   "ground": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -31465,7 +31483,8 @@
   "radius": 40,
   "abundance": {
    "roots": 3,
-   "topsoil": 1
+   "topsoil": 1,
+   "deepSoil": 1
   },
   "rarity": "uncommon",
   "behaviour": {
@@ -31607,7 +31626,8 @@
   "radius": 12,
   "abundance": {
    "topsoil": 3,
-   "roots": 2
+   "roots": 2,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -31764,7 +31784,8 @@
   "radius": 26,
   "abundance": {
    "topsoil": 2,
-   "roots": 2
+   "roots": 2,
+   "deepSoil": 1
   },
   "rarity": "uncommon",
   "behaviour": {
@@ -32446,7 +32467,8 @@
    "treetops": 1,
    "ground": 3,
    "stems": 1,
-   "topsoil": 1
+   "topsoil": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -34313,6 +34335,2867 @@
    "page": "https://commons.wikimedia.org/wiki/File:Austen1909PlateI.jpg",
    "license": "Public domain",
    "artist": "Grace Edwards"
+  }
+ },
+ {
+  "id": "cercomonas",
+  "title": "Gliding soil flagellate",
+  "icon": "🪁",
+  "latin": "Cercomonas",
+  "family": "Cercomonadidae",
+  "group": "Cercomonad flagellate · Rhizaria",
+  "size": "0.01–0.04 mm",
+  "fact": "One of the commonest flagellates in soil. It glides over soil grains on its trailing flagellum, feels ahead with the front one, and pushes out pseudopods to grab bacteria – half flagellate, half amoeba.",
+  "radius": 16,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 4,
+   "roots": 3,
+   "deepSoil": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.32,
+    0.42,
+    0.5,
+    0.55,
+    0.56,
+    0.54,
+    0.46,
+    0.34
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.45,
+   "label": "Soft, shape-changing cell",
+   "motion": {
+    "metaboly": 0.35,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.0,
+     "beat": 6,
+     "label": "Front flagellum, feeling ahead"
+    },
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.6,
+     "beat": 2,
+     "sweep": 8,
+     "label": "Trailing flagellum it glides on"
+    },
+    {
+     "kind": "pseudopods",
+     "at": -0.3,
+     "side": "left",
+     "count": 2,
+     "length": 0.3,
+     "beat": 0.5,
+     "label": "Pseudopods grabbing bacteria"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.5,
+     "size": 0.18,
+     "label": "Nucleus, close to the flagella"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.3,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.1,
+     "drift": 0.3,
+     "label": "Food vacuoles"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.1,
+     "offset": 0.5,
+     "size": 0.09
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cercomonas_sp.jpg",
+   "license": "CC BY-SA 2.5",
+   "artist": "ja:User:NEON / commons:User:NEON_ja"
+  }
+ },
+ {
+  "id": "ochromonas",
+  "title": "Golden hunter",
+  "icon": "🌟",
+  "latin": "Ochromonas danica",
+  "family": "Ochromonadaceae",
+  "group": "Ochrophyta · golden flagellate",
+  "size": "0.01–0.02 mm",
+  "fact": "A golden alga that photosynthesises and hunts at the same time: it swallows bacteria and even other algae through a mouth near its flagella. It lives in the water caught in moss cushions high on tree trunks, as well as in ponds.",
+  "radius": 14,
+  "abundance": {
+   "treetops": 2,
+   "branches": 3,
+   "stems": 2,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.92,
+    0.88,
+    0.7
+   ],
+   "fillOpacity": 0.5,
+   "label": "Naked, round cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.6,
+     "beat": 10,
+     "label": "Long, hairy flagellum that pulls it along"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.9,
+     "side": "left",
+     "count": 1,
+     "length": 0.35,
+     "beat": 3,
+     "label": "Short, smooth flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0.1,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.3,
+     "color": [
+      0.82,
+      0.66,
+      0.24
+     ],
+     "label": "Golden chloroplast"
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.8,
+     "offset": 0.3,
+     "size": 0.06,
+     "label": "Eyespot"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.5,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.14,
+     "label": "Swallowed bacteria"
+    },
+    {
+     "kind": "oil",
+     "at": -0.2,
+     "size": 0.16,
+     "color": [
+      0.96,
+      0.94,
+      0.86
+     ],
+     "label": "Chrysolaminarin – stored sugar"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Ochromonas_(Chrysophyceae).png",
+   "license": "Public domain",
+   "artist": "Griensteidl"
+  }
+ },
+ {
+  "id": "petalomonas",
+  "title": "Leaf flagellate",
+  "icon": "🍃",
+  "latin": "Petalomonas",
+  "family": "Scytomonadidae",
+  "group": "Euglenozoa · euglenid",
+  "size": "0.01–0.05 mm",
+  "fact": "A colourless cousin of Euglena with a rigid, leaf-shaped cell. It glides smoothly over surfaces with its single flagellum held straight out in front, and eats bacteria and bits of decaying matter.",
+  "radius": 18,
+  "abundance": {
+   "ground": 3,
+   "stems": 1,
+   "topsoil": 1,
+   "deepSoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 6
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.3,
+    0.45,
+    0.55,
+    0.6,
+    0.62,
+    0.58,
+    0.46,
+    0.25
+   ],
+   "ends": [
+    0.4,
+    0.6
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.45,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "striae",
+    "count": 5
+   },
+   "label": "Rigid, leaf-shaped cell with keels",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.1,
+     "beat": 1,
+     "sweep": 4,
+     "label": "Flagellum held straight ahead"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.2,
+     "size": 0.16
+    },
+    {
+     "kind": "crystals",
+     "at": 0.1,
+     "span": 0.5,
+     "count": 3,
+     "size": 0.08,
+     "color": [
+      0.96,
+      0.96,
+      0.9
+     ],
+     "label": "Paramylon grains – stored food"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.5,
+     "span": 0.2,
+     "count": 1,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Petalomonas@SciELO.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "P. M. Sachertt Mendes F. M. Lansac-Tôha B. R. Meira F. R. Oliveira L. F. M. Velho F. A. Lansac-Tôha"
+  }
+ },
+ {
+  "id": "goniomonas",
+  "title": "Slanted flagellate",
+  "icon": "📐",
+  "latin": "Goniomonas",
+  "family": "Goniomonadaceae",
+  "group": "Cryptista · colourless flagellate",
+  "size": "0.005–0.01 mm",
+  "fact": "A tiny, flattened flagellate that looks cut off at a slant in front. A colourless relative of the cryptomonad algae, it eats bacteria in wet soil down to the waterlogged deep layers. It bumps along surfaces, jerking back when it touches something.",
+  "radius": 11,
+  "abundance": {
+   "deepSoil": 2,
+   "roots": 2,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 9
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.66,
+    0.68,
+    0.7,
+    0.72,
+    0.74,
+    0.74
+   ],
+   "ends": [
+    1,
+    0.1
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.86
+   ],
+   "fillOpacity": 0.5,
+   "label": "Flat cell, cut off at a slant in front",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0.95,
+     "side": "left",
+     "count": 2,
+     "length": 0.9,
+     "beat": 5,
+     "label": "Two flagella from the front corner"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0.85,
+     "offset": 0,
+     "span": 0.3,
+     "count": 8,
+     "size": 0.04,
+     "color": [
+      0.55,
+      0.5,
+      0.45
+     ],
+     "label": "Band of ejectosomes – tiny harpoons"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.3,
+     "size": 0.18
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.1,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cyathomonas_in_Fromentel_1874_-_Kent_1880.png",
+   "license": "CC0",
+   "artist": "Louis  de Fromentel\n\nW. Saville-Kent"
+  }
+ },
+ {
+  "id": "leptopharynx",
+  "title": "Ribbed moss ciliate",
+  "icon": "🦪",
+  "latin": "Leptopharynx costatus",
+  "family": "Leptopharyngidae",
+  "group": "Ciliophora · nassophorean",
+  "size": "0.02–0.04 mm",
+  "fact": "A small, flat, bean-shaped ciliate with deep ribs along its body. It is one of the commonest ciliates in moss cushions on tree bark and in leaf litter, and survives the dry spells in a cyst.",
+  "radius": 16,
+  "abundance": {
+   "branches": 3,
+   "treetops": 2,
+   "stems": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 12,
+   "gait": "steady",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.65,
+    0.64,
+    0.6,
+    0.52,
+    0.4
+   ],
+   "ends": [
+    0.8,
+    0.6
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.76
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "striae",
+    "count": 7
+   },
+   "label": "Flat body with deep ribs",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 16,
+     "length": 0.12,
+     "beat": 8,
+     "label": "Cilia in the furrows between the ribs"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0.4,
+     "offset": 0.2,
+     "span": 0.2,
+     "size": 0.12,
+     "color": [
+      0.75,
+      0.7,
+      0.6
+     ],
+     "label": "Mouth basket of stiff rods"
+    },
+    {
+     "kind": "macronucleus",
+     "at": -0.15,
+     "size": 0.2
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.6,
+     "offset": 0.3,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5007652703",
+   "license": "CC BY 4.0",
+   "artist": "Igor Shelpiakov"
+  }
+ },
+ {
+  "id": "cyrtolophosis",
+  "title": "Slime-tube ciliate",
+  "icon": "🧪",
+  "latin": "Cyrtolophosis mucicola",
+  "family": "Cyrtolophosididae",
+  "group": "Ciliophora · colpodean",
+  "size": "0.02–0.04 mm",
+  "fact": "This little ciliate builds itself a soft tube of slime and rests inside it, darting out to feed. It is common in moss and in the water held in leaf rosettes and tree holes, and forms cysts when they dry up.",
+  "radius": 16,
+  "abundance": {
+   "treetops": 2,
+   "branches": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "hopping",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.5,
+   "label": "Oval body",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 14,
+     "length": 0.12,
+     "beat": 7
+    },
+    {
+     "kind": "corona",
+     "at": 1,
+     "count": 6,
+     "length": 0.18,
+     "beat": 5,
+     "width": 0.4,
+     "label": "Tuft of mouth cilia"
+    },
+    {
+     "kind": "lobe",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.7,
+     "beat": 0.05,
+     "width": 1.3,
+     "label": "Its tube of slime"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": -0.1,
+     "size": 0.22
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.3,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cyrtolophosis_mucicola_-_400x_(10072681774).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "assulina",
+  "title": "Moss scale amoeba",
+  "icon": "🤎",
+  "latin": "Assulina muscorum",
+  "family": "Assulinidae",
+  "group": "Testate amoeba · Cercozoa",
+  "size": "0.03–0.05 mm",
+  "fact": "A tiny amoeba in a flat, oval shell of overlapping glass scales that it makes itself – brown in older shells. It is one of the commonest shell amoebae in moss cushions, on tree bark as well as in bogs.",
+  "radius": 22,
+  "abundance": {
+   "branches": 3,
+   "treetops": 2,
+   "stems": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.52,
+    0.58,
+    0.6,
+    0.6,
+    0.58,
+    0.54,
+    0.46,
+    0.34
+   ],
+   "ends": [
+    1,
+    0.6
+   ],
+   "tint": [
+    0.72,
+    0.56,
+    0.42
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "dots",
+    "count": 50
+   },
+   "label": "Brown shell of overlapping oval scales",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 1,
+     "side": "axial",
+     "count": 4,
+     "length": 0.45,
+     "beat": 0.4,
+     "label": "Thread-thin pseudopods"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.5,
+     "size": 0.15,
+     "label": "Nucleus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.1,
+     "span": 0.4,
+     "count": 2,
+     "size": 0.09
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Collection_Penard_MHNG_Specimen_71-1-1_Assulina_muscorum.tif",
+   "license": "CC BY-SA 3.0",
+   "artist": "Thierry Arnet"
+  }
+ },
+ {
+  "id": "corythion",
+  "title": "Bark shell amoeba",
+  "icon": "🐚",
+  "latin": "Corythion dubium",
+  "family": "Cyphoderiidae",
+  "group": "Testate amoeba · Cercozoa",
+  "size": "0.025–0.05 mm",
+  "fact": "One of the smallest shell amoebae, with a colourless shell of tiny oval scales and a slanted opening underneath. It lives in dry moss and lichen high on trees and rocks, where it sleeps through droughts.",
+  "radius": 18,
+  "abundance": {
+   "treetops": 3,
+   "branches": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.35,
+    0.5,
+    0.56,
+    0.58,
+    0.58,
+    0.56,
+    0.52,
+    0.44,
+    0.36
+   ],
+   "ends": [
+    1,
+    0.4
+   ],
+   "tint": [
+    0.93,
+    0.92,
+    0.86
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "dots",
+    "count": 40
+   },
+   "label": "Colourless shell of tiny scales",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 0.85,
+     "side": "left",
+     "count": 3,
+     "length": 0.4,
+     "beat": 0.4,
+     "label": "Pseudopods from the slanted opening"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.5,
+     "size": 0.15
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.1,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.08
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Collection_Penard_MHNG_Specimen_121-1-1_Corythion_dubium.tif",
+   "license": "CC BY-SA 3.0",
+   "artist": "Thierry Arnet"
+  }
+ },
+ {
+  "id": "bracteacoccus",
+  "title": "Soil ball alga",
+  "icon": "🟢",
+  "latin": "Bracteacoccus",
+  "family": "Bracteacoccaceae",
+  "group": "Chlorophyta · soil alga",
+  "size": "0.005–0.04 mm",
+  "fact": "One of the commonest green algae in soil, found even in deserts. Its round cells turn orange-red with oil when the soil dries out, and it survives for years buried deep in the soil, waiting for light.",
+  "radius": 16,
+  "abundance": {
+   "topsoil": 3,
+   "roots": 2,
+   "deepSoil": 1,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.78,
+    0.86,
+    0.62
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.1,
+   "label": "Round cell with a thick wall",
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.7,
+     "count": 7,
+     "size": 0.2,
+     "color": [
+      0.4,
+      0.62,
+      0.25
+     ],
+     "label": "Many small chloroplasts"
+    },
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.5,
+     "count": 4,
+     "size": 0.12,
+     "color": [
+      0.92,
+      0.55,
+      0.3
+     ],
+     "label": "Orange oil droplets – stored for dry times"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.1,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bracteacoccus_aggregatus_BM5-15_(IPPAS_C-2045).png",
+   "license": "CC BY 4.0",
+   "artist": "Konstantin Chekanov, Daniil Litvinov, Tatiana Fedorenko, Olga Chivkunova, Elena Lobakova"
+  }
+ },
+ {
+  "id": "botrydium",
+  "title": "Balloon alga",
+  "icon": "🎈",
+  "latin": "Botrydium granulatum",
+  "family": "Botrydiaceae",
+  "group": "Ochrophyta · yellow-green alga",
+  "size": "bladders 1–2 mm",
+  "fact": "On drying mud at the edge of woodland pools grow tiny green balloons, each a single giant cell up to 2 mm across with many nuclei. Colourless root threads anchor it in the soil; when the ground dries, the contents retreat into them and wait for rain.",
+  "radius": 110,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 2,
+   "roots": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.15,
+    0.35,
+    0.62,
+    0.82,
+    0.93,
+    0.98,
+    0.96,
+    0.85
+   ],
+   "ends": [
+    0.3,
+    1
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.4
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.06,
+   "label": "A single giant cell, shaped like a balloon",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": -1,
+     "side": "axial",
+     "count": 6,
+     "length": 0.7,
+     "beat": 0.05,
+     "label": "Colourless root threads reaching into the soil"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0.45,
+     "span": 0.75,
+     "count": 30,
+     "size": 0.07,
+     "color": [
+      0.4,
+      0.6,
+      0.22
+     ],
+     "label": "Many small chloroplasts"
+    },
+    {
+     "kind": "granules",
+     "at": 0.45,
+     "span": 0.6,
+     "count": 18,
+     "size": 0.025,
+     "color": [
+      0.55,
+      0.5,
+      0.6
+     ],
+     "label": "Hundreds of nuclei in one cell"
+    },
+    {
+     "kind": "oil",
+     "at": -0.5,
+     "span": 0.2,
+     "count": 2,
+     "size": 0.06,
+     "color": [
+      0.9,
+      0.85,
+      0.6
+     ],
+     "label": "Resting contents in the root threads"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Alger,_Botydium_granulatum,_Nordisk_familjebok.png",
+   "license": "Public domain",
+   "artist": "Nordisk familjebok"
+  }
+ },
+ {
+  "id": "sphingomonas",
+  "title": "Yellow leaf bacterium",
+  "icon": "💛",
+  "latin": "Sphingomonas",
+  "family": "Sphingomonadaceae",
+  "group": "Alphaproteobacteria · bacterium",
+  "size": "cells 0.001–0.003 mm",
+  "fact": "Yellow Sphingomonas is one of the commonest bacteria on leaves and bark. It shields the plant by crowding out germs that cause disease, and can break down tough pollutants that few other microbes can digest.",
+  "radius": 9,
+  "abundance": {
+   "treetops": 3,
+   "branches": 3,
+   "stems": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 12
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.32,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.32,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.96,
+    0.88,
+    0.5
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.08,
+   "label": "Yellow rod",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.2,
+     "beat": 8,
+     "label": "Single flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.7,
+     "count": 5,
+     "size": 0.07,
+     "color": [
+      0.9,
+      0.7,
+      0.2
+     ],
+     "label": "Yellow carotenoid pigment"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Sphingomonas_aliaeris.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "KelysioRidoc"
+  }
+ },
+ {
+  "id": "nitrosomonas",
+  "title": "Ammonia-eating bacterium",
+  "icon": "⚗️",
+  "latin": "Nitrosomonas",
+  "family": "Nitrosomonadaceae",
+  "group": "Betaproteobacteria · bacterium",
+  "size": "cells 0.001–0.002 mm",
+  "fact": "Nitrosomonas lives on ammonia from rotting matter and dung: it turns it into nitrite, which other bacteria turn into nitrate – the nitrogen that tree roots take up. It packs its cell with folded membranes where this chemistry happens.",
+  "radius": 9,
+  "abundance": {
+   "topsoil": 3,
+   "roots": 2,
+   "deepSoil": 1,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 4
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.86,
+    0.86,
+    0.82
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "label": "Short, oval rod",
+   "texture": {
+    "kind": "striae",
+    "count": 6
+   },
+   "organelles": [
+    {
+     "kind": "crystals",
+     "at": 0,
+     "offset": 0.6,
+     "span": 0.7,
+     "count": 1,
+     "size": 0.05,
+     "color": [
+      0.6,
+      0.58,
+      0.55
+     ],
+     "label": "Stacked inner membranes that oxidise ammonia"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.6,
+     "count": 4,
+     "size": 0.06,
+     "color": [
+      0.7,
+      0.68,
+      0.6
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Nm-eutropha.jpg",
+   "license": "CC BY 3.0",
+   "artist": "Asw-hamburg"
+  }
+ },
+ {
+  "id": "xanthoria",
+  "title": "Orange twig lichen",
+  "icon": "🟠",
+  "latin": "Xanthoria parietina",
+  "family": "Teloschistaceae",
+  "group": "Fungi · lichen",
+  "size": "spores 0.012–0.016 mm",
+  "fact": "The bright orange lichen on twigs and bark is a fungus farming green algae. Its orange pigment is a sunscreen. It makes curious spores: two cells at the ends joined by a thin canal through a thick middle wall.",
+  "radius": 12,
+  "abundance": {
+   "branches": 4,
+   "treetops": 2,
+   "air": 1,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.6,
+    0.6,
+    0.6,
+    0.6,
+    0.6,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.94,
+    0.9,
+    0.78
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.12,
+   "label": "Spore with a thick middle wall",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.6,
+     "size": 0.35,
+     "count": 1,
+     "color": [
+      0.9,
+      0.72,
+      0.4
+     ],
+     "label": "Cell at each end"
+    },
+    {
+     "kind": "storageCells",
+     "at": -0.6,
+     "size": 0.35,
+     "count": 1,
+     "color": [
+      0.9,
+      0.72,
+      0.4
+     ]
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.9,
+     "size": 0.03,
+     "color": [
+      0.75,
+      0.55,
+      0.3
+     ],
+     "label": "Thin canal joining them"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:06img_027.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Lukáš Tůma"
+  }
+ },
+ {
+  "id": "tolypocladium",
+  "title": "Cyclosporin fungus",
+  "icon": "💊",
+  "latin": "Tolypocladium inflatum",
+  "family": "Ophiocordycipitaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "spore cells 0.002–0.004 mm",
+  "fact": "A soil fungus from cold forest soils, first found in a soil sample from Norway. It makes cyclosporin, a medicine that calms the immune system so that transplanted hearts and kidneys are not rejected. Its spores sit on swollen, flask-shaped cells.",
+  "radius": 14,
+  "abundance": {
+   "deepSoil": 2,
+   "roots": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.35,
+    0.6,
+    0.72,
+    0.7,
+    0.55,
+    0.35,
+    0.2,
+    0.12,
+    0.1
+   ],
+   "ends": [
+    0.8,
+    0.5
+   ],
+   "tint": [
+    0.94,
+    0.93,
+    0.88
+   ],
+   "fillOpacity": 0.55,
+   "label": "Swollen, flask-shaped spore cell",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.5,
+     "beat": 0.02,
+     "width": 1.6,
+     "label": "Ball of spores in a drop of slime"
+    },
+    {
+     "kind": "lobe",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.8,
+     "beat": 0.02,
+     "width": 0.3,
+     "label": "Thread (hypha) it grows from"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.4,
+     "size": 0.16
+    },
+    {
+     "kind": "granules",
+     "at": -0.3,
+     "span": 0.4,
+     "count": 5,
+     "size": 0.05,
+     "color": [
+      0.8,
+      0.78,
+      0.7
+     ],
+     "label": "Cyclosporin is made inside these cells"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Tolypocladium_inflatum_-_SiphonophoreSlinger_-_684171010.jpeg",
+   "license": "CC BY 4.0",
+   "artist": "SiphonophoreSlinger"
+  }
+ },
+ {
+  "id": "trepomonas",
+  "title": "Tumbling double flagellate",
+  "icon": "♊",
+  "latin": "Trepomonas agilis",
+  "family": "Hexamitidae",
+  "group": "Metamonada · diplomonad flagellate",
+  "size": "0.007–0.025 mm",
+  "fact": "Trepomonas lives where there is no oxygen at all – in waterlogged soil and rotting mud. Its cell is doubled, like two cells fused back to back, each half with its own nucleus and flagella, so it tumbles as it swims. Instead of mitochondria it has tiny leftovers of them.",
+  "radius": 13,
+  "abundance": {
+   "deepSoil": 3,
+   "roots": 1,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 16
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.62,
+    0.7,
+    0.74,
+    0.75,
+    0.74,
+    0.7,
+    0.62,
+    0.5
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.86
+   ],
+   "fillOpacity": 0.5,
+   "label": "Doubled cell, the same on both sides",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "both",
+     "count": 2,
+     "length": 1.3,
+     "beat": 9,
+     "label": "A set of flagella on each side"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.3,
+     "side": "both",
+     "count": 1,
+     "length": 0.5,
+     "beat": 5
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.45,
+     "offset": 0.3,
+     "size": 0.14,
+     "label": "Two nuclei – one for each half"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.45,
+     "offset": -0.3,
+     "size": 0.14
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.4,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.12,
+     "label": "Swallowed bacteria"
+    },
+    {
+     "kind": "granules",
+     "at": -0.1,
+     "span": 0.5,
+     "count": 6,
+     "size": 0.03,
+     "color": [
+      0.6,
+      0.55,
+      0.5
+     ],
+     "label": "Mitosomes – leftovers of mitochondria"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4908283849",
+   "license": "CC BY 4.0",
+   "artist": "zookanthos"
+  }
+ },
+ {
+  "id": "polytomella",
+  "title": "Colourless four-whip",
+  "icon": "🕯️",
+  "latin": "Polytomella",
+  "family": "Chlamydomonadaceae",
+  "group": "Colourless flagellate · Chlamydomonadales",
+  "size": "0.01–0.02 mm",
+  "fact": "A close relative of the green Chlamydomonas that has lost its chlorophyll and even the DNA of its chloroplast – it lives in the dark, taking up sugars and acids from rotting matter. It swims with four flagella and stores food as starch.",
+  "radius": 12,
+  "abundance": {
+   "deepSoil": 2,
+   "roots": 1,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "tint": [
+    0.93,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.45,
+   "label": "Naked, pear-shaped cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 4,
+     "length": 1.2,
+     "beat": 7,
+     "label": "Four flagella"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.3,
+     "size": 0.16
+    },
+    {
+     "kind": "granules",
+     "at": -0.3,
+     "span": 0.5,
+     "count": 10,
+     "size": 0.06,
+     "color": [
+      0.92,
+      0.9,
+      0.8
+     ],
+     "label": "Starch grains in a colourless plastid"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.75,
+     "offset": 0.3,
+     "size": 0.07
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Polytomella_agilis.jpg",
+   "license": "Public domain",
+   "artist": "Henrique de Beaurepaire Rohan Aragão (1879–1956)"
+  }
+ },
+ {
+  "id": "tetramitus",
+  "title": "Four-whip shape-shifter",
+  "icon": "🔀",
+  "latin": "Tetramitus rostratus",
+  "family": "Vahlkampfiidae",
+  "group": "Heterolobosea · flagellate",
+  "size": "0.01–0.03 mm",
+  "fact": "In low-oxygen mud and soil Tetramitus creeps as an amoeba; when conditions change it grows four flagella and swims off as a pointed flagellate – and in a drought it shuts itself into a cyst. One cell, three lives.",
+  "radius": 15,
+  "abundance": {
+   "deepSoil": 2,
+   "roots": 1,
+   "ground": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 12
+  },
+  "anatomy": {
+   "profile": [
+    0.15,
+    0.3,
+    0.45,
+    0.55,
+    0.6,
+    0.6,
+    0.55,
+    0.42,
+    0.25
+   ],
+   "ends": [
+    0.3,
+    0.6
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.45,
+   "label": "Pointed, pear-shaped cell",
+   "motion": {
+    "metaboly": 0.2,
+    "frequency": 0.4
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 4,
+     "length": 1.1,
+     "beat": 8,
+     "label": "Four flagella from a groove at the front"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.4,
+     "size": 0.18,
+     "label": "Nucleus with a large nucleolus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.2,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.1
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.6,
+     "size": 0.09
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Haeckel_Flagellata.jpg",
+   "license": "Public domain",
+   "artist": "Ernst Haeckel"
+  }
+ },
+ {
+  "id": "mastigamoeba",
+  "title": "Whip amoeba",
+  "icon": "🪢",
+  "latin": "Mastigamoeba",
+  "family": "Mastigamoebidae",
+  "group": "Amoebozoa · Archamoebae",
+  "size": "0.02–0.2 mm",
+  "fact": "An amoeba with a single long flagellum, which it waves in front as it creeps. It lives in oxygen-poor, waterlogged soil and mud and, like its giant cousin Pelomyxa, has no proper mitochondria – only tiny remnants that cannot use oxygen.",
+  "radius": 30,
+  "abundance": {
+   "deepSoil": 2,
+   "ground": 1,
+   "roots": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 4
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.42,
+    0.5,
+    0.55,
+    0.57,
+    0.56,
+    0.5,
+    0.4,
+    0.28
+   ],
+   "ends": [
+    1,
+    0.6
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.84
+   ],
+   "fillOpacity": 0.45,
+   "label": "Slow, lumpy amoeba",
+   "motion": {
+    "metaboly": 0.4,
+    "frequency": 0.25
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.3,
+     "beat": 2,
+     "sweep": 20,
+     "label": "A single flagellum, waved in front"
+    },
+    {
+     "kind": "filopodia",
+     "at": -0.9,
+     "side": "axial",
+     "count": 4,
+     "length": 0.3,
+     "beat": 0.3,
+     "label": "Sticky threads at the tail end"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.6,
+     "size": 0.15,
+     "label": "Nucleus joined to the flagellum"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.2,
+     "span": 0.5,
+     "count": 4,
+     "size": 0.1,
+     "drift": 0.3,
+     "label": "Food vacuoles"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.7,
+     "count": 14,
+     "size": 0.025,
+     "drift": 0.4,
+     "color": [
+      0.6,
+      0.55,
+      0.5
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Mastigamoeba_aspera.jpg",
+   "license": "Public domain",
+   "artist": "painter from Brockhaus and Efron Encyclopedic Dictionary"
+  }
+ },
+ {
+  "id": "naegleria",
+  "title": "Change-over amoeba",
+  "icon": "🔁",
+  "latin": "Naegleria gruberi",
+  "family": "Vahlkampfiidae",
+  "group": "Heterolobosea · amoeboflagellate",
+  "size": "0.015–0.03 mm",
+  "fact": "One of the commonest amoebae in soil, racing along with one big bulge at the front. Dropped into water it changes within an hour into a streamlined swimmer with two flagella – building them from scratch – and later changes back again.",
+  "radius": 16,
+  "abundance": {
+   "topsoil": 3,
+   "roots": 2,
+   "deepSoil": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 9
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.4,
+    0.46,
+    0.5,
+    0.54,
+    0.58,
+    0.62,
+    0.64,
+    0.6
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.45,
+   "label": "Slug-shaped amoeba with a clear front bulge",
+   "motion": {
+    "metaboly": 0.3,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.35,
+     "beat": 0.6,
+     "label": "One big, clear bulge leading the way"
+    },
+    {
+     "kind": "filopodia",
+     "at": -1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.2,
+     "beat": 0.3,
+     "label": "Trailing tail threads (uroid)"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.1,
+     "size": 0.18,
+     "label": "Nucleus with a big nucleolus"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.6,
+     "size": 0.12
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.2,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.09
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:9863_lores.jpg",
+   "license": "Public domain",
+   "artist": "CDC/ Dr. George Healy ID# 9863"
+  }
+ },
+ {
+  "id": "metopus",
+  "title": "Twisted airless ciliate",
+  "icon": "🌀",
+  "latin": "Metopus es",
+  "family": "Metopidae",
+  "group": "Ciliophora · armophorean",
+  "size": "0.1–0.2 mm",
+  "fact": "Metopus lives only where oxygen is missing, in black, smelly mud and waterlogged soil – oxygen poisons it. Its front end is twisted like a screw. Instead of mitochondria it has hydrogenosomes, which give off hydrogen, and methane-making microbes live inside it and feed on that hydrogen.",
+  "radius": 50,
+  "abundance": {
+   "deepSoil": 3,
+   "roots": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "steady",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.42,
+    0.5,
+    0.55,
+    0.58,
+    0.62,
+    0.66,
+    0.6,
+    0.45
+   ],
+   "ends": [
+    0.5,
+    0.8
+   ],
+   "bend": 0.35,
+   "tint": [
+    0.82,
+    0.8,
+    0.74
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "spiral",
+    "count": 8
+   },
+   "label": "Body with a twisted, screw-like front",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 28,
+     "length": 0.08,
+     "beat": 7
+    },
+    {
+     "kind": "corona",
+     "at": 0.8,
+     "count": 10,
+     "length": 0.14,
+     "beat": 5,
+     "width": 0.5,
+     "label": "Band of mouth cilia spiralling round the front"
+    },
+    {
+     "kind": "cilia",
+     "at": -1,
+     "side": "axial",
+     "count": 5,
+     "length": 0.35,
+     "beat": 1,
+     "label": "Long tail cilia"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0,
+     "size": 0.2
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.8,
+     "count": 24,
+     "size": 0.025,
+     "color": [
+      0.45,
+      0.5,
+      0.6
+     ],
+     "label": "Methane-making partners (archaea) inside"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.4,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Metopus_(8422436011).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "plagiopyla",
+  "title": "Nosed airless ciliate",
+  "icon": "👃",
+  "latin": "Plagiopyla nasuta",
+  "family": "Plagiopylidae",
+  "group": "Ciliophora · plagiopylean",
+  "size": "0.08–0.15 mm",
+  "fact": "Another ciliate of the oxygen-free deep, with a mouth slit running across its body like a grin. It eats bacteria and, like Metopus, carries methane-making partners that live on the hydrogen it gives off.",
+  "radius": 45,
+  "abundance": {
+   "deepSoil": 2,
+   "roots": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "steady",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.45,
+    0.6,
+    0.68,
+    0.72,
+    0.74,
+    0.74,
+    0.72,
+    0.66,
+    0.55
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "tint": [
+    0.84,
+    0.82,
+    0.76
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "striae",
+    "count": 20
+   },
+   "label": "Plump, flattened body",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 30,
+     "length": 0.08,
+     "beat": 7
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "crystals",
+     "at": 0.6,
+     "count": 1,
+     "span": 0.1,
+     "size": 0.07,
+     "color": [
+      0.55,
+      0.5,
+      0.45
+     ],
+     "label": "Mouth slit right across the body"
+    },
+    {
+     "kind": "macronucleus",
+     "at": -0.2,
+     "size": 0.22
+    },
+    {
+     "kind": "granules",
+     "at": -0.1,
+     "span": 0.7,
+     "count": 20,
+     "size": 0.025,
+     "color": [
+      0.45,
+      0.5,
+      0.6
+     ],
+     "label": "Methane-making partners inside"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4138227601",
+   "license": "CC BY 4.0",
+   "artist": "crseaquist"
+  }
+ },
+ {
+  "id": "spathidium",
+  "title": "Spatula hunter",
+  "icon": "🥄",
+  "latin": "Spathidium spathula",
+  "family": "Spathidiidae",
+  "group": "Ciliophora · haptorid",
+  "size": "0.1–0.2 mm",
+  "fact": "A hunter of the soil pores. Its flattened, spatula-shaped head is lined with toxic darts (toxicysts): one touch paralyses a smaller ciliate or flagellate, which is then swallowed whole through the wide mouth along the head's edge.",
+  "radius": 55,
+  "abundance": {
+   "topsoil": 2,
+   "deepSoil": 2,
+   "roots": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 9,
+   "gait": "tracking",
+   "menu": [
+    "ciliate",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.3,
+    0.36,
+    0.4,
+    0.42,
+    0.45,
+    0.5,
+    0.55,
+    0.55
+   ],
+   "ends": [
+    0.7,
+    0.2
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.8
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "striae",
+    "count": 14
+   },
+   "label": "Flask-shaped body with a flat, slanted head",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 24,
+     "length": 0.08,
+     "beat": 6
+    },
+    {
+     "kind": "spine",
+     "at": 0.95,
+     "side": "both",
+     "span": 0.15,
+     "count": 4,
+     "length": 0.08,
+     "width": 0.3,
+     "label": "Toxic darts (toxicysts) along the mouth"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "beadedMacronucleus",
+     "at": 0,
+     "span": 0.6,
+     "size": 0.07,
+     "label": "Long, winding macronucleus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.4,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.09,
+     "label": "Swallowed prey"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.85,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Spathidium_furcatum_(Shibuya,_de_GRANDORl)_in_Kahl_1935.png",
+   "license": "CC0",
+   "artist": "Alfred Kahl"
+  }
+ },
+ {
+  "id": "geobacter",
+  "title": "Electric bacterium",
+  "icon": "⚡",
+  "latin": "Geobacter sulfurreducens",
+  "family": "Geobacteraceae",
+  "group": "Thermodesulfobacteriota · bacterium",
+  "size": "cells 0.002–0.003 mm",
+  "fact": "With no oxygen to breathe, Geobacter 'breathes' rust instead: it passes electrons out through hair-thin protein wires onto iron minerals in the soil. Groups of them wire themselves together like a living electric grid.",
+  "radius": 9,
+  "abundance": {
+   "deepSoil": 3,
+   "roots": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.32,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.32,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "bend": 0.15,
+   "tint": [
+    0.86,
+    0.84,
+    0.78
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "label": "Slightly curved rod",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "both",
+     "count": 3,
+     "length": 1.5,
+     "beat": 0.3,
+     "sweep": 4,
+     "label": "Nanowires – protein threads that carry electricity"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.7,
+     "count": 5,
+     "size": 0.08,
+     "color": [
+      0.75,
+      0.45,
+      0.35
+     ],
+     "label": "Cytochromes – red, iron-containing proteins"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Geobacter_sulfurreducens.TIF",
+   "license": "CC BY-SA 4.0",
+   "artist": "Mantapia11147"
+  }
+ },
+ {
+  "id": "clostridium",
+  "title": "Drumstick bacterium",
+  "icon": "🥁",
+  "latin": "Clostridium acetobutylicum",
+  "family": "Clostridiaceae",
+  "group": "Bacillota · bacterium",
+  "size": "cells 0.003–0.006 mm",
+  "fact": "Clostridium ferments plant sugars where there is no oxygen, giving off butanol, acetone and hydrogen. During the First World War it was used to make acetone for gunpowder. When times are hard it makes a spore that swells the cell like a drumstick.",
+  "radius": 11,
+  "abundance": {
+   "deepSoil": 3,
+   "roots": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 8
+  },
+  "anatomy": {
+   "profile": [
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.42,
+    0.5,
+    0.48
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.82
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "label": "Rod swollen at one end",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "both",
+     "count": 3,
+     "length": 1.0,
+     "beat": 6,
+     "label": "Flagella all round"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0.78,
+     "size": 0.32,
+     "color": [
+      0.98,
+      0.97,
+      0.93
+     ],
+     "label": "Spore – survives for decades"
+    },
+    {
+     "kind": "granules",
+     "at": -0.3,
+     "span": 0.5,
+     "count": 4,
+     "size": 0.07,
+     "color": [
+      0.7,
+      0.68,
+      0.62
+     ],
+     "label": "Granulose – stored starch"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Clostridium_acetobutylicum.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Geoman3"
+  }
+ },
+ {
+  "id": "magnetospirillum",
+  "title": "Compass bacterium",
+  "icon": "🧭",
+  "latin": "Magnetospirillum",
+  "family": "Magnetospirillaceae",
+  "group": "Alphaproteobacteria · bacterium",
+  "size": "cells 0.001–0.004 mm",
+  "fact": "This spiral bacterium carries a chain of tiny magnets made of magnetite, lined up like a compass needle. Earth's magnetic field points it downwards, steering it to the low-oxygen layer it likes best.",
+  "radius": 10,
+  "abundance": {
+   "deepSoil": 2,
+   "roots": 1,
+   "ground": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 18
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.32,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.32,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.86,
+    0.86,
+    0.84
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "spiral",
+    "count": 3
+   },
+   "label": "Corkscrew-shaped cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.2,
+     "beat": 10,
+     "label": "A flagellum at each end"
+    },
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 1.2,
+     "beat": 10
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "beadedMacronucleus",
+     "at": 0,
+     "span": 0.75,
+     "size": 0.05,
+     "color": [
+      0.2,
+      0.2,
+      0.22
+     ],
+     "label": "Chain of magnetite crystals – a compass needle"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:M._gryphiswaldense.png",
+   "license": "CC BY-SA 3.0",
+   "artist": "Caulobacter subvibrioides (Diskussion)"
+  }
+ },
+ {
+  "id": "myxococcus",
+  "title": "Swarming wolf-pack bacteria",
+  "icon": "🐺",
+  "latin": "Myxococcus",
+  "family": "Myxococcaceae",
+  "group": "Myxococcota · bacterium",
+  "size": "cells 0.005 mm, fruiting bodies 0.1 mm",
+  "fact": "Myxococcus bacteria hunt in packs, gliding over soil grains and dissolving other bacteria together. When food runs out, about 100,000 of them crowd into a golden mound – a fruiting body – and turn into spores inside it.",
+  "radius": 40,
+  "abundance": {
+   "topsoil": 3,
+   "roots": 2,
+   "deepSoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.55,
+    0.78,
+    0.9,
+    0.96,
+    0.98,
+    0.96,
+    0.9,
+    0.78,
+    0.55
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.94,
+    0.78,
+    0.4
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.05,
+   "texture": {
+    "kind": "grains",
+    "count": 80
+   },
+   "label": "Golden fruiting body of about 100,000 cells",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": -1,
+     "side": "axial",
+     "count": 8,
+     "length": 0.4,
+     "beat": 0.05,
+     "label": "Streams of cells gliding in"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 10,
+     "size": 0.12,
+     "color": [
+      0.9,
+      0.66,
+      0.3
+     ],
+     "label": "Round spores (myxospores) inside"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bacterial_gliding.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Julio Bastos-Arrieta, Ainhoa Revilla-Guarinos, William E. Uspal and Juliane Simmchen"
+  }
+ },
+ {
+  "id": "truffle",
+  "title": "Summer truffle",
+  "icon": "🟤",
+  "latin": "Tuber aestivum",
+  "family": "Tuberaceae",
+  "group": "Fungi · Ascomycota · truffle",
+  "size": "spores 0.02–0.04 mm",
+  "fact": "Truffles fruit underground on the roots of oaks, beeches and hazels. Since the wind can't reach their spores, they smell strongly, so that wild boar, squirrels and mice dig them up and spread the spores in their droppings. Under the microscope the spores sit in sacs, wrapped in a netted, honeycomb skin.",
+  "radius": 30,
+  "abundance": {
+   "deepSoil": 2,
+   "roots": 2
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.92,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.4,
+   "cuticle": 0.05,
+   "label": "Sac (ascus) holding the spores",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 4,
+     "size": 0.34,
+     "color": [
+      0.62,
+      0.45,
+      0.28
+     ],
+     "label": "Spores with a netted, honeycomb wall"
+    }
+   ],
+   "texture": {
+    "kind": "dots",
+    "count": 20
+   }
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:2018-12-27-Tr%C3%BCffelscheiben-1293.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Superbass"
+  }
+ },
+ {
+  "id": "elaphomyces",
+  "title": "Deer truffle",
+  "icon": "🦌",
+  "latin": "Elaphomyces granulatus",
+  "family": "Elaphomycetaceae",
+  "group": "Fungi · Ascomycota · truffle",
+  "size": "spores 0.02–0.03 mm",
+  "fact": "A warty, walnut-sized truffle common under pine and spruce, a few centimetres down. It wraps tree roots in a fungal sheath and trades minerals for sugar. Deer and squirrels dig it up; a club fungus even parasitises it underground. Its spores are dark and spiny.",
+  "radius": 14,
+  "abundance": {
+   "deepSoil": 2,
+   "roots": 3
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.3,
+    0.24,
+    0.2
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "dots",
+    "count": 40
+   },
+   "label": "Dark, spiny spore",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 9,
+     "length": 0.08,
+     "width": 0.3,
+     "label": "Spiny wall"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "size": 0.22,
+     "color": [
+      0.5,
+      0.4,
+      0.3
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Atlas_des_champignons_comestibles_et_v%C3%A9n%C3%A9neux_(Planche_80)_BHL3270867.jpg",
+   "license": "Public domain",
+   "artist": "Dufour, L."
+  }
+ },
+ {
+  "id": "fridericia",
+  "title": "White potworm",
+  "icon": "🤍",
+  "latin": "Fridericia ratzeli",
+  "family": "Enchytraeidae",
+  "group": "Annelida · potworm",
+  "size": "0.5–1.5 cm",
+  "fact": "A small, white relative of the earthworm, one of the commonest in forest soil. It works down through the soil, eating fungal threads and rotting matter, and its droppings help build crumbly soil. Light shines through its body, showing its colourless blood and its gut.",
+  "radius": 130,
+  "abundance": {
+   "topsoil": 3,
+   "deepSoil": 2,
+   "roots": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 4,
+   "gait": "plodding",
+   "menu": [
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.08,
+    0.09,
+    0.09,
+    0.09,
+    0.09,
+    0.09,
+    0.09,
+    0.07
+   ],
+   "ends": [
+    0.5,
+    0.7
+   ],
+   "segments": 30,
+   "segmentDepth": 0.02,
+   "bend": 0.25,
+   "tint": [
+    0.95,
+    0.93,
+    0.88
+   ],
+   "fillOpacity": 0.55,
+   "label": "White, ringed body",
+   "motion": {
+    "undulation": 0.3,
+    "frequency": 0.4
+   },
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 14,
+     "length": 0.05,
+     "angle": 60,
+     "width": 0.3,
+     "label": "Short, straight bristles (chaetae)"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.75,
+     "size": 0.04,
+     "color": [
+      0.7,
+      0.62,
+      0.45
+     ],
+     "label": "Gut full of soil and fungi"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0.55,
+     "span": 0.1,
+     "count": 2,
+     "size": 0.05,
+     "color": [
+      0.9,
+      0.86,
+      0.8
+     ],
+     "label": "Bulb-shaped glands near the head"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Fridericia_ratzeli.jpg",
+   "license": "CC BY 3.0",
+   "artist": "CBG Photography Group, Centre for Biodiversity Genomics"
+  }
+ },
+ {
+  "id": "bathynella",
+  "title": "Groundwater shrimp",
+  "icon": "🦐",
+  "latin": "Bathynella",
+  "family": "Bathynellidae",
+  "group": "Crustacea · Syncarida",
+  "size": "0.8–1.5 mm",
+  "fact": "A blind, colourless crustacean that lives only in groundwater, in the water-filled gaps between sand grains deep underground. Its family has hardly changed for over 200 million years – a true living fossil.",
+  "radius": 80,
+  "abundance": {
+   "deepSoil": 2
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 8
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.1,
+    0.11,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.11,
+    0.1
+   ],
+   "ends": [
+    0.8,
+    0.9
+   ],
+   "segments": 14,
+   "segmentDepth": 0.04,
+   "tint": [
+    0.95,
+    0.94,
+    0.9
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.05,
+   "label": "Long, pale, eyeless body",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "both",
+     "count": 2,
+     "length": 0.3,
+     "joints": 6,
+     "angle": 30,
+     "beat": 1,
+     "sweep": 15,
+     "label": "Two pairs of antennae"
+    },
+    {
+     "kind": "leg",
+     "at": 0.25,
+     "side": "both",
+     "span": 0.55,
+     "count": 7,
+     "length": 0.18,
+     "joints": 3,
+     "beat": 4,
+     "sweep": 25,
+     "label": "Small swimming legs"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.15,
+     "angle": 25,
+     "label": "Tail fork"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.04,
+     "color": [
+      0.75,
+      0.68,
+      0.5
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bathynella_chappuisi_%E2%80%93_Delachaux,_1918.png",
+   "license": "Public domain",
+   "artist": "Théodore Delachaux (1879–1949)"
+  }
+ },
+ {
+  "id": "niphargus",
+  "title": "Blind well shrimp",
+  "icon": "🕳️",
+  "latin": "Niphargus aquilex",
+  "family": "Niphargidae",
+  "group": "Crustacea · amphipod",
+  "size": "0.5–1.5 cm",
+  "fact": "A white, eyeless amphipod of groundwater, found in wells, springs and the water deep under woodland. It can live for years without eating, and may reach 20 years of age – a long life for a shrimp-like animal.",
+  "radius": 150,
+  "abundance": {
+   "deepSoil": 1
+  },
+  "rarity": "veryRare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.12,
+    0.14,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.14,
+    0.12
+   ],
+   "ends": [
+    0.6,
+    0.9
+   ],
+   "segments": 12,
+   "segmentDepth": 0.06,
+   "bend": 0.3,
+   "tint": [
+    0.96,
+    0.94,
+    0.9
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.05,
+   "label": "White, curved body without eyes",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "both",
+     "count": 2,
+     "length": 0.55,
+     "joints": 10,
+     "angle": 25,
+     "beat": 1,
+     "sweep": 12,
+     "label": "Long antennae for feeling in the dark"
+    },
+    {
+     "kind": "leg",
+     "at": 0.35,
+     "side": "both",
+     "span": 0.4,
+     "count": 5,
+     "length": 0.35,
+     "joints": 4,
+     "beat": 3,
+     "sweep": 25,
+     "claws": 1,
+     "label": "Walking legs"
+    },
+    {
+     "kind": "leg",
+     "at": -0.5,
+     "side": "both",
+     "span": 0.25,
+     "count": 3,
+     "length": 0.2,
+     "joints": 2,
+     "beat": 5,
+     "sweep": 30,
+     "label": "Swimming legs"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.2,
+     "angle": 20,
+     "label": "Tail spines"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.75,
+     "size": 0.05,
+     "color": [
+      0.7,
+      0.62,
+      0.45
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_46441_Well_Shrimp_(Niphargus_aquilex).jpeg",
+   "license": "Public domain",
+   "artist": "William Thomas Calman"
   }
  }
 ]

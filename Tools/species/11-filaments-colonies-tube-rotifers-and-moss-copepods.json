@@ -323,7 +323,8 @@
   "radius": 16,
   "abundance": {
    "ground": 3,
-   "topsoil": 1
+   "topsoil": 1,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
@@ -413,7 +414,8 @@
   "radius": 16,
   "abundance": {
    "ground": 2,
-   "topsoil": 2
+   "topsoil": 2,
+   "deepSoil": 1
   },
   "rarity": "common",
   "behaviour": {
