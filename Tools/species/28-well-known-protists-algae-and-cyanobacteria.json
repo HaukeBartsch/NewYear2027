@@ -1,0 +1,1718 @@
+[
+ {
+  "id": "campanella",
+  "title": "Umbrella bell ciliate",
+  "icon": "☂️",
+  "latin": "Campanella umbellaria",
+  "family": "Epistylididae",
+  "group": "Ciliophora · peritrich",
+  "size": "bells 0.15–0.25 mm",
+  "fact": "One of the biggest bell ciliates, in branching colonies on pond plants. Its mouth is ringed by a spiral of cilia wound four times round, drawn like a spinning umbrella, and unlike Vorticella its stiff stalks cannot spring back.",
+  "radius": 90,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.06,
+    0.06,
+    0.06,
+    0.08,
+    0.2,
+    0.4,
+    0.56,
+    0.66,
+    0.66
+   ],
+   "ends": [
+    0.3,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.5,
+   "label": "Bell on a stiff, branching stalk",
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "count": 18,
+     "length": 0.18,
+     "beat": 6,
+     "width": 0.7,
+     "label": "Wide spiral of mouth cilia"
+    },
+    {
+     "kind": "lobe",
+     "at": -0.5,
+     "side": "both",
+     "count": 1,
+     "length": 0.4,
+     "beat": 0.02,
+     "width": 0.2,
+     "label": "Stalk branches to other bells"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.5,
+     "size": 0.14,
+     "label": "Long, curved macronucleus"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.8,
+     "offset": 0.4,
+     "size": 0.1
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.3,
+     "span": 0.3,
+     "count": 3,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:28-2-1_Campanella_umbellaria_--_described_by_Ehrenberg_as_Epistylis_flavicans.jpg",
+   "license": "Public domain",
+   "artist": "CG Ehrenberg"
+  }
+ },
+ {
+  "id": "trichodina",
+  "title": "Wheel ciliate",
+  "icon": "🛞",
+  "latin": "Trichodina",
+  "family": "Trichodinidae",
+  "group": "Ciliophora · peritrich",
+  "size": "0.04–0.1 mm",
+  "fact": "A flat, saucer-shaped ciliate that spins over the skin of fish, tadpoles and newts like a flying saucer. It holds on with a sucking disc stiffened by a ring of toothed hooks, and grazes bacteria off its host.",
+  "radius": 24,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 24
+   },
+   "label": "Saucer-shaped cell seen from below",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 30,
+     "length": 0.08,
+     "beat": 12,
+     "label": "Ring of cilia round the rim"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "crystals",
+     "at": 0,
+     "span": 0.6,
+     "count": 20,
+     "size": 0.08,
+     "color": [
+      0.55,
+      0.55,
+      0.5
+     ],
+     "label": "Ring of toothed hooks (denticles)"
+    },
+    {
+     "kind": "macronucleus",
+     "at": 0,
+     "size": 0.25,
+     "label": "Horseshoe macronucleus"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Trichodina_Ehrenberg,_1830_in_Hans_Wallengren_1897.jpg",
+   "license": "CC0",
+   "artist": "Hans Wallengren"
+  }
+ },
+ {
+  "id": "tokophrya",
+  "title": "Four-tufted sucker",
+  "icon": "🍀",
+  "latin": "Tokophrya quadripartita",
+  "family": "Tokophryidae",
+  "group": "Ciliophora · suctorian",
+  "size": "0.05–0.13 mm",
+  "fact": "A suctorian that sits on a long stalk, often on the backs of snails or crustaceans, holding out four bunches of sucking tentacles. Its babies are born inside the mother with cilia, swim off, then drop their cilia and grow their own stalk.",
+  "radius": 36,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.06,
+    0.06,
+    0.06,
+    0.2,
+    0.55,
+    0.72,
+    0.78,
+    0.76,
+    0.66
+   ],
+   "ends": [
+    0.3,
+    0.8
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.5,
+   "label": "Upside-down pear on a long stalk",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 0.9,
+     "side": "left",
+     "count": 5,
+     "length": 0.5,
+     "beat": 0.2,
+     "label": "Four bunches of sucking tentacles"
+    },
+    {
+     "kind": "filopodia",
+     "at": 0.9,
+     "side": "right",
+     "count": 5,
+     "length": 0.5,
+     "beat": 0.2
+    },
+    {
+     "kind": "filopodia",
+     "at": 0.3,
+     "side": "both",
+     "count": 4,
+     "length": 0.45,
+     "beat": 0.2
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.5,
+     "size": 0.2
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.7,
+     "offset": 0.5,
+     "size": 0.1
+    },
+    {
+     "kind": "storageCells",
+     "at": 0.35,
+     "count": 1,
+     "size": 0.18,
+     "color": [
+      0.82,
+      0.82,
+      0.74
+     ],
+     "label": "Swimming baby growing inside"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Tokophrya_et_Tokophryopsis_in_R._P._Hall_1953.jpg",
+   "license": "CC0",
+   "artist": "Y. Guilcher, A.E. Noble, S.F. Stein"
+  }
+ },
+ {
+  "id": "trachelius",
+  "title": "Egg ciliate with a trunk",
+  "icon": "🥚",
+  "latin": "Trachelius ovum",
+  "family": "Trachelidae",
+  "group": "Ciliophora · gymnostome",
+  "size": "0.2–0.4 mm",
+  "fact": "A big, round ciliate with a short, finger-like trunk. Its body is laced with strands of cytoplasm that run across a watery inside, like a sponge. It hunts other ciliates and rotifers in ponds, sucking them in through a mouth at the base of the trunk.",
+  "radius": 50,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "tracking",
+   "menu": [
+    "ciliate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.96,
+    0.92,
+    0.8,
+    0.5,
+    0.22,
+    0.16
+   ],
+   "ends": [
+    1,
+    0.6
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.35,
+   "texture": {
+    "kind": "striae",
+    "count": 20
+   },
+   "label": "Round, spongy cell with a trunk",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 32,
+     "length": 0.05,
+     "beat": 10,
+     "label": "Cilia all over"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "beadedMacronucleus",
+     "at": -0.2,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.08,
+     "label": "Beaded macronucleus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.3,
+     "span": 0.5,
+     "count": 3,
+     "size": 0.12,
+     "label": "Swallowed prey"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.5,
+     "offset": 0.5,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5087877690",
+   "license": "CC BY 4.0",
+   "artist": "Вячеслав Юсупов"
+  }
+ },
+ {
+  "id": "plagiopyxis",
+  "title": "Slit-mouth shell amoeba",
+  "icon": "👄",
+  "latin": "Plagiopyxis callida",
+  "family": "Plagiopyxidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.05–0.1 mm",
+  "fact": "A common shell amoeba of forest soil. Its round shell has a slit-like mouth hidden under an overhanging lip, so the pseudopods come out sideways – a design that keeps the cell moist in drying soil.",
+  "radius": 24,
+  "abundance": {
+   "topsoil": 3,
+   "ground": 2,
+   "deepSoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.72,
+    0.58,
+    0.42
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "grains",
+    "count": 40
+   },
+   "label": "Round shell of fine mineral grains",
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 0.6,
+     "side": "left",
+     "count": 2,
+     "length": 0.3,
+     "beat": 0.3,
+     "label": "Pseudopods out of the slit mouth under its lip"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.3,
+     "size": 0.18
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/1056454647",
+   "license": "CC BY 4.0",
+   "artist": "The Trustees of the Natural History Museum, London"
+  }
+ },
+ {
+  "id": "bullinularia",
+  "title": "Moss pillbox amoeba",
+  "icon": "💊",
+  "latin": "Bullinularia indica",
+  "family": "Plagiopyxidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.12–0.2 mm",
+  "fact": "A large, dark-brown shell amoeba of peat moss and forest humus. Its flattened shell has a mouth shaped like a smile, lined with a row of tiny pores, and its brown colour comes from the plant matter it builds with.",
+  "radius": 34,
+  "abundance": {
+   "topsoil": 2,
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.5,
+    0.38,
+    0.28
+   ],
+   "fillOpacity": 0.75,
+   "cuticle": 0.12,
+   "texture": {
+    "kind": "grains",
+    "count": 50
+   },
+   "label": "Dark, flattened shell",
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 0.9,
+     "side": "axial",
+     "count": 2,
+     "length": 0.25,
+     "beat": 0.3,
+     "label": "Pseudopods out of the smiling mouth"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0.75,
+     "span": 0.4,
+     "count": 8,
+     "size": 0.03,
+     "color": [
+      0.25,
+      0.18,
+      0.12
+     ],
+     "label": "Row of tiny pores along the mouth"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.2,
+     "size": 0.15
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/1055338616",
+   "license": "CC BY 4.0",
+   "artist": "The Trustees of the Natural History Museum, London"
+  }
+ },
+ {
+  "id": "sphenoderia",
+  "title": "Collared glass amoeba",
+  "icon": "🏺",
+  "latin": "Sphenoderia lenta",
+  "family": "Sphenoderiidae",
+  "group": "Testate amoeba · Euglyphida",
+  "size": "0.04–0.07 mm",
+  "fact": "A clear, oval shell of round glassy plates, with a short, flat collar around the mouth like the neck of a vase. It lives in moss and forest topsoil and grows its own silica plates inside before moving them into the shell.",
+  "radius": 18,
+  "abundance": {
+   "stems": 2,
+   "topsoil": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.66,
+    0.76,
+    0.8,
+    0.8,
+    0.76,
+    0.66,
+    0.42,
+    0.34
+   ],
+   "ends": [
+    1,
+    0.4
+   ],
+   "tint": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.4,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "dots",
+    "count": 40
+   },
+   "label": "Glassy shell of round plates",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.12,
+     "beat": 0.02,
+     "width": 0.7,
+     "label": "Flat collar round the mouth"
+    },
+    {
+     "kind": "filopodia",
+     "at": 1,
+     "side": "axial",
+     "count": 4,
+     "length": 0.45,
+     "beat": 0.4,
+     "label": "Thread-thin pseudopods"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.4,
+     "size": 0.15
+    },
+    {
+     "kind": "crystals",
+     "at": 0.1,
+     "span": 0.3,
+     "count": 4,
+     "size": 0.06,
+     "color": [
+      0.85,
+      0.88,
+      0.9
+     ],
+     "label": "Spare plates for the next shell"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6512538629",
+   "license": "CC BY 4.0",
+   "artist": "Eugène Penard"
+  }
+ },
+ {
+  "id": "paulinella",
+  "title": "Green glass amoeba",
+  "icon": "💚",
+  "latin": "Paulinella chromatophora",
+  "family": "Paulinellidae",
+  "group": "Testate amoeba · photosynthetic",
+  "size": "0.02–0.03 mm",
+  "fact": "A tiny glass amoeba that swallowed a cyanobacterium about 100 million years ago and kept it. The two blue-green bodies inside are now part of it – one of only two times in Earth's history that a cell got its own chloroplast this way. It lives in ponds and wet sand.",
+  "radius": 10,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.66,
+    0.74,
+    0.76,
+    0.74,
+    0.66,
+    0.52,
+    0.36,
+    0.3
+   ],
+   "ends": [
+    1,
+    0.4
+   ],
+   "tint": [
+    0.92,
+    0.94,
+    0.88
+   ],
+   "fillOpacity": 0.4,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "striae",
+    "count": 10
+   },
+   "label": "Shell of neatly stacked glassy plates",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.4,
+     "beat": 0.4,
+     "label": "Thread-thin pseudopods"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.4,
+     "count": 2,
+     "size": 0.32,
+     "color": [
+      0.4,
+      0.6,
+      0.55
+     ],
+     "label": "Two sausage-shaped chromatophores – tamed cyanobacteria"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.5,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Paulinella_chromatophora.jpg",
+   "license": "CC BY 2.5",
+   "artist": "Luis Delaye, Cecilio Valadez-Cano, Bernardo Pérez-Zamorano"
+  }
+ },
+ {
+  "id": "hydrodictyon",
+  "title": "Water net",
+  "icon": "🕸️",
+  "latin": "Hydrodictyon reticulatum",
+  "family": "Hydrodictyaceae",
+  "group": "Chlorophyta · green alga",
+  "size": "meshes 1–10 mm",
+  "fact": "A green alga that grows as a hollow net, like a lacy stocking floating in a pond. Each mesh is made of five or six long cells joined at the ends. New nets form inside a single cell, which then dissolves and sets free a whole baby net.",
+  "radius": 130,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14
+   ],
+   "ends": [
+    0.5,
+    0.5
+   ],
+   "segments": 4,
+   "segmentDepth": 0.05,
+   "tint": [
+    0.72,
+    0.86,
+    0.6
+   ],
+   "fillOpacity": 0.45,
+   "label": "Long cells joined into a net",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "both",
+     "count": 1,
+     "length": 0.5,
+     "beat": 0.01,
+     "width": 0.14,
+     "label": "Joints where three cells meet"
+    },
+    {
+     "kind": "lobe",
+     "at": -1,
+     "side": "both",
+     "count": 1,
+     "length": 0.5,
+     "beat": 0.01,
+     "width": 0.14
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.95,
+     "size": 0.08,
+     "color": [
+      0.32,
+      0.6,
+      0.25
+     ],
+     "label": "Net-shaped chloroplast"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.9,
+     "count": 10,
+     "size": 0.05,
+     "label": "Pyrenoids"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Hydrodictyon_from_Munich.jpg",
+   "license": "CC0",
+   "artist": "Dietzel65"
+  }
+ },
+ {
+  "id": "tetraspora",
+  "title": "Jelly-tube alga",
+  "icon": "🫧",
+  "latin": "Tetraspora gelatinosa",
+  "family": "Tetrasporaceae",
+  "group": "Chlorophyta · green alga",
+  "size": "colonies up to 10 cm, cells 0.01 mm",
+  "fact": "Tetraspora forms slimy, pale-green tubes and bladders in cold spring ditches and forest streams. Inside the jelly, round cells sit in neat groups of four, each with two tiny, still whiskers (pseudocilia) poking into the slime.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.82,
+    0.92,
+    0.76
+   ],
+   "fillOpacity": 0.22,
+   "label": "Jelly full of green cells",
+   "organelles": [
+    {
+     "kind": "colonies",
+     "at": 0,
+     "span": 0.6,
+     "count": 5,
+     "size": 0.2,
+     "drift": 0.05,
+     "label": "Round cells in groups of four"
+    },
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.6,
+     "count": 10,
+     "size": 0.08,
+     "color": [
+      0.32,
+      0.6,
+      0.25
+     ],
+     "label": "Cup-shaped chloroplasts"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Image_from_page_200_of_%22Alg%C3%A6._Vol._I._Myxophyce%C3%A6,_Peridinie%C3%A6,_Bacillarie%C3%A6,_Chlorophyce%C3%A6,_together_with_a_brief_summary_of_the_occurrence_and_distribution_of_freshwat4er_Alg%C3%A6%22_(1916).jpg",
+   "license": "Public domain",
+   "artist": "Internet Archive Book Images"
+  }
+ },
+ {
+  "id": "cladophora",
+  "title": "Blanket weed",
+  "icon": "🧣",
+  "latin": "Cladophora glomerata",
+  "family": "Cladophoraceae",
+  "group": "Chlorophyta · green alga",
+  "size": "threads up to 50 cm, cells 0.05–0.15 mm wide",
+  "fact": "Long, rough green tufts in streams and on stones in ponds. Each thread is a chain of big, many-nucleate cells that branch near their tops like little trees. Diatoms, bacteria and tiny animals crowd its surface, so one thread is a whole world of its own.",
+  "radius": 110,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.16,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.17,
+    0.15
+   ],
+   "ends": [
+    0.5,
+    0.8
+   ],
+   "segments": 3,
+   "segmentDepth": 0.05,
+   "tint": [
+    0.66,
+    0.82,
+    0.52
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "grains",
+    "count": 50
+   },
+   "label": "Thick-walled, branching cells",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.6,
+     "side": "left",
+     "count": 1,
+     "length": 0.55,
+     "beat": 0.01,
+     "width": 0.16,
+     "label": "Branch at the top of a cell"
+    },
+    {
+     "kind": "lobe",
+     "at": -0.1,
+     "side": "right",
+     "count": 1,
+     "length": 0.45,
+     "beat": 0.01,
+     "width": 0.16
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.9,
+     "count": 18,
+     "size": 0.08,
+     "color": [
+      0.32,
+      0.58,
+      0.24
+     ],
+     "label": "Net of chloroplasts"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.9,
+     "count": 8,
+     "size": 0.05,
+     "label": "Pyrenoids"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4936014939",
+   "license": "CC0",
+   "artist": "Jean-Paul Boerekamps"
+  }
+ },
+ {
+  "id": "draparnaldia",
+  "title": "Feathery stream alga",
+  "icon": "🪶",
+  "latin": "Draparnaldia mutabilis",
+  "family": "Chaetophoraceae",
+  "group": "Chlorophyta · green alga",
+  "size": "main threads 0.05 mm wide",
+  "fact": "A delicate alga of cold, clean streams and springs, wrapped in soft slime. Its main thread is made of big, pale cells with a green band in the middle, and dense bunches of fine branches end in long, colourless hairs – like feathery bottle brushes.",
+  "radius": 90,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.11,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.11
+   ],
+   "ends": [
+    0.5,
+    0.5
+   ],
+   "segments": 4,
+   "segmentDepth": 0.04,
+   "tint": [
+    0.86,
+    0.92,
+    0.8
+   ],
+   "fillOpacity": 0.35,
+   "label": "Main thread of big, pale cells",
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0.3,
+     "side": "both",
+     "span": 0.8,
+     "count": 10,
+     "length": 0.45,
+     "angle": 50,
+     "width": 0.3,
+     "label": "Tufts of fine branches ending in hairs"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.9,
+     "size": 0.05,
+     "color": [
+      0.32,
+      0.6,
+      0.25
+     ],
+     "label": "Green band round each cell"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Annales_du_Mus%C3%A9um_National_d%27Histoire_Naturelle_(Pl_33)_BHL28887078.jpg",
+   "license": "Public domain",
+   "artist": "Muséum national d'histoire naturelle (France)"
+  }
+ },
+ {
+  "id": "mucidosphaerium",
+  "title": "Pretty jelly ball",
+  "icon": "🎈",
+  "latin": "Mucidosphaerium pulchellum",
+  "family": "Chlorellaceae",
+  "group": "Chlorophyta · green alga",
+  "size": "colonies 0.02–0.1 mm, cells 0.003–0.01 mm",
+  "fact": "Long known as Dictyosphaerium pulchellum, this pond alga makes tiny colonies of round cells held on fine, branching threads inside a ball of jelly – like balloons on strings. The threads are left over from the walls of the mother cells.",
+  "radius": 24,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.84,
+    0.92,
+    0.78
+   ],
+   "fillOpacity": 0.2,
+   "label": "Ball of jelly",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 0,
+     "side": "both",
+     "count": 4,
+     "length": 0.4,
+     "beat": 0.01,
+     "label": "Branching threads from old cell walls"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.6,
+     "count": 8,
+     "size": 0.2,
+     "color": [
+      0.32,
+      0.6,
+      0.25
+     ],
+     "label": "Round green cells"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Mucidosphaerium_pulchellum_as_Dictyosphaerium_pulchellum.jpg",
+   "license": "Public domain",
+   "artist": "Horatio C. Wood, Jr. (1841–1920)"
+  }
+ },
+ {
+  "id": "batrachospermum",
+  "title": "Frogspawn alga",
+  "icon": "🐸",
+  "latin": "Batrachospermum gelatinosum",
+  "family": "Batrachospermaceae",
+  "group": "Rhodophyta · red alga",
+  "size": "whorls 0.3–1 mm",
+  "fact": "A freshwater red alga of clear forest streams, where it looks like strings of slimy beads or frogspawn. Under the microscope each bead is a whorl of branching threads around the main stem, olive-green to violet, like a bottle brush.",
+  "radius": 100,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08
+   ],
+   "ends": [
+    0.5,
+    0.5
+   ],
+   "segments": 4,
+   "segmentDepth": 0.02,
+   "tint": [
+    0.6,
+    0.5,
+    0.56
+   ],
+   "fillOpacity": 0.5,
+   "label": "Main stem",
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0.5,
+     "side": "both",
+     "count": 8,
+     "length": 0.55,
+     "angle": 60,
+     "width": 0.4,
+     "label": "Bead-like whorls of branches"
+    },
+    {
+     "kind": "bristles",
+     "at": -0.4,
+     "side": "both",
+     "count": 8,
+     "length": 0.55,
+     "angle": 60,
+     "width": 0.4
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.9,
+     "count": 10,
+     "size": 0.08,
+     "color": [
+      0.5,
+      0.35,
+      0.45
+     ],
+     "label": "Red-violet plastids"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Batrachospermum_moniliforme.jpg",
+   "license": "CC BY 3.0",
+   "artist": "The original uploader was Mike Krüger at German Wikipedia."
+  }
+ },
+ {
+  "id": "stigonema",
+  "title": "True-branching cyanobacterium",
+  "icon": "🌳",
+  "latin": "Stigonema ocellatum",
+  "family": "Stigonemataceae",
+  "group": "Cyanobacterium · branching filament",
+  "size": "threads 0.025–0.05 mm wide",
+  "fact": "Stigonema forms dark-brown tufts on wet rocks and in bog moss. It is one of very few bacteria that truly branch: a cell in the thread divides sideways and starts a new branch, so its threads look like tiny trees, several cells thick.",
+  "radius": 70,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.22,
+    0.24,
+    0.25,
+    0.25,
+    0.25,
+    0.24,
+    0.22,
+    0.2
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "segments": 8,
+   "segmentDepth": 0.03,
+   "tint": [
+    0.62,
+    0.52,
+    0.34
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.1,
+   "label": "Thread several cells thick in a brown sheath",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.3,
+     "side": "left",
+     "count": 1,
+     "length": 0.5,
+     "beat": 0.01,
+     "width": 0.18,
+     "label": "True branch"
+    },
+    {
+     "kind": "lobe",
+     "at": -0.4,
+     "side": "right",
+     "count": 1,
+     "length": 0.4,
+     "beat": 0.01,
+     "width": 0.18
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.9,
+     "count": 16,
+     "size": 0.1,
+     "color": [
+      0.35,
+      0.48,
+      0.4
+     ],
+     "label": "Blue-green cells side by side"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0.6,
+     "count": 1,
+     "size": 0.1,
+     "color": [
+      0.85,
+      0.8,
+      0.5
+     ],
+     "label": "Heterocyst – fixes nitrogen"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cyanobacteriabranchedforms026_Stigonema.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Pentecost, Allan [Photographer], Pentecost, Allan [Artist] (2016) Diagnostic Drawing: Cyanobacteria - unicellular and colonial [image] Freshwater Biological Association."
+  }
+ },
+ {
+  "id": "tolypothrix",
+  "title": "Single-branch cyanobacterium",
+  "icon": "🧵",
+  "latin": "Tolypothrix tenuis",
+  "family": "Tolypothrichaceae",
+  "group": "Cyanobacterium · filament",
+  "size": "threads 0.006–0.01 mm wide",
+  "fact": "A fine thread that grows in mats on soil, moss and rice fields and fixes nitrogen from the air. Where a thick-walled heterocyst sits in the thread, a single false branch breaks out of the sheath beside it. It was once tested as a living fertiliser.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14
+   ],
+   "ends": [
+    0.5,
+    0.5
+   ],
+   "segments": 14,
+   "segmentDepth": 0.02,
+   "tint": [
+    0.5,
+    0.62,
+    0.5
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.06,
+   "label": "Thread of cells in a thin sheath",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.1,
+     "side": "left",
+     "count": 1,
+     "length": 0.4,
+     "beat": 0.01,
+     "width": 0.25,
+     "label": "Single false branch"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.9,
+     "count": 14,
+     "size": 0.1,
+     "color": [
+      0.32,
+      0.5,
+      0.38
+     ],
+     "label": "Blue-green cells"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0.05,
+     "count": 1,
+     "size": 0.12,
+     "color": [
+      0.85,
+      0.8,
+      0.5
+     ],
+     "label": "Heterocyst at the branch"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cyanobacteriabranchedforms026_Tolypothrix.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Pentecost, Allan [Artist] (2016) Diagnostic Drawing: Cyanobacteria - unicellular and colonial [image] Freshwater Biological Association."
+  }
+ },
+ {
+  "id": "rivularia",
+  "title": "Whip-tailed cyanobacterium",
+  "icon": "🏹",
+  "latin": "Rivularia biasolettiana",
+  "family": "Rivulariaceae",
+  "group": "Cyanobacterium · tapering filament",
+  "size": "colonies 1–5 mm, threads 0.01 mm",
+  "fact": "Hard, dark-green little balls on wet stones in streams and springs. Inside, hundreds of threads radiate out from the centre, each starting with a round heterocyst at its base and tapering to a long, colourless hair at its tip.",
+  "radius": 50,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.18,
+    0.18,
+    0.17,
+    0.16,
+    0.14,
+    0.12,
+    0.09,
+    0.06,
+    0.03
+   ],
+   "ends": [
+    1,
+    0.2
+   ],
+   "segments": 10,
+   "segmentDepth": 0.02,
+   "tint": [
+    0.48,
+    0.6,
+    0.48
+   ],
+   "fillOpacity": 0.6,
+   "label": "Thread tapering into a hair",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": -0.92,
+     "count": 1,
+     "size": 0.18,
+     "color": [
+      0.85,
+      0.8,
+      0.5
+     ],
+     "label": "Round heterocyst at the base"
+    },
+    {
+     "kind": "chloroplasts",
+     "at": -0.2,
+     "span": 0.6,
+     "count": 10,
+     "size": 0.1,
+     "color": [
+      0.32,
+      0.5,
+      0.38
+     ],
+     "label": "Blue-green cells"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cyanobacteriaassociatedwithtufa014_Rivularia.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Pentecost, Allan [Photographer], Pentecost, Allan [Artist] (2016) Diagnostic Drawing: Cyanobacteria associated with tufa [image] Freshwater Biological Association [publisher]"
+  }
+ },
+ {
+  "id": "gloeotrichia",
+  "title": "Sea-urchin cyanobacterium",
+  "icon": "🦔",
+  "latin": "Gloeotrichia echinulata",
+  "family": "Gloeotrichiaceae",
+  "group": "Cyanobacterium · tapering filament",
+  "size": "colonies 1–2 mm",
+  "fact": "In late summer, ponds and lakes can fill with tiny floating balls like green-gold tapioca. Each is a Gloeotrichia colony: tapering threads radiating from a jelly centre, buoyed by gas bubbles. The colonies rise from the mud, bloom, then sink again.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.7,
+    0.76,
+    0.5
+   ],
+   "fillOpacity": 0.3,
+   "label": "Floating ball of radiating threads",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 20,
+     "length": 0.5,
+     "width": 0.2,
+     "label": "Threads tapering to hairs"
+    },
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.5,
+     "width": 0.2
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.5,
+     "width": 0.2
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.3,
+     "count": 6,
+     "size": 0.12,
+     "color": [
+      0.85,
+      0.8,
+      0.5
+     ],
+     "label": "Heterocysts in the centre"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.7,
+     "count": 20,
+     "size": 0.04,
+     "color": [
+      0.55,
+      0.6,
+      0.45
+     ],
+     "label": "Gas vesicles that make it float"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6579051437",
+   "license": "CC BY 4.0",
+   "artist": "Sawyer Hess"
+  }
+ },
+ {
+  "id": "phormidium",
+  "title": "Gliding mat cyanobacterium",
+  "icon": "🟩",
+  "latin": "Phormidium",
+  "family": "Oscillatoriaceae",
+  "group": "Cyanobacterium · filament",
+  "size": "threads 0.003–0.01 mm wide",
+  "fact": "Phormidium makes slimy, blue-green to brown mats on wet soil, stones and pond bottoms. Its unbranched threads glide slowly back and forth, leaving thin sheaths behind. Some kinds make toxins – dogs have been poisoned by licking its mats.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.09
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "segments": 20,
+   "segmentDepth": 0.01,
+   "bend": 0.2,
+   "tint": [
+    0.42,
+    0.58,
+    0.5
+   ],
+   "fillOpacity": 0.65,
+   "label": "Unbranched thread of short cells",
+   "motion": {
+    "undulation": 0.15,
+    "frequency": 0.2
+   },
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.9,
+     "count": 20,
+     "size": 0.03,
+     "color": [
+      0.3,
+      0.42,
+      0.36
+     ],
+     "label": "Stored food granules at the cross-walls"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Phormidium_sp..jpg",
+   "license": "CC0",
+   "artist": "Gabenitez"
+  }
+ },
+ {
+  "id": "cylindrospermum",
+  "title": "Soil spore cyanobacterium",
+  "icon": "🫘",
+  "latin": "Cylindrospermum",
+  "family": "Aphanizomenonaceae",
+  "group": "Cyanobacterium · filament",
+  "size": "threads 0.003–0.005 mm wide",
+  "fact": "A short, unbranched thread of soil and wet meadows. It has a heterocyst at each end, and next to it a big, oval spore (akinete) that survives drought and winter – so each thread ends like a bead necklace with a clasp.",
+  "radius": 40,
+  "abundance": {
+   "topsoil": 2,
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.22,
+    0.2,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.12
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "segments": 14,
+   "segmentDepth": 0.03,
+   "tint": [
+    0.52,
+    0.64,
+    0.5
+   ],
+   "fillOpacity": 0.6,
+   "label": "Short thread of bead-like cells",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": -0.82,
+     "count": 1,
+     "size": 0.2,
+     "color": [
+      0.55,
+      0.45,
+      0.25
+     ],
+     "label": "Big oval resting spore (akinete)"
+    },
+    {
+     "kind": "storageCells",
+     "at": -0.97,
+     "count": 1,
+     "size": 0.1,
+     "color": [
+      0.85,
+      0.8,
+      0.5
+     ],
+     "label": "Heterocyst at the tip"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0.97,
+     "count": 1,
+     "size": 0.1,
+     "color": [
+      0.85,
+      0.8,
+      0.5
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Anab%C3%A6na_in%C3%A6qualis,_Cylindrospermum_stagnale,_and_Nodularia_sph%C3%A6rocarpa_(14761369934).jpg",
+   "license": "Public domain",
+   "artist": "Internet Archive Book Images"
+  }
+ }
+]

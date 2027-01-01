@@ -623,19 +623,87 @@ Dropped:
 - Beech pollen: no free micrograph.
 - *Mononchus*: no free image.
 
-**Still missing, for later batches:** *Saprolegnia*, *Sordaria*'s cousin
-*Chaetomium*, *Stachybotrys*, *Rhodotorula*, the chytrids *Rhizophydium* and
-*Synchytrium*, *Laccaria*, *Cladonia*, dandelion and plantain pollen, phage
-lambda, *Agrobacterium*, *Spirochaeta*, the worms *Nais*, *Dero* and *Tubifex*,
-*Stenostomum*, the nematodes *Plectus*, *Rhabditis*, *Dorylaimus* and
-*Globodera*, the springtail *Tomocerus*, midge and mosquito larvae, the
-water fleas *Bosmina* and *Simocephalus*, the ciliates *Campanella*,
-*Trichodina*, *Tokophrya*, *Urostyla* and *Trachelius*, more shell amoebae
-(*Plagiopyxis*, *Bullinularia*, *Sphenoderia*, *Tracheleuglypha*,
-*Paulinella*), the green algae *Hydrodictyon*, *Tetraspora*, *Cladophora*,
-*Draparnaldia* and *Dictyosphaerium*, *Batrachospermum*, and the
-cyanobacteria *Stigonema*, *Tolypothrix*, *Rivularia*, *Gloeotrichia*,
-*Phormidium* and *Cylindrospermum*.
+**Still missing, for later batches:** added in batches 27 and 28, except
+the ones dropped there and *Globodera* (potato cyst nematode), which is a
+crop pest rather than a woodland animal.
+
+**Batch 27 – well-known fungi, worms and water fleas (done, 24):**
+The first half of the list left over from batch 26.
+- Fungi and water moulds:
+  - the fish water mould *Saprolegnia ferax*
+  - *Chaetomium globosum*
+  - the black mould *Stachybotrys chartarum*
+  - the pink yeast *Rhodotorula mucilaginosa*
+  - the chytrids *Rhizophydium* and *Synchytrium taraxaci*
+  - the deceiver *Laccaria laccata*
+  - the trumpet lichen *Cladonia fimbriata*
+- Pollen: dandelion.
+- Bacteria and virus:
+  - phage lambda
+  - *Agrobacterium tumefaciens*
+  - *Spirochaeta*
+- Worms:
+  - the naidids *Nais communis* and *Dero digitata*
+  - the sludge worm *Tubifex tubifex*
+  - the chain flatworm *Stenostomum leucops*
+  - the nematodes *Plectus*, *Rhabditis* and *Dorylaimus stagnalis*
+- Arthropods:
+  - the springtail *Tomocerus minor*
+  - the bloodworm *Chironomus plumosus* (larva)
+  - *Culex pipiens* (larva)
+  - the water fleas *Bosmina longirostris* and *Simocephalus vetulus*
+
+*Agrobacterium tumefaciens* is marked "doubtful" in GBIF, the same bacterial
+quirk as before. *Spirochaeta*, *Plectus* and *Rhabditis* are genus entries.
+GBIF's accepted *Spirochaeta* Ehrenberg and *Plectus* Bastian are valid; the
+failed exact matches are homonyms.
+
+Sheet: `Tools/species/27-well-known-fungi-worms-and-water-fleas.json`.
+
+Dropped:
+- Plantain (*Plantago lanceolata*) pollen: no free micrograph.
+
+**Batch 28 – well-known protists, algae and cyanobacteria (done, 20):**
+The second half of the list left over from batch 26.
+- Ciliates:
+  - the umbrella bell *Campanella umbellaria*
+  - the wheel ciliate *Trichodina*
+  - the suctorian *Tokophrya quadripartita*
+  - *Trachelius ovum*
+- Shell amoebae:
+  - *Plagiopyxis callida*
+  - *Bullinularia indica*
+  - *Sphenoderia lenta*
+  - the photosynthetic *Paulinella chromatophora*
+- Green and red algae:
+  - the water net *Hydrodictyon reticulatum*
+  - *Tetraspora gelatinosa*
+  - blanket weed *Cladophora glomerata*
+  - *Draparnaldia mutabilis*
+  - *Mucidosphaerium pulchellum*
+  - the frogspawn alga *Batrachospermum gelatinosum*
+- Cyanobacteria:
+  - *Stigonema ocellatum*
+  - *Tolypothrix tenuis*
+  - *Rivularia biasolettiana*
+  - *Gloeotrichia echinulata*
+  - *Phormidium*
+  - *Cylindrospermum*
+
+Some names changed from the plan:
+- *Draparnaldia glomerata* is a synonym, so the entry uses the accepted
+  *D. mutabilis*.
+- *Dictyosphaerium pulchellum* is now *Mucidosphaerium pulchellum*.
+- In GBIF, the genus name *Rivularia* only matches a snail, so the entry is
+  a species, *R. biasolettiana*.
+
+The references for *Stigonema*, *Tolypothrix* and *Rivularia* are drawings of
+the genus (Pentecost, Freshwater Biological Association).
+
+Sheet: `Tools/species/28-well-known-protists-algae-and-cyanobacteria.json`.
+
+Dropped:
+- *Urostyla grandis* and *Tracheleuglypha dentata*: no free image.
 
 **Next steps to ~3000:**
 * Batches by group, each a sheet of 50–200 entries: testate amoebae, ciliates,

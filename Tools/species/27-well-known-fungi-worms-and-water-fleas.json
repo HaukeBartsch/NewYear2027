@@ -1,0 +1,2281 @@
+[
+ {
+  "id": "saprolegnia",
+  "title": "Fish water mould",
+  "icon": "🐟",
+  "latin": "Saprolegnia ferax",
+  "family": "Saprolegniaceae",
+  "group": "Oomycota · fungi-like water mould",
+  "size": "threads 0.02–0.05 mm wide",
+  "fact": "The white cotton-wool fuzz on dead fish, frogspawn and drowned insects in woodland ponds. It is a water mould, not a fungus: the tips of its thick threads swell into sausage-shaped sporangia that squirt out swimming spores with two flagella each.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.16,
+    0.18,
+    0.2,
+    0.22,
+    0.24,
+    0.26,
+    0.27,
+    0.27,
+    0.22
+   ],
+   "ends": [
+    0.3,
+    1
+   ],
+   "tint": [
+    0.94,
+    0.94,
+    0.9
+   ],
+   "fillOpacity": 0.4,
+   "label": "Thick thread without cross-walls",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": -0.4,
+     "side": "left",
+     "count": 1,
+     "length": 0.6,
+     "beat": 0.02,
+     "width": 0.18,
+     "label": "Side branch"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.55,
+     "span": 0.4,
+     "count": 8,
+     "size": 0.14,
+     "color": [
+      0.84,
+      0.84,
+      0.78
+     ],
+     "label": "Swimming spores packed in the sporangium"
+    },
+    {
+     "kind": "granules",
+     "at": -0.4,
+     "span": 0.5,
+     "count": 10,
+     "size": 0.03,
+     "color": [
+      0.7,
+      0.7,
+      0.64
+     ],
+     "label": "Streaming cytoplasm"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Saprolegnia_on_sesamex50.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Olivier Ruiz"
+  }
+ },
+ {
+  "id": "chaetomium",
+  "title": "Hairy damp mould",
+  "icon": "🧶",
+  "latin": "Chaetomium globosum",
+  "family": "Chaetomiaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "fruiting bodies 0.2–0.3 mm",
+  "fact": "Chaetomium breaks down cellulose in dead leaves, straw and damp paper. Its round fruiting bodies are covered in long, wavy dark hairs like tiny heads of messy hair, and lemon-shaped brown spores ooze out at the top.",
+  "radius": 50,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 2,
+   "air": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.4,
+    0.36,
+    0.28
+   ],
+   "fillOpacity": 0.8,
+   "cuticle": 0.06,
+   "label": "Round fruiting body (perithecium)",
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0.3,
+     "side": "both",
+     "span": 0.8,
+     "count": 10,
+     "length": 0.8,
+     "angle": 50,
+     "width": 0.2,
+     "label": "Long, wavy hairs"
+    },
+    {
+     "kind": "bristles",
+     "at": 1,
+     "side": "axial",
+     "count": 5,
+     "length": 0.9,
+     "angle": 20,
+     "width": 0.2
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.5,
+     "count": 6,
+     "size": 0.14,
+     "color": [
+      0.32,
+      0.24,
+      0.16
+     ],
+     "label": "Lemon-shaped spores"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Microphoto_Chaetomium_globosum.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Ulitca"
+  }
+ },
+ {
+  "id": "stachybotrys",
+  "title": "Black mould",
+  "icon": "🖤",
+  "latin": "Stachybotrys chartarum",
+  "family": "Stachybotryaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "spores 0.007–0.012 mm",
+  "fact": "A slow-growing black mould of soaked wood, paper and plant litter. It holds its dark, slimy spores in a little ball at the tip of each stalk, so they are not easily blown away – but where they do get airborne, their toxins are a worry in damp houses.",
+  "radius": 20,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1,
+   "air": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.1,
+    0.5,
+    0.7
+   ],
+   "ends": [
+    0.3,
+    1
+   ],
+   "tint": [
+    0.5,
+    0.48,
+    0.44
+   ],
+   "fillOpacity": 0.6,
+   "label": "Upright spore stalk (conidiophore)",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.82,
+     "span": 0.25,
+     "count": 8,
+     "size": 0.16,
+     "color": [
+      0.18,
+      0.17,
+      0.16
+     ],
+     "label": "Slimy ball of dark spores"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:2009-05-09_Stachybotrys_chartarum_(Ehrenb.)_S._Hughes_43158.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "This image was created by user Joshua Laurila (joshlaurila-uwl) at Mushroom Observer, a source for mycological images.You can contact this user here."
+  }
+ },
+ {
+  "id": "rhodotorula",
+  "title": "Pink yeast",
+  "icon": "🩷",
+  "latin": "Rhodotorula mucilaginosa",
+  "family": "Sporidiobolaceae",
+  "group": "Fungi · pink yeast",
+  "size": "cells 0.003–0.006 mm",
+  "fact": "The pink slime in birdbaths, on wet leaves and on damp bathroom grout. Its colour comes from carotene pigments – the same family as in carrots – which shield it from sunlight on leaf surfaces, where it is one of the commonest yeasts.",
+  "radius": 10,
+  "abundance": {
+   "branches": 2,
+   "treetops": 2,
+   "air": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.96,
+    0.7,
+    0.68
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.14,
+   "label": "Oval yeast cell in slime",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.9,
+     "side": "axial",
+     "count": 1,
+     "length": 0.3,
+     "beat": 0.02,
+     "width": 0.7,
+     "label": "Bud – a new cell growing"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.22
+    },
+    {
+     "kind": "oil",
+     "at": -0.4,
+     "size": 0.2,
+     "color": [
+      0.98,
+      0.6,
+      0.5
+     ],
+     "label": "Carotene-rich fat droplet"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Rhodotorula_mucilaginosa_1000x_img432.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "A doubt"
+  }
+ },
+ {
+  "id": "rhizophydium",
+  "title": "Pollen chytrid",
+  "icon": "🎯",
+  "latin": "Rhizophydium",
+  "family": "Rhizophydiaceae",
+  "group": "Fungi · Chytridiomycota",
+  "size": "sporangia 0.01–0.03 mm",
+  "fact": "Drop a pine pollen grain into pond water and within days it is covered in tiny chytrids. Rhizophydium sits on its food like a ball on a pin, sends fine roots inside, and releases swimming spores with a single tail that search for the next grain.",
+  "radius": 16,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.92,
+    0.92,
+    0.86
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.06,
+   "label": "Round sporangium",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": -1,
+     "side": "axial",
+     "count": 5,
+     "length": 0.5,
+     "beat": 0.02,
+     "label": "Fine root threads (rhizoids) inside its food"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 7,
+     "size": 0.18,
+     "color": [
+      0.84,
+      0.84,
+      0.76
+     ],
+     "label": "Swimming spores forming"
+    },
+    {
+     "kind": "oil",
+     "at": 0,
+     "count": 7,
+     "span": 0.6,
+     "size": 0.06,
+     "color": [
+      0.98,
+      0.92,
+      0.7
+     ],
+     "label": "An oil drop in each spore"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4153745980",
+   "license": "CC BY 4.0",
+   "artist": "Zihao Wang"
+  }
+ },
+ {
+  "id": "synchytrium",
+  "title": "Dandelion wart chytrid",
+  "icon": "🟠",
+  "latin": "Synchytrium taraxaci",
+  "family": "Synchytriaceae",
+  "group": "Fungi · Chytridiomycota",
+  "size": "resting sporangia 0.05–0.1 mm",
+  "fact": "A chytrid that lives inside the leaves of dandelions and makes little orange-yellow warts on them. Each wart is a swollen plant cell with a golden sorus of sporangia inside; after rain, swimming spores escape to infect the next leaf.",
+  "radius": 30,
+  "abundance": {
+   "stems": 2,
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.96,
+    0.78,
+    0.4
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.14,
+   "label": "Golden sorus inside a swollen leaf cell",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 6,
+     "size": 0.26,
+     "color": [
+      0.92,
+      0.62,
+      0.22
+     ],
+     "label": "Sporangia in a cluster"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6184957930",
+   "license": "CC BY 4.0",
+   "artist": "Jake Dalzell"
+  }
+ },
+ {
+  "id": "laccaria",
+  "title": "Deceiver",
+  "icon": "🎭",
+  "latin": "Laccaria laccata",
+  "family": "Hydnangiaceae",
+  "group": "Fungi · Basidiomycota",
+  "size": "spores 0.007–0.01 mm",
+  "fact": "One of the commonest woodland mushrooms, so variable in colour that it is called 'the deceiver'. Under the soil it wraps the roots of birch, pine and beech as a mycorrhizal partner. Its spores are round and covered in spines, like tiny sea urchins.",
+  "radius": 9,
+  "abundance": {
+   "roots": 3,
+   "topsoil": 2,
+   "air": 1,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.96,
+    0.94,
+    0.92
+   ],
+   "fillOpacity": 0.5,
+   "label": "Round, spiny basidiospore",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 12,
+     "length": 0.15,
+     "width": 0.3,
+     "label": "Spines all over"
+    },
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.15,
+     "width": 0.3
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.15,
+     "width": 0.3
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "size": 0.35,
+     "color": [
+      0.96,
+      0.92,
+      0.78
+     ],
+     "label": "Oil droplet"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:2016-07PKL-Houby_(09).jpg",
+   "license": "CC0",
+   "artist": "dendrofil"
+  }
+ },
+ {
+  "id": "cladonia",
+  "title": "Trumpet lichen",
+  "icon": "🎺",
+  "latin": "Cladonia fimbriata",
+  "family": "Cladoniaceae",
+  "group": "Fungi · lichen",
+  "size": "soredia 0.03–0.08 mm",
+  "fact": "Grey-green trumpets on old stumps and mossy banks. Their mealy surface is made of soredia – tiny balls of fungal threads wrapped around a few green algae cells – that blow away on the wind and start a new lichen wherever they land.",
+  "radius": 20,
+  "abundance": {
+   "stems": 3,
+   "ground": 2,
+   "air": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.82,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.6,
+   "texture": {
+    "kind": "grains",
+    "count": 40
+   },
+   "label": "Soredium – a wind-blown ball of fungus and alga",
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.55,
+     "count": 6,
+     "size": 0.2,
+     "color": [
+      0.4,
+      0.62,
+      0.3
+     ],
+     "label": "Green algae cells (Asterochloris)"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cladonia_fimbriata_(01).jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "ErwinMeier"
+  }
+ },
+ {
+  "id": "dandelionpollen",
+  "title": "Dandelion pollen",
+  "icon": "🌼",
+  "latin": "Taraxacum officinale",
+  "family": "Asteraceae",
+  "group": "Pollen grain · dandelion",
+  "size": "25–35 µm",
+  "fact": "Dandelion pollen is a spiky ball built from a cage of ridges and windows, like a tiny climbing frame. Most dandelions set seed without pollination, yet they still make plenty of pollen for bees and beetles.",
+  "radius": 18,
+  "abundance": {
+   "stems": 2,
+   "air": 1,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "food"
+  },
+  "anatomy": {
+   "profile": [
+    0.82,
+    0.92,
+    0.96,
+    0.98,
+    0.98,
+    0.98,
+    0.96,
+    0.92,
+    0.82
+   ],
+   "tint": [
+    0.98,
+    0.84,
+    0.36
+   ],
+   "fillOpacity": 0.65,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "dots",
+    "count": 20
+   },
+   "label": "Cage of ridges and windows",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 10,
+     "length": 0.12,
+     "width": 0.3,
+     "label": "Spines on the ridges"
+    },
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.12,
+     "width": 0.3
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.12,
+     "width": 0.3
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.5,
+     "count": 6,
+     "size": 0.2,
+     "color": [
+      0.94,
+      0.74,
+      0.25
+     ],
+     "label": "Windows (lacunae)"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Taraxacum_officinale_pollen.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Алексей Кабанов"
+  }
+ },
+ {
+  "id": "lambda",
+  "title": "Phage lambda",
+  "icon": "🧬",
+  "latin": "Escherichia virus Lambda",
+  "family": "Siphoviridae",
+  "group": "Bacteriophage · DNA virus",
+  "size": "head 0.00006 mm, tail 0.00015 mm",
+  "fact": "Phage lambda infects E. coli and can choose: burst its host at once, or hide its DNA in the bacterium's chromosome and wait for generations. This 'decision' made it the model for how genes are switched on and off, and it is still a tool in every gene lab.",
+  "radius": 8,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.04,
+    0.04,
+    0.04,
+    0.04,
+    0.04,
+    0.2,
+    0.42,
+    0.45,
+    0.3
+   ],
+   "ends": [
+    0.2,
+    0.6
+   ],
+   "tint": [
+    0.86,
+    0.86,
+    0.9
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.08,
+   "label": "Round head on a long, bendy tail",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.12,
+     "width": 0.2,
+     "label": "Tail fibre that finds the host"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.72,
+     "size": 0.2,
+     "color": [
+      0.6,
+      0.55,
+      0.7
+     ],
+     "label": "Coiled DNA in the head"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": -0.3,
+     "span": 0.6,
+     "size": 0.02,
+     "color": [
+      0.7,
+      0.7,
+      0.75
+     ],
+     "label": "Flexible, striped tail"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Lambda_EM.jpg",
+   "license": "CC BY 4.0",
+   "artist": "ViralZone, SIB Swiss Institute of Bioinformatics: Siphoviridae. Photographer: Hans-Wolfgang Ackermann"
+  }
+ },
+ {
+  "id": "agrobacterium",
+  "title": "Crown gall bacterium",
+  "icon": "🌰",
+  "latin": "Agrobacterium tumefaciens",
+  "family": "Rhizobiaceae",
+  "group": "Alphaproteobacteria · bacterium",
+  "size": "cells 0.001–0.003 mm",
+  "fact": "Nature's genetic engineer. It slips a piece of its own DNA into the cells of a wounded root or stem, and the plant is tricked into growing a tumour – a crown gall – that feeds the bacterium. Scientists borrowed the trick to put new genes into plants.",
+  "radius": 9,
+  "abundance": {
+   "roots": 3,
+   "topsoil": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.32,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.32,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.82
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "label": "Rod-shaped cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "both",
+     "count": 2,
+     "length": 1.1,
+     "beat": 7,
+     "label": "A few flagella at the sides"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.2,
+     "color": [
+      0.7,
+      0.66,
+      0.6
+     ],
+     "label": "Chromosomes"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0.5,
+     "count": 1,
+     "size": 0.16,
+     "color": [
+      0.8,
+      0.6,
+      0.55
+     ],
+     "label": "Ti plasmid – the gene-carrying ring it passes to plants"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Agrobacterium-tumefaciens.png",
+   "license": "Public domain",
+   "artist": "A. G. Matthysse, K. V. Holmes, R. H. G. Gurlitz"
+  }
+ },
+ {
+  "id": "spirochaeta",
+  "title": "Mud spirochaete",
+  "icon": "🌀",
+  "latin": "Spirochaeta",
+  "family": "Spirochaetaceae",
+  "group": "Spirochaetota · bacterium",
+  "size": "0.0002 × 0.005–0.5 mm",
+  "fact": "Long, thin corkscrews that wriggle through black mud and the bottom of still ponds where there is no oxygen. Their flagella run inside the cell wall, so the whole body rolls like a screw – a trick that lets them swim through slime that stops other bacteria.",
+  "radius": 14,
+  "abundance": {
+   "ground": 2,
+   "deepSoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 18
+  },
+  "anatomy": {
+   "profile": [
+    0.06,
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.06
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "tint": [
+    0.86,
+    0.86,
+    0.84
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.04,
+   "label": "Long, corkscrew-shaped cell",
+   "motion": {
+    "undulation": 0.18,
+    "waves": 3,
+    "frequency": 3
+   },
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.95,
+     "size": 0.02,
+     "color": [
+      0.7,
+      0.7,
+      0.68
+     ],
+     "label": "Flagella hidden inside the cell wall"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Spirochaeta_americana.png",
+   "license": "Public domain",
+   "artist": "Richard Hoover (UofA, Huntsville/NASA)"
+  }
+ },
+ {
+  "id": "nais",
+  "title": "Common naid worm",
+  "icon": "🪱",
+  "latin": "Nais communis",
+  "family": "Naididae",
+  "group": "Annelida · naidid worm",
+  "size": "2–5 mm",
+  "fact": "A small, see-through worm of pond weed and wet moss, common everywhere. It has a pair of dark eyes and bundles of hair-like bristles, and grows a new head in the middle of its body before splitting in two.",
+  "radius": 110,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 6,
+   "gait": "plodding",
+   "menu": [
+    "detritus",
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.07,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.07,
+    0.05
+   ],
+   "ends": [
+    0.5,
+    0.5
+   ],
+   "segments": 18,
+   "segmentDepth": 0.02,
+   "bend": 0.2,
+   "tint": [
+    0.94,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.4,
+   "label": "See-through, segmented body",
+   "motion": {
+    "undulation": 0.3,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0,
+     "side": "both",
+     "span": 0.85,
+     "count": 12,
+     "length": 0.06,
+     "angle": 70,
+     "width": 0.3,
+     "label": "Bundles of bristles (chaetae)"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.9,
+     "offset": 0.5,
+     "size": 0.03,
+     "color": [
+      0.15,
+      0.1,
+      0.1
+     ],
+     "label": "Two dark eyes"
+    },
+    {
+     "kind": "gut",
+     "at": -0.05,
+     "span": 0.8,
+     "size": 0.04,
+     "color": [
+      0.7,
+      0.6,
+      0.35
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0.1,
+     "count": 1,
+     "size": 0.05,
+     "color": [
+      0.86,
+      0.8,
+      0.7
+     ],
+     "label": "Budding zone – a new head forms here"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4913018107",
+   "license": "CC BY-SA 4.0",
+   "artist": "Christer Erséus, University of Bergen (BOLD NONAI113-16)"
+  }
+ },
+ {
+  "id": "dero",
+  "title": "Gill-tailed worm",
+  "icon": "🖐️",
+  "latin": "Dero digitata",
+  "family": "Naididae",
+  "group": "Annelida · naidid worm",
+  "size": "5–10 mm",
+  "fact": "Dero lives head-down in a tube of mud in pond bottoms and waterlogged soil, with its tail sticking out. The tail ends in a funnel of finger-like gills fanned by cilia, so it can breathe in water that holds almost no oxygen.",
+  "radius": 120,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 4,
+   "gait": "plodding",
+   "menu": [
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.08,
+    0.07,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.07,
+    0.05
+   ],
+   "ends": [
+    0.3,
+    0.5
+   ],
+   "segments": 20,
+   "segmentDepth": 0.02,
+   "bend": 0.15,
+   "tint": [
+    0.92,
+    0.82,
+    0.78
+   ],
+   "fillOpacity": 0.45,
+   "label": "Long, reddish body",
+   "motion": {
+    "undulation": 0.25,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": -1,
+     "count": 8,
+     "length": 0.12,
+     "beat": 4,
+     "width": 0.3,
+     "label": "Gill funnel with finger-like gills"
+    },
+    {
+     "kind": "bristles",
+     "at": 0.1,
+     "side": "both",
+     "span": 0.8,
+     "count": 12,
+     "length": 0.05,
+     "angle": 70,
+     "width": 0.3,
+     "label": "Bristles"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.04,
+     "color": [
+      0.6,
+      0.5,
+      0.35
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.85,
+     "size": 0.015,
+     "color": [
+      0.8,
+      0.3,
+      0.3
+     ],
+     "label": "Red blood vessel"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Dero_digitata_-_Zihao_Wang_-_303338399.jpeg",
+   "license": "CC BY 4.0",
+   "artist": "Zihao Wang"
+  }
+ },
+ {
+  "id": "tubifex",
+  "title": "Sludge worm",
+  "icon": "🟥",
+  "latin": "Tubifex tubifex",
+  "family": "Naididae",
+  "group": "Annelida · sludge worm",
+  "size": "2–8 cm",
+  "fact": "Bright red worms that live head-down in the mud of ponds and ditches, waving their tails in the water to breathe. Their blood is rich in haemoglobin, so they survive where there is almost no oxygen, and thousands together make the mud look like red velvet.",
+  "radius": 200,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1,
+   "deepSoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 3,
+   "gait": "plodding",
+   "menu": [
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.07,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.07,
+    0.05
+   ],
+   "ends": [
+    0.4,
+    0.5
+   ],
+   "segments": 26,
+   "segmentDepth": 0.02,
+   "bend": 0.25,
+   "tint": [
+    0.86,
+    0.42,
+    0.38
+   ],
+   "fillOpacity": 0.7,
+   "label": "Red, segmented body",
+   "motion": {
+    "undulation": 0.35,
+    "frequency": 0.8
+   },
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 14,
+     "length": 0.05,
+     "angle": 70,
+     "width": 0.3,
+     "label": "Forked bristles"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.85,
+     "size": 0.04,
+     "color": [
+      0.45,
+      0.35,
+      0.25
+     ],
+     "label": "Gut full of mud"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.9,
+     "size": 0.015,
+     "color": [
+      0.75,
+      0.15,
+      0.15
+     ],
+     "label": "Blood vessel with haemoglobin"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6479214012",
+   "license": "CC BY 4.0",
+   "artist": "Juan C. Espinosa"
+  }
+ },
+ {
+  "id": "stenostomum",
+  "title": "Chain flatworm",
+  "icon": "⛓️",
+  "latin": "Stenostomum leucops",
+  "family": "Stenostomidae",
+  "group": "Platyhelminthes · flatworm",
+  "size": "0.5–2 mm",
+  "fact": "A tiny, clear flatworm that glides on cilia through moss and pond water, gulping ciliates and rotifers. It rarely mates; instead it grows new heads along its body and swims as a chain of up to eight worms until they break apart.",
+  "radius": 80,
+  "abundance": {
+   "ground": 2,
+   "stems": 1,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "tracking",
+   "menu": [
+    "ciliate",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.16,
+    0.18,
+    0.16,
+    0.18,
+    0.18,
+    0.16,
+    0.18,
+    0.16
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "segments": 3,
+   "segmentDepth": 0.2,
+   "tint": [
+    0.94,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.4,
+   "label": "Chain of worms growing one behind the other",
+   "motion": {
+    "undulation": 0.03,
+    "waves": 1,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.95,
+     "count": 24,
+     "length": 0.05,
+     "beat": 8,
+     "label": "Gliding cilia"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0.2,
+     "span": 0.5,
+     "size": 0.08,
+     "color": [
+      0.75,
+      0.66,
+      0.5
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.92,
+     "offset": 0.4,
+     "size": 0.04,
+     "color": [
+      0.88,
+      0.88,
+      0.8
+     ],
+     "label": "Clear, light-bending organs"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.25,
+     "offset": 0.4,
+     "size": 0.04,
+     "color": [
+      0.88,
+      0.88,
+      0.8
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Stenostomum_leucops_1203015.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Yander L. Diez and Andreas Schmidt-Rhaesa"
+  }
+ },
+ {
+  "id": "plectus",
+  "title": "Moss nematode",
+  "icon": "🌿",
+  "latin": "Plectus",
+  "family": "Plectidae",
+  "group": "Nematoda · roundworm",
+  "size": "0.5–1.5 mm",
+  "fact": "Plectus is among the hardiest nematodes, living in mosses, lichens and the topsoil from forests to Antarctica. When the moss dries out it coils up and stops its life, then wakes in minutes when rain returns, to graze on bacteria again.",
+  "radius": 60,
+  "abundance": {
+   "stems": 2,
+   "topsoil": 2,
+   "ground": 2,
+   "branches": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 5,
+   "gait": "steady",
+   "menu": [
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.02,
+    0.04,
+    0.06,
+    0.07,
+    0.07,
+    0.07,
+    0.065,
+    0.055,
+    0.04
+   ],
+   "ends": [
+    0.2,
+    0.8
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.94,
+    0.92,
+    0.86
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.05,
+   "texture": {
+    "kind": "striae",
+    "count": 40
+   },
+   "label": "Finely ringed cuticle",
+   "motion": {
+    "undulation": 0.45,
+    "waves": 1.5,
+    "frequency": 1.2
+   },
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0.98,
+     "side": "both",
+     "count": 2,
+     "length": 0.03,
+     "angle": 30,
+     "width": 0.2,
+     "label": "Head bristles"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0.6,
+     "span": 0.25,
+     "size": 0.05,
+     "color": [
+      0.8,
+      0.76,
+      0.66
+     ],
+     "label": "Throat with a valved bulb"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.6,
+     "size": 0.04,
+     "color": [
+      0.72,
+      0.66,
+      0.5
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Nematode_Variations_in_gastrulation.jpg",
+   "license": "CC BY 2.5",
+   "artist": "Einhard Schierenberg"
+  }
+ },
+ {
+  "id": "rhabditis",
+  "title": "Dung roundworm",
+  "icon": "🪱",
+  "latin": "Rhabditis",
+  "family": "Rhabditidae",
+  "group": "Nematoda · roundworm",
+  "size": "0.5–2 mm",
+  "fact": "Rhabditis worms swarm wherever something rots – dung, dead snails, fallen fruit – and eat the bacteria there. When food runs out, their young turn into tough, non-feeding 'dauers' that hitch rides on beetles and flies to the next feast. Its cousin C. elegans is a famous lab animal.",
+  "radius": 60,
+  "abundance": {
+   "ground": 3,
+   "topsoil": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 7,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.02,
+    0.04,
+    0.06,
+    0.07,
+    0.07,
+    0.07,
+    0.065,
+    0.055,
+    0.04
+   ],
+   "ends": [
+    0.15,
+    0.8
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.95,
+    0.93,
+    0.88
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.05,
+   "label": "Smooth, clear body",
+   "motion": {
+    "undulation": 0.5,
+    "waves": 1.5,
+    "frequency": 1.6
+   },
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0.62,
+     "span": 0.25,
+     "size": 0.05,
+     "color": [
+      0.8,
+      0.76,
+      0.66
+     ],
+     "label": "Throat with two bulbs"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.6,
+     "size": 0.045,
+     "color": [
+      0.7,
+      0.62,
+      0.45
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.05,
+     "span": 0.3,
+     "count": 4,
+     "size": 0.05,
+     "label": "Eggs"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Nematode_P_granules.jpg",
+   "license": "CC BY 2.5",
+   "artist": "Einhard Schierenberg"
+  }
+ },
+ {
+  "id": "dorylaimus",
+  "title": "Spear nematode",
+  "icon": "🔱",
+  "latin": "Dorylaimus stagnalis",
+  "family": "Dorylaimidae",
+  "group": "Nematoda · roundworm",
+  "size": "3–6 mm",
+  "fact": "One of the largest free-living nematodes, nearly visible to the eye. It lives in wet soil and pond mud and stabs algae, other worms and protists with a hollow spear (odontostyle) at its mouth, then sucks out their contents.",
+  "radius": 110,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 2,
+   "deepSoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 5,
+   "gait": "tracking",
+   "menu": [
+    "ciliate",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.02,
+    0.025,
+    0.04,
+    0.05,
+    0.055,
+    0.055,
+    0.05,
+    0.045,
+    0.035
+   ],
+   "ends": [
+    0.1,
+    0.8
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.92,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.05,
+   "label": "Long body with a whip-like tail",
+   "motion": {
+    "undulation": 0.45,
+    "waves": 1.5,
+    "frequency": 1
+   },
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.04,
+     "width": 0.3,
+     "label": "Hollow spear (odontostyle)"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0.65,
+     "span": 0.3,
+     "size": 0.035,
+     "color": [
+      0.8,
+      0.76,
+      0.66
+     ],
+     "label": "Bottle-shaped throat"
+    },
+    {
+     "kind": "gut",
+     "at": -0.05,
+     "span": 0.55,
+     "size": 0.035,
+     "color": [
+      0.55,
+      0.5,
+      0.35
+     ],
+     "label": "Dark gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/3322578864",
+   "license": "CC0",
+   "artist": "Naturalis Biodiversity Center"
+  }
+ },
+ {
+  "id": "tomocerus",
+  "title": "Silver springtail",
+  "icon": "🥈",
+  "latin": "Tomocerus minor",
+  "family": "Tomoceridae",
+  "group": "Collembola · springtail",
+  "size": "3–4 mm",
+  "fact": "A large springtail covered in silvery scales that shimmer like a fish. It lives in damp leaf litter and under logs, has long antennae that it can roll up, and a long springing fork that throws it many times its own length.",
+  "radius": 110,
+  "abundance": {
+   "ground": 3,
+   "topsoil": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 12,
+   "defence": "jump"
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.13,
+    0.15,
+    0.17,
+    0.18,
+    0.19,
+    0.19,
+    0.18,
+    0.16
+   ],
+   "ends": [
+    0.8,
+    0.8
+   ],
+   "segments": 9,
+   "segmentDepth": 0.05,
+   "tint": [
+    0.78,
+    0.76,
+    0.72
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.05,
+   "texture": {
+    "kind": "grains",
+    "count": 50
+   },
+   "label": "Body covered in silvery scales",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.75,
+     "joints": 6,
+     "angle": 30,
+     "beat": 1.5,
+     "sweep": 15,
+     "label": "Long antennae"
+    },
+    {
+     "kind": "leg",
+     "at": 0.45,
+     "side": "both",
+     "span": 0.18,
+     "count": 3,
+     "length": 0.4,
+     "joints": 4,
+     "beat": 3,
+     "sweep": 25,
+     "claws": 1,
+     "label": "Six legs"
+    },
+    {
+     "kind": "toes",
+     "at": -0.9,
+     "side": "axial",
+     "count": 2,
+     "length": 0.5,
+     "angle": 15,
+     "label": "Long springing fork (furca)"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.9,
+     "offset": 0.5,
+     "size": 0.04,
+     "color": [
+      0.1,
+      0.08,
+      0.08
+     ],
+     "label": "Eye patches"
+    },
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.6,
+     "size": 0.08,
+     "color": [
+      0.45,
+      0.38,
+      0.28
+     ],
+     "label": "Gut with leaf litter"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Collembola._Tomocerus.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Khymyn.O"
+  }
+ },
+ {
+  "id": "chironomus",
+  "title": "Bloodworm (midge larva)",
+  "icon": "🩸",
+  "latin": "Chironomus plumosus",
+  "family": "Chironomidae",
+  "group": "Insecta · non-biting midge larva",
+  "size": "1–2 cm",
+  "fact": "Bloodworms are the larvae of non-biting midges. They live in silk-lined tubes in the mud of ponds and puddles and wave their bodies to pump water through. Haemoglobin makes them blood-red and lets them survive with very little oxygen.",
+  "radius": 180,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 4,
+   "gait": "plodding",
+   "menu": [
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.07,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.09
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "segments": 12,
+   "segmentDepth": 0.04,
+   "bend": 0.3,
+   "tint": [
+    0.82,
+    0.24,
+    0.2
+   ],
+   "fillOpacity": 0.75,
+   "label": "Blood-red, segmented body",
+   "motion": {
+    "undulation": 0.45,
+    "frequency": 1.2
+   },
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.88,
+     "side": "both",
+     "count": 1,
+     "length": 0.12,
+     "beat": 0.2,
+     "width": 0.3,
+     "label": "Front prolegs"
+    },
+    {
+     "kind": "lobe",
+     "at": -0.9,
+     "side": "both",
+     "count": 1,
+     "length": 0.12,
+     "beat": 0.2,
+     "width": 0.3,
+     "label": "Hind prolegs with hooks"
+    },
+    {
+     "kind": "tentacle",
+     "at": -0.75,
+     "side": "both",
+     "count": 2,
+     "length": 0.12,
+     "beat": 0.5,
+     "sweep": 10,
+     "width": 0.3,
+     "label": "Blood gills"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.96,
+     "offset": 0.4,
+     "size": 0.03,
+     "color": [
+      0.25,
+      0.15,
+      0.1
+     ],
+     "label": "Head capsule with eye spots"
+    },
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.04,
+     "color": [
+      0.4,
+      0.3,
+      0.2
+     ],
+     "label": "Gut full of mud"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Larve_de_chironomes_(Tribu_Chironomini).jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Mélissa69770"
+  }
+ },
+ {
+  "id": "culex",
+  "title": "House mosquito (larva)",
+  "icon": "🦟",
+  "latin": "Culex pipiens",
+  "family": "Culicidae",
+  "group": "Insecta · mosquito larva",
+  "size": "4–10 mm",
+  "fact": "Mosquito 'wrigglers' hang head-down from the water surface in puddles, rain barrels and water-filled tree holes, breathing through a snorkel at their tail. They sweep bacteria and algae into their mouths with fan-like brushes and jerk away if a shadow passes.",
+  "radius": 150,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "hopping",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.08,
+    0.1,
+    0.11,
+    0.12,
+    0.14,
+    0.2,
+    0.22,
+    0.16
+   ],
+   "ends": [
+    0.5,
+    0.8
+   ],
+   "segments": 9,
+   "segmentDepth": 0.04,
+   "tint": [
+    0.72,
+    0.7,
+    0.62
+   ],
+   "fillOpacity": 0.6,
+   "label": "Head, broad chest and slim, segmented belly",
+   "motion": {
+    "undulation": 0.3,
+    "frequency": 1.5
+   },
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": -0.9,
+     "side": "left",
+     "count": 1,
+     "length": 0.3,
+     "width": 0.4,
+     "angle": 40,
+     "label": "Breathing snorkel (siphon)"
+    },
+    {
+     "kind": "bristles",
+     "at": 0.9,
+     "side": "both",
+     "count": 6,
+     "length": 0.15,
+     "angle": 40,
+     "width": 0.3,
+     "label": "Mouth brushes"
+    },
+    {
+     "kind": "bristles",
+     "at": 0,
+     "side": "both",
+     "span": 0.7,
+     "count": 10,
+     "length": 0.15,
+     "angle": 80,
+     "width": 0.3,
+     "label": "Hair tufts"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.88,
+     "offset": 0.5,
+     "size": 0.04,
+     "color": [
+      0.1,
+      0.08,
+      0.08
+     ],
+     "label": "Eyes"
+    },
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.04,
+     "color": [
+      0.4,
+      0.45,
+      0.25
+     ],
+     "label": "Gut with algae"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Common_house_mosquito_(247_26A)_Total_preparation;_larva.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Doc. RNDr. Josef Reischig, CSc."
+  }
+ },
+ {
+  "id": "bosmina",
+  "title": "Long-nosed water flea",
+  "icon": "🐽",
+  "latin": "Bosmina longirostris",
+  "family": "Bosminidae",
+  "group": "Crustacea · water flea",
+  "size": "0.3–0.6 mm",
+  "fact": "One of the smallest water fleas, common in ponds and lakes. What looks like a long nose or trunk is actually a pair of fused first antennae. When predators are about, its young grow longer 'noses' and tail spines that make them harder to swallow.",
+  "radius": 50,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "hopping",
+   "menu": [
+    "flagellate",
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.66,
+    0.74,
+    0.78,
+    0.78,
+    0.76,
+    0.7,
+    0.55,
+    0.3
+   ],
+   "ends": [
+    1,
+    0.5
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.78
+   ],
+   "fillOpacity": 0.4,
+   "cuticle": 0.05,
+   "texture": {
+    "kind": "dots",
+    "count": 30
+   },
+   "label": "Round, clear shell",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 0.92,
+     "side": "left",
+     "count": 1,
+     "length": 0.55,
+     "joints": 2,
+     "angle": 110,
+     "beat": 0.3,
+     "sweep": 5,
+     "width": 0.6,
+     "label": "Long 'trunk' – the first antennae"
+    },
+    {
+     "kind": "antenna",
+     "at": 0.7,
+     "side": "both",
+     "count": 1,
+     "length": 0.5,
+     "joints": 3,
+     "angle": 60,
+     "beat": 3,
+     "sweep": 45,
+     "width": 1.2,
+     "label": "Rowing antennae"
+    },
+    {
+     "kind": "spine",
+     "at": -0.9,
+     "side": "right",
+     "count": 1,
+     "length": 0.2,
+     "angle": 60,
+     "label": "Short shell spine"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.85,
+     "size": 0.1,
+     "color": [
+      0.08,
+      0.06,
+      0.08
+     ],
+     "label": "Compound eye"
+    },
+    {
+     "kind": "gut",
+     "at": 0.1,
+     "span": 0.55,
+     "size": 0.07,
+     "color": [
+      0.45,
+      0.55,
+      0.28
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.3,
+     "offset": 0.3,
+     "span": 0.15,
+     "count": 2,
+     "size": 0.14,
+     "label": "Eggs in the brood pouch"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bosmina_longirostris_194724541.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Ivan Sinkov"
+  }
+ },
+ {
+  "id": "simocephalus",
+  "title": "Pond water flea",
+  "icon": "🫙",
+  "latin": "Simocephalus vetulus",
+  "family": "Daphniidae",
+  "group": "Crustacea · water flea",
+  "size": "1.5–3.5 mm",
+  "fact": "A chunky cousin of Daphnia that prefers to hang upside-down from pond weeds rather than swim in open water. It has a rounded back without a tail spine, and in winter ponds it survives as tough resting eggs in a dark saddle (ephippium).",
+  "radius": 140,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "hopping",
+   "menu": [
+    "flagellate",
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.52,
+    0.6,
+    0.64,
+    0.66,
+    0.66,
+    0.64,
+    0.58,
+    0.45,
+    0.2
+   ],
+   "ends": [
+    1,
+    0.4
+   ],
+   "bend": 0.08,
+   "tint": [
+    0.9,
+    0.8,
+    0.62
+   ],
+   "fillOpacity": 0.45,
+   "cuticle": 0.05,
+   "texture": {
+    "kind": "dots",
+    "count": 50
+   },
+   "label": "Rounded shell without a tail spine",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 0.75,
+     "side": "both",
+     "count": 1,
+     "length": 0.75,
+     "joints": 3,
+     "angle": 60,
+     "beat": 3,
+     "sweep": 45,
+     "width": 1.4,
+     "label": "Branched rowing antennae"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.84,
+     "size": 0.08,
+     "color": [
+      0.08,
+      0.06,
+      0.08
+     ],
+     "label": "Compound eye"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.72,
+     "size": 0.04,
+     "color": [
+      0.1,
+      0.08,
+      0.08
+     ],
+     "label": "Small, square eyespot"
+    },
+    {
+     "kind": "gut",
+     "at": 0.1,
+     "span": 0.6,
+     "size": 0.07,
+     "color": [
+      0.4,
+      0.55,
+      0.25
+     ],
+     "label": "Gut full of green algae"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.25,
+     "offset": 0.4,
+     "span": 0.2,
+     "count": 5,
+     "size": 0.11,
+     "label": "Eggs in the brood pouch"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:S._vetulus_postabdomen.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Hannes Dahm"
+  }
+ }
+]
