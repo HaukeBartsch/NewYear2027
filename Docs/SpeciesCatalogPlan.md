@@ -595,6 +595,48 @@ Dropped:
 - *Vannella* and *Drepanomonas revoluta*: no free image.
 - *Fridericia bulbosa*: replaced by *F. ratzeli*, which has a free photo.
 
+**Batch 26 – famous microbes still missing (done, 21):**
+Textbook organisms that were not yet in the catalogue, chosen for fame and for a
+real place in the woods.
+- Bacteria: *Rhizobium leguminosarum*, *Azotobacter vinelandii*, the
+  bacterium-eating *Bdellovibrio bacteriovorus*, *Micrococcus luteus*,
+  *Escherichia coli* and the sunscreen cyanobacterium *Scytonema*.
+- Virus: tobacco mosaic virus, the first virus discovered.
+- Fungi and water moulds: *Phytophthora ramorum* (sudden oak death), the honey
+  fungus *Armillaria mellea*, *Neurospora crassa* and the dung fungus
+  *Sordaria fimicola*.
+- Pollen: spruce and lime.
+- Animals: the trunk worm *Stylaria lacustris*, the moss animal *Plumatella
+  repens*, the root-knot nematode *Meloidogyne hapla*, the tick *Ixodes
+  ricinus* (larva) and the springtail *Orchesella cincta*.
+- Protists: the bell-tree ciliate *Carchesium polypinum*, the suctorian
+  *Acineta tuberosa* and the giant sun animalcule *Actinosphaerium
+  eichhorni*.
+
+*Rhizobium*, *Bdellovibrio* and *E. coli* are marked "doubtful" in GBIF's
+backbone, a quirk of its bacterial sources; all three are validly named.
+`SpeciesGroup` now counts Bryozoa as small animals.
+
+Sheet: `Tools/species/26-famous-microbes-still-missing.json`.
+
+Dropped:
+- Beech pollen: no free micrograph.
+- *Mononchus*: no free image.
+
+**Still missing, for later batches:** *Saprolegnia*, *Sordaria*'s cousin
+*Chaetomium*, *Stachybotrys*, *Rhodotorula*, the chytrids *Rhizophydium* and
+*Synchytrium*, *Laccaria*, *Cladonia*, dandelion and plantain pollen, phage
+lambda, *Agrobacterium*, *Spirochaeta*, the worms *Nais*, *Dero* and *Tubifex*,
+*Stenostomum*, the nematodes *Plectus*, *Rhabditis*, *Dorylaimus* and
+*Globodera*, the springtail *Tomocerus*, midge and mosquito larvae, the
+water fleas *Bosmina* and *Simocephalus*, the ciliates *Campanella*,
+*Trichodina*, *Tokophrya*, *Urostyla* and *Trachelius*, more shell amoebae
+(*Plagiopyxis*, *Bullinularia*, *Sphenoderia*, *Tracheleuglypha*,
+*Paulinella*), the green algae *Hydrodictyon*, *Tetraspora*, *Cladophora*,
+*Draparnaldia* and *Dictyosphaerium*, *Batrachospermum*, and the
+cyanobacteria *Stigonema*, *Tolypothrix*, *Rivularia*, *Gloeotrichia*,
+*Phormidium* and *Cylindrospermum*.
+
 **Next steps to ~3000:**
 * Batches by group, each a sheet of 50–200 entries: testate amoebae, ciliates,
   flagellates, diatoms, desmids, rotifers, nematodes, mites, springtails.

@@ -62,7 +62,7 @@ nonisolated enum SpeciesGroup: String, CaseIterable, Identifiable, Sendable {
         ("ciliophora", .ciliates), ("ciliate", .ciliates),
         ("rotifera", .smallAnimals), ("tardigrada", .smallAnimals), ("nematoda", .smallAnimals),
         ("annelida", .smallAnimals), ("gastrotricha", .smallAnimals), ("platyhelminth", .smallAnimals),
-        ("mollusca", .smallAnimals), ("porifera", .smallAnimals), ("cnidaria", .smallAnimals),
+        ("mollusca", .smallAnimals), ("porifera", .smallAnimals), ("cnidaria", .smallAnimals), ("bryozoa", .smallAnimals),
         ("crustacea", .arthropods), ("arachnida", .arthropods), ("acari", .arthropods), ("collembola", .arthropods),
         ("protura", .arthropods), ("diplura", .arthropods), ("myriapoda", .arthropods), ("insecta", .arthropods),
     ]

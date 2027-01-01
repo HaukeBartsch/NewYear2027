@@ -1,0 +1,1830 @@
+[
+ {
+  "id": "rhizobium",
+  "title": "Clover nodule bacterium",
+  "icon": "🍀",
+  "latin": "Rhizobium leguminosarum",
+  "family": "Rhizobiaceae",
+  "group": "Alphaproteobacteria · bacterium",
+  "size": "cells 0.001–0.003 mm",
+  "fact": "Rhizobium swims to the roots of clover, vetch and other legumes, slips in through a root hair and makes the plant grow a little nodule for it. Inside, it turns nitrogen from the air into fertiliser and trades it for sugar – a deal that feeds the whole woodland floor.",
+  "radius": 9,
+  "abundance": {
+   "roots": 4,
+   "topsoil": 2,
+   "deepSoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 12
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.32,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.32,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.88,
+    0.84
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "label": "Rod-shaped cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "both",
+     "count": 2,
+     "length": 1.1,
+     "beat": 7,
+     "label": "Flagella round the cell"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.6,
+     "count": 3,
+     "size": 0.14,
+     "color": [
+      0.98,
+      0.96,
+      0.9
+     ],
+     "label": "Stored fat (PHB granules)"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Rhizobium_leguminosarum_-_Garth_Harwood_-_55058276.jpeg",
+   "license": "CC BY 4.0",
+   "artist": "Garth Harwood"
+  }
+ },
+ {
+  "id": "azotobacter",
+  "title": "Free nitrogen fixer",
+  "icon": "🫛",
+  "latin": "Azotobacter vinelandii",
+  "family": "Pseudomonadaceae",
+  "group": "Gammaproteobacteria · bacterium",
+  "size": "cells 0.002–0.005 mm",
+  "fact": "A big, round soil bacterium that fixes nitrogen from the air all on its own, without a plant partner. It breathes faster than almost any other living thing to keep oxygen away from its nitrogen-fixing enzyme, and it makes thick-walled cysts that survive drought.",
+  "radius": 12,
+  "abundance": {
+   "topsoil": 3,
+   "roots": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 8
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.16,
+   "label": "Plump cell in a slime capsule",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "both",
+     "count": 2,
+     "length": 0.9,
+     "beat": 6,
+     "label": "Flagella all round"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "span": 0.5,
+     "count": 4,
+     "size": 0.14,
+     "color": [
+      0.98,
+      0.96,
+      0.9
+     ],
+     "label": "Fat granules"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.6,
+     "count": 6,
+     "size": 0.05,
+     "color": [
+      0.7,
+      0.62,
+      0.45
+     ],
+     "label": "Nitrogenase – the nitrogen-fixing enzyme"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Azotobacter_cells.jpg",
+   "license": "Public domain",
+   "artist": "DAN H. JONES"
+  }
+ },
+ {
+  "id": "bdellovibrio",
+  "title": "Bacterium-eating bacterium",
+  "icon": "🗡️",
+  "latin": "Bdellovibrio bacteriovorus",
+  "family": "Bdellovibrionaceae",
+  "group": "Bdellovibrionota · bacterium",
+  "size": "cells 0.0002–0.0005 × 0.001 mm",
+  "fact": "One of the fastest swimmers for its size, Bdellovibrio rams into other bacteria, bores through their wall and settles inside. It eats its victim from within, grows into a long spiral, then splits into many new hunters that burst out.",
+  "radius": 8,
+  "abundance": {
+   "topsoil": 2,
+   "roots": 2,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 30
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.38,
+    0.42,
+    0.44,
+    0.44,
+    0.42,
+    0.38,
+    0.32,
+    0.26
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "bend": 0.35,
+   "tint": [
+    0.86,
+    0.86,
+    0.84
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.06,
+   "label": "Tiny comma-shaped cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 2.2,
+     "beat": 14,
+     "label": "One thick, sheathed flagellum"
+    },
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.15,
+     "width": 0.4,
+     "label": "Attack end with grappling hairs"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.2,
+     "color": [
+      0.7,
+      0.66,
+      0.6
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Slice_from_electron_cryotomogram_of_Bdellovibrio_bacteriovorus_cell.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Eikosi"
+  }
+ },
+ {
+  "id": "micrococcus",
+  "title": "Yellow sky coccus",
+  "icon": "🟡",
+  "latin": "Micrococcus luteus",
+  "family": "Micrococcaceae",
+  "group": "Actinomycetota · bacterium",
+  "size": "cells 0.001 mm, in fours",
+  "fact": "Bright yellow colonies of Micrococcus turn up on any dish left open to the air, and on skin, dust and soil. It survives drying out for years – cells have even been revived from amber – and it was the bacterium in which Fleming discovered lysozyme.",
+  "radius": 9,
+  "abundance": {
+   "air": 3,
+   "treetops": 1,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.96,
+    0.86,
+    0.4
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.12,
+   "label": "Round cells in a group of four",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.55,
+     "count": 4,
+     "size": 0.3,
+     "color": [
+      0.92,
+      0.76,
+      0.25
+     ],
+     "label": "Four cells – a tetrad"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Micrococcus_luteus_9756.jpeg",
+   "license": "Public domain",
+   "artist": "Photo Credit: Janice Carr\nContent Providers(s):\tCDC/ Janice Carr"
+  }
+ },
+ {
+  "id": "ecoli",
+  "title": "E. coli",
+  "icon": "🧫",
+  "latin": "Escherichia coli",
+  "family": "Enterobacteriaceae",
+  "group": "Gammaproteobacteria · bacterium",
+  "size": "cells 0.002 mm",
+  "fact": "The best-studied living thing of all. It lives in the guts of deer, badgers and people, and reaches the woods in droppings, surviving for a while in puddles and soil. Most of what we know about genes and how cells work was first worked out in E. coli.",
+  "radius": 9,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 20
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.32,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.32,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.84
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.08,
+   "label": "Rod-shaped cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0,
+     "side": "both",
+     "count": 3,
+     "length": 1.4,
+     "beat": 10,
+     "label": "Flagella that bundle up to push it along"
+    },
+    {
+     "kind": "bristles",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 10,
+     "length": 0.08,
+     "angle": 80,
+     "width": 0.2,
+     "label": "Pili – sticky hairs"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.2,
+     "color": [
+      0.7,
+      0.66,
+      0.62
+     ],
+     "label": "Nucleoid – its single, looped chromosome"
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.8,
+     "count": 10,
+     "size": 0.025,
+     "color": [
+      0.75,
+      0.72,
+      0.7
+     ],
+     "label": "Ribosomes"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Carbapenem-resistant_Escherichia_coli.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Huang J, Lv C, Li M, Rahman T, Chang YF, Guo X, Song Z, Zhao Y, Li Q, Ni P, Zhu Y."
+  }
+ },
+ {
+  "id": "tmv",
+  "title": "Tobacco mosaic virus",
+  "icon": "🚬",
+  "latin": "Tobacco mosaic virus",
+  "family": "Virgaviridae",
+  "group": "Plant virus · RNA virus",
+  "size": "0.0003 mm long",
+  "fact": "The first virus ever discovered, in 1892: something in the sap of mottled tobacco leaves passed through filters that stopped every bacterium. It is a stiff rod of 2,130 identical proteins spiralling round one RNA strand, and it survives for years in dead leaves and soil.",
+  "radius": 10,
+  "abundance": {
+   "ground": 2,
+   "stems": 1,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12
+   ],
+   "ends": [
+    0.1,
+    0.1
+   ],
+   "tint": [
+    0.86,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.03,
+   "texture": {
+    "kind": "striae",
+    "count": 30
+   },
+   "label": "Stiff rod of spiralling protein units",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.95,
+     "size": 0.03,
+     "color": [
+      0.6,
+      0.5,
+      0.65
+     ],
+     "label": "RNA strand running down the middle"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:TMV_virus_under_magnification.jpg",
+   "license": "Public domain",
+   "artist": "No machine-readable author provided. Chb assumed (based on copyright claims)."
+  }
+ },
+ {
+  "id": "phytophthora",
+  "title": "Sudden oak death",
+  "icon": "🥀",
+  "latin": "Phytophthora ramorum",
+  "family": "Peronosporaceae",
+  "group": "Oomycota · fungi-like water mould",
+  "size": "sporangia 0.02–0.08 mm",
+  "fact": "Not a true fungus but a water mould, whose name means 'plant destroyer'. Rain splash and wet soil carry its swimming spores from leaf to bark, where it kills oaks, larches and many other trees. Its lemon-shaped sporangia release the swimmers when wet.",
+  "radius": 24,
+  "abundance": {
+   "stems": 2,
+   "ground": 2,
+   "topsoil": 1,
+   "branches": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.15,
+    0.4,
+    0.56,
+    0.64,
+    0.66,
+    0.64,
+    0.56,
+    0.38,
+    0.12
+   ],
+   "ends": [
+    0.5,
+    0.3
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.5,
+   "label": "Lemon-shaped sporangium",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.8,
+     "beat": 0.02,
+     "width": 0.3,
+     "label": "Stalk (sporangiophore)"
+    },
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.12,
+     "beat": 0.02,
+     "width": 0.5,
+     "label": "Cap where the swimmers get out"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.6,
+     "count": 8,
+     "size": 0.16,
+     "color": [
+      0.82,
+      0.82,
+      0.74
+     ],
+     "label": "Swimming spores forming inside"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Phythophthora_ramorum_UGA5202007.png",
+   "license": "CC BY 3.0 us",
+   "artist": "Jeffrey W. Lotz, Florida Department of Agriculture and Consumer Services, Bugwood.org"
+  }
+ },
+ {
+  "id": "armillaria",
+  "title": "Honey fungus",
+  "icon": "🍯",
+  "latin": "Armillaria mellea",
+  "family": "Physalacriaceae",
+  "group": "Fungi · Basidiomycota",
+  "size": "spores 0.007–0.009 mm",
+  "fact": "One of the largest living things on Earth: one honey fungus in Oregon covers nearly 10 square kilometres. It spreads underground through black 'bootlaces' (rhizomorphs) that glow faintly in the dark, and rots tree roots. Above ground it makes clusters of honey-coloured mushrooms.",
+  "radius": 10,
+  "abundance": {
+   "roots": 3,
+   "topsoil": 2,
+   "deepSoil": 1,
+   "stems": 1,
+   "air": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.65,
+    0.63,
+    0.58,
+    0.48,
+    0.34
+   ],
+   "ends": [
+    1,
+    0.5
+   ],
+   "tint": [
+    0.96,
+    0.94,
+    0.88
+   ],
+   "fillOpacity": 0.5,
+   "label": "Smooth, oval basidiospore",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0.95,
+     "side": "left",
+     "count": 1,
+     "length": 0.15,
+     "width": 0.4,
+     "label": "Little peg where it sat on the gill"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "size": 0.3,
+     "color": [
+      0.96,
+      0.92,
+      0.75
+     ],
+     "label": "Oil droplet"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:1955._Pseudohylesinus_grandis_egg_galleries_on_wood_of_Pacific_silver_fir_and_mycelium_of_Armillaria_mellea._Baker_River_District,_Mt._Baker_National_Forest._Washington._(34741043491).jpg",
+   "license": "Public domain",
+   "artist": "R6, State &amp; Private Forestry, Forest Health Protection"
+  }
+ },
+ {
+  "id": "neurospora",
+  "title": "Orange fire mould",
+  "icon": "🔥",
+  "latin": "Neurospora crassa",
+  "family": "Sordariaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "asci 0.1–0.15 mm",
+  "fact": "Neurospora covers burnt wood with orange fluff after forest fires – its spores wake up with heat. Scientists used it to prove that each gene makes one enzyme (a Nobel Prize in 1958). In its sacs (asci) eight spores lie in a row, in the order the chromosomes split.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2,
+   "stems": 1,
+   "air": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.18,
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.18,
+    0.14
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.94,
+    0.9,
+    0.82
+   ],
+   "fillOpacity": 0.4,
+   "label": "Long spore sac (ascus)",
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.85,
+     "count": 8,
+     "size": 0.15,
+     "color": [
+      0.3,
+      0.26,
+      0.22
+     ],
+     "label": "Eight spores in a row"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Neurospora_crassahyphae.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Roland Gromes"
+  }
+ },
+ {
+  "id": "sordaria",
+  "title": "Dung cannon fungus",
+  "icon": "💩",
+  "latin": "Sordaria fimicola",
+  "family": "Sordariaceae",
+  "group": "Fungi · Ascomycota",
+  "size": "flask 0.3–0.5 mm, spores 0.02 mm",
+  "fact": "A fungus of deer and rabbit droppings. Its dark, flask-shaped fruiting body aims at the light and shoots its spores out of the neck, so they land on fresh grass and get eaten by the next grazer.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.55,
+    0.78,
+    0.86,
+    0.86,
+    0.8,
+    0.6,
+    0.35,
+    0.18,
+    0.15
+   ],
+   "ends": [
+    1,
+    0.5
+   ],
+   "tint": [
+    0.3,
+    0.27,
+    0.24
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.08,
+   "label": "Dark, flask-shaped fruiting body (perithecium)",
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": -0.5,
+     "side": "both",
+     "span": 0.5,
+     "count": 4,
+     "length": 0.2,
+     "angle": 60,
+     "width": 0.3,
+     "label": "Hairs anchoring it in the dung"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": -0.2,
+     "span": 0.5,
+     "count": 8,
+     "size": 0.12,
+     "color": [
+      0.15,
+      0.13,
+      0.12
+     ],
+     "label": "Spore sacs with eight black spores each"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Asci_of_Sordaria_fimicola.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "CarmelitaLevin"
+  }
+ },
+ {
+  "id": "sprucepollen",
+  "title": "Spruce pollen",
+  "icon": "🌲",
+  "latin": "Picea abies",
+  "family": "Pinaceae",
+  "group": "Pollen grain · Norway spruce",
+  "size": "70–110 µm",
+  "fact": "One of the biggest pollen grains in the woods, with two air sacs like Mickey Mouse ears that help it float far on the wind. Spruce pollen settles in lakes and bogs, where it lasts for thousands of years and tells scientists which trees once grew there.",
+  "radius": 40,
+  "abundance": {
+   "air": 3,
+   "treetops": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "food"
+  },
+  "anatomy": {
+   "profile": [
+    0.6,
+    0.72,
+    0.78,
+    0.8,
+    0.8,
+    0.8,
+    0.78,
+    0.72,
+    0.6
+   ],
+   "tint": [
+    0.92,
+    0.86,
+    0.6
+   ],
+   "fillOpacity": 0.65,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "dots",
+    "count": 30
+   },
+   "label": "Body of the grain",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.7,
+     "side": "left",
+     "count": 1,
+     "length": 0.55,
+     "beat": 0.01,
+     "width": 2.0,
+     "label": "Two air sacs that help it float"
+    },
+    {
+     "kind": "lobe",
+     "at": -0.7,
+     "side": "left",
+     "count": 1,
+     "length": 0.55,
+     "beat": 0.01,
+     "width": 2.0
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.5,
+     "count": 8,
+     "size": 0.05,
+     "color": [
+      0.75,
+      0.62,
+      0.25
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:2015-05-08_01_Fichtenpollen.png",
+   "license": "CC BY-SA 4.0",
+   "artist": "Martin D. Adamiker"
+  }
+ },
+ {
+  "id": "limepollen",
+  "title": "Lime pollen",
+  "icon": "💛",
+  "latin": "Tilia cordata",
+  "family": "Malvaceae",
+  "group": "Pollen grain · small-leaved lime",
+  "size": "25–35 µm",
+  "fact": "Lime trees flower in July, humming with bees, but much of their pollen still drifts on the air. The grains are flattened, with three pores set in thickened rims, each like a little crater.",
+  "radius": 19,
+  "abundance": {
+   "air": 2,
+   "treetops": 2,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "food"
+  },
+  "anatomy": {
+   "profile": [
+    0.6,
+    0.78,
+    0.86,
+    0.9,
+    0.9,
+    0.9,
+    0.86,
+    0.78,
+    0.6
+   ],
+   "tint": [
+    0.92,
+    0.88,
+    0.62
+   ],
+   "fillOpacity": 0.65,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "dots",
+    "count": 60
+   },
+   "label": "Flattened, finely netted grain",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.12,
+     "beat": 0.01,
+     "width": 1.2,
+     "label": "Three pores in thick rims"
+    },
+    {
+     "kind": "lobe",
+     "at": -0.5,
+     "side": "both",
+     "count": 1,
+     "length": 0.12,
+     "beat": 0.01,
+     "width": 1.2
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.5,
+     "count": 8,
+     "size": 0.05,
+     "color": [
+      0.75,
+      0.62,
+      0.25
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Tilia_cordata_pollen.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Ittybittykittycommittee"
+  }
+ },
+ {
+  "id": "stylaria",
+  "title": "Trunk worm",
+  "icon": "🐘",
+  "latin": "Stylaria lacustris",
+  "family": "Naididae",
+  "group": "Annelida · naidid worm",
+  "size": "0.5–1.5 cm",
+  "fact": "A see-through freshwater worm with a long 'trunk' on its head and a pair of dark eyes. It lives among plants in woodland ponds and multiplies by budding: a chain of new worms grows at its tail end before breaking off.",
+  "radius": 150,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 6,
+   "gait": "plodding",
+   "menu": [
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.07,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.06
+   ],
+   "ends": [
+    0.5,
+    0.3
+   ],
+   "segments": 20,
+   "segmentDepth": 0.02,
+   "bend": 0.2,
+   "tint": [
+    0.94,
+    0.92,
+    0.86
+   ],
+   "fillOpacity": 0.4,
+   "label": "Long, see-through body",
+   "motion": {
+    "undulation": 0.3,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "tentacle",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.25,
+     "beat": 1,
+     "sweep": 20,
+     "width": 0.3,
+     "label": "Long trunk (proboscis)"
+    },
+    {
+     "kind": "bristles",
+     "at": 0,
+     "side": "both",
+     "span": 0.85,
+     "count": 14,
+     "length": 0.08,
+     "angle": 70,
+     "width": 0.3,
+     "label": "Long hair-like bristles"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.9,
+     "offset": 0.5,
+     "size": 0.03,
+     "color": [
+      0.15,
+      0.1,
+      0.1
+     ],
+     "label": "Two dark eyes"
+    },
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.75,
+     "size": 0.04,
+     "color": [
+      0.7,
+      0.6,
+      0.4
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6151999410",
+   "license": "CC0",
+   "artist": "David Tempelman"
+  }
+ },
+ {
+  "id": "plumatella",
+  "title": "Moss animal",
+  "icon": "🪶",
+  "latin": "Plumatella repens",
+  "family": "Plumatellidae",
+  "group": "Bryozoa · moss animal",
+  "size": "polyps 1–2 mm, statoblasts 0.3 mm",
+  "fact": "Colonies of tiny animals living in branching tubes on sunken twigs in ponds. Each pokes out a horseshoe-shaped crown of tentacles to filter food. In autumn they make statoblasts – hard, button-shaped buds that survive winter and drying, and even travel on ducks' feet.",
+  "radius": 80,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.12,
+    0.13,
+    0.14,
+    0.14,
+    0.15,
+    0.16,
+    0.18,
+    0.2
+   ],
+   "ends": [
+    0.4,
+    1
+   ],
+   "tint": [
+    0.86,
+    0.8,
+    0.66
+   ],
+   "fillOpacity": 0.55,
+   "label": "Tube of the colony",
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "count": 14,
+     "length": 0.45,
+     "beat": 0.6,
+     "width": 0.5,
+     "label": "Horseshoe crown of tentacles"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0.2,
+     "span": 0.4,
+     "size": 0.08,
+     "color": [
+      0.7,
+      0.6,
+      0.4
+     ],
+     "label": "U-shaped gut"
+    },
+    {
+     "kind": "storageCells",
+     "at": -0.5,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.12,
+     "color": [
+      0.45,
+      0.35,
+      0.22
+     ],
+     "label": "Statoblasts – winter buds"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4416718649",
+   "license": "CC BY 4.0",
+   "artist": "Igor Shelpiakov"
+  }
+ },
+ {
+  "id": "meloidogyne",
+  "title": "Root-knot nematode",
+  "icon": "🪢",
+  "latin": "Meloidogyne hapla",
+  "family": "Meloidogynidae",
+  "group": "Nematoda · root parasite",
+  "size": "juveniles 0.4 mm, females 0.5–1 mm",
+  "fact": "Tiny worm larvae hunt through the soil for a root tip, pierce it with a needle-like stylet and settle inside. There the female swells into a pearly, pear-shaped sac, makes the root grow a knot around her, and lays hundreds of eggs into a jelly.",
+  "radius": 70,
+  "abundance": {
+   "roots": 4,
+   "topsoil": 1,
+   "deepSoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.25,
+    0.5,
+    0.68,
+    0.78,
+    0.8,
+    0.75,
+    0.6,
+    0.35,
+    0.12
+   ],
+   "ends": [
+    1,
+    0.3
+   ],
+   "tint": [
+    0.96,
+    0.95,
+    0.9
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.06,
+   "label": "Swollen, pear-shaped female",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.1,
+     "width": 0.3,
+     "label": "Stylet – a hollow needle for feeding"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eggs",
+     "at": -0.2,
+     "span": 0.5,
+     "count": 10,
+     "size": 0.08,
+     "label": "Eggs"
+    },
+    {
+     "kind": "gut",
+     "at": 0.5,
+     "span": 0.2,
+     "size": 0.06,
+     "color": [
+      0.75,
+      0.7,
+      0.55
+     ],
+     "label": "Muscular pump to suck root cells"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Meloidogyne_(10.3897-zookeys.643.11266)_Figure_2.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Topalović O, Moore JF, Janssen T, Bert W, Karssen G (2017) An early record of Meloidogyne fallax from Ireland. ZooKeys 643: 33-52. https://doi.org/10.3897/zookeys.643.11266"
+  }
+ },
+ {
+  "id": "ixodes",
+  "title": "Castor bean tick (larva)",
+  "icon": "🕷️",
+  "latin": "Ixodes ricinus",
+  "family": "Ixodidae",
+  "group": "Arachnida · Acari · tick",
+  "size": "larvae 0.5–0.8 mm",
+  "fact": "Tick larvae have only six legs and are smaller than a poppy seed. They wait on low plants with their front legs stretched out – 'questing' – and grab a passing mouse or lizard. They smell their host with a pit on their front legs, and take years and three blood meals to grow up.",
+  "radius": 60,
+  "abundance": {
+   "ground": 3,
+   "stems": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 4
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.66,
+    0.74,
+    0.78,
+    0.78,
+    0.74,
+    0.6,
+    0.3,
+    0.18
+   ],
+   "ends": [
+    1,
+    0.6
+   ],
+   "tint": [
+    0.62,
+    0.48,
+    0.36
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.08,
+   "label": "Flat, oval body",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.35,
+     "side": "both",
+     "span": 0.3,
+     "count": 3,
+     "length": 0.55,
+     "joints": 4,
+     "beat": 1.2,
+     "sweep": 20,
+     "claws": 2,
+     "label": "Six legs – larvae have only three pairs"
+    },
+    {
+     "kind": "antenna",
+     "at": 0.95,
+     "side": "both",
+     "count": 1,
+     "length": 0.25,
+     "joints": 2,
+     "angle": 20,
+     "beat": 0.5,
+     "sweep": 10,
+     "label": "Palps around the barbed mouthparts"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": -0.1,
+     "span": 0.5,
+     "size": 0.12,
+     "color": [
+      0.45,
+      0.2,
+      0.15
+     ],
+     "label": "Gut, swelling with blood after a meal"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0.45,
+     "span": 0.2,
+     "count": 1,
+     "size": 0.2,
+     "color": [
+      0.4,
+      0.3,
+      0.22
+     ],
+     "label": "Hard shield (scutum)"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6147273871",
+   "license": "CC BY 4.0",
+   "artist": "Adrien Nouailhane"
+  }
+ },
+ {
+  "id": "orchesella",
+  "title": "Banded springtail",
+  "icon": "🦓",
+  "latin": "Orchesella cincta",
+  "family": "Orchesellidae",
+  "group": "Collembola · springtail",
+  "size": "3–5 mm",
+  "fact": "One of the most common large springtails on tree bark and in leaf litter, easy to spot by its dark band and long, hairy antennae. Like all springtails it flicks a fork under its tail to catapult itself away from danger.",
+  "radius": 120,
+  "abundance": {
+   "stems": 3,
+   "branches": 2,
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 10,
+   "defence": "jump"
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.15,
+    0.17,
+    0.18,
+    0.2,
+    0.2,
+    0.19,
+    0.18,
+    0.15
+   ],
+   "ends": [
+    0.8,
+    0.8
+   ],
+   "segments": 9,
+   "segmentDepth": 0.05,
+   "tint": [
+    0.62,
+    0.52,
+    0.32
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.05,
+   "texture": {
+    "kind": "dots",
+    "count": 50
+   },
+   "label": "Long, hairy body with a dark band",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.7,
+     "joints": 6,
+     "angle": 30,
+     "beat": 1.5,
+     "sweep": 15,
+     "label": "Long, hairy antennae"
+    },
+    {
+     "kind": "leg",
+     "at": 0.45,
+     "side": "both",
+     "span": 0.18,
+     "count": 3,
+     "length": 0.4,
+     "joints": 4,
+     "beat": 3,
+     "sweep": 25,
+     "claws": 1,
+     "label": "Six legs"
+    },
+    {
+     "kind": "toes",
+     "at": -0.9,
+     "side": "axial",
+     "count": 2,
+     "length": 0.35,
+     "angle": 15,
+     "label": "Springing fork (furca)"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0.1,
+     "span": 0.15,
+     "count": 2,
+     "size": 0.15,
+     "color": [
+      0.2,
+      0.16,
+      0.12
+     ],
+     "label": "Dark band"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.9,
+     "offset": 0.5,
+     "size": 0.04,
+     "color": [
+      0.1,
+      0.08,
+      0.08
+     ],
+     "label": "Eye patches"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5938106829",
+   "license": "CC BY-SA 4.0",
+   "artist": "Lucas Benaiche"
+  }
+ },
+ {
+  "id": "carchesium",
+  "title": "Bell-tree ciliate",
+  "icon": "🌲",
+  "latin": "Carchesium polypinum",
+  "family": "Vorticellidae",
+  "group": "Ciliophora · peritrich",
+  "size": "colonies 1–3 mm, bells 0.1 mm",
+  "fact": "A tree of Vorticella-like bells on branching stalks. Each stalk has its own spring-like muscle, so when touched each branch snaps back separately – unlike its cousin Zoothamnium, whose whole colony jerks at once.",
+  "radius": 120,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.04,
+    0.04,
+    0.04,
+    0.04,
+    0.05,
+    0.2,
+    0.4,
+    0.55,
+    0.5
+   ],
+   "ends": [
+    0.3,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.5,
+   "label": "Branching stalk of a colony",
+   "motion": {
+    "contraction": 0.3,
+    "contractionPeriod": 4
+   },
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.5,
+     "side": "both",
+     "count": 2,
+     "length": 0.28,
+     "beat": 0.05,
+     "width": 0.6,
+     "label": "More bells on side branches"
+    },
+    {
+     "kind": "corona",
+     "at": 1,
+     "count": 14,
+     "length": 0.15,
+     "beat": 6,
+     "width": 0.6,
+     "label": "Ring of mouth cilia"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.75,
+     "size": 0.12,
+     "label": "C-shaped macronucleus"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": -0.4,
+     "span": 0.9,
+     "size": 0.02,
+     "color": [
+      0.6,
+      0.6,
+      0.55
+     ],
+     "label": "Spring-like muscle in each stalk"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Haeckel_Ciliata.jpg",
+   "license": "Public domain",
+   "artist": "Ernst Haeckel"
+  }
+ },
+ {
+  "id": "acineta",
+  "title": "Sucking ciliate",
+  "icon": "🥤",
+  "latin": "Acineta tuberosa",
+  "family": "Acinetidae",
+  "group": "Ciliophora · suctorian",
+  "size": "0.05–0.15 mm",
+  "fact": "A ciliate without cilia as an adult. It sits on a stalk inside a little cup and holds out bunches of sticky, knobbed tentacles. Prey that bumps into them sticks fast and is sucked dry through the tentacles like through straws.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.1,
+    0.25,
+    0.5,
+    0.65,
+    0.7,
+    0.7,
+    0.65,
+    0.55
+   ],
+   "ends": [
+    0.3,
+    0.6
+   ],
+   "tint": [
+    0.88,
+    0.86,
+    0.78
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.08,
+   "label": "Body in a cup (lorica) on a stalk",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 0.9,
+     "side": "left",
+     "count": 6,
+     "length": 0.6,
+     "beat": 0.2,
+     "label": "Knobbed sucking tentacles"
+    },
+    {
+     "kind": "filopodia",
+     "at": 0.9,
+     "side": "right",
+     "count": 6,
+     "length": 0.6,
+     "beat": 0.2
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.3,
+     "size": 0.22
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.6,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:FMIB_40878_Acineta_tuberosa.jpeg",
+   "license": "Public domain",
+   "artist": "Gary N. Calkins"
+  }
+ },
+ {
+  "id": "actinosphaerium",
+  "title": "Giant sun animalcule",
+  "icon": "☀️",
+  "latin": "Actinosphaerium eichhorni",
+  "family": "Actinosphaeriidae",
+  "group": "Heliozoa · sun animalcule",
+  "size": "0.2–1 mm",
+  "fact": "A giant among the sun animalcules, visible as a white dot to the naked eye. Hundreds of stiff, glassy rays stick out all round; ciliates, rotifers and even small worms that touch them are caught and slowly drawn into its foamy, many-nucleate body.",
+  "radius": 90,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.92,
+    0.92,
+    0.86
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "dots",
+    "count": 80
+   },
+   "label": "Foamy body full of bubbles",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 24,
+     "length": 0.6,
+     "width": 0.15,
+     "label": "Stiff, glassy rays (axopodia)"
+    },
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.6,
+     "width": 0.15
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.6,
+     "width": 0.15
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.5,
+     "count": 20,
+     "size": 0.04,
+     "color": [
+      0.6,
+      0.56,
+      0.62
+     ],
+     "label": "Hundreds of nuclei"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0,
+     "span": 0.5,
+     "count": 4,
+     "size": 0.12,
+     "label": "Caught prey"
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.7,
+     "offset": 0.7,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Actinosphaerium_eichhorni_Ehrbg_1918.jpg",
+   "license": "CC0",
+   "artist": "Alfred Edmund Brehm"
+  }
+ },
+ {
+  "id": "scytonema",
+  "title": "Sunscreen cyanobacterium",
+  "icon": "🟫",
+  "latin": "Scytonema",
+  "family": "Scytonemataceae",
+  "group": "Cyanobacterium · filament",
+  "size": "threads 0.01–0.02 mm wide",
+  "fact": "Scytonema forms dark felt on bark, stones and bare soil. Its threads are wrapped in brown sheaths coloured by scytonemin, a natural sunscreen so good that it is studied for suncream. The threads branch in pairs where they break through the sheath.",
+  "radius": 70,
+  "abundance": {
+   "stems": 2,
+   "ground": 2,
+   "branches": 1,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 0
+  },
+  "anatomy": {
+   "profile": [
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.14
+   ],
+   "ends": [
+    0.5,
+    0.5
+   ],
+   "segments": 12,
+   "segmentDepth": 0.02,
+   "tint": [
+    0.62,
+    0.5,
+    0.32
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.1,
+   "label": "Thread of cells in a brown sheath",
+   "appendages": [
+    {
+     "kind": "lobe",
+     "at": 0.1,
+     "side": "both",
+     "count": 1,
+     "length": 0.3,
+     "beat": 0.02,
+     "width": 0.25,
+     "label": "False branches – breaking out in pairs"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.9,
+     "count": 12,
+     "size": 0.1,
+     "color": [
+      0.35,
+      0.48,
+      0.4
+     ],
+     "label": "Blue-green cells"
+    },
+    {
+     "kind": "storageCells",
+     "at": -0.5,
+     "size": 0.12,
+     "count": 1,
+     "color": [
+      0.85,
+      0.8,
+      0.5
+     ],
+     "label": "Heterocyst – fixes nitrogen"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Cyanobacteriabranchedforms026_Scytonema.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Pentecost, Allan [Artist] (2016) Diagnostic Drawing: Cyanobacteria - unicellular and colonial [image] Freshwater Biological Association."
+  }
+ }
+]
