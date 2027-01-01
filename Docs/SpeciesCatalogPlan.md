@@ -705,6 +705,56 @@ Sheet: `Tools/species/28-well-known-protists-algae-and-cyanobacteria.json`.
 Dropped:
 - *Urostyla grandis* and *Tracheleuglypha dentata*: no free image.
 
+**Batch 29 – more flagellates and amoebae (done, 29):**
+These were the two smallest protist groups. Flagellates go from 30 to 45 and
+amoebae from 40 to 54.
+- Green euglenoids:
+  - *Euglena viridis*
+  - *Lepocinclis acus* and *L. oxyuris*
+  - *Phacus longicauda*
+  - *Monomorphina pyrum*
+  - *Trachelomonas hispida* and *T. volvocina*
+- Colourless euglenoids: *Heteronema acus*, *Menoidium pellucidum*,
+  *Anisonema acinus*, *Urceolus cyclostomus* and *Ploeotia*.
+- Other flagellates: *Paraphysomonas*, *Bicosoeca petiolata* and the
+  cryptomonad *Chroomonas*.
+- Shell amoebae:
+  - *Difflugia corona*
+  - *Arcella discoides*
+  - *Cyclopyxis eurystoma*
+  - *Trigonopyxis arcula*
+  - *Nebela* (*Apodera*) *vas*
+  - *Microchlamys patella*
+  - *Heleopera petricola*
+  - the alga-farming *Archerella flavum*
+  - *Hyalosphenia elegans*
+- Naked and sun amoebae: *Vermamoeba vermiformis* and *Pompholyxophrys
+  punicea*.
+- Slime moulds of dead wood: *Fuligo septica*, *Stemonitis fusca* and
+  *Lycogala epidendrum*, drawn as spores or fruiting bodies.
+
+Sheet: `Tools/species/29-more-flagellates-and-amoebae.json`.
+
+Dropped, because there is no free image:
+- *Distigma proteus*
+- *Strombomonas verrucosa*
+- *Rhabdomonas incurva*
+- *Thaumatomonas*
+- *Vannella*
+- *Saccamoeba limax*
+- *Vahlkampfia*: the only image is a generic amoeba
+- *Polysphondylium violaceum*
+- *Euglypha ciliata*
+- *Pontigulasia*
+
+Dropped, because the name is doubtful or missing in GBIF:
+- *Hexamita inflata*
+- *Katablepharis ovalis*
+- *Dinema griseolum*
+- *Leptomyxa reticulata*
+- *Arachnula impatiens*
+- *Heteromita globosa*
+
 **Next steps to ~3000:**
 * Batches by group, each a sheet of 50–200 entries: testate amoebae, ciliates,
   flagellates, diatoms, desmids, rotifers, nematodes, mites, springtails.

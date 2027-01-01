@@ -1,0 +1,2473 @@
+[
+ {
+  "id": "euglenaviridis",
+  "title": "Green star euglena",
+  "icon": "⭐",
+  "latin": "Euglena viridis",
+  "family": "Euglenaceae",
+  "group": "Euglenozoa · euglenoid",
+  "size": "0.04–0.065 mm",
+  "fact": "The Euglena that turns puddles, cattle troughs and muddy ruts bright green. Its chloroplasts are arranged like a star around a central pyrenoid, and it squirms and changes shape as it swims towards the light, steered by its red eyespot.",
+  "radius": 14,
+  "abundance": {
+   "ground": 3,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 16
+  },
+  "anatomy": {
+   "profile": [
+    0.02,
+    0.1,
+    0.18,
+    0.24,
+    0.28,
+    0.3,
+    0.28,
+    0.22,
+    0.12
+   ],
+   "tint": [
+    0.78,
+    0.9,
+    0.66
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "ribs",
+    "count": 10,
+    "twist": 0.6
+   },
+   "label": "Spindle-shaped, squirming cell",
+   "motion": {
+    "metaboly": 0.3,
+    "frequency": 0.8,
+    "rocking": 6
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 1.0,
+     "beat": 3,
+     "label": "Flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.35,
+     "count": 10,
+     "size": 0.09,
+     "color": [
+      0.35,
+      0.62,
+      0.28
+     ],
+     "label": "Chloroplasts arranged like a star"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "count": 1,
+     "size": 0.08,
+     "label": "Central pyrenoid"
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.8,
+     "size": 0.06,
+     "label": "Red eyespot"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.45,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Encyclopedic_Dictionary_b7_018-0_No11_Euglena_viridis.jpg",
+   "license": "Public domain",
+   "artist": "painter from Brockhaus and Efron Encyclopedic Dictionary"
+  }
+ },
+ {
+  "id": "lepocinclisacus",
+  "title": "Needle euglenoid",
+  "icon": "🪡",
+  "latin": "Lepocinclis acus",
+  "family": "Phacaceae",
+  "group": "Euglenozoa · euglenoid",
+  "size": "0.1–0.2 mm",
+  "fact": "A long, stiff green needle with a sharp, colourless tail. Unlike Euglena it hardly bends; it glides in straight lines through pond water and puddles, packed with small disc-shaped chloroplasts and two long grains of stored starch.",
+  "radius": 26,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.0,
+    0.02,
+    0.06,
+    0.09,
+    0.1,
+    0.1,
+    0.1,
+    0.09,
+    0.06
+   ],
+   "ends": [
+    0.2,
+    0.8
+   ],
+   "tint": [
+    0.78,
+    0.9,
+    0.66
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "ribs",
+    "count": 8,
+    "twist": 0.3
+   },
+   "label": "Long, stiff needle with a spiral-striped skin",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 0.4,
+     "beat": 3,
+     "label": "Short flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0.1,
+     "span": 0.7,
+     "count": 16,
+     "size": 0.05,
+     "color": [
+      0.35,
+      0.62,
+      0.28
+     ],
+     "label": "Many small chloroplasts"
+    },
+    {
+     "kind": "crystals",
+     "at": 0.1,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.12,
+     "color": [
+      0.94,
+      0.94,
+      0.9
+     ],
+     "label": "Two long paramylon rods (stored starch)"
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.88,
+     "size": 0.04
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_7-10_Euglena_acus_var_hyalina_cropped.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Sándor Bancsó"
+  }
+ },
+ {
+  "id": "trachelomonashispida",
+  "title": "Bristly vase euglenoid",
+  "icon": "🏺",
+  "latin": "Trachelomonas hispida",
+  "family": "Euglenaceae",
+  "group": "Euglenozoa · euglenoid",
+  "size": "0.02–0.04 mm",
+  "fact": "A green euglenoid that lives in a little oval house (lorica) covered in short spines, coloured rust-brown by iron and manganese from the water. Only its flagellum pokes out through a collar at the front; inside, the cell turns round freely.",
+  "radius": 12,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "tint": [
+    0.72,
+    0.52,
+    0.32
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.12,
+   "texture": {
+    "kind": "dots",
+    "count": 40
+   },
+   "label": "Rust-brown, spiny shell (lorica)",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 10,
+     "length": 0.08,
+     "width": 0.3,
+     "label": "Short spines all over"
+    },
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.08,
+     "beat": 0.01,
+     "width": 0.35,
+     "label": "Collar"
+    },
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 1.3,
+     "beat": 3,
+     "label": "Flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.6,
+     "count": 8,
+     "size": 0.1,
+     "color": [
+      0.35,
+      0.62,
+      0.28
+     ]
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.6,
+     "size": 0.06
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6398564871",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "heteronema",
+  "title": "Needle-nosed hunter",
+  "icon": "🏹",
+  "latin": "Heteronema acus",
+  "family": "Heteronematidae",
+  "group": "Euglenozoa · colourless euglenoid",
+  "size": "0.04–0.07 mm",
+  "fact": "A colourless euglenoid that crawls over the mud with a long front flagellum held stiffly ahead, while a second one trails behind. It hunts other flagellates and small algae, swallowing them through a rod-stiffened mouth.",
+  "radius": 15,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.03,
+    0.1,
+    0.18,
+    0.24,
+    0.26,
+    0.24,
+    0.18,
+    0.1,
+    0.04
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "ribs",
+    "count": 10,
+    "twist": 0.5
+   },
+   "label": "Colourless, spindle-shaped cell",
+   "motion": {
+    "metaboly": 0.2,
+    "frequency": 0.6
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 1.3,
+     "beat": 1.5,
+     "width": 1.3,
+     "label": "Front flagellum, held stiffly ahead"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.9,
+     "side": "right",
+     "length": 0.8,
+     "beat": 1,
+     "label": "Trailing flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "foodVacuoles",
+     "at": -0.1,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.09,
+     "label": "Swallowed algae"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.1,
+     "size": 0.1
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.7,
+     "count": 14,
+     "size": 0.015,
+     "color": [
+      0.92,
+      0.92,
+      0.88
+     ],
+     "label": "Paramylon grains"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4921476064",
+   "license": "CC BY 4.0",
+   "artist": "crseaquist"
+  }
+ },
+ {
+  "id": "menoidium",
+  "title": "Crescent euglenoid",
+  "icon": "🌙",
+  "latin": "Menoidium pellucidum",
+  "family": "Rhabdomonadaceae",
+  "group": "Euglenozoa · colourless euglenoid",
+  "size": "0.03–0.06 mm",
+  "fact": "A stiff, clear crescent moon that swims rocking through rotting leaf water, pulled by a single flagellum. It lives on dissolved food from decay and stores it as big, ring-shaped paramylon grains.",
+  "radius": 13,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.02,
+    0.12,
+    0.2,
+    0.25,
+    0.27,
+    0.25,
+    0.2,
+    0.13,
+    0.08
+   ],
+   "ends": [
+    0.5,
+    0.8
+   ],
+   "bend": 0.45,
+   "tint": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.5,
+   "label": "Stiff, crescent-shaped cell",
+   "motion": {
+    "rocking": 12,
+    "frequency": 1
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 1.1,
+     "beat": 3,
+     "label": "Single flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "crystals",
+     "at": -0.1,
+     "span": 0.5,
+     "count": 3,
+     "size": 0.12,
+     "color": [
+      0.96,
+      0.96,
+      0.92
+     ],
+     "label": "Ring-shaped paramylon grains"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.35,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6422410479",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "anisonema",
+  "title": "Skipping euglenoid",
+  "icon": "🛷",
+  "latin": "Anisonema acinus",
+  "family": "Anisonemidae",
+  "group": "Euglenozoa · colourless euglenoid",
+  "size": "0.02–0.04 mm",
+  "fact": "A flat, oval, colourless euglenoid that glides over the mud on a short front flagellum while dragging a long, thick one behind like an anchor. Every now and then the rear flagellum jerks and the cell skips backwards.",
+  "radius": 11,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.65,
+    0.66,
+    0.65,
+    0.62,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "tint": [
+    0.92,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "striae",
+    "count": 8
+   },
+   "label": "Flat, oval, stiff cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 0.9,
+     "beat": 3,
+     "label": "Front flagellum"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.6,
+     "side": "right",
+     "length": 1.8,
+     "beat": 0.5,
+     "width": 1.5,
+     "label": "Long trailing flagellum that jerks it backwards"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.2,
+     "size": 0.14
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.6,
+     "offset": 0.4,
+     "size": 0.1
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0,
+     "span": 0.4,
+     "count": 2,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4600052189",
+   "license": "CC0",
+   "artist": "David Bird"
+  }
+ },
+ {
+  "id": "urceolus",
+  "title": "Jug euglenoid",
+  "icon": "🫖",
+  "latin": "Urceolus cyclostomus",
+  "family": "Urceolaceae",
+  "group": "Euglenozoa · colourless euglenoid",
+  "size": "0.03–0.06 mm",
+  "fact": "Shaped like a jug with a flared, round mouth. The single flagellum comes out of the mouth and points forward, and the jug slowly creeps over the bottom of ponds and ditches, swallowing bacteria and small algae.",
+  "radius": 13,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 6
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.45,
+    0.58,
+    0.62,
+    0.58,
+    0.45,
+    0.3,
+    0.3,
+    0.42
+   ],
+   "ends": [
+    1,
+    0.3
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "ribs",
+    "count": 8,
+    "twist": 0.4
+   },
+   "label": "Jug-shaped cell with a spiral-striped skin",
+   "motion": {
+    "metaboly": 0.1,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 1.1,
+     "beat": 2,
+     "label": "Flagellum out of the flared mouth"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "foodVacuoles",
+     "at": -0.3,
+     "span": 0.4,
+     "count": 3,
+     "size": 0.1
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.5,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5890190436",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "paraphysomonas",
+  "title": "Scaly golden flagellate",
+  "icon": "🌟",
+  "latin": "Paraphysomonas",
+  "family": "Paraphysomonadaceae",
+  "group": "Chrysophyte · colourless flagellate",
+  "size": "0.01–0.02 mm",
+  "fact": "Paraphysomonas is a tiny ball covered in glassy scales with little spines, rowing with one long and one short flagellum. It is one of the busiest bacteria-eaters in soil water and ponds, a colourless relative of the golden algae that gave up photosynthesis.",
+  "radius": 8,
+  "abundance": {
+   "topsoil": 2,
+   "ground": 2,
+   "deepSoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 16
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.92,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "dots",
+    "count": 30
+   },
+   "label": "Ball covered in spiny glass scales",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 10,
+     "length": 0.12,
+     "width": 0.3,
+     "label": "Scales with little spines"
+    },
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 1.6,
+     "beat": 5,
+     "label": "Long flagellum"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.9,
+     "side": "left",
+     "length": 0.4,
+     "beat": 3,
+     "label": "Short flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "foodVacuoles",
+     "at": -0.2,
+     "span": 0.4,
+     "count": 2,
+     "size": 0.16,
+     "label": "Swallowed bacteria"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.3,
+     "size": 0.18
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4039264334",
+   "license": "CC BY 4.0",
+   "artist": "zookanthos"
+  }
+ },
+ {
+  "id": "bicosoeca",
+  "title": "Cup flagellate",
+  "icon": "🏆",
+  "latin": "Bicosoeca petiolata",
+  "family": "Bicosoecaceae",
+  "group": "Bicosoecid flagellate · Stramenopiles",
+  "size": "cup 0.01–0.02 mm",
+  "fact": "A tiny flagellate that lives in a clear, vase-shaped cup on a stalk, fixed to algae and water plants. It is tied to the bottom of its cup by its rear flagellum, and the front one whips bacteria in towards its lip-like mouth.",
+  "radius": 8,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.08,
+    0.08,
+    0.15,
+    0.35,
+    0.5,
+    0.58,
+    0.62,
+    0.62,
+    0.6
+   ],
+   "ends": [
+    0.3,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.4,
+   "cuticle": 0.1,
+   "label": "Clear, vase-shaped cup on a stalk",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 1.4,
+     "beat": 5,
+     "label": "Front flagellum that brings in bacteria"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.4,
+     "size": 0.16
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.6,
+     "count": 1,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6498145666",
+   "license": "CC0",
+   "artist": "Luka S. (someplant)"
+  }
+ },
+ {
+  "id": "difflugiacorona",
+  "title": "Crowned sand amoeba",
+  "icon": "👑",
+  "latin": "Difflugia corona",
+  "family": "Difflugiidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.15–0.25 mm",
+  "fact": "A round shell glued together from sand grains, with a ring of short horns at the back and a mouth with a toothed, crown-like rim. It lives in pond bottoms and wet moss, and is big enough to see as a speck with a hand lens.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.66,
+    0.6,
+    0.48
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "grains",
+    "count": 60
+   },
+   "label": "Round shell of glued sand grains",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": -0.8,
+     "side": "both",
+     "count": 3,
+     "length": 0.2,
+     "width": 0.4,
+     "label": "Short horns at the back"
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.2,
+     "width": 0.4
+    },
+    {
+     "kind": "lobe",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.08,
+     "beat": 0.01,
+     "width": 0.5,
+     "label": "Crown-like, toothed mouth"
+    },
+    {
+     "kind": "pseudopods",
+     "at": 1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.35,
+     "beat": 0.3,
+     "label": "Finger-like pseudopods"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.2,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Creation_by_Evolution_(1928)_p030_A_Difflugia_corona.png",
+   "license": "Public domain",
+   "artist": "Herbert Spencer Jennings"
+  }
+ },
+ {
+  "id": "arcelladiscoides",
+  "title": "Flat lid amoeba",
+  "icon": "🥏",
+  "latin": "Arcella discoides",
+  "family": "Arcellidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.07–0.2 mm",
+  "fact": "Seen from above, it is a perfectly round, golden-brown disc with a round mouth in the middle, like a tiny hubcap. The shell is flat and made of protein, darkening with age. The amoeba inside holds gas bubbles to float up or sink.",
+  "radius": 30,
+  "abundance": {
+   "ground": 2,
+   "stems": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.82,
+    0.62,
+    0.36
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "dots",
+    "count": 90
+   },
+   "label": "Flat, round, finely dotted shell",
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 0.2,
+     "side": "both",
+     "count": 2,
+     "length": 0.25,
+     "beat": 0.3,
+     "label": "Pseudopods out of the central mouth"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "count": 1,
+     "size": 0.3,
+     "color": [
+      0.9,
+      0.82,
+      0.66
+     ],
+     "label": "Round mouth in the middle"
+    },
+    {
+     "kind": "oil",
+     "at": 0.5,
+     "offset": 0.5,
+     "size": 0.1,
+     "color": [
+      0.96,
+      0.96,
+      0.94
+     ],
+     "label": "Gas bubble for floating"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Arcella_sp_(discoides)_-_400x_(14739877768).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Picturepest"
+  }
+ },
+ {
+  "id": "cyclopyxis",
+  "title": "Round soil shell",
+  "icon": "⭕",
+  "latin": "Cyclopyxis eurystoma",
+  "family": "Centropyxidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.05–0.12 mm",
+  "fact": "One of the most common shell amoebae in woodland soil and leaf litter. Its round, domed shell is built from mineral grains, with a wide, round mouth underneath. It survives dry spells sealed inside as a cyst.",
+  "radius": 20,
+  "abundance": {
+   "topsoil": 3,
+   "ground": 2,
+   "deepSoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.64,
+    0.56,
+    0.46
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "grains",
+    "count": 50
+   },
+   "label": "Round, domed shell of mineral grains",
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 0.5,
+     "side": "left",
+     "count": 2,
+     "length": 0.25,
+     "beat": 0.3,
+     "label": "Pseudopods"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "count": 1,
+     "size": 0.45,
+     "color": [
+      0.8,
+      0.74,
+      0.62
+     ],
+     "label": "Wide, round mouth underneath"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0.5,
+     "offset": 0.3,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6253003165",
+   "license": "CC BY 4.0",
+   "artist": "Bruce Taylor"
+  }
+ },
+ {
+  "id": "trigonopyxis",
+  "title": "Triangle-mouth amoeba",
+  "icon": "🔺",
+  "latin": "Trigonopyxis arcula",
+  "family": "Trigonopyxidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.08–0.15 mm",
+  "fact": "A dark, round shell whose mouth is a three-cornered hole – as if pinched in from three sides. It lives in moss, peat and acid forest humus, and is one of the amoebae scientists count in peat to read the wetness of past centuries.",
+  "radius": 26,
+  "abundance": {
+   "stems": 2,
+   "topsoil": 2,
+   "ground": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.46,
+    0.36,
+    0.28
+   ],
+   "fillOpacity": 0.8,
+   "cuticle": 0.12,
+   "texture": {
+    "kind": "grains",
+    "count": 50
+   },
+   "label": "Dark, round shell",
+   "organelles": [
+    {
+     "kind": "crystals",
+     "at": 0,
+     "count": 3,
+     "span": 0.3,
+     "size": 0.14,
+     "color": [
+      0.75,
+      0.66,
+      0.55
+     ],
+     "label": "Three-cornered mouth"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4421114727",
+   "license": "CC BY 4.0",
+   "artist": "Bruce Taylor"
+  }
+ },
+ {
+  "id": "nebelavas",
+  "title": "Vase amoeba",
+  "icon": "⚱️",
+  "latin": "Nebela vas",
+  "family": "Hyalospheniidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.12–0.2 mm",
+  "fact": "A stately, vase-shaped brown shell with a long neck and a flared collar around the mouth, also called Apodera vas. It lives in moss on forest floors and is famous for its strange map: common across the southern continents, it is almost missing from Europe's north.",
+  "radius": 30,
+  "abundance": {
+   "stems": 2,
+   "topsoil": 2
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.55,
+    0.72,
+    0.8,
+    0.82,
+    0.78,
+    0.6,
+    0.35,
+    0.3,
+    0.38
+   ],
+   "ends": [
+    1,
+    0.3
+   ],
+   "tint": [
+    0.66,
+    0.5,
+    0.34
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "dots",
+    "count": 40
+   },
+   "label": "Vase-shaped shell with a long neck",
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.25,
+     "beat": 0.3,
+     "label": "Pseudopods"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.4,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/1055298798",
+   "license": "CC BY 4.0",
+   "artist": "The Trustees of the Natural History Museum, London"
+  }
+ },
+ {
+  "id": "microchlamys",
+  "title": "Soft-lid amoeba",
+  "icon": "🧢",
+  "latin": "Microchlamys patella",
+  "family": "Microchlamyiidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.03–0.06 mm",
+  "fact": "A small amoeba under a soft, flexible, round cap of brown membrane – a shell that can bend. It lives in moss and on damp bark, and slips out from under its lid on all sides with short, flat pseudopods.",
+  "radius": 12,
+  "abundance": {
+   "stems": 3,
+   "branches": 1,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.72,
+    0.58,
+    0.42
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.06,
+   "label": "Soft, round cap",
+   "motion": {
+    "metaboly": 0.05,
+    "frequency": 0.3
+   },
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 0,
+     "side": "both",
+     "span": 0.8,
+     "count": 3,
+     "length": 0.15,
+     "beat": 0.3,
+     "width": 1.2,
+     "label": "Flat pseudopods out from under the rim"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.16
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6512544358",
+   "license": "CC BY 4.0",
+   "artist": "Eugène Penard"
+  }
+ },
+ {
+  "id": "vermamoeba",
+  "title": "Worm amoeba",
+  "icon": "🪱",
+  "latin": "Vermamoeba vermiformis",
+  "family": "Vermamoebidae",
+  "group": "Amoebozoa · naked amoeba",
+  "size": "0.02–0.04 mm",
+  "fact": "A thin, worm-like amoeba of soil and damp places everywhere – even water pipes. It is a famous 'Trojan horse': bacteria such as Legionella survive being swallowed and multiply safely inside it.",
+  "radius": 10,
+  "abundance": {
+   "topsoil": 2,
+   "ground": 2,
+   "deepSoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 7
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.16,
+    0.17,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.17,
+    0.15
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.92,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.5,
+   "label": "Long, worm-like cell",
+   "motion": {
+    "metaboly": 0.12,
+    "frequency": 0.5
+   },
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0.2,
+     "size": 0.12
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.3,
+     "span": 0.3,
+     "count": 2,
+     "size": 0.1,
+     "label": "Swallowed bacteria"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:11166_lores.jpg",
+   "license": "Public domain",
+   "artist": "Janice Haney Carr"
+  }
+ },
+ {
+  "id": "pompholyxophrys",
+  "title": "Pearly sun amoeba",
+  "icon": "🫧",
+  "latin": "Pompholyxophrys punicea",
+  "family": "Pompholyxophryidae",
+  "group": "Heliozoa · rotosphaerid",
+  "size": "0.02–0.05 mm",
+  "fact": "A small, often pinkish sun animalcule wrapped in several layers of tiny glass pearls, with long, thread-thin rays poking through. It lives in moss and on the bottom of bog pools, hunting bacteria and small algae.",
+  "radius": 12,
+  "abundance": {
+   "stems": 2,
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.94,
+    0.84,
+    0.82
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "dots",
+    "count": 80
+   },
+   "label": "Body in layers of glass pearls",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 8,
+     "length": 0.8,
+     "beat": 0.1,
+     "label": "Thread-thin rays"
+    },
+    {
+     "kind": "filopodia",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.8,
+     "beat": 0.1
+    },
+    {
+     "kind": "filopodia",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.8,
+     "beat": 0.1
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.2
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.3,
+     "offset": 0.3,
+     "count": 1,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4987646127",
+   "license": "CC BY 4.0",
+   "artist": "Petr Knotek"
+  }
+ },
+ {
+  "id": "fuligo",
+  "title": "Dog's vomit slime mould",
+  "icon": "🟨",
+  "latin": "Fuligo septica",
+  "family": "Physaraceae",
+  "group": "Amoebozoa · plasmodial slime mould",
+  "size": "spores 0.006–0.009 mm",
+  "fact": "A bright yellow, foamy blob the size of a hand that appears overnight on bark mulch and rotting logs. It is one giant cell with millions of nuclei that crawls and eats bacteria, then turns into a crusty cake of dark spores. It survives levels of zinc that kill almost everything else.",
+  "radius": 9,
+  "abundance": {
+   "ground": 2,
+   "stems": 2,
+   "air": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.36,
+    0.3,
+    0.26
+   ],
+   "fillOpacity": 0.75,
+   "texture": {
+    "kind": "dots",
+    "count": 30
+   },
+   "label": "Dark, finely spiny spore",
+   "organelles": [
+    {
+     "kind": "oil",
+     "at": 0,
+     "size": 0.3,
+     "color": [
+      0.5,
+      0.42,
+      0.34
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:2011-01-16_Fuligo_septica.jpg",
+   "license": "CC BY 2.0",
+   "artist": "frankenstoen from Port Washington, Ohio"
+  }
+ },
+ {
+  "id": "stemonitis",
+  "title": "Chocolate tube slime mould",
+  "icon": "🍫",
+  "latin": "Stemonitis fusca",
+  "family": "Stemonitidaceae",
+  "group": "Amoebozoa · plasmodial slime mould",
+  "size": "sporangia 6–20 mm, spores 0.007–0.009 mm",
+  "fact": "Tufts of chocolate-brown hairs on rotting logs turn out to be fruiting bodies of a slime mould, each on a shiny black stalk. Inside, a fine net of threads (capillitium) holds the dark spores, which sift out into the wind.",
+  "radius": 60,
+  "abundance": {
+   "stems": 2,
+   "ground": 2,
+   "air": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.04,
+    0.04,
+    0.06,
+    0.2,
+    0.24,
+    0.25,
+    0.25,
+    0.24,
+    0.16
+   ],
+   "ends": [
+    0.5,
+    1
+   ],
+   "tint": [
+    0.42,
+    0.28,
+    0.2
+   ],
+   "fillOpacity": 0.8,
+   "texture": {
+    "kind": "dots",
+    "count": 60
+   },
+   "label": "Brown sporangium on a black stalk",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0.3,
+     "span": 0.6,
+     "size": 0.02,
+     "color": [
+      0.2,
+      0.12,
+      0.08
+     ],
+     "label": "Net of threads (capillitium) holding the spores"
+    },
+    {
+     "kind": "granules",
+     "at": 0.3,
+     "span": 0.6,
+     "count": 20,
+     "size": 0.03,
+     "color": [
+      0.3,
+      0.2,
+      0.15
+     ],
+     "label": "Dark spores"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Stemonitis_fusca_184957799.jpg",
+   "license": "CC0",
+   "artist": "Peta McDonald"
+  }
+ },
+ {
+  "id": "lycogala",
+  "title": "Wolf's milk slime mould",
+  "icon": "🩷",
+  "latin": "Lycogala epidendrum",
+  "family": "Tubiferaceae",
+  "group": "Amoebozoa · plasmodial slime mould",
+  "size": "balls 3–15 mm, spores 0.006 mm",
+  "fact": "Pink-red pea-sized balls on rotting wood that squirt out a pink paste when squeezed – 'wolf's milk'. As they ripen they turn grey-brown and papery, and the paste dries into pale spores that puff out at a touch.",
+  "radius": 50,
+  "abundance": {
+   "stems": 2,
+   "ground": 2,
+   "air": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "spore"
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.86,
+    0.5,
+    0.48
+   ],
+   "fillOpacity": 0.7,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "dots",
+    "count": 50
+   },
+   "label": "Pinkish, warty ball (aethalium)",
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.7,
+     "count": 30,
+     "size": 0.04,
+     "color": [
+      0.92,
+      0.72,
+      0.66
+     ],
+     "label": "Pink spore paste"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Blutmilchpilz_Lycogala_epidendrum_2.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Holger Krisp"
+  }
+ },
+ {
+  "id": "phacuslongicauda",
+  "title": "Long-tailed leaf euglenoid",
+  "icon": "🍃",
+  "latin": "Phacus longicauda",
+  "family": "Phacaceae",
+  "group": "Euglenozoa · euglenoid",
+  "size": "0.08–0.17 mm",
+  "fact": "A big, flat, leaf-shaped euglenoid with a long, straight tail spine, often slightly twisted like a propeller. It is stiff and cannot change shape, so it spins as it swims through ponds and ditches, flashing green.",
+  "radius": 22,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 14
+  },
+  "anatomy": {
+   "profile": [
+    0.0,
+    0.03,
+    0.2,
+    0.42,
+    0.52,
+    0.55,
+    0.52,
+    0.42,
+    0.24
+   ],
+   "ends": [
+    0.2,
+    1
+   ],
+   "tint": [
+    0.76,
+    0.9,
+    0.64
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "striae",
+    "count": 14
+   },
+   "label": "Flat, leaf-shaped cell with a long tail",
+   "motion": {
+    "rocking": 14,
+    "frequency": 1
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 0.6,
+     "beat": 3,
+     "label": "Flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0.3,
+     "span": 0.5,
+     "count": 14,
+     "size": 0.06,
+     "color": [
+      0.35,
+      0.62,
+      0.28
+     ],
+     "label": "Many small chloroplasts"
+    },
+    {
+     "kind": "crystals",
+     "at": 0.3,
+     "count": 1,
+     "size": 0.16,
+     "color": [
+      0.96,
+      0.96,
+      0.92
+     ],
+     "label": "Large ring of stored paramylon"
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.85,
+     "size": 0.05
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6520404761",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "lepocinclisoxyuris",
+  "title": "Twisted ribbon euglenoid",
+  "icon": "🎀",
+  "latin": "Lepocinclis oxyuris",
+  "family": "Phacaceae",
+  "group": "Euglenozoa · euglenoid",
+  "size": "0.15–0.5 mm",
+  "fact": "One of the largest euglenoids – a long green ribbon twisted like a corkscrew, with a pointed tail. It lives in ponds rich in rotting leaves and slowly writhes and turns rather than darting about.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 8
+  },
+  "anatomy": {
+   "profile": [
+    0.0,
+    0.04,
+    0.08,
+    0.1,
+    0.11,
+    0.11,
+    0.11,
+    0.1,
+    0.07
+   ],
+   "ends": [
+    0.2,
+    0.8
+   ],
+   "bend": 0.15,
+   "tint": [
+    0.76,
+    0.9,
+    0.64
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "ribs",
+    "count": 6,
+    "twist": 1.5
+   },
+   "label": "Long, twisted, ribbon-like cell",
+   "motion": {
+    "metaboly": 0.08,
+    "frequency": 0.4
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 0.3,
+     "beat": 3,
+     "label": "Short flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0.1,
+     "span": 0.75,
+     "count": 20,
+     "size": 0.05,
+     "color": [
+      0.35,
+      0.62,
+      0.28
+     ]
+    },
+    {
+     "kind": "crystals",
+     "at": 0.1,
+     "span": 0.4,
+     "count": 2,
+     "size": 0.12,
+     "color": [
+      0.96,
+      0.96,
+      0.92
+     ],
+     "label": "Two big paramylon rings"
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.9,
+     "size": 0.04
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6131289924",
+   "license": "CC BY 4.0",
+   "artist": "Carlos Martínez"
+  }
+ },
+ {
+  "id": "trachelomonasvolvocina",
+  "title": "Ball-house euglenoid",
+  "icon": "🟤",
+  "latin": "Trachelomonas volvocina",
+  "family": "Euglenaceae",
+  "group": "Euglenozoa · euglenoid",
+  "size": "0.01–0.025 mm",
+  "fact": "The simplest Trachelomonas: a perfectly round, smooth, golden-brown shell like a tiny marble, with the flagellum poking out of a small hole. It is among the commonest flagellates of ponds, ditches and puddles in the woods.",
+  "radius": 9,
+  "abundance": {
+   "ground": 3
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 10
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.8,
+    0.6,
+    0.36
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.12,
+   "label": "Round, smooth, brown shell (lorica)",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 1.6,
+     "beat": 3,
+     "label": "Flagellum through a small pore"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.5,
+     "count": 6,
+     "size": 0.14,
+     "color": [
+      0.35,
+      0.62,
+      0.28
+     ]
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.6,
+     "size": 0.08
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6480483514",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "monomorphina",
+  "title": "Pear euglenoid",
+  "icon": "🍐",
+  "latin": "Monomorphina pyrum",
+  "family": "Euglenaceae",
+  "group": "Euglenozoa · euglenoid",
+  "size": "0.015–0.03 mm",
+  "fact": "A small, stiff, pear-shaped euglenoid with a short spike for a tail and spiral ribs running round its skin. Its chloroplast is a single cup-shaped plate – unusual among the green euglenoids, which normally have many.",
+  "radius": 9,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 12
+  },
+  "anatomy": {
+   "profile": [
+    0.0,
+    0.08,
+    0.3,
+    0.55,
+    0.66,
+    0.7,
+    0.68,
+    0.6,
+    0.4
+   ],
+   "ends": [
+    0.2,
+    1
+   ],
+   "tint": [
+    0.76,
+    0.9,
+    0.64
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "ribs",
+    "count": 8,
+    "twist": 0.8
+   },
+   "label": "Stiff, pear-shaped cell with spiral ribs",
+   "motion": {
+    "rocking": 10,
+    "frequency": 1
+   },
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 1.0,
+     "beat": 3,
+     "label": "Flagellum"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0.2,
+     "count": 1,
+     "size": 0.4,
+     "color": [
+      0.35,
+      0.62,
+      0.28
+     ],
+     "label": "One cup-shaped chloroplast"
+    },
+    {
+     "kind": "crystals",
+     "at": 0.2,
+     "offset": 0.3,
+     "count": 2,
+     "size": 0.1,
+     "color": [
+      0.96,
+      0.96,
+      0.92
+     ],
+     "label": "Paramylon plates"
+    },
+    {
+     "kind": "eyespot",
+     "at": 0.85,
+     "size": 0.06
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6234300456",
+   "license": "CC BY 4.0",
+   "artist": "Thomas Gyselinck"
+  }
+ },
+ {
+  "id": "ploeotia",
+  "title": "Keeled gliding euglenoid",
+  "icon": "⛵",
+  "latin": "Ploeotia",
+  "family": "Ploeotiidae",
+  "group": "Euglenozoa · colourless euglenoid",
+  "size": "0.02–0.05 mm",
+  "fact": "A stiff, colourless euglenoid with lengthwise keels like the hull of a boat. It glides smoothly over the mud on its trailing flagellum and eats bacteria and tiny algae through a mouth stiffened by two rods.",
+  "radius": 11,
+  "abundance": {
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 9
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.5,
+    0.6,
+    0.64,
+    0.64,
+    0.62,
+    0.55,
+    0.45,
+    0.3
+   ],
+   "ends": [
+    0.8,
+    1
+   ],
+   "tint": [
+    0.92,
+    0.9,
+    0.86
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "striae",
+    "count": 10
+   },
+   "label": "Stiff cell with lengthwise keels",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 1,
+     "side": "axial",
+     "length": 0.8,
+     "beat": 3,
+     "label": "Front flagellum"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.8,
+     "side": "right",
+     "length": 1.3,
+     "beat": 0.5,
+     "label": "Trailing flagellum to glide on"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0.4,
+     "span": 0.5,
+     "size": 0.02,
+     "color": [
+      0.7,
+      0.68,
+      0.62
+     ],
+     "label": "Rods around the mouth"
+    },
+    {
+     "kind": "nucleus",
+     "at": -0.3,
+     "size": 0.14
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0,
+     "count": 2,
+     "span": 0.3,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4978269595",
+   "license": "CC0",
+   "artist": "David Bird"
+  }
+ },
+ {
+  "id": "chroomonas",
+  "title": "Blue-green cryptomonad",
+  "icon": "💠",
+  "latin": "Chroomonas",
+  "family": "Chroomonadaceae",
+  "group": "Cryptista · flagellate",
+  "size": "0.006–0.02 mm",
+  "fact": "A small, bean-shaped flagellate tinted blue-green by the same light-catching pigments as cyanobacteria. It swims with two flagella from a groove near its front end and fires tiny harpoon-like threads (ejectisomes) to jump away from danger.",
+  "radius": 8,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 18
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.62,
+    0.64,
+    0.64,
+    0.62,
+    0.58,
+    0.5,
+    0.36
+   ],
+   "ends": [
+    0.8,
+    1
+   ],
+   "bend": 0.15,
+   "tint": [
+    0.62,
+    0.8,
+    0.8
+   ],
+   "fillOpacity": 0.55,
+   "label": "Bean-shaped, blue-green cell",
+   "appendages": [
+    {
+     "kind": "flagellum",
+     "at": 0.85,
+     "side": "left",
+     "length": 1.1,
+     "beat": 5,
+     "label": "Two flagella from a front groove"
+    },
+    {
+     "kind": "flagellum",
+     "at": 0.85,
+     "side": "left",
+     "length": 0.9,
+     "beat": 5
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.35,
+     "color": [
+      0.35,
+      0.6,
+      0.62
+     ],
+     "label": "Blue-green plastid"
+    },
+    {
+     "kind": "granules",
+     "at": 0.7,
+     "span": 0.2,
+     "count": 6,
+     "size": 0.025,
+     "color": [
+      0.9,
+      0.9,
+      0.88
+     ],
+     "label": "Ejectisomes – harpoon threads"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": -0.1,
+     "count": 1,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6252781515",
+   "license": "CC BY 4.0",
+   "artist": "Igor Shelpiakov"
+  }
+ },
+ {
+  "id": "heleoperapetricola",
+  "title": "Rock-dweller shell amoeba",
+  "icon": "🪨",
+  "latin": "Heleopera petricola",
+  "family": "Heleoperidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.08–0.13 mm",
+  "fact": "A flattened, oval shell made of thin, overlapping plates dotted with sand grains, open at the narrow end like a purse. It lives in moss on stones, bark and the forest floor, and is often tinted grey-violet.",
+  "radius": 24,
+  "abundance": {
+   "stems": 2,
+   "topsoil": 2,
+   "ground": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.66,
+    0.74,
+    0.78,
+    0.78,
+    0.74,
+    0.66,
+    0.54,
+    0.44
+   ],
+   "ends": [
+    1,
+    0.5
+   ],
+   "tint": [
+    0.7,
+    0.66,
+    0.68
+   ],
+   "fillOpacity": 0.6,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "grains",
+    "count": 40
+   },
+   "label": "Flat, oval shell of plates and sand grains",
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.25,
+     "beat": 0.3,
+     "label": "Pseudopods out of the slit mouth"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.3,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5108047784",
+   "license": "CC BY 4.0",
+   "artist": "Bruce Taylor"
+  }
+ },
+ {
+  "id": "archerella",
+  "title": "Yellow bog amoeba",
+  "icon": "🟡",
+  "latin": "Archerella flavum",
+  "family": "Archerellidae",
+  "group": "Testate amoeba · Labyrinthulea",
+  "size": "0.045–0.08 mm",
+  "fact": "A yellow, barrel-shaped shell with a mouth at each end, living in wet peat moss. Inside it keeps dozens of green algae (Chlorella) as partners, which feed it with sugar in the light – so it is yellow-green and, in a bog, very common.",
+  "radius": 14,
+  "abundance": {
+   "stems": 2,
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.55,
+    0.6,
+    0.62,
+    0.62,
+    0.62,
+    0.6,
+    0.55,
+    0.4
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "tint": [
+    0.92,
+    0.82,
+    0.46
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.1,
+   "label": "Yellow shell with a mouth at each end",
+   "appendages": [
+    {
+     "kind": "filopodia",
+     "at": 1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.4,
+     "beat": 0.3,
+     "label": "Thread pseudopods at both ends"
+    },
+    {
+     "kind": "filopodia",
+     "at": -1,
+     "side": "axial",
+     "count": 3,
+     "length": 0.4,
+     "beat": 0.3
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.6,
+     "count": 14,
+     "size": 0.1,
+     "color": [
+      0.35,
+      0.62,
+      0.28
+     ],
+     "label": "Partner green algae (Chlorella)"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.14
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4597050411",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "hyalospheniaelegans",
+  "title": "Wavy glass-bottle amoeba",
+  "icon": "🍾",
+  "latin": "Hyalosphenia elegans",
+  "family": "Hyalospheniidae",
+  "group": "Testate amoeba · Arcellinida",
+  "size": "0.09–0.12 mm",
+  "fact": "A clear, pale yellow, bottle-shaped shell with wavy, dimpled sides, made of the amoeba's own protein. It lives in wet peat moss and, because it only thrives where the moss is soaked, tells ecologists how wet a bog has been.",
+  "radius": 22,
+  "abundance": {
+   "stems": 2,
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.66,
+    0.72,
+    0.72,
+    0.68,
+    0.6,
+    0.48,
+    0.34,
+    0.3
+   ],
+   "ends": [
+    1,
+    0.4
+   ],
+   "tint": [
+    0.94,
+    0.9,
+    0.74
+   ],
+   "fillOpacity": 0.4,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "striae",
+    "count": 8
+   },
+   "label": "Clear, bottle-shaped shell with wavy sides",
+   "appendages": [
+    {
+     "kind": "pseudopods",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.25,
+     "beat": 0.3,
+     "label": "Pseudopods"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "nucleus",
+     "at": -0.3,
+     "size": 0.14
+    },
+    {
+     "kind": "granules",
+     "at": 0,
+     "span": 0.5,
+     "count": 10,
+     "size": 0.03,
+     "color": [
+      0.8,
+      0.76,
+      0.6
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4597021382",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ }
+]

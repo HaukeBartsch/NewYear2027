@@ -716,7 +716,7 @@ extension MicroscopeRenderer {
 
 /// The newest data species – for checking a new batch.
 #Preview("Newest species from data") {
-    SpeciesSheet(species: Array(Species.fromData.suffix(20)))
+    SpeciesSheet(species: Array(Species.fromData.suffix(29)))
 }
 
 /// Animals drawn with a cuticle over a body cavity (the water-bear level of detail).
