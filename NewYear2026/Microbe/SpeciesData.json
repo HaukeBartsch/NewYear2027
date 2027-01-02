@@ -45491,5 +45491,2278 @@
    "license": "CC0",
    "artist": "onotole"
   }
+ },
+ {
+  "id": "stentorpolymorphus",
+  "title": "Green trumpet ciliate",
+  "icon": "🎺",
+  "latin": "Stentor polymorphus",
+  "family": "Stentoridae",
+  "group": "Ciliophora · heterotrich",
+  "size": "0.5–2 mm",
+  "fact": "A big, colourless trumpet ciliate that looks bright green because it is packed with hundreds of Chlorella algae living inside it. In sunny ponds the algae feed it sugar; in return they get a safe, moving home.",
+  "radius": 90,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 5,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.07,
+    0.08,
+    0.11,
+    0.16,
+    0.23,
+    0.32,
+    0.42,
+    0.52,
+    0.58
+   ],
+   "ends": [
+    1,
+    0.3
+   ],
+   "tint": [
+    0.74,
+    0.86,
+    0.66
+   ],
+   "fillOpacity": 0.55,
+   "texture": {
+    "kind": "ribs",
+    "count": 16,
+    "twist": 0.15
+   },
+   "label": "Trumpet-shaped cell with rows of cilia",
+   "motion": {
+    "contraction": 0.5,
+    "contractionPeriod": 9
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "span": 0.9,
+     "count": 22,
+     "length": 0.05,
+     "beat": 6,
+     "sweep": 25,
+     "width": 0.5
+    },
+    {
+     "kind": "cilia",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.12,
+     "angle": 60,
+     "beat": 4,
+     "sweep": 30,
+     "width": 0.8,
+     "label": "Spiral of fused cilia round the mouth"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0.2,
+     "span": 0.7,
+     "count": 30,
+     "size": 0.05,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "Partner algae (Chlorella)"
+    },
+    {
+     "kind": "beadedMacronucleus",
+     "at": 0,
+     "span": 0.55,
+     "count": 8,
+     "size": 0.05,
+     "label": "Bead-chain macronucleus"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6470459888",
+   "license": "CC BY 4.0",
+   "artist": "Вячеслав Юсупов"
+  }
+ },
+ {
+  "id": "stentorroeselii",
+  "title": "Rösel's trumpet ciliate",
+  "icon": "📯",
+  "latin": "Stentor roeselii",
+  "family": "Stentoridae",
+  "group": "Ciliophora · heterotrich",
+  "size": "0.5–1 mm",
+  "fact": "A clear trumpet ciliate, fixed by its foot to water plants, with long stiff bristles along its body. Famous for 'changing its mind': poked with an irritant, it first bends away, then reverses its cilia, then snaps short, and finally lets go and swims off.",
+  "radius": 80,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 4,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.07,
+    0.08,
+    0.11,
+    0.16,
+    0.23,
+    0.32,
+    0.42,
+    0.52,
+    0.58
+   ],
+   "ends": [
+    1,
+    0.3
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.5,
+   "texture": {
+    "kind": "ribs",
+    "count": 16,
+    "twist": 0.15
+   },
+   "label": "Clear, trumpet-shaped cell",
+   "motion": {
+    "contraction": 0.5,
+    "contractionPeriod": 7
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "span": 0.9,
+     "count": 22,
+     "length": 0.05,
+     "beat": 6,
+     "sweep": 25,
+     "width": 0.5
+    },
+    {
+     "kind": "bristles",
+     "at": 0,
+     "side": "both",
+     "span": 0.8,
+     "count": 8,
+     "length": 0.12,
+     "angle": 60,
+     "width": 0.2,
+     "label": "Long, stiff bristles"
+    },
+    {
+     "kind": "cilia",
+     "at": 1,
+     "side": "axial",
+     "count": 12,
+     "length": 0.12,
+     "angle": 60,
+     "beat": 4,
+     "sweep": 30,
+     "width": 0.8,
+     "label": "Spiral of fused cilia round the mouth"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.1,
+     "size": 0.12,
+     "label": "Long, sausage-shaped macronucleus"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": 0.3,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.08
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.6,
+     "offset": 0.5,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6235806761",
+   "license": "CC BY 4.0",
+   "artist": "Belinda Forbes"
+  }
+ },
+ {
+  "id": "loxophyllum",
+  "title": "Leaf-blade ciliate",
+  "icon": "🔪",
+  "latin": "Loxophyllum meleagris",
+  "family": "Litonotidae",
+  "group": "Ciliophora · haptorid",
+  "size": "0.2–0.7 mm",
+  "fact": "A large, thin, leaf-shaped hunter that glides over the pond bottom. Along its clear edge sit rows of warts full of poison darts (toxicysts), and it slashes small ciliates and rotifers with them before swallowing them whole.",
+  "radius": 55,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "tracking",
+   "menu": [
+    "ciliate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.34,
+    0.48,
+    0.55,
+    0.56,
+    0.52,
+    0.42,
+    0.28,
+    0.12
+   ],
+   "ends": [
+    0.6,
+    0.4
+   ],
+   "bend": 0.15,
+   "tint": [
+    0.9,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 12
+   },
+   "label": "Thin, leaf-shaped cell with a clear rim",
+   "motion": {
+    "metaboly": 0.08,
+    "frequency": 0.5
+   },
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 24,
+     "length": 0.04,
+     "beat": 8,
+     "label": "Cilia on the flat side"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "granules",
+     "at": 0.1,
+     "span": 0.8,
+     "count": 10,
+     "size": 0.04,
+     "color": [
+      0.55,
+      0.5,
+      0.45
+     ],
+     "label": "Warts packed with poison darts (toxicysts)"
+    },
+    {
+     "kind": "beadedMacronucleus",
+     "at": -0.1,
+     "span": 0.4,
+     "count": 4,
+     "size": 0.06
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": -0.7,
+     "size": 0.08
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5198718621",
+   "license": "CC0",
+   "artist": "David Bird"
+  }
+ },
+ {
+  "id": "ophryoglena",
+  "title": "Watch-glass ciliate",
+  "icon": "⌚",
+  "latin": "Ophryoglena",
+  "family": "Ophryoglenidae",
+  "group": "Ciliophora · hymenostome",
+  "size": "0.2–0.8 mm",
+  "fact": "A big, barrel-shaped ciliate with a curious organ beside its mouth – a refractive 'watch glass' that may sense light. It scavenges wounded and dead animals in ponds, then rounds up in a cyst and divides into many small swimmers.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "tracking",
+   "menu": [
+    "detritus",
+    "ciliate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.45,
+    0.62,
+    0.7,
+    0.72,
+    0.72,
+    0.7,
+    0.64,
+    0.54,
+    0.4
+   ],
+   "ends": [
+    1,
+    0.8
+   ],
+   "tint": [
+    0.82,
+    0.78,
+    0.68
+   ],
+   "fillOpacity": 0.6,
+   "texture": {
+    "kind": "ribs",
+    "count": 18,
+    "twist": 0.2
+   },
+   "label": "Barrel-shaped cell packed with food",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 30,
+     "length": 0.05,
+     "beat": 10,
+     "label": "Cilia all over"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "crystals",
+     "at": 0.75,
+     "offset": 0.3,
+     "count": 1,
+     "size": 0.1,
+     "color": [
+      0.92,
+      0.92,
+      0.9
+     ],
+     "label": "Watch-glass organ by the mouth"
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.1,
+     "span": 0.6,
+     "count": 8,
+     "size": 0.09,
+     "label": "Food vacuoles full of scavenged flesh"
+    },
+    {
+     "kind": "macronucleus",
+     "at": 0.1,
+     "size": 0.18
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4130195921",
+   "license": "CC BY 4.0",
+   "artist": "Zihao Wang"
+  }
+ },
+ {
+  "id": "stichotricha",
+  "title": "Bottle-neck ciliate",
+  "icon": "🍼",
+  "latin": "Stichotricha secunda",
+  "family": "Chaetospiridae",
+  "group": "Ciliophora · hypotrich",
+  "size": "0.1–0.15 mm",
+  "fact": "A slender ciliate that lives in a clear, bottle-shaped tube on pond weeds and sphagnum. Its front end, a long twisted neck with a spiral of membranelles, sways out of the tube to catch bacteria and small flagellates.",
+  "radius": 30,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.28,
+    0.3,
+    0.28,
+    0.24,
+    0.18,
+    0.14,
+    0.12,
+    0.12
+   ],
+   "ends": [
+    1,
+    0.5
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.88,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.5,
+   "label": "Slender cell with a twisted neck",
+   "appendages": [
+    {
+     "kind": "cilia",
+     "at": 0.6,
+     "side": "left",
+     "span": 0.7,
+     "count": 14,
+     "length": 0.1,
+     "beat": 6,
+     "label": "Spiral of membranelles along the neck"
+    },
+    {
+     "kind": "cirri",
+     "at": -0.2,
+     "side": "right",
+     "span": 0.5,
+     "count": 6,
+     "length": 0.08,
+     "beat": 2
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": -0.2,
+     "span": 0.2,
+     "size": 0.1
+    },
+    {
+     "kind": "foodVacuoles",
+     "at": -0.4,
+     "count": 2,
+     "span": 0.2,
+     "size": 0.1
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6952062323",
+   "license": "CC0",
+   "artist": "goldfjnch"
+  }
+ },
+ {
+  "id": "kerona",
+  "title": "Hydra louse",
+  "icon": "🐞",
+  "latin": "Kerona pediculus",
+  "family": "Keronidae",
+  "group": "Ciliophora · hypotrich",
+  "size": "0.1–0.2 mm",
+  "fact": "A flat, kidney-shaped ciliate that runs about on the body of Hydra on rows of leg-like cirri, like a louse. It does the hydra little harm, grazing bacteria and bits of food on its skin, and is rarely found anywhere else.",
+  "radius": 30,
+  "abundance": {
+   "ground": 1
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "creeper",
+   "pace": 12
+  },
+  "anatomy": {
+   "profile": [
+    0.4,
+    0.56,
+    0.64,
+    0.66,
+    0.66,
+    0.64,
+    0.56,
+    0.44,
+    0.3
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "bend": 0.3,
+   "tint": [
+    0.9,
+    0.88,
+    0.82
+   ],
+   "fillOpacity": 0.5,
+   "label": "Flat, kidney-shaped cell",
+   "appendages": [
+    {
+     "kind": "cirri",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 10,
+     "length": 0.12,
+     "beat": 3,
+     "label": "Rows of walking cirri"
+    },
+    {
+     "kind": "cilia",
+     "at": 0.6,
+     "side": "left",
+     "span": 0.5,
+     "count": 10,
+     "length": 0.08,
+     "beat": 10,
+     "label": "Mouth membranelles"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "macronucleus",
+     "at": 0.1,
+     "size": 0.12
+    },
+    {
+     "kind": "macronucleus",
+     "at": -0.3,
+     "size": 0.12
+    },
+    {
+     "kind": "contractileVacuole",
+     "at": 0.3,
+     "offset": 0.5,
+     "size": 0.08
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4980328378",
+   "license": "CC BY 4.0",
+   "artist": "Igor Shelpiakov"
+  }
+ },
+ {
+  "id": "testudinella",
+  "title": "Tortoise rotifer",
+  "icon": "🐢",
+  "latin": "Testudinella patina",
+  "family": "Testudinellidae",
+  "group": "Rotifera · wheel animal",
+  "size": "0.1–0.2 mm",
+  "fact": "A rotifer whose body is covered by a round, flat shell like a tortoise. It glides over water plants with its wheel organ and has a long, ringed foot without toes that comes out of a hole in the belly of its shell.",
+  "radius": 40,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate",
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.9,
+    0.88,
+    0.78
+   ],
+   "fillOpacity": 0.45,
+   "cuticle": 0.12,
+   "label": "Round, flat shell (lorica)",
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "count": 12,
+     "length": 0.2,
+     "beat": 3,
+     "width": 0.5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "tentacle",
+     "at": -0.6,
+     "side": "axial",
+     "count": 1,
+     "length": 0.4,
+     "beat": 0.6,
+     "sweep": 20,
+     "width": 0.4,
+     "label": "Ringed foot without toes"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.5,
+     "size": 0.1,
+     "label": "Mastax – jaws"
+    },
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.55,
+      0.3
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.75,
+     "size": 0.035,
+     "color": [
+      0.7,
+      0.15,
+      0.1
+     ],
+     "label": "Eyespot"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6133117458",
+   "license": "CC BY 4.0",
+   "artist": "Carlos Martínez"
+  }
+ },
+ {
+  "id": "platyias",
+  "title": "Four-horned rotifer",
+  "icon": "🦏",
+  "latin": "Platyias quadricornis",
+  "family": "Brachionidae",
+  "group": "Rotifera · wheel animal",
+  "size": "0.2–0.35 mm",
+  "fact": "A rotifer in a flat, rough box of a shell with two horns at the front and two at the back, and a foot that pokes out between the rear horns. It crawls among pond weeds and rotting leaves, sweeping in algae and detritus.",
+  "radius": 50,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 8,
+   "gait": "steady",
+   "menu": [
+    "coccus",
+    "flagellate",
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.5,
+    0.66,
+    0.74,
+    0.78,
+    0.78,
+    0.76,
+    0.72,
+    0.66,
+    0.58
+   ],
+   "ends": [
+    0.6,
+    0.5
+   ],
+   "tint": [
+    0.86,
+    0.8,
+    0.64
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.12,
+   "texture": {
+    "kind": "grains",
+    "count": 40
+   },
+   "label": "Rough, box-shaped shell",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0.95,
+     "side": "both",
+     "count": 1,
+     "length": 0.18,
+     "width": 0.5,
+     "angle": 20,
+     "label": "Front horns"
+    },
+    {
+     "kind": "spine",
+     "at": -0.95,
+     "side": "both",
+     "count": 1,
+     "length": 0.22,
+     "width": 0.5,
+     "angle": -20,
+     "label": "Rear horns"
+    },
+    {
+     "kind": "corona",
+     "at": 1,
+     "count": 12,
+     "length": 0.22,
+     "beat": 3,
+     "width": 0.5,
+     "label": "Wheel organ"
+    },
+    {
+     "kind": "toes",
+     "at": -1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.25,
+     "angle": 8,
+     "beat": 0.8,
+     "sweep": 10,
+     "label": "Foot with two toes"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.55,
+     "size": 0.1
+    },
+    {
+     "kind": "gut",
+     "at": -0.05,
+     "span": 0.4,
+     "size": 0.14,
+     "color": [
+      0.5,
+      0.5,
+      0.3
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.8,
+     "size": 0.035,
+     "color": [
+      0.7,
+      0.15,
+      0.1
+     ],
+     "label": "Eyespot"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6320424771",
+   "license": "CC BY 4.0",
+   "artist": "Carlos Martínez"
+  }
+ },
+ {
+  "id": "limnias",
+  "title": "Tube-house rotifer",
+  "icon": "🏠",
+  "latin": "Limnias ceratophylli",
+  "family": "Flosculariidae",
+  "group": "Rotifera · wheel animal",
+  "size": "0.5–1.5 mm with tube",
+  "fact": "A rotifer that lives in a clear, brownish tube glued to water plants. Out of the top it unfolds a wheel organ with two round lobes, which whirls food in; at the slightest touch it snaps back inside.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.32,
+    0.34,
+    0.35,
+    0.36,
+    0.36,
+    0.36,
+    0.38,
+    0.42
+   ],
+   "ends": [
+    0.6,
+    1
+   ],
+   "tint": [
+    0.8,
+    0.7,
+    0.52
+   ],
+   "fillOpacity": 0.5,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "striae",
+    "count": 10
+   },
+   "label": "Clear, ringed tube",
+   "motion": {
+    "contraction": 0.3,
+    "contractionPeriod": 8
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 18,
+     "length": 0.35,
+     "beat": 6,
+     "label": "Two-lobed wheel organ"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.6,
+     "size": 0.08
+    },
+    {
+     "kind": "gut",
+     "at": 0.2,
+     "span": 0.4,
+     "size": 0.1,
+     "color": [
+      0.55,
+      0.55,
+      0.35
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/3985870828",
+   "license": "CC BY 4.0",
+   "artist": "crseaquist"
+  }
+ },
+ {
+  "id": "stephanoceros",
+  "title": "Crown rotifer",
+  "icon": "👑",
+  "latin": "Stephanoceros fimbriatus",
+  "family": "Collothecidae",
+  "group": "Rotifera · wheel animal",
+  "size": "1–1.5 mm",
+  "fact": "One of the most beautiful animals in a pond: a clear body in a jelly tube, crowned with five long arms fringed with fine bristles. It does not whirl food in – the arms form a cage that closes over small swimmers that wander in.",
+  "radius": 80,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "rare",
+  "behaviour": {
+   "kind": "ambush"
+  },
+  "anatomy": {
+   "profile": [
+    0.12,
+    0.14,
+    0.16,
+    0.18,
+    0.2,
+    0.22,
+    0.26,
+    0.3,
+    0.34
+   ],
+   "ends": [
+    0.5,
+    1
+   ],
+   "tint": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "fillOpacity": 0.4,
+   "label": "Clear body in a jelly tube",
+   "motion": {
+    "contraction": 0.3,
+    "contractionPeriod": 10
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 1,
+     "side": "axial",
+     "count": 5,
+     "length": 0.7,
+     "beat": 0.3,
+     "width": 0.9,
+     "label": "Five long arms fringed with bristles"
+    },
+    {
+     "kind": "bristles",
+     "at": 0.95,
+     "side": "both",
+     "count": 10,
+     "length": 0.5,
+     "angle": 25,
+     "width": 0.2
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "mastax",
+     "at": 0.4,
+     "size": 0.08
+    },
+    {
+     "kind": "gut",
+     "at": 0.1,
+     "span": 0.4,
+     "size": 0.12,
+     "color": [
+      0.6,
+      0.6,
+      0.4
+     ],
+     "label": "Crop full of caught prey"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6195441549",
+   "license": "CC0",
+   "artist": "onotole"
+  }
+ },
+ {
+  "id": "conochilus",
+  "title": "Sun-wheel colony rotifer",
+  "icon": "🌞",
+  "latin": "Conochilus unicornis",
+  "family": "Conochilidae",
+  "group": "Rotifera · wheel animal",
+  "size": "colonies 0.3–1 mm",
+  "fact": "Up to 25 rotifers joined by their feet in a ball of jelly, their wheel organs facing outwards, so the whole colony rolls slowly through the water like a tiny sun. It is common in ponds and lakes in spring and early summer.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 6
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.92,
+    0.92,
+    0.86
+   ],
+   "fillOpacity": 0.25,
+   "label": "Ball of jelly with rotifers joined at the feet",
+   "motion": {
+    "rocking": 20,
+    "frequency": 0.3
+   },
+   "appendages": [
+    {
+     "kind": "corona",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 20,
+     "length": 0.12,
+     "beat": 5,
+     "label": "Wheel organs facing outwards"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "colonies",
+     "at": 0,
+     "span": 0.6,
+     "count": 8,
+     "size": 0.18,
+     "label": "Rotifers radiating from the centre"
+    },
+    {
+     "kind": "eyes",
+     "at": 0,
+     "span": 0.5,
+     "count": 8,
+     "size": 0.03,
+     "color": [
+      0.7,
+      0.15,
+      0.1
+     ],
+     "label": "Red eyespots"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6162961378",
+   "license": "CC0",
+   "artist": "Tommy"
+  }
+ },
+ {
+  "id": "mononchus",
+  "title": "Toothed hunting nematode",
+  "icon": "🦷",
+  "latin": "Mononchus",
+  "family": "Mononchidae",
+  "group": "Nematoda · roundworm",
+  "size": "1–3 mm",
+  "fact": "A predatory nematode of soil and pond mud with a large, barrel-shaped mouth cavity armed with a big tooth. It swallows other nematodes whole or rips them open, and gardeners value it as a natural enemy of root pests.",
+  "radius": 80,
+  "abundance": {
+   "topsoil": 2,
+   "ground": 2,
+   "deepSoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 6,
+   "gait": "tracking",
+   "menu": [
+    "ciliate",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.02,
+    0.03,
+    0.045,
+    0.055,
+    0.06,
+    0.06,
+    0.055,
+    0.05,
+    0.045
+   ],
+   "ends": [
+    0.15,
+    0.8
+   ],
+   "bend": 0.2,
+   "tint": [
+    0.93,
+    0.9,
+    0.84
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.05,
+   "label": "Smooth body",
+   "motion": {
+    "undulation": 0.45,
+    "waves": 1.5,
+    "frequency": 1
+   },
+   "organelles": [
+    {
+     "kind": "crystals",
+     "at": 0.95,
+     "count": 1,
+     "size": 0.05,
+     "color": [
+      0.6,
+      0.5,
+      0.35
+     ],
+     "label": "Barrel-shaped mouth with a big tooth"
+    },
+    {
+     "kind": "gut",
+     "at": 0.65,
+     "span": 0.3,
+     "size": 0.04,
+     "color": [
+      0.8,
+      0.76,
+      0.66
+     ],
+     "label": "Muscular throat"
+    },
+    {
+     "kind": "gut",
+     "at": -0.05,
+     "span": 0.55,
+     "size": 0.04,
+     "color": [
+      0.6,
+      0.52,
+      0.38
+     ],
+     "label": "Gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/3322592369",
+   "license": "CC0",
+   "artist": "Naturalis Biodiversity Center"
+  }
+ },
+ {
+  "id": "cypris",
+  "title": "Hairy seed shrimp",
+  "icon": "🫘",
+  "latin": "Cypris pubera",
+  "family": "Cyprididae",
+  "group": "Crustacea · ostracod",
+  "size": "2–2.5 mm",
+  "fact": "One of the largest seed shrimps of ponds and ditches, in a green, hairy, bean-shaped shell with a toothed rim. It rows busily through the water with its bristly antennae, scavenging dead leaves, algae and small dead animals.",
+  "radius": 90,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 24,
+   "gait": "steady",
+   "menu": [
+    "flagellate",
+    "detritus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.52,
+    0.62,
+    0.66,
+    0.66,
+    0.64,
+    0.58,
+    0.46,
+    0.28
+   ],
+   "bend": 0.18,
+   "tint": [
+    0.55,
+    0.68,
+    0.45
+   ],
+   "fillOpacity": 0.7,
+   "texture": {
+    "kind": "dots",
+    "count": 90
+   },
+   "label": "Green, hairy shell of two valves",
+   "appendages": [
+    {
+     "kind": "bristles",
+     "at": 0,
+     "span": 0.95,
+     "count": 18,
+     "length": 0.07,
+     "width": 0.5,
+     "label": "Hairs on the shell"
+    },
+    {
+     "kind": "antenna",
+     "at": 0.75,
+     "side": "right",
+     "count": 2,
+     "span": 0.06,
+     "length": 0.55,
+     "joints": 3,
+     "angle": 40,
+     "beat": 3,
+     "sweep": 25,
+     "label": "Bristly swimming antennae"
+    },
+    {
+     "kind": "leg",
+     "at": 0.05,
+     "side": "right",
+     "span": 0.25,
+     "count": 2,
+     "length": 0.35,
+     "joints": 3,
+     "beat": 2.5,
+     "sweep": 25,
+     "label": "Legs"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "gut",
+     "at": 0,
+     "span": 0.5,
+     "offset": -0.1,
+     "size": 0.07,
+     "color": [
+      0.75,
+      0.45,
+      0.25
+     ],
+     "label": "Gut"
+    },
+    {
+     "kind": "eyes",
+     "at": 0.7,
+     "size": 0.05,
+     "color": [
+      0.1,
+      0.08,
+      0.08
+     ],
+     "label": "Eye"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:PZSL1850PlateAnnulosa18.png",
+   "license": "Public domain",
+   "artist": "W.Wing"
+  }
+ },
+ {
+  "id": "polyphemus",
+  "title": "One-eyed water flea",
+  "icon": "👁️",
+  "latin": "Polyphemus pediculus",
+  "family": "Polyphemidae",
+  "group": "Crustacea · water flea",
+  "size": "1–1.5 mm",
+  "fact": "A predatory water flea named after the one-eyed giant: almost its whole head is a single huge compound eye. It hunts rotifers and smaller water fleas in the open water, grabbing them with its spiny legs.",
+  "radius": 80,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 16,
+   "gait": "hopping",
+   "menu": [
+    "ciliate",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.1,
+    0.2,
+    0.55,
+    0.62,
+    0.55,
+    0.45,
+    0.5,
+    0.6,
+    0.62
+   ],
+   "ends": [
+    0.5,
+    1
+   ],
+   "tint": [
+    0.9,
+    0.86,
+    0.76
+   ],
+   "fillOpacity": 0.45,
+   "cuticle": 0.05,
+   "label": "Round brood pouch and a huge head",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 0.5,
+     "side": "both",
+     "count": 1,
+     "length": 0.7,
+     "joints": 3,
+     "angle": 70,
+     "beat": 3,
+     "sweep": 45,
+     "width": 1.2,
+     "label": "Branched rowing antennae"
+    },
+    {
+     "kind": "leg",
+     "at": 0.2,
+     "side": "both",
+     "span": 0.3,
+     "count": 3,
+     "length": 0.35,
+     "joints": 2,
+     "beat": 2,
+     "sweep": 20,
+     "label": "Spiny grasping legs"
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.5,
+     "label": "Long tail spine"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.82,
+     "size": 0.2,
+     "color": [
+      0.1,
+      0.08,
+      0.1
+     ],
+     "label": "One huge compound eye"
+    },
+    {
+     "kind": "eggs",
+     "at": -0.35,
+     "span": 0.25,
+     "count": 4,
+     "size": 0.12,
+     "label": "Brood pouch with eggs"
+    },
+    {
+     "kind": "gut",
+     "at": 0.2,
+     "span": 0.3,
+     "size": 0.06,
+     "color": [
+      0.6,
+      0.45,
+      0.25
+     ]
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6352706023",
+   "license": "CC BY 4.0",
+   "artist": "Вячеслав Юсупов"
+  }
+ },
+ {
+  "id": "scapholeberis",
+  "title": "Surface-hanging water flea",
+  "icon": "🛶",
+  "latin": "Scapholeberis mucronata",
+  "family": "Daphniidae",
+  "group": "Crustacea · water flea",
+  "size": "0.5–1 mm",
+  "fact": "A small water flea that hangs upside down from the underside of the water surface, gliding along on its straight, hairy belly edge and filtering the film of bacteria and pollen there. A little spine sticks out from each back corner of its shell.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 10,
+   "gait": "hopping",
+   "menu": [
+    "flagellate",
+    "coccus"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.55,
+    0.62,
+    0.64,
+    0.64,
+    0.64,
+    0.64,
+    0.6,
+    0.5,
+    0.3
+   ],
+   "ends": [
+    0.4,
+    0.5
+   ],
+   "tint": [
+    0.66,
+    0.56,
+    0.42
+   ],
+   "fillOpacity": 0.55,
+   "cuticle": 0.06,
+   "texture": {
+    "kind": "dots",
+    "count": 40
+   },
+   "label": "Dark shell with a straight belly edge",
+   "appendages": [
+    {
+     "kind": "antenna",
+     "at": 0.75,
+     "side": "both",
+     "count": 1,
+     "length": 0.7,
+     "joints": 3,
+     "angle": 60,
+     "beat": 3,
+     "sweep": 45,
+     "width": 1.3,
+     "label": "Branched rowing antennae"
+    },
+    {
+     "kind": "spine",
+     "at": -0.9,
+     "side": "left",
+     "count": 1,
+     "length": 0.2,
+     "angle": -40,
+     "label": "Little spines at the back corners"
+    },
+    {
+     "kind": "bristles",
+     "at": 0,
+     "side": "right",
+     "span": 0.8,
+     "count": 12,
+     "length": 0.06,
+     "angle": 80,
+     "width": 0.3,
+     "label": "Hairy belly edge for hanging at the surface"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.84,
+     "size": 0.08,
+     "color": [
+      0.08,
+      0.06,
+      0.08
+     ],
+     "label": "Compound eye"
+    },
+    {
+     "kind": "gut",
+     "at": 0.1,
+     "span": 0.6,
+     "size": 0.07,
+     "color": [
+      0.45,
+      0.5,
+      0.25
+     ]
+    },
+    {
+     "kind": "eggs",
+     "at": -0.25,
+     "offset": 0.4,
+     "span": 0.15,
+     "count": 3,
+     "size": 0.1,
+     "label": "Eggs in the brood pouch"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6333904912",
+   "license": "CC BY 4.0",
+   "artist": "Вячеслав Юсупов"
+  }
+ },
+ {
+  "id": "arrenurus",
+  "title": "Tailed water mite",
+  "icon": "🔴",
+  "latin": "Arrenurus",
+  "family": "Arrenuridae",
+  "group": "Arachnida · Acari · water mite",
+  "size": "0.5–1.5 mm",
+  "fact": "Bright red, green or blue water mites with a hard, armoured body. Males have a strange 'tail' used in mating. Their larvae hitch rides on dragonflies and damselflies, sucking their blood until they drop back into a new pond.",
+  "radius": 70,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "grazer",
+   "pace": 14,
+   "gait": "steady",
+   "menu": [
+    "ciliate",
+    "flagellate"
+   ]
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.3,
+    0.6,
+    0.76,
+    0.8,
+    0.8,
+    0.76,
+    0.66,
+    0.5
+   ],
+   "ends": [
+    0.5,
+    1
+   ],
+   "tint": [
+    0.82,
+    0.28,
+    0.22
+   ],
+   "fillOpacity": 0.85,
+   "cuticle": 0.1,
+   "texture": {
+    "kind": "dots",
+    "count": 50
+   },
+   "label": "Hard, armoured body with a male 'tail'",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.5,
+     "side": "both",
+     "span": 0.4,
+     "count": 4,
+     "length": 0.6,
+     "joints": 4,
+     "beat": 2,
+     "sweep": 30,
+     "claws": 2,
+     "label": "Eight legs with swimming hairs"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "both",
+     "count": 1,
+     "length": 0.2,
+     "joints": 2,
+     "angle": 20,
+     "beat": 0.5,
+     "sweep": 10,
+     "label": "Palps"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.85,
+     "offset": 0.5,
+     "size": 0.05,
+     "color": [
+      0.15,
+      0.05,
+      0.05
+     ],
+     "label": "Two pairs of eyes"
+    },
+    {
+     "kind": "gut",
+     "at": 0.1,
+     "span": 0.5,
+     "size": 0.2,
+     "color": [
+      0.55,
+      0.2,
+      0.15
+     ],
+     "label": "Branched gut"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6518385929",
+   "license": "CC BY 4.0",
+   "artist": "Tony"
+  }
+ },
+ {
+  "id": "neanura",
+  "title": "Warty moss springtail",
+  "icon": "🧱",
+  "latin": "Neanura muscorum",
+  "family": "Neanuridae",
+  "group": "Collembola · springtail",
+  "size": "2–3.5 mm",
+  "fact": "A slow, blue-grey springtail covered in rows of warts, living under bark and in rotting logs. It has no springing fork and cannot jump; instead it tastes bad, and it sucks up fungal juices with its needle-like mouthparts.",
+  "radius": 80,
+  "abundance": {
+   "stems": 2,
+   "ground": 2,
+   "topsoil": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "litterFeeder",
+   "pace": 5,
+   "defence": "none"
+  },
+  "anatomy": {
+   "profile": [
+    0.18,
+    0.24,
+    0.27,
+    0.28,
+    0.28,
+    0.28,
+    0.27,
+    0.25,
+    0.2
+   ],
+   "ends": [
+    1,
+    1
+   ],
+   "segments": 9,
+   "segmentDepth": 0.07,
+   "tint": [
+    0.5,
+    0.56,
+    0.66
+   ],
+   "fillOpacity": 0.9,
+   "cuticle": 0.08,
+   "texture": {
+    "kind": "grains",
+    "count": 60
+   },
+   "label": "Blue-grey body covered in warts",
+   "appendages": [
+    {
+     "kind": "leg",
+     "at": 0.55,
+     "side": "both",
+     "span": 0.15,
+     "count": 3,
+     "length": 0.2,
+     "joints": 2,
+     "beat": 1.5,
+     "sweep": 15,
+     "claws": 1,
+     "label": "Short legs"
+    },
+    {
+     "kind": "antenna",
+     "at": 1,
+     "side": "axial",
+     "count": 2,
+     "length": 0.22,
+     "joints": 4,
+     "angle": 35,
+     "beat": 1,
+     "sweep": 10,
+     "label": "Short antennae"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "eyes",
+     "at": 0.92,
+     "offset": 0.5,
+     "size": 0.03,
+     "color": [
+      0.1,
+      0.08,
+      0.1
+     ],
+     "label": "Eyes"
+    },
+    {
+     "kind": "storageCells",
+     "at": 0,
+     "span": 0.8,
+     "count": 12,
+     "size": 0.06,
+     "color": [
+      0.4,
+      0.46,
+      0.56
+     ],
+     "label": "Rows of warts"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6334866622",
+   "license": "CC BY 4.0",
+   "artist": "Elena Obradović"
+  }
+ },
+ {
+  "id": "frustulia",
+  "title": "Bog glass-boat diatom",
+  "icon": "💎",
+  "latin": "Frustulia rhomboides",
+  "family": "Amphipleuraceae",
+  "group": "Pennate diatom",
+  "size": "0.05–0.16 mm",
+  "fact": "A long, diamond-shaped diatom of acid bogs and peaty woodland pools. Its glass shell is etched with lines so fine that microscope makers once used it to test their lenses: only the best ones could show them.",
+  "radius": 30,
+  "abundance": {
+   "ground": 2,
+   "stems": 1
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 4
+  },
+  "anatomy": {
+   "profile": [
+    0.05,
+    0.15,
+    0.22,
+    0.26,
+    0.28,
+    0.26,
+    0.22,
+    0.15,
+    0.05
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 40
+   },
+   "label": "Diamond-shaped glass shell with very fine lines",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.7,
+     "offset": 0.55,
+     "size": 0.05,
+     "color": [
+      0.72,
+      0.54,
+      0.2
+     ],
+     "label": "Golden-brown chloroplasts"
+    },
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.7,
+     "offset": -0.55,
+     "size": 0.05,
+     "color": [
+      0.72,
+      0.54,
+      0.2
+     ]
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Frustulia_rhomboides_twin_figured_Plate31_fig_3.jpg",
+   "license": "Public domain",
+   "artist": "Mann, Albert, 1926"
+  }
+ },
+ {
+  "id": "amphora",
+  "title": "Orange-segment diatom",
+  "icon": "🍊",
+  "latin": "Amphora ovalis",
+  "family": "Catenulaceae",
+  "group": "Pennate diatom",
+  "size": "0.02–0.09 mm",
+  "fact": "Seen from the side, this diatom looks like a segment of an orange: one edge curved, the other straight. It lies on stones, mud and water plants, and is a favourite food of snails and grazing mayfly larvae.",
+  "radius": 22,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 3
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.4,
+    0.5,
+    0.55,
+    0.56,
+    0.55,
+    0.5,
+    0.4,
+    0.2
+   ],
+   "ends": [
+    0.6,
+    0.6
+   ],
+   "bend": 0.25,
+   "tint": [
+    0.88,
+    0.84,
+    0.66
+   ],
+   "fillOpacity": 0.45,
+   "texture": {
+    "kind": "striae",
+    "count": 20
+   },
+   "label": "Orange-segment-shaped glass shell",
+   "organelles": [
+    {
+     "kind": "ribbonChloroplast",
+     "at": 0,
+     "span": 0.8,
+     "size": 0.14,
+     "color": [
+      0.72,
+      0.54,
+      0.2
+     ],
+     "label": "Golden-brown chloroplast"
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.08
+    },
+    {
+     "kind": "oil",
+     "at": 0.1,
+     "span": 0.5,
+     "count": 2,
+     "size": 0.06
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/5153354611",
+   "license": "CC0",
+   "artist": "David Bird"
+  }
+ },
+ {
+  "id": "bambusina",
+  "title": "Bamboo desmid",
+  "icon": "🎋",
+  "latin": "Bambusina borreri",
+  "family": "Desmidiaceae",
+  "group": "Charophyta · desmid",
+  "size": "cells 0.02 mm, chains up to 1 mm",
+  "fact": "A desmid whose barrel-shaped cells are joined end to end in long chains, each cell pinched in slightly at the middle and thickened at the joints, so the whole thread looks like a stalk of bamboo. It lives in soft, acid water of bogs.",
+  "radius": 60,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "uncommon",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.2,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.2
+   ],
+   "ends": [
+    0.3,
+    0.3
+   ],
+   "segments": 7,
+   "segmentDepth": 0.2,
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Chain of barrel-shaped cells",
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.9,
+     "count": 7,
+     "size": 0.16,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "Chloroplast in each cell"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.9,
+     "count": 7,
+     "size": 0.04
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://commons.wikimedia.org/wiki/File:Bambusina_borreri_121316371.jpg",
+   "license": "CC0",
+   "artist": "Ken Kneidel"
+  }
+ },
+ {
+  "id": "staurodesmus",
+  "title": "Horned desmid",
+  "icon": "🦬",
+  "latin": "Staurodesmus",
+  "family": "Desmidiaceae",
+  "group": "Charophyta · desmid",
+  "size": "0.02–0.06 mm",
+  "fact": "A small desmid of bog pools, made of two halves that each carry a pair of straight spines, so the cell looks like a little bull's head or a bow tie. Its jelly coat and spines help it float and make it harder to swallow.",
+  "radius": 22,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 2
+  },
+  "anatomy": {
+   "profile": [
+    0.3,
+    0.44,
+    0.48,
+    0.4,
+    0.2,
+    0.4,
+    0.48,
+    0.44,
+    0.3
+   ],
+   "ends": [
+    0.5,
+    0.5
+   ],
+   "tint": [
+    0.62,
+    0.78,
+    0.42
+   ],
+   "fillOpacity": 0.4,
+   "label": "Two halves with a deep waist",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0.75,
+     "side": "both",
+     "count": 1,
+     "length": 0.45,
+     "angle": 20,
+     "label": "Straight spines at the corners"
+    },
+    {
+     "kind": "spine",
+     "at": -0.75,
+     "side": "both",
+     "count": 1,
+     "length": 0.45,
+     "angle": -20
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.6,
+     "count": 2,
+     "size": 0.24,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "One chloroplast in each half"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "span": 0.6,
+     "count": 2,
+     "size": 0.06
+    },
+    {
+     "kind": "nucleus",
+     "at": 0,
+     "size": 0.07
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6251449207",
+   "license": "CC0",
+   "artist": "Luka S. (someplant)"
+  }
+ },
+ {
+  "id": "golenkinia",
+  "title": "Pincushion alga",
+  "icon": "📍",
+  "latin": "Golenkinia radiata",
+  "family": "Neochloridaceae",
+  "group": "Chlorophyta · green alga",
+  "size": "cells 0.01–0.02 mm",
+  "fact": "A single round green cell bristling with long, fine, glassy spines all round, like a pincushion. It drifts in ponds and puddles, and its spines slow its sinking and keep small grazers at bay.",
+  "radius": 12,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.66,
+    0.84,
+    0.54
+   ],
+   "fillOpacity": 0.55,
+   "label": "Round green cell",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0,
+     "side": "both",
+     "span": 1,
+     "count": 12,
+     "length": 0.9,
+     "width": 0.1,
+     "label": "Long, fine spines all round"
+    },
+    {
+     "kind": "spine",
+     "at": 1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.9,
+     "width": 0.1
+    },
+    {
+     "kind": "spine",
+     "at": -1,
+     "side": "axial",
+     "count": 1,
+     "length": 0.9,
+     "width": 0.1
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "count": 1,
+     "size": 0.6,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "Cup-shaped chloroplast"
+    },
+    {
+     "kind": "pyrenoids",
+     "at": 0,
+     "count": 1,
+     "size": 0.12
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/4910836100",
+   "license": "CC BY 4.0",
+   "artist": "Petr Knotek"
+  }
+ },
+ {
+  "id": "micractinium",
+  "title": "Bristly cluster alga",
+  "icon": "🍡",
+  "latin": "Micractinium pusillum",
+  "family": "Chlorellaceae",
+  "group": "Chlorophyta · green alga",
+  "size": "cells 0.003–0.007 mm",
+  "fact": "Tiny round green cells in clusters of four or more, each with a few long bristles. It is a close relative of Chlorella, and it grows its bristles only when rotifers are around – a defence switched on by the smell of its enemies.",
+  "radius": 12,
+  "abundance": {
+   "ground": 2
+  },
+  "rarity": "common",
+  "behaviour": {
+   "kind": "glider",
+   "pace": 1
+  },
+  "anatomy": {
+   "profile": [
+    0.75,
+    0.9,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.75
+   ],
+   "tint": [
+    0.84,
+    0.92,
+    0.78
+   ],
+   "fillOpacity": 0.2,
+   "label": "Cluster of tiny green cells",
+   "appendages": [
+    {
+     "kind": "spine",
+     "at": 0,
+     "side": "both",
+     "span": 0.9,
+     "count": 6,
+     "length": 0.8,
+     "width": 0.1,
+     "label": "Long bristles – grown when rotifers are near"
+    }
+   ],
+   "organelles": [
+    {
+     "kind": "chloroplasts",
+     "at": 0,
+     "span": 0.5,
+     "count": 4,
+     "size": 0.3,
+     "color": [
+      0.35,
+      0.6,
+      0.25
+     ],
+     "label": "Four round cells"
+    }
+   ]
+  },
+  "reference": {
+   "page": "https://www.gbif.org/occurrence/6195655679",
+   "license": "CC BY 4.0",
+   "artist": "Thomas Gyselinck"
+  }
  }
 ]

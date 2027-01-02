@@ -413,8 +413,19 @@ final class MicrobeWorld {
     private(set) var health = 1.0
     private(set) var toxicity = 0.65
     private(set) var nutrients = 0.15
+    /// Species touched during this dive.
     private(set) var discovered: Set<Species> = []
     private(set) var latestDiscovery: Species?
+    /// Whether `latestDiscovery` is new to the journal or was already in it.
+    private(set) var latestNews = DiscoveryNews.new
+    /// Everything in the journal: the field album as it was when the dive
+    /// began, plus what was found during the dive.
+    private(set) var journal: Set<Species> = []
+    /// Who had already found each species (by `Species.id`) when the dive
+    /// began, first finder first.
+    private let albumFinders: [String: [String]]
+    /// The player diving, to tell their own earlier finds from a team mate's.
+    let playerName: String
     /// Field-album sketches: each specimen as it looked the moment you touched it.
     private(set) var sketches: [SpecimenSketch] = []
     private(set) var message: String?
@@ -437,8 +448,16 @@ final class MicrobeWorld {
     /// How many of each of `foodGrains` are kept drifting in this layer.
     private let grainTargets: [Int]
 
-    init(stratum: Stratum = .ground) {
+    /// - Parameters:
+    ///   - album: the field album's pages when the dive begins; those species
+    ///     start out in the journal.
+    ///   - playerName: the player diving.
+    init(stratum: Stratum = .ground, album: [SpecimenSketch] = [], playerName: String = "") {
         self.stratum = stratum
+        self.playerName = playerName
+        albumFinders = Dictionary(album.map { ($0.discoveryID, [$0.finder] + $0.alsoFoundBy) },
+                                  uniquingKeysWith: { first, _ in first })
+        journal = Set(album.compactMap { Species.named($0.discoveryID) })
         startQuality = (1 - 0.65) * 0.6 + 0.15 * 0.4
         let n = Self.areaScale
         // Food grains are topped up to four fifths of their starting number in
@@ -1714,7 +1733,13 @@ final class MicrobeWorld {
     private func discover(_ discovery: Species, sketch: SpecimenSketch? = nil) {
         guard !discovered.contains(discovery) else { return }
         discovered.insert(discovery)
+        journal.insert(discovery)
         latestDiscovery = discovery
+        if let finders = albumFinders[discovery.id], let first = finders.first {
+            latestNews = finders.contains(playerName) ? .seenAgain : .alsoFound(firstFinder: first)
+        } else {
+            latestNews = .new
+        }
         emit(.chime, at: cellPosition, size: 8, spacing: 0)
         sketches.append(sketch ?? makeSketch(discovery))
     }

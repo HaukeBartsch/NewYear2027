@@ -755,6 +755,45 @@ Dropped, because the name is doubtful or missing in GBIF:
 - *Arachnula impatiens*
 - *Heteromita globosa*
 
+**Batch 30 – ponds, moss and bog pools (done, 23):**
+A mixed batch, each species with a photo or plate found on GBIF or Commons.
+- Ciliates:
+  - the green, alga-farming *Stentor polymorphus*
+  - *Stentor roeselii*
+  - the leaf-blade hunter *Loxophyllum meleagris*
+  - *Ophryoglena*
+  - *Stichotricha secunda*
+  - the hydra louse *Kerona pediculus*
+- Rotifers and a nematode:
+  - *Testudinella patina*
+  - *Platyias quadricornis*
+  - the tube-dweller *Limnias ceratophylli*
+  - the crown rotifer *Stephanoceros fimbriatus*
+  - the colony *Conochilus unicornis*
+  - the predatory nematode *Mononchus*
+- Crustaceans, a mite and a springtail:
+  - the seed shrimp *Cypris pubera*
+  - the water fleas *Polyphemus pediculus* and *Scapholeberis mucronata*
+  - the water mite *Arrenurus*
+  - the springtail *Neanura muscorum*
+- Algae:
+  - the diatoms *Frustulia rhomboides* and *Amphora ovalis*
+  - the desmids *Bambusina borreri* and *Staurodesmus*
+  - *Golenkinia radiata*
+  - *Micractinium pusillum*
+
+*Bambusina brebissonii* is a synonym, so the entry uses the accepted name
+*B. borreri*.
+
+Sheet: `Tools/species/30-ponds-moss-and-bog-pools.json`.
+
+Dropped:
+- *Paramacrobiotus richtersi*: its only free image could not be loaded to
+  check it.
+- *Tintinnidium fluviatile* and *Pseudomicrothorax dubius*: no free image.
+- *Enchelys*: not in GBIF.
+- *Craticula cuspidata*: its GBIF name is in flux.
+
 **Next steps to ~3000:**
 * Batches by group, each a sheet of 50–200 entries: testate amoebae, ciliates,
   flagellates, diatoms, desmids, rotifers, nematodes, mites, springtails.

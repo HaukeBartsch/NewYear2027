@@ -134,7 +134,8 @@ struct ContentView: View {
 
             if diving {
                 // Runs locally; the shared woods keep going in the background.
-                MicrobeDiveView(stratum: model.stratum, onDiscover: { model.recordSpecimen($0) }) { improvement, discoveries in
+                MicrobeDiveView(stratum: model.stratum, album: model.album.pages, playerName: model.playerName,
+                                onDiscover: { model.recordSpecimen($0) }) { improvement, discoveries in
                     model.completeMicrobeDive(improvement: improvement, discoveries: discoveries)
                     withAnimation(.easeInOut) { diving = false }
                 }

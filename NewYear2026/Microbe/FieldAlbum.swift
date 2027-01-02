@@ -10,6 +10,16 @@
 import Foundation
 import Observation
 
+/// What touching a specimen during a dive means for the journal.
+nonisolated enum DiscoveryNews: Equatable, Sendable {
+    /// Nobody at the table had found it yet.
+    case new
+    /// You had already found it in an earlier dive.
+    case seenAgain
+    /// A team mate found it first; you are added as a later finder.
+    case alsoFound(firstFinder: String)
+}
+
 /// The moment a specimen was first touched: who, where, when, and the pose
 /// it was in, so the album can redraw it exactly as it looked.
 nonisolated struct SpecimenSketch: Codable, Sendable, Identifiable, Equatable {

@@ -23,12 +23,16 @@ struct MicrobeDiveView: View {
     /// The journal group whose icons are shown, if any.
     @State private var openJournalGroup: SpeciesGroup?
 
-    /// - Parameter stratum: the woodland layer the dive takes place in.
-    init(stratum: Stratum, onDiscover: @escaping (SpecimenSketch) -> Void = { _ in },
+    /// - Parameters:
+    ///   - stratum: the woodland layer the dive takes place in.
+    ///   - album: the field album's pages so far; they start out in the journal.
+    ///   - playerName: the player diving, to tell their own earlier finds from a team mate's.
+    init(stratum: Stratum, album: [SpecimenSketch] = [], playerName: String = "",
+         onDiscover: @escaping (SpecimenSketch) -> Void = { _ in },
          onSurface: @escaping (Double, Int) -> Void) {
         self.onSurface = onSurface
         self.onDiscover = onDiscover
-        _world = State(initialValue: MicrobeWorld(stratum: stratum))
+        _world = State(initialValue: MicrobeWorld(stratum: stratum, album: album, playerName: playerName))
     }
 
     var body: some View {
@@ -140,7 +144,7 @@ struct MicrobeDiveView: View {
                     Text("Water quality \(Int(world.waterQuality * 100))%").font(.headline)
                     Meter(label: "Poison", value: world.toxicity, color: .red)
                     Meter(label: "Nutrients", value: world.nutrients, color: .cyan)
-                    Text("Filtered: \(world.poisonsFiltered) · Journal: \(world.discovered.count)/\(Species.catalog.count)")
+                    Text("Filtered: \(world.poisonsFiltered) · Journal: \(world.journal.count)/\(Species.catalog.count)")
                         .font(.caption2)
                     MilestoneTrack(quality: world.waterQuality, reached: world.milestonesReached, next: world.nextMilestone)
                 }
@@ -162,7 +166,7 @@ struct MicrobeDiveView: View {
             }
             Spacer()
             if let discovery = world.latestDiscovery {
-                DiscoveryCard(discovery: discovery) { world.dismissDiscovery() }
+                DiscoveryCard(discovery: discovery, news: world.latestNews) { world.dismissDiscovery() }
             }
             HStack(spacing: 12) {
                 journal
@@ -204,7 +208,7 @@ struct MicrobeDiveView: View {
                 ScrollView(.horizontal, showsIndicators: false) {
                     LazyHStack(spacing: 6) {
                         ForEach(open.species) { species in
-                            let found = world.discovered.contains(species)
+                            let found = world.journal.contains(species)
                             Text(found ? species.icon : "?")
                                 .font(.title3)
                                 .frame(width: 34, height: 34)
@@ -220,7 +224,7 @@ struct MicrobeDiveView: View {
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 6) {
                     ForEach(Species.byGroup, id: \.group) { entry in
-                        let found = entry.species.count { world.discovered.contains($0) }
+                        let found = entry.species.count { world.journal.contains($0) }
                         let isOpen = entry.group == openJournalGroup
                         Button {
                             withAnimation(.snappy) { openJournalGroup = isOpen ? nil : entry.group }
@@ -371,13 +375,25 @@ private struct CellGuide: View {
 
 private struct DiscoveryCard: View {
     let discovery: Species
+    let news: DiscoveryNews
     let onClose: () -> Void
+
+    private var headline: String {
+        switch news {
+        case .new: "New in your journal: \(discovery.title)"
+        case .seenAgain: "Seen again: \(discovery.title)"
+        case .alsoFound: "Also found by you: \(discovery.title)"
+        }
+    }
 
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
             Image(systemName: "book.closed.fill").font(.title2)
             VStack(alignment: .leading, spacing: 4) {
-                Text("New in your journal: \(discovery.title)").font(.headline)
+                Text(headline).font(.headline)
+                if case .alsoFound(let firstFinder) = news {
+                    Text("First found by \(firstFinder)").font(.caption).foregroundStyle(.secondary)
+                }
                 if let shell = discovery.shell {
                     Text(shell).font(.caption.bold()).foregroundStyle(.mint)
                 }
